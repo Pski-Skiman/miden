@@ -1,0 +1,4148 @@
+{
+  "schema": "skiman.namegen.civ/1",
+  "id": "greek",
+  "name": "古希腊",
+  "note": "由《第8章 希腊（GR）》自动转换：中文写法取自该章中文译名；阶层只在资料明确时提供说明，不编造阶层规则。；已合并豆包「补充_greek」的 org/item/skill/monster 资料。；已合并豆包「补充_greek」的 org/item/skill/monster 资料。；已合并豆包「补充_greek」的 org/item/skill/monster 资料。",
+  "chapter": "第8章 希腊（GR）",
+  "sources": [
+    {
+      "title": "豆包《十三文明历史命名体系资料库》第8章 希腊（GR）"
+    },
+    {
+      "title": "荷马《伊利亚特》《奥德赛》（洛布古典丛书本）"
+    },
+    {
+      "title": "赫西俄德《神谱》《工作与时日》（洛布古典丛书本）"
+    },
+    {
+      "title": "荷马体颂歌《致得墨忒耳》《致阿波罗》（Homeric Hymns，洛布古典丛书本）"
+    },
+    {
+      "title": "希罗多德《历史》（洛布古典丛书本）"
+    },
+    {
+      "title": "修昔底德《伯罗奔尼撒战争史》（洛布古典丛书本）"
+    },
+    {
+      "title": "色诺芬《长征记》《希腊志》《拉凯戴梦人的政制》《骑术》"
+    },
+    {
+      "title": "亚里士多德《雅典政制》《诗学》《修辞学》《工具论》"
+    },
+    {
+      "title": "柏拉图《理想国》对话录"
+    },
+    {
+      "title": "埃斯库罗斯《阿伽门农》；索福克勒斯《俄狄浦斯王》；欧里庇得斯《酒神的伴侣》"
+    },
+    {
+      "title": "阿波罗多罗斯《文库》（Bibliotheca，神话手册）"
+    },
+    {
+      "title": "阿波罗尼俄斯《阿耳戈船英雄记》"
+    },
+    {
+      "title": "保萨尼亚斯《希腊志》（Hellados Periēgēsis）"
+    },
+    {
+      "title": "艾涅阿斯《战术》；希罗《机械论集·Belopoeica》；Biton《攻城器械论》"
+    },
+    {
+      "title": "第欧根尼·拉尔修《名哲言行录》"
+    },
+    {
+      "title": "品达《奥林匹亚颂》《皮提亚颂》"
+    },
+    {
+      "title": "大英博物馆（British Museum）希腊青铜兵器、红绘陶瓶、诅咒铅片、科林斯头盔藏品条目"
+    },
+    {
+      "title": "雅典卫城博物馆、德尔斐考古博物馆、雅典国家考古博物馆、那不勒斯国家考古博物馆（亚历山大马赛克）条目"
+    },
+    {
+      "title": "Robert S. P. Beekes, *Etymological Dictionary of Greek* (Brill, 2010)"
+    },
+    {
+      "title": "Pierre Chantraine, *Dictionnaire étymologique de la langue grecque* (Klincksieck, 1968–1980)"
+    },
+    {
+      "title": "*Oxford Classical Dictionary*, 3rd rev. ed. (Oxford University Press, 2003)"
+    },
+    {
+      "title": "国际奥委会《The Olympic Games in Antiquity》官方教师文献"
+    },
+    {
+      "title": "Theoi Project（theoi.com）希腊神话原文引汇集"
+    }
+  ],
+  "lexicon": {
+    "givenName": {
+      "confidence": "通识·待核对",
+      "source": "第8章 希腊（GR） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "狄奥多罗斯",
+          "cn": "狄奥多罗斯",
+          "meaning": "Theó-（神，<theós）＋-dōron（赠礼）＝\"神之赠礼\"。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.lgpn.ox.ac.uk/naming-practices"
+        },
+        {
+          "w": "亚历山大",
+          "cn": "亚历山大",
+          "meaning": "Alex-（protecto, 动词 alexō\"保卫\"）＋-anēr（属格-andros\"人、男\"）＝\"保卫者、护人者\"。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549685487"
+        },
+        {
+          "w": "希波吕托斯",
+          "cn": "希波吕托斯",
+          "meaning": "Hippo-（马）＋-lytos（解开、释放）＝\"解马者\"，神话中为忒修斯之子。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names"
+        },
+        {
+          "w": "狄奥尼修斯",
+          "cn": "狄奥尼修斯",
+          "meaning": "神名 Dionysos（狄俄尼索斯）＋形容词后缀 -ios\"属于狄俄尼索斯的\"。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.lgpn.ox.ac.uk/naming-practices"
+        },
+        {
+          "w": "阿波罗尼奥斯",
+          "cn": "阿波罗尼奥斯",
+          "meaning": "神名 Apollōn（阿波罗）＋形容词后缀 -ios。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.lgpn.ox.ac.uk/naming-practices"
+        },
+        {
+          "w": "希罗多德",
+          "cn": "希罗多德",
+          "meaning": "Hēro-（Ἥρα = Hera，赫拉）＋-doton（δῖδωμι\"给予\"）＝\"赫拉赐予的\"。【学术推测：主流观点】",
+          "confidence": "通识·待核对",
+          "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866"
+        },
+        {
+          "w": "伯里克利",
+          "cn": "伯里克利",
+          "meaning": "Peri-（周围、极致）＋-klēs（κλέος\"名声\"）＝\"名声极盛者\"。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names"
+        },
+        {
+          "w": "苏格拉底",
+          "cn": "苏格拉底",
+          "meaning": "Sōs-（σῶς\"安全、健康\"）＋-kratos（力量、统治）＝\"安全的力量\"或\"健全的统治\"。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866"
+        },
+        {
+          "w": "阿斯帕西娅",
+          "cn": "阿斯帕西娅",
+          "meaning": "阴性形容词 aspasios\"欢迎的、令人喜悦的\"，为源自形容词的女性名。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549685487"
+        },
+        {
+          "w": "狄摩西尼",
+          "cn": "狄摩西尼",
+          "meaning": "Dēmo-（dēmos\"人民\"）＋-sthenos（力量）＝\"人民的力量\"。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names"
+        }
+      ]
+    },
+    "placeName": {
+      "confidence": "通识·待核对",
+      "source": "第8章 希腊（GR） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "卫城",
+          "cn": "卫城",
+          "meaning": "akros（高的）＋polis（城）＝\"高城\"，雅典卫城为典型。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://m.thepaper.cn/newsDetail_forward_20967414"
+        },
+        {
+          "w": "村社",
+          "cn": "村社",
+          "meaning": "原义为\"人民、乡区\"；克里斯提尼改革后成为雅典基层行政单位，如 Skambōnidai。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://archive.observer/posts/53w4hg.html"
+        },
+        {
+          "w": "河流",
+          "cn": "河流",
+          "meaning": "希腊语\"河\"的通用词；河流常以河神名命名（如 Alpheios, Pēneios）。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.owiki.org/wiki/Strategos"
+        },
+        {
+          "w": "山",
+          "cn": "山",
+          "meaning": "希腊语\"山\"通用词；如 Ὄλυμπος（Olympos）为众神居所，词源不确定（非印欧）。【事实/词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "德尔斐",
+          "cn": "德尔斐",
+          "meaning": "复数地名；神话中因地球肚脐（delphis\"海豚\"或 delphys\"子宫\"）得名，词源多解释并列。【民间词源/学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "奥林匹亚",
+          "cn": "奥林匹亚",
+          "meaning": "地名 Olymp-＋阴性地名后缀 -ia；与山名 Olympos 同源。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "科林斯",
+          "cn": "科林斯",
+          "meaning": "-nth- 词尾为典型前希腊语底层标记，词源无法用印欧语解释。【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "克诺索斯",
+          "cn": "克诺索斯",
+          "meaning": "-ss-/-s- 词尾为前希腊语底层；线形文字B已记录 ko-no-so。【事实/学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "伯罗奔尼撒",
+          "cn": "伯罗奔尼撒",
+          "meaning": "Pelops（神话英雄珀罗普斯）＋nēsos（岛）＝\"珀罗普斯之岛\"。【事实/民间词源】",
+          "confidence": "通识·待核对",
+          "source": "https://onomastikon.org/civilizations/sparta"
+        },
+        {
+          "w": "阿尔菲奥斯河",
+          "cn": "阿尔菲奥斯河",
+          "meaning": "河神同名；词源不确定。【词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "https://www.owiki.org/wiki/Strategos"
+        }
+      ]
+    },
+    "stateName": {
+      "confidence": "通识·待核对",
+      "source": "第8章 希腊（GR） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "雅典",
+          "cn": "雅典",
+          "meaning": "复数地名（\"雅典诸地\"）；现代多数学者认为女神 Athena 由城市得名而非相反，-ēnē 词尾为地名常见后缀；词根本身可能为前希腊语（非印欧）。【学术推测：主流观点】",
+          "confidence": "通识·待核对",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "斯巴达",
+          "cn": "斯巴达",
+          "meaning": "城邦定居点称 Spartē；国家与周边地区称 Lakedaímōn，居民自称 Lakedaimonioi。Lakedaímōn 一名已在线形文字B中作 ra-ke-da-mi-ni-jo（= Lakedaimnios）出现，词源不确定（神话中为宙斯与塔宇革忒之子）。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://onomastikon.org/civilizations/sparta"
+        },
+        {
+          "w": "底比斯",
+          "cn": "底比斯",
+          "meaning": "复数地名；与埃及底比斯（Thebes）同名但无关；词源不确定，可能为前希腊语。【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://onomastikon.org/civilizations/sparta"
+        },
+        {
+          "w": "希腊",
+          "cn": "希腊",
+          "meaning": "希腊人自称 Hellenes，土地称 Hellas；源自神话祖先 Hellen（Ἕλλην）之名，Hellen 为 Deukaliōn 之子。词根本身（Hellen-）词源不确定。【事实/民间词源混合】",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Names_of_the_Greeks"
+        },
+        {
+          "w": "格莱科伊人",
+          "cn": "格莱科伊人",
+          "meaning": "拉丁人对希腊人的称呼 Graecus 源自希腊 Boeotia 地区部落名 Graikos（城邦 Graea）；该部落在前8世纪赴意大利殖民，罗马人遂以此名称全体希腊人。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.hellenicaworld.com/Greece/LX/en/NamesOfTheGreeks.html"
+        },
+        {
+          "w": "托勒密王国",
+          "cn": "托勒密王国",
+          "meaning": "\"托勒密家族的王国\"，以王朝创立者 Ptolemaios（托勒密，亚历山大部将）命名；王朝名＝创始人个人名。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.owiki.org/wiki/Athens"
+        },
+        {
+          "w": "亚历山大里亚",
+          "cn": "亚历山大里亚",
+          "meaning": "以亚历山大大帝个人名命名的城市/王朝系列；埃及亚历山大里亚为最著名者。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://m.thepaper.cn/newsDetail_forward_20967414"
+        }
+      ]
+    },
+    "deityName": {
+      "confidence": "通识·待核对",
+      "source": "第8章 希腊（GR） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "宙斯",
+          "cn": "宙斯",
+          "meaning": "希腊语 Zeus 为印欧语 *Di̯ēus（\"白昼天空之神\"，*Dyeus ph2tēr\"天父\"）的直系后裔；与梵语 Dyauṣ Pitṛ、拉丁语 Iuppiter（=Iou Pater）同源。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://ahdictionary.com/word/search.html?q=zeus"
+        },
+        {
+          "w": "雅典娜",
+          "cn": "雅典娜",
+          "meaning": "现代多数学者认为女神由城市 Athēnai 得名（-ēnē 为地名后缀），而非相反；词根本身可能为前希腊语。【学术推测：主流观点】",
+          "confidence": "通识·待核对",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "波塞冬",
+          "cn": "波塞冬",
+          "meaning": "词源不确定；部分学者分析为 Pos(e)-（\"丈夫、领主\"？）＋-dā(s)-（\"大地\"？）＝\"大地之夫\"，但属学术推测，未定论。【学术推测/词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "https://ahdictionary.com/word/search.html?q=zeus"
+        },
+        {
+          "w": "阿波罗",
+          "cn": "阿波罗",
+          "meaning": "词源不确定；可能为前希腊语或小亚细亚借词，与多利安方言 Apellōn 有关。【词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "https://www.lgpn.ox.ac.uk/naming-practices"
+        },
+        {
+          "w": "赫拉",
+          "cn": "赫拉",
+          "meaning": "线形文字B已记录 e-ra；词源不确定，或与 hērōs\"英雄\"（*ser-\"守护\"）有关，属学术推测。【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866"
+        },
+        {
+          "w": "狄俄尼索斯",
+          "cn": "狄俄尼索斯",
+          "meaning": "线形文字B已记录 di-wo-nu-so；词源多解释：Dio-（宙斯 Dios）＋-nysos（尼萨山 Nysa？）＝\"宙斯的尼萨之子\"；-ys- 词尾常被视为前希腊语底层。【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://ahdictionary.com/word/search.html?q=zeus"
+        },
+        {
+          "w": "将军",
+          "cn": "将军",
+          "meaning": "stratos（军队，原义\"铺开者\"，<PIE *stere-\"铺开\"）＋-agos（领袖，<agein\"引导\"）＝\"军队领袖\"。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.owiki.org/wiki/Strategos"
+        },
+        {
+          "w": "僭主",
+          "cn": "僭主",
+          "meaning": "多数学者认为借自吕底亚语；原义中性\"独裁统治者\"，古典后期渐含贬义\"非法篡位者\"。【学术推测：主流观点】",
+          "confidence": "通识·待核对",
+          "source": "https://www.studyguides.com/study-methods/overview/cmowowogpyfrb01ne93pbdlhh"
+        }
+      ]
+    },
+    "title": {
+      "confidence": "通识·待核对",
+      "source": "第8章 希腊（GR） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "王",
+          "cn": "王",
+          "meaning": "迈锡尼线形文字B已记录 qa-si-re-u（=gwasileus），原义可能为\"地方首领\"，古典时期升为\"王\"（希腊化王国统治者专用）。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://udallasclassics.org/wp-content/uploads/maurer_files/athdict.htm"
+        },
+        {
+          "w": "村社",
+          "cn": "村社",
+          "meaning": "雅典克里斯提尼改革后 139 个村社；村社名作为正式姓氏使用（dēmotikon）。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://archive.observer/posts/53w4hg.html"
+        },
+        {
+          "w": "胞族",
+          "cn": "胞族",
+          "meaning": "兄弟会式血缘组织，为雅典公民身份的传统单位。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866"
+        },
+        {
+          "w": "部落",
+          "cn": "部落",
+          "meaning": "克里斯提尼改革后人为划分的 10 部落，以传说英雄命名（如 Erechthēis, Aigeis）。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.studyguides.com/study-methods/overview/cmowowogpyfrb01ne93pbdlhh"
+        },
+        {
+          "w": "体育场",
+          "cn": "体育场",
+          "meaning": "来自 gymnos（裸体的）；希腊化时期成为文化教育机构名称。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.owiki.org/wiki/Strategos"
+        }
+      ]
+    },
+    "placeStem": {
+      "confidence": "推测",
+      "source": "第8章 希腊（GR） 地名译名切分",
+      "entries": [
+        {
+          "w": "村社",
+          "cn": "村社",
+          "meaning": "原义为\"人民、乡区\"；克里斯提尼改革后成为雅典基层行政单位，如 Skambōnidai。【事实】",
+          "confidence": "推测",
+          "source": "https://archive.observer/posts/53w4hg.html"
+        },
+        {
+          "w": "河流",
+          "cn": "河流",
+          "meaning": "希腊语\"河\"的通用词；河流常以河神名命名（如 Alpheios, Pēneios）。【事实】",
+          "confidence": "推测",
+          "source": "https://www.owiki.org/wiki/Strategos"
+        },
+        {
+          "w": "德尔",
+          "cn": "德尔",
+          "meaning": "复数地名；神话中因地球肚脐（delphis\"海豚\"或 delphys\"子宫\"）得名，词源多解释并列。【民间词源/学术推测】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "奥林",
+          "cn": "奥林",
+          "meaning": "地名 Olymp-＋阴性地名后缀 -ia；与山名 Olympos 同源。【事实】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "匹亚",
+          "cn": "匹亚",
+          "meaning": "地名 Olymp-＋阴性地名后缀 -ia；与山名 Olympos 同源。【事实】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "科林",
+          "cn": "科林",
+          "meaning": "-nth- 词尾为典型前希腊语底层标记，词源无法用印欧语解释。【学术推测】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "克诺",
+          "cn": "克诺",
+          "meaning": "-ss-/-s- 词尾为前希腊语底层；线形文字B已记录 ko-no-so。【事实/学术推测】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "索斯",
+          "cn": "索斯",
+          "meaning": "-ss-/-s- 词尾为前希腊语底层；线形文字B已记录 ko-no-so。【事实/学术推测】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "伯罗",
+          "cn": "伯罗",
+          "meaning": "Pelops（神话英雄珀罗普斯）＋nēsos（岛）＝\"珀罗普斯之岛\"。【事实/民间词源】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/sparta"
+        },
+        {
+          "w": "奔尼",
+          "cn": "奔尼",
+          "meaning": "Pelops（神话英雄珀罗普斯）＋nēsos（岛）＝\"珀罗普斯之岛\"。【事实/民间词源】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/sparta"
+        },
+        {
+          "w": "尼撒",
+          "cn": "尼撒",
+          "meaning": "Pelops（神话英雄珀罗普斯）＋nēsos（岛）＝\"珀罗普斯之岛\"。【事实/民间词源】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/sparta"
+        },
+        {
+          "w": "阿尔",
+          "cn": "阿尔",
+          "meaning": "河神同名；词源不确定。【词源不确定】",
+          "confidence": "推测",
+          "source": "https://www.owiki.org/wiki/Strategos"
+        },
+        {
+          "w": "菲奥",
+          "cn": "菲奥",
+          "meaning": "河神同名；词源不确定。【词源不确定】",
+          "confidence": "推测",
+          "source": "https://www.owiki.org/wiki/Strategos"
+        },
+        {
+          "w": "奥斯",
+          "cn": "奥斯",
+          "meaning": "河神同名；词源不确定。【词源不确定】",
+          "confidence": "推测",
+          "source": "https://www.owiki.org/wiki/Strategos"
+        }
+      ]
+    },
+    "stateStem": {
+      "confidence": "推测",
+      "source": "第8章 希腊（GR） 国号译名切分",
+      "entries": [
+        {
+          "w": "雅典",
+          "cn": "雅典",
+          "meaning": "复数地名（\"雅典诸地\"）；现代多数学者认为女神 Athena 由城市得名而非相反，-ēnē 词尾为地名常见后缀；词根本身可能为前希腊语（非印欧）。【学术推测：主流观点】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "斯巴",
+          "cn": "斯巴",
+          "meaning": "城邦定居点称 Spartē；国家与周边地区称 Lakedaímōn，居民自称 Lakedaimonioi。Lakedaímōn 一名已在线形文字B中作 ra-ke-da-mi-ni-jo（= Lakedaimnios）出现，词源不确定（神话中为宙斯与塔宇革忒之子）。【事实】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/sparta"
+        },
+        {
+          "w": "底比",
+          "cn": "底比",
+          "meaning": "复数地名；与埃及底比斯（Thebes）同名但无关；词源不确定，可能为前希腊语。【学术推测】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/sparta"
+        },
+        {
+          "w": "希腊",
+          "cn": "希腊",
+          "meaning": "希腊人自称 Hellenes，土地称 Hellas；源自神话祖先 Hellen（Ἕλλην）之名，Hellen 为 Deukaliōn 之子。词根本身（Hellen-）词源不确定。【事实/民间词源混合】",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Names_of_the_Greeks"
+        },
+        {
+          "w": "格莱",
+          "cn": "格莱",
+          "meaning": "拉丁人对希腊人的称呼 Graecus 源自希腊 Boeotia 地区部落名 Graikos（城邦 Graea）；该部落在前8世纪赴意大利殖民，罗马人遂以此名称全体希腊人。【事实】",
+          "confidence": "推测",
+          "source": "https://www.hellenicaworld.com/Greece/LX/en/NamesOfTheGreeks.html"
+        },
+        {
+          "w": "科伊",
+          "cn": "科伊",
+          "meaning": "拉丁人对希腊人的称呼 Graecus 源自希腊 Boeotia 地区部落名 Graikos（城邦 Graea）；该部落在前8世纪赴意大利殖民，罗马人遂以此名称全体希腊人。【事实】",
+          "confidence": "推测",
+          "source": "https://www.hellenicaworld.com/Greece/LX/en/NamesOfTheGreeks.html"
+        },
+        {
+          "w": "伊人",
+          "cn": "伊人",
+          "meaning": "拉丁人对希腊人的称呼 Graecus 源自希腊 Boeotia 地区部落名 Graikos（城邦 Graea）；该部落在前8世纪赴意大利殖民，罗马人遂以此名称全体希腊人。【事实】",
+          "confidence": "推测",
+          "source": "https://www.hellenicaworld.com/Greece/LX/en/NamesOfTheGreeks.html"
+        },
+        {
+          "w": "托勒",
+          "cn": "托勒",
+          "meaning": "\"托勒密家族的王国\"，以王朝创立者 Ptolemaios（托勒密，亚历山大部将）命名；王朝名＝创始人个人名。【事实】",
+          "confidence": "推测",
+          "source": "https://www.owiki.org/wiki/Athens"
+        },
+        {
+          "w": "亚历",
+          "cn": "亚历",
+          "meaning": "以亚历山大大帝个人名命名的城市/王朝系列；埃及亚历山大里亚为最著名者。【事实】",
+          "confidence": "推测",
+          "source": "https://m.thepaper.cn/newsDetail_forward_20967414"
+        },
+        {
+          "w": "山大",
+          "cn": "山大",
+          "meaning": "以亚历山大大帝个人名命名的城市/王朝系列；埃及亚历山大里亚为最著名者。【事实】",
+          "confidence": "推测",
+          "source": "https://m.thepaper.cn/newsDetail_forward_20967414"
+        },
+        {
+          "w": "大里",
+          "cn": "大里",
+          "meaning": "以亚历山大大帝个人名命名的城市/王朝系列；埃及亚历山大里亚为最著名者。【事实】",
+          "confidence": "推测",
+          "source": "https://m.thepaper.cn/newsDetail_forward_20967414"
+        },
+        {
+          "w": "里亚",
+          "cn": "里亚",
+          "meaning": "以亚历山大大帝个人名命名的城市/王朝系列；埃及亚历山大里亚为最著名者。【事实】",
+          "confidence": "推测",
+          "source": "https://m.thepaper.cn/newsDetail_forward_20967414"
+        }
+      ]
+    },
+    "deityStem": {
+      "confidence": "推测",
+      "source": "第8章 希腊（GR） 神名译名切分",
+      "entries": [
+        {
+          "w": "宙斯",
+          "cn": "宙斯",
+          "meaning": "希腊语 Zeus 为印欧语 *Di̯ēus（\"白昼天空之神\"，*Dyeus ph2tēr\"天父\"）的直系后裔；与梵语 Dyauṣ Pitṛ、拉丁语 Iuppiter（=Iou Pater）同源。【事实】",
+          "confidence": "推测",
+          "source": "https://ahdictionary.com/word/search.html?q=zeus"
+        },
+        {
+          "w": "雅典",
+          "cn": "雅典",
+          "meaning": "现代多数学者认为女神由城市 Athēnai 得名（-ēnē 为地名后缀），而非相反；词根本身可能为前希腊语。【学术推测：主流观点】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/athens"
+        },
+        {
+          "w": "波塞",
+          "cn": "波塞",
+          "meaning": "词源不确定；部分学者分析为 Pos(e)-（\"丈夫、领主\"？）＋-dā(s)-（\"大地\"？）＝\"大地之夫\"，但属学术推测，未定论。【学术推测/词源不确定】",
+          "confidence": "推测",
+          "source": "https://ahdictionary.com/word/search.html?q=zeus"
+        },
+        {
+          "w": "阿波",
+          "cn": "阿波",
+          "meaning": "词源不确定；可能为前希腊语或小亚细亚借词，与多利安方言 Apellōn 有关。【词源不确定】",
+          "confidence": "推测",
+          "source": "https://www.lgpn.ox.ac.uk/naming-practices"
+        },
+        {
+          "w": "赫拉",
+          "cn": "赫拉",
+          "meaning": "线形文字B已记录 e-ra；词源不确定，或与 hērōs\"英雄\"（*ser-\"守护\"）有关，属学术推测。【学术推测】",
+          "confidence": "推测",
+          "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866"
+        },
+        {
+          "w": "狄俄",
+          "cn": "狄俄",
+          "meaning": "线形文字B已记录 di-wo-nu-so；词源多解释：Dio-（宙斯 Dios）＋-nysos（尼萨山 Nysa？）＝\"宙斯的尼萨之子\"；-ys- 词尾常被视为前希腊语底层。【学术推测】",
+          "confidence": "推测",
+          "source": "https://ahdictionary.com/word/search.html?q=zeus"
+        },
+        {
+          "w": "尼索",
+          "cn": "尼索",
+          "meaning": "线形文字B已记录 di-wo-nu-so；词源多解释：Dio-（宙斯 Dios）＋-nysos（尼萨山 Nysa？）＝\"宙斯的尼萨之子\"；-ys- 词尾常被视为前希腊语底层。【学术推测】",
+          "confidence": "推测",
+          "source": "https://ahdictionary.com/word/search.html?q=zeus"
+        },
+        {
+          "w": "索斯",
+          "cn": "索斯",
+          "meaning": "线形文字B已记录 di-wo-nu-so；词源多解释：Dio-（宙斯 Dios）＋-nysos（尼萨山 Nysa？）＝\"宙斯的尼萨之子\"；-ys- 词尾常被视为前希腊语底层。【学术推测】",
+          "confidence": "推测",
+          "source": "https://ahdictionary.com/word/search.html?q=zeus"
+        },
+        {
+          "w": "将军",
+          "cn": "将军",
+          "meaning": "stratos（军队，原义\"铺开者\"，<PIE *stere-\"铺开\"）＋-agos（领袖，<agein\"引导\"）＝\"军队领袖\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.owiki.org/wiki/Strategos"
+        },
+        {
+          "w": "僭主",
+          "cn": "僭主",
+          "meaning": "多数学者认为借自吕底亚语；原义中性\"独裁统治者\"，古典后期渐含贬义\"非法篡位者\"。【学术推测：主流观点】",
+          "confidence": "推测",
+          "source": "https://www.studyguides.com/study-methods/overview/cmowowogpyfrb01ne93pbdlhh"
+        }
+      ]
+    },
+    "nameChar": {
+      "confidence": "推测",
+      "source": "第8章 希腊（GR） 译名用字重组",
+      "entries": [
+        {
+          "w": "狄",
+          "cn": "狄",
+          "meaning": "Theó-（神，<theós）＋-dōron（赠礼）＝\"神之赠礼\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.lgpn.ox.ac.uk/naming-practices"
+        },
+        {
+          "w": "奥",
+          "cn": "奥",
+          "meaning": "Theó-（神，<theós）＋-dōron（赠礼）＝\"神之赠礼\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.lgpn.ox.ac.uk/naming-practices"
+        },
+        {
+          "w": "多",
+          "cn": "多",
+          "meaning": "Theó-（神，<theós）＋-dōron（赠礼）＝\"神之赠礼\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.lgpn.ox.ac.uk/naming-practices"
+        },
+        {
+          "w": "罗",
+          "cn": "罗",
+          "meaning": "Theó-（神，<theós）＋-dōron（赠礼）＝\"神之赠礼\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.lgpn.ox.ac.uk/naming-practices"
+        },
+        {
+          "w": "斯",
+          "cn": "斯",
+          "meaning": "Theó-（神，<theós）＋-dōron（赠礼）＝\"神之赠礼\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.lgpn.ox.ac.uk/naming-practices"
+        },
+        {
+          "w": "亚",
+          "cn": "亚",
+          "meaning": "Alex-（protecto, 动词 alexō\"保卫\"）＋-anēr（属格-andros\"人、男\"）＝\"保卫者、护人者\"。【事实】",
+          "confidence": "推测",
+          "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549685487"
+        },
+        {
+          "w": "历",
+          "cn": "历",
+          "meaning": "Alex-（protecto, 动词 alexō\"保卫\"）＋-anēr（属格-andros\"人、男\"）＝\"保卫者、护人者\"。【事实】",
+          "confidence": "推测",
+          "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549685487"
+        },
+        {
+          "w": "山",
+          "cn": "山",
+          "meaning": "Alex-（protecto, 动词 alexō\"保卫\"）＋-anēr（属格-andros\"人、男\"）＝\"保卫者、护人者\"。【事实】",
+          "confidence": "推测",
+          "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549685487"
+        },
+        {
+          "w": "大",
+          "cn": "大",
+          "meaning": "Alex-（protecto, 动词 alexō\"保卫\"）＋-anēr（属格-andros\"人、男\"）＝\"保卫者、护人者\"。【事实】",
+          "confidence": "推测",
+          "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549685487"
+        },
+        {
+          "w": "希",
+          "cn": "希",
+          "meaning": "Hippo-（马）＋-lytos（解开、释放）＝\"解马者\"，神话中为忒修斯之子。【事实】",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names"
+        },
+        {
+          "w": "波",
+          "cn": "波",
+          "meaning": "Hippo-（马）＋-lytos（解开、释放）＝\"解马者\"，神话中为忒修斯之子。【事实】",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names"
+        },
+        {
+          "w": "吕",
+          "cn": "吕",
+          "meaning": "Hippo-（马）＋-lytos（解开、释放）＝\"解马者\"，神话中为忒修斯之子。【事实】",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names"
+        },
+        {
+          "w": "托",
+          "cn": "托",
+          "meaning": "Hippo-（马）＋-lytos（解开、释放）＝\"解马者\"，神话中为忒修斯之子。【事实】",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names"
+        },
+        {
+          "w": "尼",
+          "cn": "尼",
+          "meaning": "神名 Dionysos（狄俄尼索斯）＋形容词后缀 -ios\"属于狄俄尼索斯的\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.lgpn.ox.ac.uk/naming-practices"
+        },
+        {
+          "w": "修",
+          "cn": "修",
+          "meaning": "神名 Dionysos（狄俄尼索斯）＋形容词后缀 -ios\"属于狄俄尼索斯的\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.lgpn.ox.ac.uk/naming-practices"
+        },
+        {
+          "w": "阿",
+          "cn": "阿",
+          "meaning": "神名 Apollōn（阿波罗）＋形容词后缀 -ios。【事实】",
+          "confidence": "推测",
+          "source": "https://www.lgpn.ox.ac.uk/naming-practices"
+        },
+        {
+          "w": "德",
+          "cn": "德",
+          "meaning": "Hēro-（Ἥρα = Hera，赫拉）＋-doton（δῖδωμι\"给予\"）＝\"赫拉赐予的\"。【学术推测：主流观点】",
+          "confidence": "推测",
+          "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866"
+        },
+        {
+          "w": "伯",
+          "cn": "伯",
+          "meaning": "Peri-（周围、极致）＋-klēs（κλέος\"名声\"）＝\"名声极盛者\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names"
+        },
+        {
+          "w": "里",
+          "cn": "里",
+          "meaning": "Peri-（周围、极致）＋-klēs（κλέος\"名声\"）＝\"名声极盛者\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names"
+        },
+        {
+          "w": "克",
+          "cn": "克",
+          "meaning": "Peri-（周围、极致）＋-klēs（κλέος\"名声\"）＝\"名声极盛者\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names"
+        },
+        {
+          "w": "利",
+          "cn": "利",
+          "meaning": "Peri-（周围、极致）＋-klēs（κλέος\"名声\"）＝\"名声极盛者\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names"
+        },
+        {
+          "w": "苏",
+          "cn": "苏",
+          "meaning": "Sōs-（σῶς\"安全、健康\"）＋-kratos（力量、统治）＝\"安全的力量\"或\"健全的统治\"。【事实】",
+          "confidence": "推测",
+          "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866"
+        },
+        {
+          "w": "格",
+          "cn": "格",
+          "meaning": "Sōs-（σῶς\"安全、健康\"）＋-kratos（力量、统治）＝\"安全的力量\"或\"健全的统治\"。【事实】",
+          "confidence": "推测",
+          "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866"
+        },
+        {
+          "w": "拉",
+          "cn": "拉",
+          "meaning": "Sōs-（σῶς\"安全、健康\"）＋-kratos（力量、统治）＝\"安全的力量\"或\"健全的统治\"。【事实】",
+          "confidence": "推测",
+          "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866"
+        },
+        {
+          "w": "底",
+          "cn": "底",
+          "meaning": "Sōs-（σῶς\"安全、健康\"）＋-kratos（力量、统治）＝\"安全的力量\"或\"健全的统治\"。【事实】",
+          "confidence": "推测",
+          "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866"
+        },
+        {
+          "w": "帕",
+          "cn": "帕",
+          "meaning": "阴性形容词 aspasios\"欢迎的、令人喜悦的\"，为源自形容词的女性名。【事实】",
+          "confidence": "推测",
+          "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549685487"
+        },
+        {
+          "w": "西",
+          "cn": "西",
+          "meaning": "阴性形容词 aspasios\"欢迎的、令人喜悦的\"，为源自形容词的女性名。【事实】",
+          "confidence": "推测",
+          "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549685487"
+        },
+        {
+          "w": "娅",
+          "cn": "娅",
+          "meaning": "阴性形容词 aspasios\"欢迎的、令人喜悦的\"，为源自形容词的女性名。【事实】",
+          "confidence": "推测",
+          "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549685487"
+        },
+        {
+          "w": "摩",
+          "cn": "摩",
+          "meaning": "Dēmo-（dēmos\"人民\"）＋-sthenos（力量）＝\"人民的力量\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names"
+        }
+      ]
+    },
+    "orgChar": {
+      "confidence": "推测",
+      "source": "第8章 希腊（GR） 译名用字重组",
+      "entries": [
+        {
+          "w": "王",
+          "cn": "王",
+          "meaning": "迈锡尼线形文字B已记录 qa-si-re-u（=gwasileus），原义可能为\"地方首领\"，古典时期升为\"王\"（希腊化王国统治者专用）。【事实】",
+          "confidence": "推测",
+          "source": "https://udallasclassics.org/wp-content/uploads/maurer_files/athdict.htm"
+        },
+        {
+          "w": "村",
+          "cn": "村",
+          "meaning": "雅典克里斯提尼改革后 139 个村社；村社名作为正式姓氏使用（dēmotikon）。【事实】",
+          "confidence": "推测",
+          "source": "https://archive.observer/posts/53w4hg.html"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "雅典克里斯提尼改革后 139 个村社；村社名作为正式姓氏使用（dēmotikon）。【事实】",
+          "confidence": "推测",
+          "source": "https://archive.observer/posts/53w4hg.html"
+        },
+        {
+          "w": "胞",
+          "cn": "胞",
+          "meaning": "兄弟会式血缘组织，为雅典公民身份的传统单位。【事实】",
+          "confidence": "推测",
+          "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866"
+        },
+        {
+          "w": "族",
+          "cn": "族",
+          "meaning": "兄弟会式血缘组织，为雅典公民身份的传统单位。【事实】",
+          "confidence": "推测",
+          "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "克里斯提尼改革后人为划分的 10 部落，以传说英雄命名（如 Erechthēis, Aigeis）。【事实】",
+          "confidence": "推测",
+          "source": "https://www.studyguides.com/study-methods/overview/cmowowogpyfrb01ne93pbdlhh"
+        },
+        {
+          "w": "落",
+          "cn": "落",
+          "meaning": "克里斯提尼改革后人为划分的 10 部落，以传说英雄命名（如 Erechthēis, Aigeis）。【事实】",
+          "confidence": "推测",
+          "source": "https://www.studyguides.com/study-methods/overview/cmowowogpyfrb01ne93pbdlhh"
+        },
+        {
+          "w": "体",
+          "cn": "体",
+          "meaning": "来自 gymnos（裸体的）；希腊化时期成为文化教育机构名称。【事实】",
+          "confidence": "推测",
+          "source": "https://www.owiki.org/wiki/Strategos"
+        },
+        {
+          "w": "育",
+          "cn": "育",
+          "meaning": "来自 gymnos（裸体的）；希腊化时期成为文化教育机构名称。【事实】",
+          "confidence": "推测",
+          "source": "https://www.owiki.org/wiki/Strategos"
+        },
+        {
+          "w": "场",
+          "cn": "场",
+          "meaning": "来自 gymnos（裸体的）；希腊化时期成为文化教育机构名称。【事实】",
+          "confidence": "推测",
+          "source": "https://www.owiki.org/wiki/Strategos"
+        },
+        {
+          "w": "提洛",
+          "cn": "提洛",
+          "meaning": "提洛同盟冠字，以爱琴海提洛岛圣地为同盟金库所在地",
+          "confidence": "史实",
+          "source": "修昔底德《伯罗奔尼撒战争史》卷一"
+        },
+        {
+          "w": "伯罗奔尼撒",
+          "cn": "伯罗奔尼撒",
+          "meaning": "伯罗奔尼撒同盟冠字，以斯巴达为首的半岛城邦同盟",
+          "confidence": "史实",
+          "source": "修昔底德《伯罗奔尼撒战争史》卷一"
+        },
+        {
+          "w": "德尔斐",
+          "cn": "德尔斐",
+          "meaning": "德尔斐圣地与阿波罗祭司团冠字",
+          "confidence": "史实",
+          "source": "希罗多德《历史》卷五、卷七；雅典德尔斐博物馆条目"
+        },
+        {
+          "w": "厄琉息斯",
+          "cn": "厄琉息斯",
+          "meaning": "厄琉息斯秘仪团体冠字，敬奉得墨忒耳与珀耳塞福涅",
+          "confidence": "史实",
+          "source": "荷马体颂歌《致得墨忒耳》；希罗多德《历史》卷八"
+        },
+        {
+          "w": "俄耳甫斯",
+          "cn": "俄耳甫斯",
+          "meaning": "俄耳甫斯教团冠字，相传以神话歌手俄耳甫斯立教",
+          "confidence": "通识·待核对",
+          "source": "柏拉图《理想国》卷二（提摩修斯等俄耳甫斯教祭司）；俄耳甫斯教金叶残片（Theoi Project 引）"
+        },
+        {
+          "w": "毕达哥拉斯",
+          "cn": "毕达哥拉斯",
+          "meaning": "毕达哥拉斯学派冠字，南意大利克罗托内学派团体",
+          "confidence": "史实",
+          "source": "第欧根尼·拉尔修《名哲言行录》卷八"
+        },
+        {
+          "w": "斯多亚",
+          "cn": "斯多亚",
+          "meaning": "斯多亚学派冠字，因在雅典彩绘廊柱（Stoa Poikile）讲学得名",
+          "confidence": "史实",
+          "source": "第欧根尼·拉尔修《名哲言行录》卷七"
+        },
+        {
+          "w": "犬儒",
+          "cn": "犬儒",
+          "meaning": "犬儒学派冠字，相传因在雅典快犬体育场（Kynosarges）讲学得名",
+          "confidence": "史实",
+          "source": "第欧根尼·拉尔修《名哲言行录》卷六"
+        },
+        {
+          "w": "逍遥",
+          "cn": "逍遥",
+          "meaning": "逍遥学派冠字，因亚里士多德在吕克昂林荫道漫步讲学得名",
+          "confidence": "史实",
+          "source": "第欧根尼·拉尔修《名哲言行录》卷五"
+        },
+        {
+          "w": "学园",
+          "cn": "学园",
+          "meaning": "柏拉图学园冠字，地处雅典郊外 Akademos 圣地",
+          "confidence": "史实",
+          "source": "第欧根尼·拉尔修《名哲言行录》卷三"
+        },
+        {
+          "w": "雅典",
+          "cn": "雅典",
+          "meaning": "雅典城邦军政组织冠字（十将军、陪审庭等）",
+          "confidence": "史实",
+          "source": "亚里士多德《雅典政制》"
+        },
+        {
+          "w": "斯巴达",
+          "cn": "斯巴达",
+          "meaning": "斯巴达军国组织冠字（平等者团、克里普特）",
+          "confidence": "史实",
+          "source": "色诺芬《拉凯戴梦人的政制》；普鲁塔克《吕库古传》"
+        },
+        {
+          "w": "重装",
+          "cn": "重装步兵",
+          "meaning": "重装步兵方阵组织冠字，因持大盾 hoplon 得名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；修昔底德《伯罗奔尼撒战争史》"
+        },
+        {
+          "w": "三列桨",
+          "cn": "三列桨",
+          "meaning": "雅典海军三列桨船队组织冠字",
+          "confidence": "史实",
+          "source": "修昔底德《伯罗奔尼撒战争史》卷一、卷三；色诺芬《希腊志》"
+        },
+        {
+          "w": "轻装",
+          "cn": "轻盾兵",
+          "meaning": "色雷斯式轻盾佣兵组织冠字",
+          "confidence": "史实",
+          "source": "色诺芬《长征记》卷三"
+        },
+        {
+          "w": "佣兵",
+          "cn": "佣兵",
+          "meaning": "希腊化时代佣兵集团冠字",
+          "confidence": "史实",
+          "source": "色诺芬《长征记》（万人佣兵）；波利比乌斯《通史》"
+        },
+        {
+          "w": "盟邦",
+          "cn": "盟邦",
+          "meaning": "同盟城邦联军组织冠字",
+          "confidence": "史实",
+          "source": "修昔底德《伯罗奔尼撒战争史》"
+        },
+        {
+          "w": "陪审",
+          "cn": "陪审庭",
+          "meaning": "雅典陪审法庭团体冠字",
+          "confidence": "史实",
+          "source": "亚里士多德《雅典政制》"
+        },
+        {
+          "w": "十将军",
+          "cn": "十将军",
+          "meaning": "雅典十将军委员会组织冠字",
+          "confidence": "史实",
+          "source": "亚里士多德《雅典政制》"
+        },
+        {
+          "w": "骑士",
+          "cn": "骑士",
+          "meaning": "雅典梭伦四等级之第二等骑兵阶层组织冠字",
+          "confidence": "史实",
+          "source": "亚里士多德《雅典政制》"
+        },
+        {
+          "w": "弟兄",
+          "cn": "胞族",
+          "meaning": "雅典血缘兄弟会组织冠字",
+          "confidence": "史实",
+          "source": "亚里士多德《雅典政制》"
+        },
+        {
+          "w": "部落",
+          "cn": "部落",
+          "meaning": "克里斯提尼改革后十部落组织冠字",
+          "confidence": "史实",
+          "source": "亚里士多德《雅典政制》"
+        },
+        {
+          "w": "奥林匹亚",
+          "cn": "奥林匹亚",
+          "meaning": "奥林匹克竞技会同盟组织冠字",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷五"
+        },
+        {
+          "w": "皮提亚",
+          "cn": "皮提亚",
+          "meaning": "皮提亚竞技会同盟组织冠字，德尔斐地母称号",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷十"
+        },
+        {
+          "w": "涅米亚",
+          "cn": "涅米亚",
+          "meaning": "涅米亚竞技会同盟组织冠字",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷二"
+        },
+        {
+          "w": "伊斯特摩斯",
+          "cn": "伊斯特摩斯",
+          "meaning": "伊斯特摩斯竞技会同盟组织冠字，敬奉波塞冬",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷二"
+        },
+        {
+          "w": "酒神",
+          "cn": "酒神",
+          "meaning": "酒神节合唱队与狂欢团（thiasos）冠字",
+          "confidence": "史实",
+          "source": "雅典酒神节文献；亚里士多德《诗学》"
+        },
+        {
+          "w": "巴克科斯",
+          "cn": "巴克科斯",
+          "meaning": "巴克科斯狂欢教团冠字，狄俄尼索斯别名",
+          "confidence": "通识·待核对",
+          "source": "欧里庇得斯《酒神的伴侣》"
+        },
+        {
+          "w": "得墨忒耳",
+          "cn": "得墨忒耳",
+          "meaning": "得墨忒耳祭司与秘仪团体冠字",
+          "confidence": "史实",
+          "source": "荷马体颂歌《致得墨忒耳》"
+        },
+        {
+          "w": "秘教",
+          "cn": "秘教",
+          "meaning": "俄耳甫斯—巴克科斯秘教团体冠字",
+          "confidence": "通识·待核对",
+          "source": "柏拉图《理想国》卷二"
+        }
+      ]
+    },
+    "orgTail": {
+      "confidence": "推测",
+      "source": "中文组织通名（常见译法）",
+      "entries": [
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "堂",
+          "cn": "堂",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "同盟",
+          "cn": "同盟",
+          "meaning": "城邦军事同盟通名，如提洛同盟、伯罗奔尼撒同盟",
+          "confidence": "史实",
+          "source": "修昔底德《伯罗奔尼撒战争史》"
+        },
+        {
+          "w": "方阵",
+          "cn": "方阵",
+          "meaning": "重装步兵密集方阵战术单位通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；艾涅阿斯《战术》"
+        },
+        {
+          "w": "船队",
+          "cn": "船队",
+          "meaning": "三列桨舰队分队通名",
+          "confidence": "史实",
+          "source": "修昔底德《伯罗奔尼撒战争史》"
+        },
+        {
+          "w": "祭司团",
+          "cn": "祭司团",
+          "meaning": "神庙祭司团体通名",
+          "confidence": "史实",
+          "source": "雅典铭文官档；保萨尼亚斯《希腊志》"
+        },
+        {
+          "w": "秘仪",
+          "cn": "秘仪",
+          "meaning": "厄琉息斯等秘密宗教仪式团体通名",
+          "confidence": "史实",
+          "source": "荷马体颂歌《致得墨忒耳》"
+        },
+        {
+          "w": "教团",
+          "cn": "教团",
+          "meaning": "酒神/秘教狂欢教团通名",
+          "confidence": "史实",
+          "source": "欧里庇得斯《酒神的伴侣》"
+        },
+        {
+          "w": "学派",
+          "cn": "学派",
+          "meaning": "哲学学派通名",
+          "confidence": "史实",
+          "source": "第欧根尼·拉尔修《名哲言行录》"
+        },
+        {
+          "w": "学园",
+          "cn": "学园",
+          "meaning": "柏拉图式学府通名",
+          "confidence": "史实",
+          "source": "第欧根尼·拉尔修《名哲言行录》卷三"
+        },
+        {
+          "w": "兄弟会",
+          "cn": "兄弟会",
+          "meaning": "雅典血缘胞族通名",
+          "confidence": "史实",
+          "source": "亚里士多德《雅典政制》"
+        },
+        {
+          "w": "部落",
+          "cn": "部落",
+          "meaning": "克里斯提尼行政部落通名",
+          "confidence": "史实",
+          "source": "亚里士多德《雅典政制》"
+        },
+        {
+          "w": "体育场",
+          "cn": "体育场",
+          "meaning": "训练与讲学体育场通名",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》；吕克昂考古"
+        },
+        {
+          "w": "议事会",
+          "cn": "议事会",
+          "meaning": "城邦议事机构通名（雅典五百人议事会）",
+          "confidence": "史实",
+          "source": "亚里士多德《雅典政制》"
+        },
+        {
+          "w": "公民大会",
+          "cn": "公民大会",
+          "meaning": "城邦公民集会通名",
+          "confidence": "史实",
+          "source": "亚里士多德《雅典政制》"
+        },
+        {
+          "w": "陪审庭",
+          "cn": "陪审庭",
+          "meaning": "雅典陪审法庭通名",
+          "confidence": "史实",
+          "source": "亚里士多德《雅典政制》"
+        },
+        {
+          "w": "将军团",
+          "cn": "将军团",
+          "meaning": "十将军委员会通名",
+          "confidence": "史实",
+          "source": "亚里士多德《雅典政制》"
+        },
+        {
+          "w": "神庙",
+          "cn": "神庙",
+          "meaning": "圣地神庙通名",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》"
+        },
+        {
+          "w": "圣所",
+          "cn": "圣所",
+          "meaning": "圈围圣地通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；德尔斐考古"
+        },
+        {
+          "w": "会社",
+          "cn": "会社",
+          "meaning": "政治结社/兄弟会通名",
+          "confidence": "史实",
+          "source": "修昔底德《伯罗奔尼撒战争史》卷八"
+        },
+        {
+          "w": "合唱队",
+          "cn": "合唱队",
+          "meaning": "酒神节悲剧合唱团体通名",
+          "confidence": "史实",
+          "source": "亚里士多德《诗学》"
+        },
+        {
+          "w": "竞技会",
+          "cn": "竞技会",
+          "meaning": "泛希腊竞技会通名",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷五"
+        },
+        {
+          "w": "圣坛",
+          "cn": "圣坛",
+          "meaning": "露天祭坛通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "吕克昂",
+          "cn": "吕克昂",
+          "meaning": "亚里士多德讲学体育场通名",
+          "confidence": "史实",
+          "source": "第欧根尼·拉尔修《名哲言行录》卷五"
+        },
+        {
+          "w": "画廊",
+          "cn": "画廊",
+          "meaning": "斯多亚讲学廊柱通名",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷一"
+        }
+      ]
+    },
+    "deityTail": {
+      "confidence": "推测",
+      "source": "中文神号通名（常见译法）",
+      "entries": [
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "尊",
+          "cn": "尊",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "大神",
+          "cn": "大神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        }
+      ]
+    },
+    "stateForm": {
+      "confidence": "通识·待核对",
+      "source": "本章政体表",
+      "entries": [
+        {
+          "w": "王国",
+          "cn": "王国",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        }
+      ]
+    },
+    "itemChar": {
+      "confidence": "通识·待核对",
+      "source": "亚历山大马赛克（亚历山大像着亚麻甲）；大英博物馆陶瓶画；修昔底德《伯罗奔尼撒战争史》；世界史百科 hoplon 条目；卡利马科斯《颂歌》；保萨尼亚斯《希腊志》卷十；大英博物馆弗朗索瓦陶瓶条目；大英博物馆陶瓶部门藏品条目；大英博物馆雅典诅咒铅片藏品条目；帕特农神庙；雅典卫城博物馆条目；欧里庇得斯《酒神的伴侣》；荷马《伊利亚特》（梣木矛 Pelian ash spear）；荷马《伊利亚特》（象牙颊带）；帕特农神像；荷马《伊利亚特》（金盾）；帕特农雅典娜金象牙像记载；荷马《伊利亚特》（青铜盾）；大英博物馆希腊青铜藏品条目；荷马《伊利亚特》；厄琉息斯铭文；荷马《伊利亚特》；希腊祭祀器物研究；荷马《伊利亚特》；色诺芬《远征记》；荷马《伊利亚特》；雅典卫城博物馆铁器条目；荷马《奥德赛》；保萨尼亚斯《希腊志》卷一；荷马《奥德赛》；大英博物馆迈锡尼琥珀项链条目；赫西俄德《工作与时日》（白银种族）；大英博物馆希腊银币；阿提卡黑釉杯（kylix）藏品条目；雅典红绘/黑绘陶瓶（大英博物馆、卢浮宫藏品条目）",
+      "entries": [
+        {
+          "w": "青铜",
+          "cn": "青铜",
+          "meaning": "青铜材料字，希腊甲胄与祭器主材质",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》（青铜盾）；大英博物馆希腊青铜藏品条目"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁材字，古风后期起用于剑矛",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；雅典卫城博物馆铁器条目"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金材字，神像与祭器饰面",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》（金盾）；帕特农雅典娜金象牙像记载"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "银材字，货币与祭器",
+          "confidence": "史实",
+          "source": "赫西俄德《工作与时日》（白银种族）；大英博物馆希腊银币"
+        },
+        {
+          "w": "榆木",
+          "cn": "榆木",
+          "meaning": "梣木（Melia），矛杆传统材料",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》（梣木矛 Pelian ash spear）"
+        },
+        {
+          "w": "橡木",
+          "cn": "橡木",
+          "meaning": "橡木盾芯材料字",
+          "confidence": "史实",
+          "source": "修昔底德《伯罗奔尼撒战争史》；世界史百科 hoplon 条目"
+        },
+        {
+          "w": "亚麻",
+          "cn": "亚麻",
+          "meaning": "亚麻胸甲材料字（linothorax）",
+          "confidence": "史实",
+          "source": "亚历山大马赛克（亚历山大像着亚麻甲）；大英博物馆陶瓶画"
+        },
+        {
+          "w": "皮革",
+          "cn": "皮革",
+          "meaning": "皮革防具与皮囊材料字",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；色诺芬《远征记》"
+        },
+        {
+          "w": "象牙",
+          "cn": "象牙",
+          "meaning": "象牙饰面材料字",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》（象牙颊带）；帕特农神像"
+        },
+        {
+          "w": "陶",
+          "cn": "陶",
+          "meaning": "陶质器皿材料字",
+          "confidence": "史实",
+          "source": "雅典红绘/黑绘陶瓶（大英博物馆、卢浮宫藏品条目）"
+        },
+        {
+          "w": "大理石",
+          "cn": "大理石",
+          "meaning": "大理石雕刻材料字",
+          "confidence": "史实",
+          "source": "帕特农神庙；雅典卫城博物馆条目"
+        },
+        {
+          "w": "月桂",
+          "cn": "月桂",
+          "meaning": "月桂枝叶材料字，德尔斐与阿波罗圣树",
+          "confidence": "史实",
+          "source": "卡利马科斯《颂歌》；保萨尼亚斯《希腊志》卷十"
+        },
+        {
+          "w": "橄榄",
+          "cn": "橄榄",
+          "meaning": "橄榄木与橄榄枝花冠材料字，雅典圣树",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》；保萨尼亚斯《希腊志》卷一"
+        },
+        {
+          "w": "常春藤",
+          "cn": "常春藤",
+          "meaning": "常春藤冠材料字，狄俄尼索斯象征",
+          "confidence": "史实",
+          "source": "欧里庇得斯《酒神的伴侣》"
+        },
+        {
+          "w": "羊毛",
+          "cn": "羊毛",
+          "meaning": "羊毛祭披与献祭材料字",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；厄琉息斯铭文"
+        },
+        {
+          "w": "蜂蜡",
+          "cn": "蜂蜡",
+          "meaning": "蜂蜡祭品与涂油材料字",
+          "confidence": "通识·待核对",
+          "source": "荷马《伊利亚特》；希腊祭祀器物研究"
+        },
+        {
+          "w": "琥珀",
+          "cn": "琥珀",
+          "meaning": "琥珀饰材字，自波罗的海经腓尼基输入",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》；大英博物馆迈锡尼琥珀项链条目"
+        },
+        {
+          "w": "铅",
+          "cn": "铅",
+          "meaning": "诅咒铅板（defixio）材料字",
+          "confidence": "史实",
+          "source": "大英博物馆雅典诅咒铅片藏品条目"
+        },
+        {
+          "w": "红绘",
+          "cn": "红绘",
+          "meaning": "红绘陶瓶装饰工艺字",
+          "confidence": "史实",
+          "source": "大英博物馆陶瓶部门藏品条目"
+        },
+        {
+          "w": "黑绘",
+          "cn": "黑绘",
+          "meaning": "黑绘陶瓶装饰工艺字",
+          "confidence": "史实",
+          "source": "大英博物馆弗朗索瓦陶瓶条目"
+        },
+        {
+          "w": "黑釉",
+          "cn": "黑釉",
+          "meaning": "雅典黑釉陶器工艺字",
+          "confidence": "史实",
+          "source": "阿提卡黑釉杯（kylix）藏品条目"
+        }
+      ]
+    },
+    "itemTail": {
+      "confidence": "史实",
+      "source": "世界史百科 Hoplite 条目；古典陶瓶画；保萨尼亚斯《希腊志》卷十；德尔斐考古博物馆条目；修昔底德《伯罗奔尼撒战争史》；雅典船碑铭文；品达《奥林匹亚颂》；保萨尼亚斯《希腊志》；品达《胜利颂》；雅典酒神节铭文；大英博物馆 curse tablet 藏品条目；大英博物馆泛雅典娜奖瓶条目；大英博物馆科林斯头盔条目；大英博物馆银 phiale 藏品条目；大英博物馆阿提卡红绘 kylix 藏品条目；希罗《机械论集·Belopoeica》；Biton《攻城器械论》；弗朗索瓦陶瓶（卢浮宫）；大英博物馆藏品；柏拉图《理想国》卷三；陶瓶画；狄奥多罗斯《历史文库》卷十四（前399年希腊人发明）；色诺芬《长征记》；保萨尼亚斯《希腊志》卷五；艾涅阿斯《战术》；波利比乌斯《通史》；荷马《伊利亚特》；荷马《伊利亚特》（胫甲）；大英博物馆藏品；荷马《伊利亚特》（阿伽门农权杖）；荷马《伊利亚特》；世界史百科 Hoplite 条目；荷马《伊利亚特》；亚历山大马赛克；荷马《伊利亚特》；大英博物馆kopis藏品条目；荷马《伊利亚特》；大英博物馆阿提卡陶瓶；荷马《伊利亚特》；德尔斐考古博物馆条目；荷马《伊利亚特》；迈锡尼线形文字B；荷马《伊利亚特》；雅典国家考古博物馆铁剑条目；荷马《奥德赛》（奥德修斯弓）；大英博物馆斯基泰弓袋；赫西俄德《神谱》；大英博物馆赫尔墨斯像；雅典卫城出土；卢浮宫希腊香坛条目",
+      "entries": [
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "重装步兵长矛通名，约2.3米",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；世界史百科 Hoplite 条目"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "希腊双刃短剑通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；雅典国家考古博物馆铁剑条目"
+        },
+        {
+          "w": "弯刀",
+          "cn": "弯刀",
+          "meaning": "反曲大刀通名，伊比利亚—希腊式",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；大英博物馆kopis藏品条目"
+        },
+        {
+          "w": "标枪",
+          "cn": "标枪",
+          "meaning": "轻装步兵与五项全能标枪通名",
+          "confidence": "史实",
+          "source": "色诺芬《长征记》；保萨尼亚斯《希腊志》卷五"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "复合弓通名",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》（奥德修斯弓）；大英博物馆斯基泰弓袋"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭矢通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "圆盾",
+          "cn": "圆盾",
+          "meaning": "重装大直径圆盾通名",
+          "confidence": "史实",
+          "source": "世界史百科 Hoplite 条目；古典陶瓶画"
+        },
+        {
+          "w": "头盔",
+          "cn": "头盔",
+          "meaning": "青铜头盔通名",
+          "confidence": "史实",
+          "source": "大英博物馆科林斯头盔条目"
+        },
+        {
+          "w": "胸甲",
+          "cn": "胸甲",
+          "meaning": "青铜或亚麻胸甲通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；亚历山大马赛克"
+        },
+        {
+          "w": "胫甲",
+          "cn": "胫甲",
+          "meaning": "青铜护胫通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》（胫甲）；大英博物馆藏品"
+        },
+        {
+          "w": "战车",
+          "cn": "战车",
+          "meaning": "双人战车通名，荷马时代主战",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；迈锡尼线形文字B"
+        },
+        {
+          "w": "三列桨船",
+          "cn": "三列桨船",
+          "meaning": "雅典海军三列桨战舰通名",
+          "confidence": "史实",
+          "source": "修昔底德《伯罗奔尼撒战争史》；雅典船碑铭文"
+        },
+        {
+          "w": "攻城槌",
+          "cn": "攻城槌",
+          "meaning": "撞城木槌通名",
+          "confidence": "史实",
+          "source": "艾涅阿斯《战术》；波利比乌斯《通史》"
+        },
+        {
+          "w": "腹弩",
+          "cn": "腹弩",
+          "meaning": "腹抵手弩通名，前4世纪希腊工程师发明",
+          "confidence": "史实",
+          "source": "希罗《机械论集·Belopoeica》；Biton《攻城器械论》"
+        },
+        {
+          "w": "弩炮",
+          "cn": "弩炮",
+          "meaning": "箭石两射机械弩通名",
+          "confidence": "史实",
+          "source": "狄奥多罗斯《历史文库》卷十四（前399年希腊人发明）"
+        },
+        {
+          "w": "里拉琴",
+          "cn": "里拉琴",
+          "meaning": "龟壳里拉琴通名，阿波罗象征",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；大英博物馆阿提卡陶瓶"
+        },
+        {
+          "w": "基塔拉琴",
+          "cn": "基塔拉琴",
+          "meaning": "大型专业七弦琴通名",
+          "confidence": "史实",
+          "source": "品达《胜利颂》；雅典酒神节铭文"
+        },
+        {
+          "w": "双管笛",
+          "cn": "双管笛",
+          "meaning": "阿夫洛斯双管笛通名",
+          "confidence": "史实",
+          "source": "柏拉图《理想国》卷三；陶瓶画"
+        },
+        {
+          "w": "基利克斯杯",
+          "cn": "基利克斯杯",
+          "meaning": "浅底饮酒杯通名",
+          "confidence": "史实",
+          "source": "大英博物馆阿提卡红绘 kylix 藏品条目"
+        },
+        {
+          "w": "调酒缸",
+          "cn": "调酒缸",
+          "meaning": "酒调水大缸通名",
+          "confidence": "史实",
+          "source": "弗朗索瓦陶瓶（卢浮宫）；大英博物馆藏品"
+        },
+        {
+          "w": "双耳瓶",
+          "cn": "双耳瓶",
+          "meaning": "储油酒双耳瓶通名",
+          "confidence": "史实",
+          "source": "大英博物馆泛雅典娜奖瓶条目"
+        },
+        {
+          "w": "三脚鼎",
+          "cn": "三脚鼎",
+          "meaning": "德尔斐祭献三脚鼎通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；德尔斐考古博物馆条目"
+        },
+        {
+          "w": "双蛇杖",
+          "cn": "双蛇杖",
+          "meaning": "赫尔墨斯信使之杖通名（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》；大英博物馆赫尔墨斯像"
+        },
+        {
+          "w": "权杖",
+          "cn": "权杖",
+          "meaning": "王者与传令杖通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》（阿伽门农权杖）"
+        },
+        {
+          "w": "桂冠",
+          "cn": "桂冠",
+          "meaning": "竞技会花冠通名",
+          "confidence": "史实",
+          "source": "品达《奥林匹亚颂》；保萨尼亚斯《希腊志》"
+        },
+        {
+          "w": "圣石",
+          "cn": "圣石",
+          "meaning": "德尔斐\"世界肚脐\"石通名（神话—祭祀层）",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷十；德尔斐考古博物馆条目"
+        },
+        {
+          "w": "祭盘",
+          "cn": "祭盘",
+          "meaning": "奠酒浅盘通名",
+          "confidence": "史实",
+          "source": "大英博物馆银 phiale 藏品条目"
+        },
+        {
+          "w": "香坛",
+          "cn": "香坛",
+          "meaning": "焚香祭坛通名",
+          "confidence": "史实",
+          "source": "雅典卫城出土；卢浮宫希腊香坛条目"
+        },
+        {
+          "w": "铅板",
+          "cn": "诅咒铅板",
+          "meaning": "刻咒铅片通名",
+          "confidence": "史实",
+          "source": "大英博物馆 curse tablet 藏品条目"
+        }
+      ]
+    },
+    "weaponChar": {
+      "confidence": "通识·待核对",
+      "source": "EM World History 希腊剑研究；雅典国家考古博物馆藏品；世界史百科 Hoplite 条目；修昔底德《伯罗奔尼撒战争史》；古典兵器研究；大英博物馆 kopis 藏品条目；希罗《Belopoeica》；希罗多德《历史》；希罗多德《历史》卷四；大英博物馆斯基泰弓袋；普鲁塔克《吕库古传》；斯巴达兵器研究；波利比乌斯《通史》；阿里安《亚历山大远征记》；色诺芬《长征记》；古典陶瓶画；荷马《伊利亚特》；荷马《伊利亚特》卷六；阿波罗多罗斯《文库》；荷马《伊利亚特》；哈利卡纳苏斯遗迹；荷马《伊利亚特》；色诺芬《长征记》；荷马《奥德赛》；修昔底德《伯罗奔尼撒战争史》；赫西俄德《神谱》；阿波罗多罗斯《文库》；阿波罗多罗斯《文库》（珀耳修斯镰剑 harpe）；阿里安《亚历山大远征记》；雅典陶器与兵器铭文",
+      "entries": [
+        {
+          "w": "马其顿",
+          "cn": "马其顿",
+          "meaning": "马其顿方阵长枪冠字（sarissa）",
+          "confidence": "史实",
+          "source": "波利比乌斯《通史》；阿里安《亚历山大远征记》"
+        },
+        {
+          "w": "萨利沙",
+          "cn": "萨利沙",
+          "meaning": "马其顿超长矛冠字",
+          "confidence": "史实",
+          "source": "阿里安《亚历山大远征记》"
+        },
+        {
+          "w": "拉科尼亚",
+          "cn": "拉科尼亚",
+          "meaning": "拉科尼亚短剑冠字（斯巴达式短刃 xiphos）",
+          "confidence": "通识·待核对",
+          "source": "普鲁塔克《吕库古传》；斯巴达兵器研究"
+        },
+        {
+          "w": "克里特",
+          "cn": "克里特",
+          "meaning": "克里特弓冠字，以复合弓闻名",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》；修昔底德《伯罗奔尼撒战争史》"
+        },
+        {
+          "w": "斯基泰",
+          "cn": "斯基泰",
+          "meaning": "斯基泰式反曲弓冠字",
+          "confidence": "史实",
+          "source": "希罗多德《历史》卷四；大英博物馆斯基泰弓袋"
+        },
+        {
+          "w": "腹弩",
+          "cn": "腹弩",
+          "meaning": "腹抵手弩冠字",
+          "confidence": "史实",
+          "source": "希罗《Belopoeica》"
+        },
+        {
+          "w": "长盾",
+          "cn": "长盾",
+          "meaning": "色雷斯轻盾冠字",
+          "confidence": "史实",
+          "source": "色诺芬《长征记》；古典陶瓶画"
+        },
+        {
+          "w": "叶刃",
+          "cn": "叶刃",
+          "meaning": "叶形铁剑刃冠字（xiphos 典型刃形）",
+          "confidence": "通识·待核对",
+          "source": "EM World History 希腊剑研究；雅典国家考古博物馆藏品"
+        },
+        {
+          "w": "弯刃",
+          "cn": "弯刃",
+          "meaning": "kopis 反曲刃冠字",
+          "confidence": "史实",
+          "source": "大英博物馆 kopis 藏品条目"
+        },
+        {
+          "w": "尾刺",
+          "cn": "尾刺",
+          "meaning": "矛尾铜钉冠字，意为\"蜥蝎杀手\"",
+          "confidence": "史实",
+          "source": "世界史百科 Hoplite 条目"
+        },
+        {
+          "w": "双刃",
+          "cn": "双刃",
+          "meaning": "xiphos 双刃剑冠字",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "重标枪",
+          "cn": "重标枪",
+          "meaning": "重投枪冠字",
+          "confidence": "史实",
+          "source": "修昔底德《伯罗奔尼撒战争史》"
+        },
+        {
+          "w": "投石索",
+          "cn": "投石索",
+          "meaning": "投石器冠字",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；色诺芬《长征记》"
+        },
+        {
+          "w": "战斧",
+          "cn": "战斧",
+          "meaning": "双刃斧冠字，近东—卡里亚式",
+          "confidence": "通识·待核对",
+          "source": "荷马《伊利亚特》；哈利卡纳苏斯遗迹"
+        },
+        {
+          "w": "匕首",
+          "cn": "匕首",
+          "meaning": "随身短剑冠字",
+          "confidence": "史实",
+          "source": "希罗多德《历史》"
+        },
+        {
+          "w": "阿提卡",
+          "cn": "阿提卡",
+          "meaning": "阿提卡式武器冠字",
+          "confidence": "通识·待核对",
+          "source": "雅典陶器与兵器铭文"
+        },
+        {
+          "w": "伯罗奔",
+          "cn": "伯罗奔",
+          "meaning": "伯罗奔尼撒式兵器冠字",
+          "confidence": "通识·待核对",
+          "source": "古典兵器研究"
+        },
+        {
+          "w": "英雄",
+          "cn": "英雄",
+          "meaning": "英雄武库名冠字（神话层，如珀耳修斯镰剑）",
+          "confidence": "通识·待核对",
+          "source": "阿波罗多罗斯《文库》（珀耳修斯镰剑 harpe）"
+        },
+        {
+          "w": "赫拉克勒斯",
+          "cn": "赫拉克勒斯",
+          "meaning": "英雄武器冠字（神话层，狮皮棒槌）",
+          "confidence": "通识·待核对",
+          "source": "赫西俄德《神谱》；阿波罗多罗斯《文库》"
+        },
+        {
+          "w": "柏勒罗丰",
+          "cn": "柏勒罗丰",
+          "meaning": "柏勒罗丰枪冠字（神话层）",
+          "confidence": "通识·待核对",
+          "source": "荷马《伊利亚特》卷六；阿波罗多罗斯《文库》"
+        }
+      ]
+    },
+    "weaponTail": {
+      "confidence": "通识·待核对",
+      "source": "世界史百科 Hoplite 条目；大英博物馆斯基泰 gorytos 藏品；大英博物馆藏品；希罗《Belopoeica》；希罗多德《历史》；希罗多德《历史》卷七；大英博物馆萨迦利斯藏品；波利比乌斯《通史》（罗德岛围城战）；狄奥多罗斯《历史文库》卷十四；色诺芬《长征记》；艾涅阿斯《战术》；荷马《伊利亚特》；荷马《伊利亚特》；古典兵器研究；荷马《奥德赛》；荷马《奥德赛》；陶瓶画；阿波罗多罗斯《文库》卷二",
+      "entries": [
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "矛类武器尾缀",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑类武器尾缀",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "弯刀",
+          "cn": "弯刀",
+          "meaning": "反曲刀类尾缀",
+          "confidence": "史实",
+          "source": "大英博物馆藏品"
+        },
+        {
+          "w": "标枪",
+          "cn": "标枪",
+          "meaning": "标枪类尾缀",
+          "confidence": "史实",
+          "source": "色诺芬《长征记》"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓类尾缀",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭类尾缀",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾类尾缀",
+          "confidence": "史实",
+          "source": "世界史百科 Hoplite 条目"
+        },
+        {
+          "w": "投石索",
+          "cn": "投石索",
+          "meaning": "投石索类尾缀",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "攻城槌",
+          "cn": "攻城槌",
+          "meaning": "撞城槌类尾缀",
+          "confidence": "史实",
+          "source": "艾涅阿斯《战术》"
+        },
+        {
+          "w": "弩炮",
+          "cn": "弩炮",
+          "meaning": "机械弩类尾缀",
+          "confidence": "史实",
+          "source": "狄奥多罗斯《历史文库》卷十四"
+        },
+        {
+          "w": "腹弩",
+          "cn": "腹弩",
+          "meaning": "手弩类尾缀",
+          "confidence": "史实",
+          "source": "希罗《Belopoeica》"
+        },
+        {
+          "w": "攻城塔",
+          "cn": "攻城塔",
+          "meaning": "可移动多层攻城塔尾缀",
+          "confidence": "史实",
+          "source": "波利比乌斯《通史》（罗德岛围城战）"
+        },
+        {
+          "w": "战车",
+          "cn": "战车",
+          "meaning": "战车类尾缀",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "战斧",
+          "cn": "战斧",
+          "meaning": "双刃战斧类尾缀",
+          "confidence": "通识·待核对",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "单刃斧",
+          "cn": "单刃斧",
+          "meaning": "斯基泰式单刃战斧尾缀",
+          "confidence": "史实",
+          "source": "希罗多德《历史》卷七；大英博物馆萨迦利斯藏品"
+        },
+        {
+          "w": "镰剑",
+          "cn": "镰剑",
+          "meaning": "珀耳修斯所用镰形剑尾缀（神话层）",
+          "confidence": "史实",
+          "source": "阿波罗多罗斯《文库》卷二"
+        },
+        {
+          "w": "匕首",
+          "cn": "匕首",
+          "meaning": "匕首类尾缀",
+          "confidence": "史实",
+          "source": "希罗多德《历史》"
+        },
+        {
+          "w": "短刃",
+          "cn": "短刃",
+          "meaning": "希腊式短劈刀尾缀",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；古典兵器研究"
+        },
+        {
+          "w": "弓袋",
+          "cn": "弓袋",
+          "meaning": "斯基泰式弓箭合袋尾缀",
+          "confidence": "史实",
+          "source": "大英博物馆斯基泰 gorytos 藏品"
+        },
+        {
+          "w": "箭袋",
+          "cn": "箭袋",
+          "meaning": "箭囊尾缀",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》；陶瓶画"
+        },
+        {
+          "w": "尾刺",
+          "cn": "尾刺",
+          "meaning": "矛尾钉类尾缀",
+          "confidence": "史实",
+          "source": "世界史百科 Hoplite 条目"
+        }
+      ]
+    },
+    "armorChar": {
+      "confidence": "通识·待核对",
+      "source": "亚历山大马赛克；古典甲胄研究；亚历山大马赛克；大英博物馆陶瓶画；亚历山大马赛克；罗马—希腊雕塑；古典甲胄研究；古典甲胄考古研究；古典陶瓶画战袍色；大英博物馆头盔羽冠残留；陶瓶画；大英博物馆弗里吉亚头盔藏品；大英博物馆科林斯头盔条目；大英博物馆科林斯头盔条目；雅典国家考古博物馆；大英博物馆肌肉胸甲藏品；大英博物馆色雷斯头盔藏品；波利比乌斯《通史》（白盾卫队 Leukaspides）；波利比乌斯《通史》（铜盾卫队 Khalkaspides）；科林斯头盔结构；古典甲胄研究；色诺芬《长征记》；色诺芬《骑术》；荷马《伊利亚特》；荷马《伊利亚特》（金饰甲）；荷马《伊利亚特》；古典甲胄研究；荷马《伊利亚特》；推罗紫贸易铭文；荷马《伊利亚特》；阿尔戈斯博物馆条目；雅典卫城博物馆头盔条目",
+      "entries": [
+        {
+          "w": "科林斯",
+          "cn": "科林斯",
+          "meaning": "科林斯式全罩青铜头盔冠字，覆盖面部带 T 形开口",
+          "confidence": "史实",
+          "source": "大英博物馆科林斯头盔条目；雅典国家考古博物馆"
+        },
+        {
+          "w": "波伊俄提亚",
+          "cn": "波伊俄提亚",
+          "meaning": "波伊俄提亚式宽边头盔冠字",
+          "confidence": "通识·待核对",
+          "source": "亚历山大马赛克；古典甲胄研究"
+        },
+        {
+          "w": "弗里吉亚",
+          "cn": "弗里吉亚",
+          "meaning": "弗里吉亚式尖顶羽冠头盔冠字",
+          "confidence": "史实",
+          "source": "大英博物馆弗里吉亚头盔藏品"
+        },
+        {
+          "w": "色雷斯",
+          "cn": "色雷斯",
+          "meaning": "色雷斯式护颊尖顶头盔冠字",
+          "confidence": "史实",
+          "source": "大英博物馆色雷斯头盔藏品"
+        },
+        {
+          "w": "阿提卡",
+          "cn": "阿提卡",
+          "meaning": "阿提卡式开面头盔冠字",
+          "confidence": "史实",
+          "source": "雅典卫城博物馆头盔条目"
+        },
+        {
+          "w": "亚麻",
+          "cn": "亚麻",
+          "meaning": "亚麻叠层胸甲冠字",
+          "confidence": "史实",
+          "source": "亚历山大马赛克；大英博物馆陶瓶画"
+        },
+        {
+          "w": "肌肉",
+          "cn": "肌肉",
+          "meaning": "肌肉纹青铜胸甲冠字，铸出胸腹肌理",
+          "confidence": "史实",
+          "source": "大英博物馆肌肉胸甲藏品"
+        },
+        {
+          "w": "阿尔戈斯",
+          "cn": "阿尔戈斯",
+          "meaning": "阿尔戈斯式圆盾冠字",
+          "confidence": "通识·待核对",
+          "source": "荷马《伊利亚特》；阿尔戈斯博物馆条目"
+        },
+        {
+          "w": "青铜",
+          "cn": "青铜",
+          "meaning": "青铜甲胄冠字",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "重",
+          "cn": "重",
+          "meaning": "重甲冠字",
+          "confidence": "通识·待核对",
+          "source": "古典甲胄研究"
+        },
+        {
+          "w": "轻",
+          "cn": "轻",
+          "meaning": "轻甲冠字",
+          "confidence": "通识·待核对",
+          "source": "色诺芬《长征记》"
+        },
+        {
+          "w": "羽冠",
+          "cn": "羽冠",
+          "meaning": "头盔马鬃羽冠冠字",
+          "confidence": "史实",
+          "source": "大英博物馆头盔羽冠残留；陶瓶画"
+        },
+        {
+          "w": "护颊",
+          "cn": "护颊",
+          "meaning": "头盔护颊片冠字",
+          "confidence": "史实",
+          "source": "科林斯头盔结构；古典甲胄研究"
+        },
+        {
+          "w": "战裙",
+          "cn": "战裙",
+          "meaning": "胸甲下缘皮条战裙冠字",
+          "confidence": "史实",
+          "source": "亚历山大马赛克；罗马—希腊雕塑"
+        },
+        {
+          "w": "腰带",
+          "cn": "腰带",
+          "meaning": "皮护腰带冠字",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；古典甲胄研究"
+        },
+        {
+          "w": "马甲",
+          "cn": "马甲",
+          "meaning": "战马护甲冠字",
+          "confidence": "通识·待核对",
+          "source": "色诺芬《骑术》"
+        },
+        {
+          "w": "全罩",
+          "cn": "全罩",
+          "meaning": "全罩式头盔冠字（科林斯式特征）",
+          "confidence": "史实",
+          "source": "大英博物馆科林斯头盔条目"
+        },
+        {
+          "w": "开面",
+          "cn": "开面",
+          "meaning": "开面式头盔冠字（阿提卡式特征）",
+          "confidence": "史实",
+          "source": "雅典卫城博物馆头盔条目"
+        },
+        {
+          "w": "叠层",
+          "cn": "叠层",
+          "meaning": "叠层亚麻甲冠字（linothorax 工艺）",
+          "confidence": "史实",
+          "source": "亚历山大马赛克；古典甲胄研究"
+        },
+        {
+          "w": "铆接",
+          "cn": "铆接",
+          "meaning": "铆接青铜甲片冠字",
+          "confidence": "通识·待核对",
+          "source": "古典甲胄考古研究"
+        },
+        {
+          "w": "紫染",
+          "cn": "紫染",
+          "meaning": "推罗紫染战袍冠字，贵族标识",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；推罗紫贸易铭文"
+        },
+        {
+          "w": "朱红",
+          "cn": "朱红",
+          "meaning": "朱红战袍冠字",
+          "confidence": "通识·待核对",
+          "source": "古典陶瓶画战袍色"
+        },
+        {
+          "w": "镀金",
+          "cn": "镀金",
+          "meaning": "镀金甲饰冠字",
+          "confidence": "通识·待核对",
+          "source": "荷马《伊利亚特》（金饰甲）"
+        },
+        {
+          "w": "白盾",
+          "cn": "白盾",
+          "meaning": "马其顿白盾军团冠字",
+          "confidence": "史实",
+          "source": "波利比乌斯《通史》（白盾卫队 Leukaspides）"
+        },
+        {
+          "w": "铜盾",
+          "cn": "铜盾",
+          "meaning": "马其顿铜盾军团冠字",
+          "confidence": "史实",
+          "source": "波利比乌斯《通史》（铜盾卫队 Khalkaspides）"
+        }
+      ]
+    },
+    "armorTail": {
+      "confidence": "通识·待核对",
+      "source": "世界史百科 Hoplite 条目；亚历山大马赛克；古典甲胄研究；古典雕塑运动员形象；大英博物馆头盔藏品；希腊化甲胄研究；希腊化甲胄考古；科林斯头盔结构研究；色诺芬《长征记》；色诺芬《长征记》；雅典雕塑；色诺芬《骑术》；荷马《伊利亚特》；荷马《伊利亚特》；保萨尼亚斯《希腊志》；荷马《伊利亚特》；陶瓶画",
+      "entries": [
+        {
+          "w": "头盔",
+          "cn": "头盔",
+          "meaning": "头盔通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "胸甲",
+          "cn": "胸甲",
+          "meaning": "胸甲通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "胫甲",
+          "cn": "胫甲",
+          "meaning": "胫甲通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "圆盾",
+          "cn": "圆盾",
+          "meaning": "大圆形盾通名",
+          "confidence": "史实",
+          "source": "世界史百科 Hoplite 条目"
+        },
+        {
+          "w": "长盾",
+          "cn": "长盾",
+          "meaning": "轻盾通名",
+          "confidence": "史实",
+          "source": "色诺芬《长征记》"
+        },
+        {
+          "w": "马甲",
+          "cn": "马甲",
+          "meaning": "马护甲通名",
+          "confidence": "通识·待核对",
+          "source": "色诺芬《骑术》"
+        },
+        {
+          "w": "战裙",
+          "cn": "战裙",
+          "meaning": "皮条战裙通名",
+          "confidence": "史实",
+          "source": "亚历山大马赛克"
+        },
+        {
+          "w": "腰带",
+          "cn": "腰带",
+          "meaning": "护腰通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "护颊",
+          "cn": "护颊",
+          "meaning": "头盔护颊通名",
+          "confidence": "史实",
+          "source": "科林斯头盔结构研究"
+        },
+        {
+          "w": "羽冠",
+          "cn": "羽冠",
+          "meaning": "头盔羽冠通名",
+          "confidence": "史实",
+          "source": "大英博物馆头盔藏品"
+        },
+        {
+          "w": "臂甲",
+          "cn": "臂甲",
+          "meaning": "护臂通名",
+          "confidence": "通识·待核对",
+          "source": "希腊化甲胄研究"
+        },
+        {
+          "w": "全甲",
+          "cn": "全甲",
+          "meaning": "全身甲胄通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；保萨尼亚斯《希腊志》"
+        },
+        {
+          "w": "披风",
+          "cn": "披风",
+          "meaning": "军用短披风通名",
+          "confidence": "史实",
+          "source": "色诺芬《长征记》；雅典雕塑"
+        },
+        {
+          "w": "内衫",
+          "cn": "内衫",
+          "meaning": "甲下短衫通名",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；陶瓶画"
+        },
+        {
+          "w": "肩甲",
+          "cn": "肩甲",
+          "meaning": "肩部护甲通名",
+          "confidence": "通识·待核对",
+          "source": "希腊化甲胄考古"
+        },
+        {
+          "w": "护喉",
+          "cn": "护喉",
+          "meaning": "护颈片通名",
+          "confidence": "通识·待核对",
+          "source": "希腊化甲胄考古"
+        },
+        {
+          "w": "腰布",
+          "cn": "腰布",
+          "meaning": "护身腰布通名",
+          "confidence": "通识·待核对",
+          "source": "古典雕塑运动员形象"
+        },
+        {
+          "w": "护臂",
+          "cn": "护臂",
+          "meaning": "护臂通名",
+          "confidence": "通识·待核对",
+          "source": "希腊化甲胄研究"
+        },
+        {
+          "w": "护心",
+          "cn": "护心",
+          "meaning": "护心镜/胸甲中心板通名",
+          "confidence": "通识·待核对",
+          "source": "希腊化甲胄考古"
+        },
+        {
+          "w": "护背",
+          "cn": "护背",
+          "meaning": "背甲通名",
+          "confidence": "通识·待核对",
+          "source": "古典甲胄研究"
+        }
+      ]
+    },
+    "charmChar": {
+      "confidence": "通识·待核对",
+      "source": "保萨尼亚斯《希腊志》卷一；保萨尼亚斯《希腊志》；雅典普利塔内翁铭文；卡利马科斯《阿波罗颂》；希罗多德《历史》卷七；希腊祭祀铭文；近东输入香料；希腊铭文常见 hieros；帕特农雅典娜金象牙像记载；欧里庇得斯《酒神的伴侣》；荷马《伊利亚特》；荷马《伊利亚特》卷一；荷马《奥德赛》（奥德修斯橄榄床）；荷马《奥德赛》（硫磺净屋）；荷马《奥德赛》；希罗多德《历史》；荷马体颂歌《致得墨忒耳》；荷马体颂歌《致阿波罗》；赫西俄德《工作与时日》（农事星占）；赫西俄德《神谱》",
+      "entries": [
+        {
+          "w": "月桂",
+          "cn": "月桂",
+          "meaning": "月桂法器冠字，阿波罗圣树",
+          "confidence": "史实",
+          "source": "卡利马科斯《阿波罗颂》"
+        },
+        {
+          "w": "橄榄",
+          "cn": "橄榄",
+          "meaning": "橄榄枝花冠冠字，雅典娜圣树",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》（奥德修斯橄榄床）"
+        },
+        {
+          "w": "常春藤",
+          "cn": "常春藤",
+          "meaning": "常春藤法器冠字，狄俄尼索斯象征",
+          "confidence": "史实",
+          "source": "欧里庇得斯《酒神的伴侣》"
+        },
+        {
+          "w": "赫尔墨斯",
+          "cn": "赫尔墨斯",
+          "meaning": "双蛇杖法器冠字（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "阿波罗",
+          "cn": "阿波罗",
+          "meaning": "阿波罗神物冠字（月桂、三角鼎）",
+          "confidence": "史实",
+          "source": "荷马体颂歌《致阿波罗》"
+        },
+        {
+          "w": "狄俄尼索斯",
+          "cn": "狄俄尼索斯",
+          "meaning": "酒神法器冠字（神杖 thyrsos）",
+          "confidence": "史实",
+          "source": "欧里庇得斯《酒神的伴侣》"
+        },
+        {
+          "w": "雅典娜",
+          "cn": "雅典娜",
+          "meaning": "雅典娜神物冠字（神盾 aegis）",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》卷一"
+        },
+        {
+          "w": "神谕",
+          "cn": "神谕",
+          "meaning": "神谕法器冠字（三脚鼎、先知座）",
+          "confidence": "史实",
+          "source": "希罗多德《历史》卷七"
+        },
+        {
+          "w": "黄金",
+          "cn": "黄金",
+          "meaning": "黄金饰面法器冠字",
+          "confidence": "史实",
+          "source": "帕特农雅典娜金象牙像记载"
+        },
+        {
+          "w": "象牙",
+          "cn": "象牙",
+          "meaning": "象牙饰面法器冠字（金象牙塑像）",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷一"
+        },
+        {
+          "w": "乳香",
+          "cn": "乳香",
+          "meaning": "焚香法器冠字",
+          "confidence": "通识·待核对",
+          "source": "希腊祭祀铭文；近东输入香料"
+        },
+        {
+          "w": "硫磺",
+          "cn": "硫磺",
+          "meaning": "净礼法器冠字，\"神石\"",
+          "confidence": "通识·待核对",
+          "source": "荷马《奥德赛》（硫磺净屋）"
+        },
+        {
+          "w": "秘仪",
+          "cn": "秘仪",
+          "meaning": "秘仪法器冠字",
+          "confidence": "史实",
+          "source": "荷马体颂歌《致得墨忒耳》"
+        },
+        {
+          "w": "圣",
+          "cn": "圣",
+          "meaning": "神圣法器冠字",
+          "confidence": "史实",
+          "source": "希腊铭文常见 hieros"
+        },
+        {
+          "w": "珀耳塞福涅",
+          "cn": "珀耳塞福涅",
+          "meaning": "冥后法器冠字（厄琉息斯秘仪）",
+          "confidence": "史实",
+          "source": "荷马体颂歌《致得墨忒耳》"
+        },
+        {
+          "w": "得墨忒耳",
+          "cn": "得墨忒耳",
+          "meaning": "农女神法器冠字（麦束、圣杯）",
+          "confidence": "史实",
+          "source": "荷马体颂歌《致得墨忒耳》"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "祭祀法器冠字",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "净",
+          "cn": "净",
+          "meaning": "净礼法器冠字",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》；希罗多德《历史》"
+        },
+        {
+          "w": "圣火",
+          "cn": "圣火",
+          "meaning": "赫斯提亚圣火法器冠字",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》；雅典普利塔内翁铭文"
+        },
+        {
+          "w": "星象",
+          "cn": "星象",
+          "meaning": "天象占卜法器冠字",
+          "confidence": "通识·待核对",
+          "source": "赫西俄德《工作与时日》（农事星占）"
+        }
+      ]
+    },
+    "charmTail": {
+      "confidence": "通识·待核对",
+      "source": "保萨尼亚斯《希腊志》；保萨尼亚斯《希腊志》卷十；卢浮宫弗朗索瓦陶瓶；品达《奥林匹亚颂》；大英博物馆 curse tablet 藏品；大英博物馆 kylix 藏品；大英博物馆 phiale 类藏品；大英博物馆 phiale 藏品；希罗多德《历史》；希腊化护符考古；希腊祭祀器物研究；欧里庇得斯《酒神的伴侣》；泛雅典娜奖瓶（大英博物馆）；荷马《伊利亚特》；荷马《伊利亚特》；德尔斐博物馆；荷马体颂歌《致得墨忒耳》；秘仪铭文；赫西俄德《神谱》；雅典卫城出土",
+      "entries": [
+        {
+          "w": "双蛇杖",
+          "cn": "双蛇杖",
+          "meaning": "赫尔墨斯信杖尾缀（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "神杖",
+          "cn": "神杖",
+          "meaning": "酒神杖尾缀（常春藤缠茴香杆，神话层）",
+          "confidence": "史实",
+          "source": "欧里庇得斯《酒神的伴侣》"
+        },
+        {
+          "w": "里拉琴",
+          "cn": "里拉琴",
+          "meaning": "阿波罗祭器尾缀",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "三脚鼎",
+          "cn": "三脚鼎",
+          "meaning": "德尔斐祭鼎尾缀",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；德尔斐博物馆"
+        },
+        {
+          "w": "圣石",
+          "cn": "圣石",
+          "meaning": "肚脐圣石尾缀",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷十"
+        },
+        {
+          "w": "桂冠",
+          "cn": "桂冠",
+          "meaning": "花冠尾缀",
+          "confidence": "史实",
+          "source": "品达《奥林匹亚颂》"
+        },
+        {
+          "w": "祭盘",
+          "cn": "祭盘",
+          "meaning": "奠酒盘尾缀",
+          "confidence": "史实",
+          "source": "大英博物馆 phiale 藏品"
+        },
+        {
+          "w": "香坛",
+          "cn": "香坛",
+          "meaning": "焚香坛尾缀",
+          "confidence": "史实",
+          "source": "雅典卫城出土"
+        },
+        {
+          "w": "火盆",
+          "cn": "火盆",
+          "meaning": "祭火盆尾缀",
+          "confidence": "通识·待核对",
+          "source": "希腊祭祀器物研究"
+        },
+        {
+          "w": "基利克斯杯",
+          "cn": "基利克斯杯",
+          "meaning": "祭饮酒杯尾缀",
+          "confidence": "史实",
+          "source": "大英博物馆 kylix 藏品"
+        },
+        {
+          "w": "调酒缸",
+          "cn": "调酒缸",
+          "meaning": "奠酒调缸尾缀",
+          "confidence": "史实",
+          "source": "卢浮宫弗朗索瓦陶瓶"
+        },
+        {
+          "w": "双耳瓶",
+          "cn": "双耳瓶",
+          "meaning": "祭油瓶尾缀",
+          "confidence": "史实",
+          "source": "泛雅典娜奖瓶（大英博物馆）"
+        },
+        {
+          "w": "铅板",
+          "cn": "诅咒铅板",
+          "meaning": "咒诅铅片尾缀",
+          "confidence": "史实",
+          "source": "大英博物馆 curse tablet 藏品"
+        },
+        {
+          "w": "护符",
+          "cn": "护符",
+          "meaning": "随身护符尾缀",
+          "confidence": "通识·待核对",
+          "source": "希腊化护符考古"
+        },
+        {
+          "w": "神像",
+          "cn": "神像",
+          "meaning": "供奉神像尾缀",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》"
+        },
+        {
+          "w": "圣坛",
+          "cn": "圣坛",
+          "meaning": "露天祭坛尾缀",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "神谕",
+          "cn": "神谕",
+          "meaning": "神谕记录尾缀",
+          "confidence": "史实",
+          "source": "希罗多德《历史》"
+        },
+        {
+          "w": "祭刀",
+          "cn": "祭刀",
+          "meaning": "献祭刀尾缀",
+          "confidence": "通识·待核对",
+          "source": "希腊祭祀器物研究"
+        },
+        {
+          "w": "奠酒器",
+          "cn": "奠酒器",
+          "meaning": "奠酒仪式器皿尾缀",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "奠酒杯",
+          "cn": "奠酒杯",
+          "meaning": "奠酒浅杯尾缀",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 phiale 类藏品"
+        },
+        {
+          "w": "献祭筐",
+          "cn": "献祭筐",
+          "meaning": "厄琉息斯秘仪圣筐尾缀",
+          "confidence": "史实",
+          "source": "荷马体颂歌《致得墨忒耳》；秘仪铭文"
+        }
+      ]
+    },
+    "skillChar": {
+      "confidence": "通识·待核对",
+      "source": "亚里士多德《修辞学》；亚里士多德《诗学》；保萨尼亚斯《希腊志》卷二；保萨尼亚斯《希腊志》卷五；保萨尼亚斯《希腊志》卷五；国际奥委会古代奥运会文献；保萨尼亚斯《希腊志》卷五；国际奥委会文献；保萨尼亚斯《希腊志》卷十；修昔底德《伯罗奔尼撒战争史》卷七；品达《胜利颂》；国际奥委会古代奥运会文献（halteres 哑铃）；埃斯库罗斯《阿伽门农》；希罗多德《历史》；大英博物馆 curse tablet 藏品；希罗多德《历史》卷七；柏拉图《理想国》卷三；柏拉图《理想国》卷二；柏拉图对话录；亚里士多德《工具论》；爱比克泰德《论说集》；普鲁塔克；米隆《掷铁饼者》雕像；保萨尼亚斯《希腊志》；色诺芬《骑术》；艾涅阿斯《战术》；荷马《伊利亚特》；荷马《伊利亚特》（葬礼竞技）；荷马《伊利亚特》；品达《奥林匹亚颂》；荷马《伊利亚特》；柏拉图《理想国》卷三；荷马《奥德赛》；希罗多德《历史》；荷马体颂歌《致得墨忒耳》",
+      "entries": [
+        {
+          "w": "奥林匹克",
+          "cn": "奥林匹克",
+          "meaning": "奥林匹克竞技冠字",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷五；国际奥委会古代奥运会文献"
+        },
+        {
+          "w": "皮提亚",
+          "cn": "皮提亚",
+          "meaning": "皮提亚竞技冠字",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷十"
+        },
+        {
+          "w": "涅米亚",
+          "cn": "涅米亚",
+          "meaning": "涅米亚竞技冠字",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷二"
+        },
+        {
+          "w": "伊斯特摩斯",
+          "cn": "伊斯特摩斯",
+          "meaning": "伊斯特摩斯竞技冠字",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷二"
+        },
+        {
+          "w": "德尔斐",
+          "cn": "德尔斐",
+          "meaning": "神谕仪式冠字",
+          "confidence": "史实",
+          "source": "希罗多德《历史》卷七"
+        },
+        {
+          "w": "厄琉息斯",
+          "cn": "厄琉息斯",
+          "meaning": "厄琉息斯秘仪冠字",
+          "confidence": "史实",
+          "source": "荷马体颂歌《致得墨忒耳》"
+        },
+        {
+          "w": "俄耳甫斯",
+          "cn": "俄耳甫斯",
+          "meaning": "俄耳甫斯教仪式冠字",
+          "confidence": "通识·待核对",
+          "source": "柏拉图《理想国》卷二"
+        },
+        {
+          "w": "酒神",
+          "cn": "酒神",
+          "meaning": "酒神祭与戏剧冠字",
+          "confidence": "史实",
+          "source": "亚里士多德《诗学》"
+        },
+        {
+          "w": "方阵",
+          "cn": "方阵",
+          "meaning": "方阵战术冠字",
+          "confidence": "史实",
+          "source": "艾涅阿斯《战术》"
+        },
+        {
+          "w": "海军",
+          "cn": "海军",
+          "meaning": "海军战术冠字",
+          "confidence": "史实",
+          "source": "修昔底德《伯罗奔尼撒战争史》卷七"
+        },
+        {
+          "w": "修辞",
+          "cn": "修辞",
+          "meaning": "修辞学冠字",
+          "confidence": "史实",
+          "source": "亚里士多德《修辞学》"
+        },
+        {
+          "w": "辩证",
+          "cn": "辩证",
+          "meaning": "哲学辩证法冠字",
+          "confidence": "史实",
+          "source": "柏拉图对话录；亚里士多德《工具论》"
+        },
+        {
+          "w": "悲剧",
+          "cn": "悲剧",
+          "meaning": "悲剧创作演剧冠字",
+          "confidence": "史实",
+          "source": "亚里士多德《诗学》"
+        },
+        {
+          "w": "喜剧",
+          "cn": "喜剧",
+          "meaning": "喜剧创作演剧冠字",
+          "confidence": "史实",
+          "source": "亚里士多德《诗学》"
+        },
+        {
+          "w": "萨堤尔",
+          "cn": "萨堤尔",
+          "meaning": "萨堤尔剧冠字",
+          "confidence": "史实",
+          "source": "亚里士多德《诗学》"
+        },
+        {
+          "w": "合唱",
+          "cn": "合唱",
+          "meaning": "合唱队舞冠字",
+          "confidence": "史实",
+          "source": "亚里士多德《诗学》"
+        },
+        {
+          "w": "五项",
+          "cn": "五项",
+          "meaning": "五项全能竞技冠字",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷五；国际奥委会文献"
+        },
+        {
+          "w": "拳击",
+          "cn": "拳击",
+          "meaning": "古希腊拳击冠字",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷五"
+        },
+        {
+          "w": "摔跤",
+          "cn": "摔跤",
+          "meaning": "古希腊摔跤冠字",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》（葬礼竞技）"
+        },
+        {
+          "w": "赛跑",
+          "cn": "赛跑",
+          "meaning": "短跑竞技冠字",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷五"
+        },
+        {
+          "w": "跳远",
+          "cn": "跳远",
+          "meaning": "持重跳远冠字",
+          "confidence": "史实",
+          "source": "国际奥委会古代奥运会文献（halteres 哑铃）"
+        },
+        {
+          "w": "掷铁饼",
+          "cn": "掷铁饼",
+          "meaning": "铁饼竞技冠字",
+          "confidence": "史实",
+          "source": "米隆《掷铁饼者》雕像；保萨尼亚斯《希腊志》"
+        },
+        {
+          "w": "投标枪",
+          "cn": "投标枪",
+          "meaning": "标枪竞技冠字",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷五"
+        },
+        {
+          "w": "潘克拉辛",
+          "cn": "潘克拉辛",
+          "meaning": "拳击摔跤混合格斗冠字",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷五"
+        },
+        {
+          "w": "马术",
+          "cn": "马术",
+          "meaning": "战车与骑马竞技冠字",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；品达《奥林匹亚颂》"
+        },
+        {
+          "w": "诅咒",
+          "cn": "诅咒",
+          "meaning": "诅咒铅片咒术冠字",
+          "confidence": "史实",
+          "source": "大英博物馆 curse tablet 藏品"
+        },
+        {
+          "w": "占卜",
+          "cn": "占卜",
+          "meaning": "鸟占、肝占等占卜术冠字",
+          "confidence": "史实",
+          "source": "埃斯库罗斯《阿伽门农》；希罗多德《历史》"
+        },
+        {
+          "w": "献祭",
+          "cn": "献祭",
+          "meaning": "血祭仪式冠字",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "净礼",
+          "cn": "净礼",
+          "meaning": "净化仪式冠字",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》；希罗多德《历史》"
+        },
+        {
+          "w": "里拉",
+          "cn": "里拉",
+          "meaning": "里拉琴演奏冠字",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；柏拉图《理想国》卷三"
+        },
+        {
+          "w": "双管笛",
+          "cn": "双管笛",
+          "meaning": "阿夫洛斯笛演奏冠字",
+          "confidence": "史实",
+          "source": "柏拉图《理想国》卷三"
+        },
+        {
+          "w": "竞技",
+          "cn": "竞技",
+          "meaning": "泛希腊竞技术冠字",
+          "confidence": "史实",
+          "source": "品达《胜利颂》"
+        },
+        {
+          "w": "训练",
+          "cn": "训练",
+          "meaning": "体育馆训练术冠字",
+          "confidence": "史实",
+          "source": "爱比克泰德《论说集》；普鲁塔克"
+        },
+        {
+          "w": "步兵",
+          "cn": "步兵",
+          "meaning": "重步兵操练冠字",
+          "confidence": "史实",
+          "source": "艾涅阿斯《战术》"
+        },
+        {
+          "w": "骑兵",
+          "cn": "骑兵",
+          "meaning": "骑兵操练冠字",
+          "confidence": "史实",
+          "source": "色诺芬《骑术》"
+        }
+      ]
+    },
+    "skillTail": {
+      "confidence": "通识·待核对",
+      "source": "亚里士多德《修辞学》；亚里士多德《诗学》；保萨尼亚斯《希腊志》卷五；修昔底德《伯罗奔尼撒战争史》；修昔底德《伯罗奔尼撒战争史》卷七；品达《奥林匹亚颂》；品达《胜利颂》；国际奥委会古代奥运会文献；埃斯库罗斯《阿伽门农》；大英博物馆 curse tablet 藏品；希罗多德《历史》；柏拉图《理想国》卷三；柏拉图对话录；爱比克泰德《论说集》；米隆雕像；保萨尼亚斯《希腊志》；艾涅阿斯《战术》；荷马《伊利亚特》；荷马《奥德赛》；荷马体颂歌《致得墨忒耳》",
+      "entries": [
+        {
+          "w": "赛跑",
+          "cn": "赛跑",
+          "meaning": "短跑尾缀",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷五"
+        },
+        {
+          "w": "五项全能",
+          "cn": "五项全能",
+          "meaning": "五项全能尾缀",
+          "confidence": "史实",
+          "source": "国际奥委会古代奥运会文献"
+        },
+        {
+          "w": "摔跤",
+          "cn": "摔跤",
+          "meaning": "摔跤尾缀",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "拳击",
+          "cn": "拳击",
+          "meaning": "拳击尾缀",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷五"
+        },
+        {
+          "w": "潘克拉辛",
+          "cn": "潘克拉辛",
+          "meaning": "混合格斗尾缀",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷五"
+        },
+        {
+          "w": "跳远",
+          "cn": "跳远",
+          "meaning": "持重跳远尾缀",
+          "confidence": "史实",
+          "source": "国际奥委会古代奥运会文献"
+        },
+        {
+          "w": "铁饼",
+          "cn": "铁饼",
+          "meaning": "掷铁饼尾缀",
+          "confidence": "史实",
+          "source": "米隆雕像；保萨尼亚斯《希腊志》"
+        },
+        {
+          "w": "标枪",
+          "cn": "标枪",
+          "meaning": "投标枪尾缀",
+          "confidence": "史实",
+          "source": "保萨尼亚斯《希腊志》卷五"
+        },
+        {
+          "w": "马术",
+          "cn": "马术",
+          "meaning": "骑马御车尾缀",
+          "confidence": "史实",
+          "source": "品达《奥林匹亚颂》"
+        },
+        {
+          "w": "方阵",
+          "cn": "方阵战术",
+          "meaning": "方阵战术尾缀",
+          "confidence": "史实",
+          "source": "艾涅阿斯《战术》"
+        },
+        {
+          "w": "划穿",
+          "cn": "划穿",
+          "meaning": "海军划穿战术尾缀",
+          "confidence": "史实",
+          "source": "修昔底德《伯罗奔尼撒战争史》卷七"
+        },
+        {
+          "w": "迂回",
+          "cn": "迂回",
+          "meaning": "海军迂回包抄战术尾缀",
+          "confidence": "史实",
+          "source": "修昔底德《伯罗奔尼撒战争史》"
+        },
+        {
+          "w": "修辞术",
+          "cn": "修辞术",
+          "meaning": "演说术尾缀",
+          "confidence": "史实",
+          "source": "亚里士多德《修辞学》"
+        },
+        {
+          "w": "辩证法",
+          "cn": "辩证法",
+          "meaning": "哲学问答法尾缀",
+          "confidence": "史实",
+          "source": "柏拉图对话录"
+        },
+        {
+          "w": "悲剧",
+          "cn": "悲剧",
+          "meaning": "悲剧尾缀",
+          "confidence": "史实",
+          "source": "亚里士多德《诗学》"
+        },
+        {
+          "w": "喜剧",
+          "cn": "喜剧",
+          "meaning": "喜剧尾缀",
+          "confidence": "史实",
+          "source": "亚里士多德《诗学》"
+        },
+        {
+          "w": "合唱",
+          "cn": "合唱",
+          "meaning": "合唱队尾缀",
+          "confidence": "史实",
+          "source": "亚里士多德《诗学》"
+        },
+        {
+          "w": "秘仪",
+          "cn": "秘仪",
+          "meaning": "秘仪仪式尾缀",
+          "confidence": "史实",
+          "source": "荷马体颂歌《致得墨忒耳》"
+        },
+        {
+          "w": "神谕仪式",
+          "cn": "神谕仪式",
+          "meaning": "求谕仪式尾缀",
+          "confidence": "史实",
+          "source": "希罗多德《历史》"
+        },
+        {
+          "w": "净礼",
+          "cn": "净礼",
+          "meaning": "净化仪式尾缀",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》"
+        },
+        {
+          "w": "诅咒铅板",
+          "cn": "诅咒铅板",
+          "meaning": "咒诅铅片尾缀",
+          "confidence": "史实",
+          "source": "大英博物馆 curse tablet 藏品"
+        },
+        {
+          "w": "献祭",
+          "cn": "献祭",
+          "meaning": "血祭尾缀",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "占卜",
+          "cn": "占卜",
+          "meaning": "占卜尾缀",
+          "confidence": "史实",
+          "source": "埃斯库罗斯《阿伽门农》"
+        },
+        {
+          "w": "里拉琴演奏",
+          "cn": "里拉琴演奏",
+          "meaning": "七弦琴吟唱尾缀",
+          "confidence": "史实",
+          "source": "品达《胜利颂》"
+        },
+        {
+          "w": "双管笛演奏",
+          "cn": "双管笛演奏",
+          "meaning": "双管笛吟唱尾缀",
+          "confidence": "通识·待核对",
+          "source": "柏拉图《理想国》卷三"
+        },
+        {
+          "w": "竞技会",
+          "cn": "竞技会",
+          "meaning": "泛希腊竞技尾缀",
+          "confidence": "史实",
+          "source": "品达《胜利颂》"
+        },
+        {
+          "w": "训练",
+          "cn": "训练",
+          "meaning": "体育与哲学训练尾缀",
+          "confidence": "史实",
+          "source": "爱比克泰德《论说集》"
+        },
+        {
+          "w": "行军",
+          "cn": "行军",
+          "meaning": "行军布阵尾缀",
+          "confidence": "史实",
+          "source": "艾涅阿斯《战术》"
+        }
+      ]
+    },
+    "monsterStem": {
+      "confidence": "通识·待核对",
+      "source": "奥维德《变形记》；帕特农神庙浮雕；索福克勒斯《俄狄浦斯王》；阿波罗多罗斯《文库》；荷马《伊利亚特》卷一；奥维德《变形记》；荷马《伊利亚特》卷六；赫西俄德《神谱》；荷马《伊利亚特》；赫西俄德《神谱》；荷马《奥德赛》卷九（波吕斐摩斯）；赫西俄德《神谱》；荷马《奥德赛》卷十二；荷马体颂歌《致阿佛洛狄忒》；陶瓶画；荷马体颂歌《致阿波罗》；赫西俄德《神谱》；赫西俄德《神谱》；帕加马宙斯大祭坛浮雕；赫西俄德《神谱》；阿波罗多罗斯《文库》；赫西俄德《神谱》；阿波罗多罗斯《文库》卷二；赫西俄德《神谱》；阿波罗尼俄斯《阿耳戈船英雄记》；阿波罗多罗斯《文库》；阿波罗多罗斯《文库》卷三；保萨尼亚斯《希腊志》；阿波罗多罗斯《文库》卷二；阿波罗多罗斯《文库》卷二；品达《奥林匹亚颂》；阿波罗尼俄斯《阿耳戈船英雄记》",
+      "entries": [
+        {
+          "w": "半人马",
+          "cn": "半人马",
+          "meaning": "半人半马怪（神话层）",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》卷一；奥维德《变形记》"
+        },
+        {
+          "w": "独眼巨人",
+          "cn": "独眼巨人",
+          "meaning": "独目巨人族（神话层）",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》卷九（波吕斐摩斯）；赫西俄德《神谱》"
+        },
+        {
+          "w": "九头蛇",
+          "cn": "九头蛇",
+          "meaning": "勒拿湖九头水蛇（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》；阿波罗多罗斯《文库》卷二"
+        },
+        {
+          "w": "斯芬克斯",
+          "cn": "斯芬克斯",
+          "meaning": "狮身女面带翼怪（神话层）",
+          "confidence": "史实",
+          "source": "索福克勒斯《俄狄浦斯王》；阿波罗多罗斯《文库》"
+        },
+        {
+          "w": "美杜莎",
+          "cn": "美杜莎",
+          "meaning": "戈耳工三姐妹之一，视人成石（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》；阿波罗多罗斯《文库》卷二"
+        },
+        {
+          "w": "戈耳工",
+          "cn": "戈耳工",
+          "meaning": "蛇发三姐妹族名（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "弥诺陶洛斯",
+          "cn": "弥诺陶洛斯",
+          "meaning": "牛头人身怪，困于克里特迷宫（神话层）",
+          "confidence": "史实",
+          "source": "阿波罗多罗斯《文库》卷三；保萨尼亚斯《希腊志》"
+        },
+        {
+          "w": "喀迈拉",
+          "cn": "喀迈拉",
+          "meaning": "狮头羊身蛇尾喷火怪（神话层）",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》卷六；赫西俄德《神谱》"
+        },
+        {
+          "w": "鹰身女妖",
+          "cn": "鹰身女妖",
+          "meaning": "风鸟女妖（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》；阿波罗尼俄斯《阿耳戈船英雄记》"
+        },
+        {
+          "w": "塞壬",
+          "cn": "塞壬",
+          "meaning": "海妖女，以歌诱水手（神话层）",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》卷十二"
+        },
+        {
+          "w": "三头犬",
+          "cn": "三头犬",
+          "meaning": "冥王守门三头犬（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》；阿波罗多罗斯《文库》"
+        },
+        {
+          "w": "堤丰",
+          "cn": "堤丰",
+          "meaning": "万怪之父，百首巨蛇（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "斯库拉",
+          "cn": "斯库拉",
+          "meaning": "海峡六头海怪（神话层）",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》卷十二"
+        },
+        {
+          "w": "卡律布狄斯",
+          "cn": "卡律布狄斯",
+          "meaning": "海峡大漩涡怪（神话层）",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》卷十二"
+        },
+        {
+          "w": "涅墨亚狮子",
+          "cn": "涅墨亚狮子",
+          "meaning": "刀枪不入巨狮（神话层）",
+          "confidence": "史实",
+          "source": "阿波罗多罗斯《文库》卷二；品达《奥林匹亚颂》"
+        },
+        {
+          "w": "斯廷法利斯",
+          "cn": "斯廷法利斯",
+          "meaning": "铜翼食人怪鸟（神话层）",
+          "confidence": "史实",
+          "source": "阿波罗多罗斯《文库》卷二"
+        },
+        {
+          "w": "格赖埃",
+          "cn": "格赖埃",
+          "meaning": "三姐妹共用一目一齿老妇（神话层）",
+          "confidence": "史实",
+          "source": "阿波罗多罗斯《文库》卷二"
+        },
+        {
+          "w": "百臂",
+          "cn": "百臂",
+          "meaning": "五十头百臂巨人（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "癸干忒斯",
+          "cn": "癸干忒斯",
+          "meaning": "地母所生巨人族（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》；帕加马宙斯大祭坛浮雕"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "希腊巨龙/大蛇（神话层，非东方龙）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》；阿波罗多罗斯《文库》"
+        },
+        {
+          "w": "拉冬",
+          "cn": "拉冬",
+          "meaning": "守金苹果园百头巨龙（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "皮同",
+          "cn": "皮同",
+          "meaning": "德尔斐大蛇，为阿波罗所杀（神话层）",
+          "confidence": "史实",
+          "source": "荷马体颂歌《致阿波罗》"
+        },
+        {
+          "w": "厄喀德那",
+          "cn": "厄喀德那",
+          "meaning": "半女半蛇万怪之母（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "俄耳托斯",
+          "cn": "俄耳托斯",
+          "meaning": "双头犬，格赖埃牛群守卫（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "马拉松",
+          "cn": "马拉松",
+          "meaning": "马拉松野牛（神话层）",
+          "confidence": "通识·待核对",
+          "source": "阿波罗多罗斯《文库》"
+        },
+        {
+          "w": "卡尔科斯",
+          "cn": "卡尔科斯",
+          "meaning": "科尔基斯铜吼公牛（神话层）",
+          "confidence": "通识·待核对",
+          "source": "阿波罗尼俄斯《阿耳戈船英雄记》"
+        },
+        {
+          "w": "许德拉",
+          "cn": "许德拉",
+          "meaning": "即勒拿九头蛇别名（神话层）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "拉庇泰",
+          "cn": "拉庇泰",
+          "meaning": "与半人马战斗的神话部族（半神化层）",
+          "confidence": "史实",
+          "source": "奥维德《变形记》；帕特农神庙浮雕"
+        },
+        {
+          "w": "萨堤尔",
+          "cn": "萨堤尔",
+          "meaning": "半羊人林怪（神话层）",
+          "confidence": "史实",
+          "source": "荷马体颂歌《致阿佛洛狄忒》；陶瓶画"
+        },
+        {
+          "w": "宁芙",
+          "cn": "宁芙",
+          "meaning": "自然女神精怪（神话层）",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》；赫西俄德《神谱》"
+        }
+      ]
+    },
+    "monsterTail": {
+      "confidence": "通识·待核对",
+      "source": "亚里士多德《论动物生成》（畸胎）；品达《奥林匹亚颂》；希腊神话鹰形化身（宙斯鹰）；欧里庇得斯《酒神的伴侣》；荷马《伊利亚特》；荷马《奥德赛》卷十一（亡灵）；荷马《奥德赛》卷十二；荷马《奥德赛》；希腊化咒诅铅板；赫西俄德《工作与时日》（黄金时代灵人）；赫西俄德《神谱》；赫西俄德《神谱》（Mōmos 讥谑之神）；赫西俄德《神谱》（珀伽索斯）；阿波罗多罗斯《文库》",
+      "entries": [
+        {
+          "w": "巨人",
+          "cn": "巨人",
+          "meaning": "巨人族尾缀",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "女妖",
+          "cn": "女妖",
+          "meaning": "女性海妖/风妖尾缀",
+          "confidence": "史实",
+          "source": "荷马《奥德赛》卷十二"
+        },
+        {
+          "w": "蛇发",
+          "cn": "蛇发",
+          "meaning": "蛇发女妖尾缀",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "半人马",
+          "cn": "半人马",
+          "meaning": "人首马身尾缀",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "三头",
+          "cn": "三头",
+          "meaning": "多首怪尾缀（如三头犬）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "九头",
+          "cn": "九头",
+          "meaning": "多首水蛇尾缀（如九头蛇）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "百首",
+          "cn": "百首",
+          "meaning": "百首/百臂尾缀（如堤丰、百臂巨人）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "鹰身",
+          "cn": "鹰身",
+          "meaning": "鸟身女妖尾缀",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "怪鸟",
+          "cn": "怪鸟",
+          "meaning": "食人怪鸟尾缀（如斯廷法利斯鸟）",
+          "confidence": "史实",
+          "source": "阿波罗多罗斯《文库》"
+        },
+        {
+          "w": "海怪",
+          "cn": "海怪",
+          "meaning": "海怪尾缀（如刻托）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "大蛇/巨龙尾缀",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "兽",
+          "cn": "兽",
+          "meaning": "凶兽尾缀（如涅墨亚狮）",
+          "confidence": "史实",
+          "source": "品达《奥林匹亚颂》"
+        },
+        {
+          "w": "魔",
+          "cn": "魔",
+          "meaning": "恶灵尾缀",
+          "confidence": "通识·待核对",
+          "source": "荷马《奥德赛》；希腊化咒诅铅板"
+        },
+        {
+          "w": "怪",
+          "cn": "怪",
+          "meaning": "畸怪尾缀（terata）",
+          "confidence": "史实",
+          "source": "亚里士多德《论动物生成》（畸胎）"
+        },
+        {
+          "w": "灵",
+          "cn": "灵",
+          "meaning": "灵物尾缀（中性—凶）",
+          "confidence": "史实",
+          "source": "赫西俄德《工作与时日》（黄金时代灵人）"
+        },
+        {
+          "w": "鬼",
+          "cn": "鬼",
+          "meaning": "亡魂幻影尾缀",
+          "confidence": "通识·待核对",
+          "source": "荷马《奥德赛》卷十一（亡灵）"
+        },
+        {
+          "w": "妖",
+          "cn": "妖",
+          "meaning": "妖物尾缀",
+          "confidence": "通识·待核对",
+          "source": "赫西俄德《神谱》（Mōmos 讥谑之神）"
+        },
+        {
+          "w": "牛",
+          "cn": "牛",
+          "meaning": "牛头怪尾缀（如弥诺陶洛斯）",
+          "confidence": "史实",
+          "source": "阿波罗多罗斯《文库》"
+        },
+        {
+          "w": "犬",
+          "cn": "犬",
+          "meaning": "犬形怪尾缀（如三头犬）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "蛇形怪尾缀",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》"
+        },
+        {
+          "w": "鹰",
+          "cn": "鹰",
+          "meaning": "鹰形怪尾缀",
+          "confidence": "通识·待核对",
+          "source": "希腊神话鹰形化身（宙斯鹰）"
+        },
+        {
+          "w": "马",
+          "cn": "马",
+          "meaning": "马形怪尾缀（如半人马、飞马）",
+          "confidence": "史实",
+          "source": "赫西俄德《神谱》（珀伽索斯）"
+        },
+        {
+          "w": "狮",
+          "cn": "狮",
+          "meaning": "狮形怪尾缀（如喀迈拉、涅墨亚狮）",
+          "confidence": "史实",
+          "source": "荷马《伊利亚特》"
+        },
+        {
+          "w": "羊",
+          "cn": "羊",
+          "meaning": "羊形怪尾缀（如萨堤尔、喀迈拉羊头）",
+          "confidence": "史实",
+          "source": "欧里庇得斯《酒神的伴侣》"
+        }
+      ]
+    }
+  },
+  "historical": [
+    {
+      "name": "狄奥多罗斯",
+      "original": "Θεόδωρος",
+      "category": "person",
+      "era": "古典–希腊化",
+      "meaning": "Theó-（神，<theós）＋-dōron（赠礼）＝\"神之赠礼\"。【事实】",
+      "source": "https://www.lgpn.ox.ac.uk/naming-practices",
+      "confidence": "史实"
+    },
+    {
+      "name": "亚历山大",
+      "original": "Ἀλέξανδρος",
+      "category": "person",
+      "era": "古典",
+      "meaning": "Alex-（protecto, 动词 alexō\"保卫\"）＋-anēr（属格-andros\"人、男\"）＝\"保卫者、护人者\"。【事实】",
+      "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549685487",
+      "confidence": "史实"
+    },
+    {
+      "name": "希波吕托斯",
+      "original": "Ἱππόλυτος",
+      "category": "person",
+      "era": "神话–古典",
+      "meaning": "Hippo-（马）＋-lytos（解开、释放）＝\"解马者\"，神话中为忒修斯之子。【事实】",
+      "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names",
+      "confidence": "史实"
+    },
+    {
+      "name": "狄奥尼修斯",
+      "original": "Διονύσιος",
+      "category": "person",
+      "era": "古典–希腊化",
+      "meaning": "神名 Dionysos（狄俄尼索斯）＋形容词后缀 -ios\"属于狄俄尼索斯的\"。【事实】",
+      "source": "https://www.lgpn.ox.ac.uk/naming-practices",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿波罗尼奥斯",
+      "original": "Ἀπολλώνιος",
+      "category": "person",
+      "era": "希腊化",
+      "meaning": "神名 Apollōn（阿波罗）＋形容词后缀 -ios。【事实】",
+      "source": "https://www.lgpn.ox.ac.uk/naming-practices",
+      "confidence": "史实"
+    },
+    {
+      "name": "希罗多德",
+      "original": "Ἡρόδοτος",
+      "category": "person",
+      "era": "古典",
+      "meaning": "Hēro-（Ἥρα = Hera，赫拉）＋-doton（δῖδωμι\"给予\"）＝\"赫拉赐予的\"。【学术推测：主流观点】",
+      "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866",
+      "confidence": "史实"
+    },
+    {
+      "name": "伯里克利",
+      "original": "Περικλῆς",
+      "category": "person",
+      "era": "古典",
+      "meaning": "Peri-（周围、极致）＋-klēs（κλέος\"名声\"）＝\"名声极盛者\"。【事实】",
+      "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names",
+      "confidence": "史实"
+    },
+    {
+      "name": "苏格拉底",
+      "original": "Σωκράτης",
+      "category": "person",
+      "era": "古典",
+      "meaning": "Sōs-（σῶς\"安全、健康\"）＋-kratos（力量、统治）＝\"安全的力量\"或\"健全的统治\"。【事实】",
+      "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿斯帕西娅",
+      "original": "Ἀσπασία",
+      "category": "person",
+      "era": "古典",
+      "meaning": "阴性形容词 aspasios\"欢迎的、令人喜悦的\"，为源自形容词的女性名。【事实】",
+      "source": "https://academic.oup.com/edited-volume/61673/chapter-abstract/549685487",
+      "confidence": "史实"
+    },
+    {
+      "name": "狄摩西尼",
+      "original": "Δημοσθένης",
+      "category": "person",
+      "era": "古典",
+      "meaning": "Dēmo-（dēmos\"人民\"）＋-sthenos（力量）＝\"人民的力量\"。【事实】",
+      "source": "https://www.hyperlinked.wiki/wiki.php?slug=Ancient_Greek_personal_names",
+      "confidence": "史实"
+    },
+    {
+      "name": "雅典",
+      "original": "Ἀθῆναι",
+      "category": "country",
+      "era": "古风–古典",
+      "meaning": "复数地名（\"雅典诸地\"）；现代多数学者认为女神 Athena 由城市得名而非相反，-ēnē 词尾为地名常见后缀；词根本身可能为前希腊语（非印欧）。【学术推测：主流观点】",
+      "source": "https://onomastikon.org/civilizations/athens",
+      "confidence": "史实"
+    },
+    {
+      "name": "斯巴达",
+      "original": "Σπάρτη",
+      "category": "country",
+      "era": "古风–古典",
+      "meaning": "城邦定居点称 Spartē；国家与周边地区称 Lakedaímōn，居民自称 Lakedaimonioi。Lakedaímōn 一名已在线形文字B中作 ra-ke-da-mi-ni-jo（= Lakedaimnios）出现，词源不确定（神话中为宙斯与塔宇革忒之子）。【事实】",
+      "source": "https://onomastikon.org/civilizations/sparta",
+      "confidence": "史实"
+    },
+    {
+      "name": "底比斯",
+      "original": "Θῆβαι",
+      "category": "country",
+      "era": "古风–古典",
+      "meaning": "复数地名；与埃及底比斯（Thebes）同名但无关；词源不确定，可能为前希腊语。【学术推测】",
+      "source": "https://onomastikon.org/civilizations/sparta",
+      "confidence": "史实"
+    },
+    {
+      "name": "希腊",
+      "original": "Ἑλλάς",
+      "category": "country",
+      "era": "古典起",
+      "meaning": "希腊人自称 Hellenes，土地称 Hellas；源自神话祖先 Hellen（Ἕλλην）之名，Hellen 为 Deukaliōn 之子。词根本身（Hellen-）词源不确定。【事实/民间词源混合】",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Names_of_the_Greeks",
+      "confidence": "史实"
+    },
+    {
+      "name": "格莱科伊人",
+      "original": "Γραικοί",
+      "category": "country",
+      "era": "罗马时期",
+      "meaning": "拉丁人对希腊人的称呼 Graecus 源自希腊 Boeotia 地区部落名 Graikos（城邦 Graea）；该部落在前8世纪赴意大利殖民，罗马人遂以此名称全体希腊人。【事实】",
+      "source": "https://www.hellenicaworld.com/Greece/LX/en/NamesOfTheGreeks.html",
+      "confidence": "史实"
+    },
+    {
+      "name": "托勒密王国",
+      "original": "ΒασιλείατῶνΠτολεμαίων",
+      "category": "country",
+      "era": "希腊化",
+      "meaning": "\"托勒密家族的王国\"，以王朝创立者 Ptolemaios（托勒密，亚历山大部将）命名；王朝名＝创始人个人名。【事实】",
+      "source": "https://www.owiki.org/wiki/Athens",
+      "confidence": "史实"
+    },
+    {
+      "name": "亚历山大里亚",
+      "original": "Ἀλεξάνδρεια",
+      "category": "country",
+      "era": "希腊化",
+      "meaning": "以亚历山大大帝个人名命名的城市/王朝系列；埃及亚历山大里亚为最著名者。【事实】",
+      "source": "https://m.thepaper.cn/newsDetail_forward_20967414",
+      "confidence": "史实"
+    },
+    {
+      "name": "卫城",
+      "original": "Ἀκρόπολις",
+      "category": "place",
+      "era": "古典",
+      "meaning": "akros（高的）＋polis（城）＝\"高城\"，雅典卫城为典型。【事实】",
+      "source": "https://m.thepaper.cn/newsDetail_forward_20967414",
+      "confidence": "史实"
+    },
+    {
+      "name": "村社",
+      "original": "Δῆμος",
+      "category": "place",
+      "era": "古典",
+      "meaning": "原义为\"人民、乡区\"；克里斯提尼改革后成为雅典基层行政单位，如 Skambōnidai。【事实】",
+      "source": "https://archive.observer/posts/53w4hg.html",
+      "confidence": "史实"
+    },
+    {
+      "name": "河流",
+      "original": "Ποταμός",
+      "category": "place",
+      "era": "古典",
+      "meaning": "希腊语\"河\"的通用词；河流常以河神名命名（如 Alpheios, Pēneios）。【事实】",
+      "source": "https://www.owiki.org/wiki/Strategos",
+      "confidence": "史实"
+    },
+    {
+      "name": "山",
+      "original": "Ὄρος",
+      "category": "place",
+      "era": "古典",
+      "meaning": "希腊语\"山\"通用词；如 Ὄλυμπος（Olympos）为众神居所，词源不确定（非印欧）。【事实/词源不确定】",
+      "source": "https://onomastikon.org/civilizations/athens",
+      "confidence": "史实"
+    },
+    {
+      "name": "德尔斐",
+      "original": "Δελφοί",
+      "category": "place",
+      "era": "古风–古典",
+      "meaning": "复数地名；神话中因地球肚脐（delphis\"海豚\"或 delphys\"子宫\"）得名，词源多解释并列。【民间词源/学术推测】",
+      "source": "https://onomastikon.org/civilizations/athens",
+      "confidence": "史实"
+    },
+    {
+      "name": "奥林匹亚",
+      "original": "Ὀλυμπία",
+      "category": "place",
+      "era": "古风–古典",
+      "meaning": "地名 Olymp-＋阴性地名后缀 -ia；与山名 Olympos 同源。【事实】",
+      "source": "https://onomastikon.org/civilizations/athens",
+      "confidence": "史实"
+    },
+    {
+      "name": "科林斯",
+      "original": "Κόρινθος",
+      "category": "place",
+      "era": "古风–古典",
+      "meaning": "-nth- 词尾为典型前希腊语底层标记，词源无法用印欧语解释。【学术推测】",
+      "source": "https://onomastikon.org/civilizations/athens",
+      "confidence": "史实"
+    },
+    {
+      "name": "克诺索斯",
+      "original": "Κνῶσος",
+      "category": "place",
+      "era": "青铜时代",
+      "meaning": "-ss-/-s- 词尾为前希腊语底层；线形文字B已记录 ko-no-so。【事实/学术推测】",
+      "source": "https://onomastikon.org/civilizations/athens",
+      "confidence": "史实"
+    },
+    {
+      "name": "伯罗奔尼撒",
+      "original": "Πελοπόννησος",
+      "category": "place",
+      "era": "古典",
+      "meaning": "Pelops（神话英雄珀罗普斯）＋nēsos（岛）＝\"珀罗普斯之岛\"。【事实/民间词源】",
+      "source": "https://onomastikon.org/civilizations/sparta",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿尔菲奥斯河",
+      "original": "Ἀλφειός",
+      "category": "place",
+      "era": "神话–古典",
+      "meaning": "河神同名；词源不确定。【词源不确定】",
+      "source": "https://www.owiki.org/wiki/Strategos",
+      "confidence": "史实"
+    },
+    {
+      "name": "宙斯",
+      "original": "Ζεύς",
+      "category": "deity",
+      "era": "迈锡尼–古典",
+      "meaning": "希腊语 Zeus 为印欧语 *Di̯ēus（\"白昼天空之神\"，*Dyeus ph2tēr\"天父\"）的直系后裔；与梵语 Dyauṣ Pitṛ、拉丁语 Iuppiter（=Iou Pater）同源。【事实】",
+      "source": "https://ahdictionary.com/word/search.html?q=zeus",
+      "confidence": "史实"
+    },
+    {
+      "name": "雅典娜",
+      "original": "Ἀθηνᾶ",
+      "category": "deity",
+      "era": "迈锡尼–古典",
+      "meaning": "现代多数学者认为女神由城市 Athēnai 得名（-ēnē 为地名后缀），而非相反；词根本身可能为前希腊语。【学术推测：主流观点】",
+      "source": "https://onomastikon.org/civilizations/athens",
+      "confidence": "史实"
+    },
+    {
+      "name": "波塞冬",
+      "original": "Ποσειδῶν",
+      "category": "deity",
+      "era": "迈锡尼–古典",
+      "meaning": "词源不确定；部分学者分析为 Pos(e)-（\"丈夫、领主\"？）＋-dā(s)-（\"大地\"？）＝\"大地之夫\"，但属学术推测，未定论。【学术推测/词源不确定】",
+      "source": "https://ahdictionary.com/word/search.html?q=zeus",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿波罗",
+      "original": "Ἀπόλλων",
+      "category": "deity",
+      "era": "古风–古典",
+      "meaning": "词源不确定；可能为前希腊语或小亚细亚借词，与多利安方言 Apellōn 有关。【词源不确定】",
+      "source": "https://www.lgpn.ox.ac.uk/naming-practices",
+      "confidence": "史实"
+    },
+    {
+      "name": "赫拉",
+      "original": "Ἥρα",
+      "category": "deity",
+      "era": "迈锡尼–古典",
+      "meaning": "线形文字B已记录 e-ra；词源不确定，或与 hērōs\"英雄\"（*ser-\"守护\"）有关，属学术推测。【学术推测】",
+      "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866",
+      "confidence": "史实"
+    },
+    {
+      "name": "狄俄尼索斯",
+      "original": "Διόνυσος",
+      "category": "deity",
+      "era": "古风–古典",
+      "meaning": "线形文字B已记录 di-wo-nu-so；词源多解释：Dio-（宙斯 Dios）＋-nysos（尼萨山 Nysa？）＝\"宙斯的尼萨之子\"；-ys- 词尾常被视为前希腊语底层。【学术推测】",
+      "source": "https://ahdictionary.com/word/search.html?q=zeus",
+      "confidence": "史实"
+    },
+    {
+      "name": "公民",
+      "original": "πολίτης",
+      "category": "deity",
+      "era": "古典",
+      "meaning": "polis（城邦）＋-tēs（身份后缀）＝\"属于城邦者\"。【事实】",
+      "source": "https://www.hyperlinked.wiki/wiki.php?slug=Antistrategos",
+      "confidence": "史实"
+    },
+    {
+      "name": "将军",
+      "original": "στρατηγός",
+      "category": "deity",
+      "era": "古典",
+      "meaning": "stratos（军队，原义\"铺开者\"，<PIE *stere-\"铺开\"）＋-agos（领袖，<agein\"引导\"）＝\"军队领袖\"。【事实】",
+      "source": "https://www.owiki.org/wiki/Strategos",
+      "confidence": "史实"
+    },
+    {
+      "name": "僭主",
+      "original": "τύραννος",
+      "category": "deity",
+      "era": "古风",
+      "meaning": "多数学者认为借自吕底亚语；原义中性\"独裁统治者\"，古典后期渐含贬义\"非法篡位者\"。【学术推测：主流观点】",
+      "source": "https://www.studyguides.com/study-methods/overview/cmowowogpyfrb01ne93pbdlhh",
+      "confidence": "史实"
+    },
+    {
+      "name": "执政官",
+      "original": "ἄρχων",
+      "category": "deity",
+      "era": "古风–古典",
+      "meaning": "动词 arkhō\"统治、为首\"＋-ōn（现在分词）＝\"统治者\"；雅典九执政官之一。【事实】",
+      "source": "https://udallasclassics.org/wp-content/uploads/maurer_files/athdict.htm",
+      "confidence": "史实"
+    },
+    {
+      "name": "王",
+      "original": "βασιλεύς",
+      "category": "org",
+      "era": "古风–希腊化",
+      "meaning": "迈锡尼线形文字B已记录 qa-si-re-u（=gwasileus），原义可能为\"地方首领\"，古典时期升为\"王\"（希腊化王国统治者专用）。【事实】",
+      "source": "https://udallasclassics.org/wp-content/uploads/maurer_files/athdict.htm",
+      "confidence": "史实"
+    },
+    {
+      "name": "村社",
+      "original": "δῆμος",
+      "category": "org",
+      "era": "古典",
+      "meaning": "雅典克里斯提尼改革后 139 个村社；村社名作为正式姓氏使用（dēmotikon）。【事实】",
+      "source": "https://archive.observer/posts/53w4hg.html",
+      "confidence": "史实"
+    },
+    {
+      "name": "胞族",
+      "original": "φρατρία",
+      "category": "org",
+      "era": "古风",
+      "meaning": "兄弟会式血缘组织，为雅典公民身份的传统单位。【事实】",
+      "source": "https://pressto.amu.edu.pl/index.php/sh/article/download/53784/43261/133866",
+      "confidence": "史实"
+    },
+    {
+      "name": "部落",
+      "original": "φύλη",
+      "category": "org",
+      "era": "古典",
+      "meaning": "克里斯提尼改革后人为划分的 10 部落，以传说英雄命名（如 Erechthēis, Aigeis）。【事实】",
+      "source": "https://www.studyguides.com/study-methods/overview/cmowowogpyfrb01ne93pbdlhh",
+      "confidence": "史实"
+    },
+    {
+      "name": "体育场",
+      "original": "γυμνάσιον",
+      "category": "org",
+      "era": "古典–希腊化",
+      "meaning": "来自 gymnos（裸体的）；希腊化时期成为文化教育机构名称。【事实】",
+      "source": "https://www.owiki.org/wiki/Strategos",
+      "confidence": "史实"
+    },
+    {
+      "name": "提洛同盟",
+      "original": "Symmachia tōn Athēnaiōn (Delian League)",
+      "category": "org",
+      "era": "前5世纪",
+      "meaning": "雅典领导的爱琴海城邦同盟，金库初设提洛岛",
+      "source": "修昔底德《伯罗奔尼撒战争史》卷一",
+      "confidence": "史实"
+    },
+    {
+      "name": "伯罗奔尼撒同盟",
+      "original": "Symmachia tōn Lakedaimoniōn (Peloponnesian League)",
+      "category": "org",
+      "era": "前6—前4世纪",
+      "meaning": "斯巴达领导的伯罗奔尼撒半岛城邦同盟",
+      "source": "修昔底德《伯罗奔尼撒战争史》卷一",
+      "confidence": "史实"
+    },
+    {
+      "name": "科林斯式头盔",
+      "original": "Korys Korinthiē (Corinthian helmet)",
+      "category": "item",
+      "era": "古风—古典",
+      "meaning": "全罩式青铜头盔，带 T 形面开口与护颊",
+      "source": "大英博物馆希腊青铜兵器藏品条目",
+      "confidence": "史实"
+    },
+    {
+      "name": "腹弩",
+      "original": "Gastraphetēs",
+      "category": "item",
+      "era": "前4—前3世纪",
+      "meaning": "腹抵式手弩，希腊化前期工程师 Ctesibius 一派所述",
+      "source": "希罗《机械论集·Belopoeica》；Biton《攻城器械论》",
+      "confidence": "史实"
+    },
+    {
+      "name": "亚麻胸甲",
+      "original": "Linothōrax",
+      "category": "item",
+      "era": "古典—希腊化",
+      "meaning": "多层亚麻叠压胸甲，亚历山大所着",
+      "source": "亚历山大马赛克（庞贝出土，那不勒斯国家考古博物馆）",
+      "confidence": "史实"
+    },
+    {
+      "name": "五项全能",
+      "original": "Pentathlon",
+      "category": "skill",
+      "era": "前708年起",
+      "meaning": "奥林匹克竞技项目：短跑、跳远、铁饼、标枪、摔跤",
+      "source": "保萨尼亚斯《希腊志》卷五；国际奥委会古代奥运会文献",
+      "confidence": "史实"
+    },
+    {
+      "name": "九头蛇",
+      "original": "Hydra Lernaia",
+      "category": "monster",
+      "era": "神话层",
+      "meaning": "勒拿湖九头水蛇，许德拉，赫拉克勒斯第二役所杀",
+      "source": "赫西俄德《神谱》；阿波罗多罗斯《文库》卷二",
+      "confidence": "史实"
+    },
+    {
+      "name": "弥诺陶洛斯",
+      "original": "Minōtauros",
+      "category": "monster",
+      "era": "神话层",
+      "meaning": "牛头人身怪，困于克里特迷宫，忒修斯所诛",
+      "source": "阿波罗多罗斯《文库》卷三；保萨尼亚斯《希腊志》",
+      "confidence": "史实"
+    }
+  ],
+  "famous": [],
+  "roleNotes": [
+    "贵族/祭司/武士/平民规则差异**：希腊贵族与平民使用同一套命名词汇，不存在\"贵族专用名\"。王室与贵族家族偏爱复合名中包含荣耀、力量、保卫、胜利等要素（如 Alexandros, Philippos, Periklēs）；祭司与神名入名密切相关（Dionysios, Apollōnios, Athenaios）。【事实】",
+    "王室/贵族家族**：希腊无固定世袭姓氏，贵族家族以\"个人名＋父名\"标识；王朝用创始人名加 -idai 后缀（如 Ptolemaioi\"托勒密一族\"、Seleukidai\"塞琉古一族\"）。【事实】"
+  ],
+  "rolesCovered": false,
+  "rules": {
+    "person": [
+      {
+        "id": "greek-person",
+        "template": [
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          }
+        ],
+        "filters": {},
+        "note": "用字重组（不等于资料里的史实名）"
+      }
+    ],
+    "country": [
+      {
+        "id": "greek-country",
+        "template": [
+          {
+            "pool": "stateStem"
+          },
+          {
+            "pool": "stateForm"
+          }
+        ],
+        "filters": {},
+        "note": "国号语素 + 政体通名（组合生成，非史实名）"
+      }
+    ],
+    "place": [
+      {
+        "id": "greek-place",
+        "template": [
+          {
+            "pool": "placeStem"
+          }
+        ],
+        "filters": {},
+        "note": "地名词素（组合生成）"
+      }
+    ],
+    "deity": [
+      {
+        "id": "greek-deity",
+        "template": [
+          {
+            "pool": "deityStem"
+          },
+          {
+            "pool": "deityTail"
+          }
+        ],
+        "filters": {},
+        "note": "神名词素 + 神号通名（组合生成，非史实名）"
+      }
+    ],
+    "org": [
+      {
+        "id": "org-imported",
+        "template": [
+          {
+            "pool": "orgChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "希腊组织以\"发源地/圣地/创始人/守护神＋通名\"为核心，与华夏\"冠字＋通名\"同构但词源来自音译；军事组织（方阵/船队/将军团）与宗教秘教（秘仪/教团/祭司团）与哲学学派（学园/学派/吕克昂/画廊）三层不混用；泛希腊竞技会（奥林匹亚/皮提亚/涅米亚/伊斯特摩斯）冠字固定，不可互换；城邦军政组织（雅典/斯巴达）须与泛希腊组织分层。"
+      }
+    ],
+    "item": [
+      {
+        "id": "item-imported",
+        "template": [
+          {
+            "pool": "itemChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "材料字（青铜/铁/金/银/亚麻/橡木）与器物通名（矛/剑/盾/头盔/胸甲/基利克斯杯/三脚鼎）严格分层；武器细类用 weaponChar＋weaponTail（如\"马其顿＋萨利沙＋矛\"\"腹＋弩\"\"克里特＋弓\"），护具用 armorChar＋armorTail（如\"科林斯＋头盔\"\"肌肉＋胸甲\"\"波伊俄提亚＋头盔\"），祭器/法器用 charmChar＋charmTail（如\"赫尔墨斯＋双蛇杖\"\"德尔斐＋圣石\"\"月桂＋桂冠\"）；神话层神器（神盾 aegis、酒神杖 thyrsos、赫尔墨斯双蛇杖）与历史层武器分池标注，不可混用；真实博物馆器形名（科林斯头盔、肌肉胸甲、腹弩）为固定词形，可整体引用。"
+      }
+    ],
+    "skill": [
+      {
+        "id": "skill-imported",
+        "template": [
+          {
+            "pool": "skillChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "希腊技艺以\"竞技项目 + 仪式名 + 学说名\"三类为主；体育竞技尾缀（赛跑/摔跤/铁饼/标枪/潘克拉辛）与军事战术尾缀（方阵/划穿/迂回）与文艺仪式尾缀（悲剧/喜剧/合唱/秘仪/神谕仪式/净礼/诅咒铅板）三层不混用；泛希腊四大竞技会冠字（奥林匹亚/皮提亚/涅米亚/伊斯特摩斯）与项目名固定搭配；咒术类（诅咒铅板 defixio）为考古实物层，须与神话层法术区分。"
+      }
+    ],
+    "monster": [
+      {
+        "id": "monster-imported",
+        "template": [
+          {
+            "pool": "monsterStem",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "希腊怪物多为赫西俄德《神谱》与荷马史诗中的固定专名（半人马、独眼巨人、九头蛇、斯芬克斯、弥诺陶洛斯、喀迈拉、塞壬、三头犬、堤丰、斯库拉、卡律布狄斯），本身即完整词形，不必强拆；类属尾缀（巨人/女妖/蛇发/海怪/龙/兽）用于在小说中再命名同族怪物时拼接；所有怪物均属神话层，不可当作真实生物；希腊龙（drakōn）与东方龙形态迥异，命名时须保持\"大蛇/巨龙\"语感，不附会东方龙腾云驾雾意象。"
+      }
+    ]
+  }
+}

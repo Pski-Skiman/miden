@@ -1,0 +1,5059 @@
+{
+  "schema": "skiman.namegen.civ/1",
+  "id": "norse",
+  "name": "古诺斯",
+  "note": "由《第9章 挪威（NO）》自动转换：中文写法取自该章中文译名；阶层只在资料明确时提供说明，不编造阶层规则。；已合并豆包「补充_norse」的 org/item/skill/monster 资料。；已合并豆包「补充_norse」的 org/item/skill/monster 资料。；已合并豆包「补充_norse」的 org/item/skill/monster 资料。",
+  "chapter": "第9章 挪威（NO）",
+  "sources": [
+    {
+      "title": "豆包《十三文明历史命名体系资料库》第9章 挪威（NO）"
+    },
+    {
+      "title": "诗体《埃达》(Poetic Edda)：《沃洛斯帕》Völuspá、《高 metadata语录》Hávamál、《格里姆尼尔语录》Grímnismál、《法夫尼尔语录》Fáfnismál、《希米斯语录》Hymiskviða、《索列克斯咒语》Þrymskviða"
+    },
+    {
+      "title": "散文《埃达》(Snorra-Edda / Prose Edda)：《欺骗古鲁》Gylfaginning、《诗集语法》Skáldskaparmál、《朗诵艺术》Háttatal"
+    },
+    {
+      "title": "《挪威王列传》(Heimskringla)，斯诺里·斯图鲁松(Snorri Sturluson) 撰"
+    },
+    {
+      "title": "《沃尔松格萨迦》(Völsunga saga)"
+    },
+    {
+      "title": "《格雷提斯萨迦》(Grettis saga)"
+    },
+    {
+      "title": "《埃里克萨迦》(Eiríks saga rauða)"
+    },
+    {
+      "title": "《冰岛编年史》(Íslendingabók)，阿里·索吉尔松(Ari Þorgilsson) 撰"
+    },
+    {
+      "title": "《法兰克王室编年史》(Annales Bertiniani / Annales regni Francorum)"
+    },
+    {
+      "title": "考古遗址：海德比(Hedeby/Haithabu)、考庞(Kaupang)、比尔卡(Birka)、平韦利尔(Þingvellir)、特雷勒堡(Trelleborg) 环堡、奥塞贝格(Oseberg)/戈克斯塔(Gokstad)/提洞内(Tune) 船墓、Gjermundbu 武士墓、乌尔内斯(Urnes) 木教堂"
+    },
+    {
+      "title": "馆藏：奥斯陆文化历史博物馆(Museum of Cultural History, UiO)《VÍKINGR》展、丹麦国家博物馆(Nationalmuseet)、瑞典历史博物馆(Swedish History Museum)、大英博物馆(British Museum) 维京窖藏"
+    },
+    {
+      "title": "如尼碑文：Rök 石(约 800 年)、Kalleby 石、Kvinneby 护身符如尼石"
+    },
+    {
+      "title": "二手：《维京时代》(Oxford Illustrated History of the Vikings)；Vikingeskibsmuseet(罗斯基勒维京船博物馆)资料；Hurstwic 维京史条目"
+    }
+  ],
+  "lexicon": {
+    "givenName": {
+      "confidence": "通识·待核对",
+      "source": "第9章 挪威（NO） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "索尔斯坦",
+          "cn": "索尔斯坦",
+          "meaning": "Þor-（雷神Þórr）＋steinn（石头）＝\"索尔之石\"，极常见人名。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions"
+        },
+        {
+          "w": "西格德",
+          "cn": "西格德",
+          "meaning": "Sig-（sigr\"胜利\"）＋-vǫrðr（守护）＝\"胜利的守护者\"；挪威王室常用名。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://lorenamer.com/blog/how-vikings-named-their-children/"
+        },
+        {
+          "w": "阿斯格德",
+          "cn": "阿斯格德",
+          "meaning": "Ás-（ǫ́ss\"神，阿萨神族\"）＋-gerðr（围栏、保护）＝\"神所护围的\"。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://lorenamer.com/blog/how-vikings-named-their-children/"
+        },
+        {
+          "w": "金发哈拉尔德",
+          "cn": "金发哈拉尔德",
+          "meaning": "Haraldr：Har-（\"军队/民众\"，与日耳曼语 *harja-\"军队\"同源）＋-valdr（\"统治者\"）＝\"军队统治者\"；绰号 hár-fagri = hár（头发）＋fagri（美丽）＝\"金发\"。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.medievalists.net/2023/06/517-viking-nicknames/"
+        },
+        {
+          "w": "血斧埃里克",
+          "cn": "血斧埃里克",
+          "meaning": "Eiríkr：Ei-（ei\"永远\"，与拉丁语 aevum 同源）＋-ríkr（\"统治者、强大\"）＝\"永远的统治者\"；绰号 blóð-øx = blóð（血）＋øx（斧）＝\"血斧\"。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://vikingsbrand.co/blogs/norse-news/viking-bynames-nicknames"
+        },
+        {
+          "w": "奥拉夫",
+          "cn": "奥拉夫",
+          "meaning": "词源多解释：或为 Anu-（先祖神？）＋-leifr（遗产、后代）＝\"先祖的遗产\"；基督教化后因圣奥拉夫而成为挪威最常见王名。【学术推测/词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions"
+        },
+        {
+          "w": "哈康",
+          "cn": "哈康",
+          "meaning": "Hái-（\"高大、崇高\"？或与 hár\"头发\"相关）＋-konr（\"氏族、子嗣\"，与 konungr\"王\"同源）＝\"崇高的子嗣\"。【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        },
+        {
+          "w": "博尔维尔克",
+          "cn": "博尔维尔克",
+          "meaning": "Bǫl-（\"厄运、恶\"，与德语 Übel 同源）＋-verkr（\"工作者、执行者\"）＝\"作恶者\"；神话中奥丁曾化名 Bǫlverkr。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions"
+        },
+        {
+          "w": "贡希尔德",
+          "cn": "贡希尔德",
+          "meaning": "Gunn-（gunnr\"战斗\"）＋-hildr（\"战斗\"）＝\"战斗-战斗\"；双素名中两要素语义重复是常见现象（dithematic 不要求两要素逻辑互补）。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://kenningnames.com/viking/"
+        }
+      ]
+    },
+    "placeName": {
+      "confidence": "通识·待核对",
+      "source": "第9章 挪威（NO） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "奥斯陆",
+          "cn": "奥斯陆",
+          "meaning": "词源多解释并列：(1) Ás-（áss\"山、丘\"）＋lo（lœkr\"小河/草地\"）＝\"丘边草地\"；(2) Ás-（ǫ́ss\"神\"）＋lo＝\"神之草地\"；现代语言学倾向第一种，未定论。【学术推测/词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Capital_of_Norway"
+        },
+        {
+          "w": "斯塔万格",
+          "cn": "斯塔万格",
+          "meaning": "Staf-（stafr\"柱、桩\"）＋-angr（峡湾/小海湾）＝\"柱状海湾\"（指 Vågen 海湾狭长如柱）。【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.uis.no/nb/forskning/utlendingar-gjorde-norge-til-norge"
+        },
+        {
+          "w": "博尔贡",
+          "cn": "博尔贡",
+          "meaning": "Borg-（borg\"堡垒、山堡\"）＋-und（地点后缀）＝\"堡垒之地\"。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.viking.no/e/heritage/eplacenames.htm"
+        },
+        {
+          "w": "议会原",
+          "cn": "议会原",
+          "meaning": "Þing（议会）＋vǫllr（草地、平原）＝\"议会之原\"；挪威本土也有大量 Þing- 地名（如 Tingvoll），标示古代集会地点。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        }
+      ]
+    },
+    "stateName": {
+      "confidence": "通识·待核对",
+      "source": "第9章 挪威（NO） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "挪威",
+          "cn": "挪威",
+          "meaning": "主流观点：*Norð(r)vegr = norðr（北）＋vegr（路、航路）＝\"向北的航路\"，原指沿挪威西海岸的航线，后转指土地与王国。另有少数说：nór =\"峡湾\"，但主流不接受。【学术推测：主流观点】",
+          "confidence": "通识·待核对",
+          "source": "https://www.abdn.ac.uk/staffpages/uploads/his237/2.2%20Brink.pdf"
+        },
+        {
+          "w": "西方路",
+          "cn": "西方路",
+          "meaning": "与 Norðvegr 平行的地理概念：Vestrvegr 指不列颠群岛方向，Austrvegr 指波罗的海方向，Suðrvegr 指大陆方向。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.abdn.ac.uk/staffpages/uploads/his237/2.2%20Brink.pdf"
+        },
+        {
+          "w": "约尔维克",
+          "cn": "约尔维克",
+          "meaning": "古诺斯语对约克城的称呼；为罗马名 Eboracum 的诺斯语化：Jór-（<Ebor-）＋-vík（海湾）＝\"约尔海湾\"。【事实/学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://thevikingherald.com/article/the-norse-imprint-how-to-spot-a-viking-place-name/658"
+        },
+        {
+          "w": "都柏林",
+          "cn": "都柏林",
+          "meaning": "古诺斯语对爱尔兰 Dublin（爱尔兰语 Dubhlinn\"黑池\"）的转写；诺斯人在此建立海上王国。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.viking.no/e/heritage/eplacenames.htm"
+        },
+        {
+          "w": "北海帝国",
+          "cn": "北海帝国",
+          "meaning": "卡尔马联盟以瑞典小城 Kalmar（会议地点）命名；该时代已属中世纪拉丁-丹麦行政语，非纯古诺斯语。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://webharvest.gov/congress112th/20130104211221/http:/en.wikipedia.org/wiki/Norway"
+        },
+        {
+          "w": "西福尔",
+          "cn": "西福尔",
+          "meaning": "统一前挪威西海岸诸小王国（småriki）地名：Agðir（Agder）、Rygir（Rogaland\"Rygir 人的土地\"）、Vest-fjǫrðr（Vestfold\"西峡湾地\"）。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.uis.no/nb/forskning/utlendingar-gjorde-norge-til-norge"
+        },
+        {
+          "w": "维京人",
+          "cn": "维京人",
+          "meaning": "\"Viking\" 词源多解释：或与 vík（海湾）相关＝\"来自海湾者\"；或与 víkja（离开、远行）相关＝\"远行出走者\"；主流未定论。【学术推测/词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/search?q=norse%20mythology&type=3"
+        }
+      ]
+    },
+    "deityName": {
+      "confidence": "通识·待核对",
+      "source": "第9章 挪威（NO） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "奥丁",
+          "cn": "奥丁",
+          "meaning": "原始日耳曼语 *Wōðanaz（古英语 Wōden、古高地德语 Wuotan），与 óðr（\"狂怒、灵感、诗\"）同源；意为\"狂怒之主\"或\"灵感之主\"。星期三（Wednesday）即 Wōden's day。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/tw/word/Odin"
+        },
+        {
+          "w": "索尔",
+          "cn": "索尔",
+          "meaning": "原始日耳曼语 *Þunraz（古英语 Þunor、古高地德语 Donar）＝\"雷霆\"；与拉丁语 tonare（打雷）同源。星期四（Thursday）即 Þórsdagr。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Thor"
+        },
+        {
+          "w": "提尔",
+          "cn": "提尔",
+          "meaning": "原始日耳曼语 *Tīwaz，与印欧语 *deywós（\"光明之神\"，对应希腊 Zeus、拉丁 Iuppiter、梵语 Dyauṣ）同源；在北欧神话中退化为战神/正义神。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/search?q=norse%20mythology&type=3"
+        },
+        {
+          "w": "弗雷",
+          "cn": "弗雷",
+          "meaning": "Freyr 原义即\"老爷、主宰者\"（与古英语 frēa 同源）；Freyja = \"女主、贵妇\"；二者为兄妹，属 Vanir 神族。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        },
+        {
+          "w": "洛基",
+          "cn": "洛基",
+          "meaning": "词源不确定；或与 hug-（\"心智\"）相关，或与 ǫl（\"缠绕\"）相关；主流未定论。【词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions"
+        },
+        {
+          "w": "阿萨神族",
+          "cn": "阿萨神族",
+          "meaning": "原始日耳曼语 *ansuz，卢恩字母 ᚨ 即其形；与印度-伊朗语 *asura（\"主、神\"）同源；Ás- 为人名高频前缀（Ás-gerðr, Ás-...）。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://lorenamer.com/blog/how-vikings-named-their-children/"
+        },
+        {
+          "w": "吟唱诗人",
+          "cn": "吟唱诗人",
+          "meaning": "古诺斯语 skald；指冰岛/挪威宫廷诗人，以复杂隐喻（kenningar）作诗赞颂君主。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/"
+        },
+        {
+          "w": "雅尔",
+          "cn": "雅尔",
+          "meaning": "原始日耳曼语 *erlaz；与古英语 eorl（\"勇士、贵族\"）同源，后演变为英语 earl（伯爵）。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://talesofvalhalla.com/blogs/tales-of-valhalla-norse-mythology/more-than-jarls-and-thralls-decoding-the-viking-ranking-system"
+        },
+        {
+          "w": "议会",
+          "cn": "议会",
+          "meaning": "古诺斯语 þing = 公众集会、法庭；与古英语 þing（\"事务\"）同源，现代英语 thing 即由此来。冰岛 Alþingi（930年）为欧洲最老议会之一。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        },
+        {
+          "w": "圣奥拉夫二世",
+          "cn": "圣奥拉夫二世",
+          "meaning": "Óláfr Haraldsson，1030年 Stiklestad 战死后被封圣，为挪威主保圣人；其名成为中世纪挪威王名层核心。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        }
+      ]
+    },
+    "title": {
+      "confidence": "通识·待核对",
+      "source": "第9章 挪威（NO） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "国王",
+          "cn": "国王",
+          "meaning": "原始日耳曼语 *kuningaz，与 kúnni（\"氏族、亲属\"）同源；神话 Rígsþula 中 Konr ungr（\"年轻的子嗣\"）为其词源神话解释。【事实/民间词源混合】",
+          "confidence": "通识·待核对",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        },
+        {
+          "w": "首领",
+          "cn": "首领",
+          "meaning": "词源不确定；或与 herja（\"率军侵袭\"）相关，为地区级军事首领。【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://forum.paradoxplaza.com/forum/threads/ck3-community-title-project-and-character-name-packs.1415003/page-14"
+        },
+        {
+          "w": "王家卫队",
+          "cn": "王家卫队",
+          "meaning": "古诺斯语 hirð = 国王扈从、近卫队；与 hertoga（\"公爵\"，英语 duke 的远祖）相关。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/"
+        },
+        {
+          "w": "地方行政官",
+          "cn": "地方行政官",
+          "meaning": "挪威中世纪王室的地方官职，受 konungr 委派管理地区。【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/"
+        }
+      ]
+    },
+    "placeStem": {
+      "confidence": "推测",
+      "source": "第9章 挪威（NO） 地名译名切分",
+      "entries": [
+        {
+          "w": "奥斯",
+          "cn": "奥斯",
+          "meaning": "词源多解释并列：(1) Ás-（áss\"山、丘\"）＋lo（lœkr\"小河/草地\"）＝\"丘边草地\"；(2) Ás-（ǫ́ss\"神\"）＋lo＝\"神之草地\"；现代语言学倾向第一种，未定论。【学术推测/词源不确定】",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Capital_of_Norway"
+        },
+        {
+          "w": "斯塔",
+          "cn": "斯塔",
+          "meaning": "Staf-（stafr\"柱、桩\"）＋-angr（峡湾/小海湾）＝\"柱状海湾\"（指 Vågen 海湾狭长如柱）。【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.uis.no/nb/forskning/utlendingar-gjorde-norge-til-norge"
+        },
+        {
+          "w": "万格",
+          "cn": "万格",
+          "meaning": "Staf-（stafr\"柱、桩\"）＋-angr（峡湾/小海湾）＝\"柱状海湾\"（指 Vågen 海湾狭长如柱）。【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.uis.no/nb/forskning/utlendingar-gjorde-norge-til-norge"
+        },
+        {
+          "w": "博尔",
+          "cn": "博尔",
+          "meaning": "Borg-（borg\"堡垒、山堡\"）＋-und（地点后缀）＝\"堡垒之地\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.viking.no/e/heritage/eplacenames.htm"
+        },
+        {
+          "w": "议会",
+          "cn": "议会",
+          "meaning": "Þing（议会）＋vǫllr（草地、平原）＝\"议会之原\"；挪威本土也有大量 Þing- 地名（如 Tingvoll），标示古代集会地点。【事实】",
+          "confidence": "推测",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        },
+        {
+          "w": "峡",
+          "cn": "峡",
+          "meaning": "fjǫrðr 冠字（峡湾）",
+          "confidence": "史实",
+          "source": "古诺斯 fjǫrðr；挪威峡湾地名"
+        },
+        {
+          "w": "湾",
+          "cn": "湾",
+          "meaning": "vík 冠字（小湾）",
+          "confidence": "史实",
+          "source": "古诺斯 vík；挪威 Vik、英格兰 Essex 地名"
+        },
+        {
+          "w": "岛",
+          "cn": "岛",
+          "meaning": "ey 冠字（岛屿）",
+          "confidence": "史实",
+          "source": "古诺斯 ey(\"岛\")；冰岛 Ísland、奥克尼 Orkney"
+        },
+        {
+          "w": "崖",
+          "cn": "崖",
+          "meaning": "hamarr 冠字（陡崖）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hamarr(\"崖/石堆\")；挪威地名"
+        },
+        {
+          "w": "山",
+          "cn": "山",
+          "meaning": "fell/fjall 冠字（山地）",
+          "confidence": "史实",
+          "source": "古诺斯 fell/fjall；冰岛 fell 地名"
+        },
+        {
+          "w": "谷",
+          "cn": "谷",
+          "meaning": "dalr 冠字（谷地）",
+          "confidence": "史实",
+          "source": "古诺斯 dalr；挪威/冰岛 dalr 地名"
+        },
+        {
+          "w": "河",
+          "cn": "河",
+          "meaning": "á/elfr 冠字（河流）",
+          "confidence": "史实",
+          "source": "古诺斯 á/elfr；挪威 Glomma 等"
+        },
+        {
+          "w": "湖",
+          "cn": "湖",
+          "meaning": "vatn 冠字（湖泊）",
+          "confidence": "史实",
+          "source": "古诺斯 vatn(\"水/湖\")；冰岛 vatn 地名"
+        },
+        {
+          "w": "林",
+          "cn": "林",
+          "meaning": "skógr 冠字（林地）",
+          "confidence": "史实",
+          "source": "古诺斯 skógr；斯堪的纳维亚 skog 地名"
+        },
+        {
+          "w": "石",
+          "cn": "石",
+          "meaning": "steinn 冠字（石地）",
+          "confidence": "史实",
+          "source": "古诺斯 steinn；如尼石地名"
+        },
+        {
+          "w": "沙",
+          "cn": "沙",
+          "meaning": "sandr 冠字（沙地）",
+          "confidence": "史实",
+          "source": "古诺斯 sandr；Jutland 沙岸"
+        },
+        {
+          "w": "滩",
+          "cn": "滩",
+          "meaning": "strönd 冠字（海滩）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 strönd(\"滩\")；北欧海岸"
+        },
+        {
+          "w": "港",
+          "cn": "港",
+          "meaning": "höfn 冠字（港湾）",
+          "confidence": "史实",
+          "source": "古诺斯 höfn；哥本哈根 Copenhagen(Kaupmannahöfn)"
+        },
+        {
+          "w": "堡",
+          "cn": "堡",
+          "meaning": "borg 冠字（堡城）",
+          "confidence": "史实",
+          "source": "古诺斯 borg；丹麦 Copenhagen(-borg)、挪威 Borg"
+        },
+        {
+          "w": "村",
+          "cn": "村",
+          "meaning": "þorp 冠字（村落）",
+          "confidence": "史实",
+          "source": "古诺斯 þorp；英格兰 -thorp 地名"
+        },
+        {
+          "w": "田",
+          "cn": "田",
+          "meaning": "akr 冠字（田地）",
+          "confidence": "史实",
+          "source": "古诺斯 akr(\"田\")；英格兰 -acre"
+        },
+        {
+          "w": "草",
+          "cn": "草",
+          "meaning": "eng 冠字（草甸）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 eng(\"草甸\")；北欧 eng 地名"
+        },
+        {
+          "w": "原",
+          "cn": "原",
+          "meaning": "heiðr 冠字（荒野平原）",
+          "confidence": "史实",
+          "source": "古诺斯 heiðr；挪威/英国 -heath 地名"
+        },
+        {
+          "w": "冰",
+          "cn": "冰",
+          "meaning": "jǫkull 冠字（冰川）",
+          "confidence": "史实",
+          "source": "古诺斯 jǫkull；冰岛 Vatnajökull"
+        },
+        {
+          "w": "北",
+          "cn": "北",
+          "meaning": "norðr 冠字（北方）",
+          "confidence": "史实",
+          "source": "古诺斯 norðr；Norway(Norðrvegr)"
+        },
+        {
+          "w": "南",
+          "cn": "南",
+          "meaning": "suðr 冠字（南方）",
+          "confidence": "史实",
+          "source": "古诺斯 suðr；Sweden 南Sweden"
+        },
+        {
+          "w": "东",
+          "cn": "东",
+          "meaning": "austr 冠字（东方）",
+          "confidence": "史实",
+          "source": "古诺斯 austr；Austríki(俄罗斯方向)"
+        },
+        {
+          "w": "西",
+          "cn": "西",
+          "meaning": "vestr 冠字（西方）",
+          "confidence": "史实",
+          "source": "古诺斯 vestr；Westfald(Vestfold)"
+        },
+        {
+          "w": "大",
+          "cn": "大",
+          "meaning": "mikill 冠字（大地）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 mikill(\"大\")；地名前缀"
+        },
+        {
+          "w": "小",
+          "cn": "小",
+          "meaning": "lítill 冠字（小地）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 lítill(\"小\")；地名前缀"
+        },
+        {
+          "w": "新",
+          "cn": "新",
+          "meaning": "nýr 冠字（新地）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 nýr(\"新\")；地名前缀"
+        },
+        {
+          "w": "古",
+          "cn": "古",
+          "meaning": "gamall 冠字（旧地）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 gamall(\"旧\")；地名前缀"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "hvítr 冠字（白地）",
+          "confidence": "史实",
+          "source": "古诺斯 hvítr；冰岛 Hvítá 白河"
+        },
+        {
+          "w": "黑",
+          "cn": "黑",
+          "meaning": "svartr 冠字（黑地）",
+          "confidence": "史实",
+          "source": "古诺斯 svartr；冰岛 Svartá 黑河"
+        },
+        {
+          "w": "红",
+          "cn": "红",
+          "meaning": "rauðr 冠字（红地）",
+          "confidence": "史实",
+          "source": "古诺斯 rauðr；挪威 Røros 红地"
+        },
+        {
+          "w": "长",
+          "cn": "长",
+          "meaning": "langr 冠字（长地）",
+          "confidence": "史实",
+          "source": "古诺斯 langr；挪威 Langfjord"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "viðr 冠字（林地）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 viðr(\"木\")；地名前缀"
+        },
+        {
+          "w": "水",
+          "cn": "水",
+          "meaning": "vatn 冠字（水域）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 vatn；地名前缀"
+        },
+        {
+          "w": "狼",
+          "cn": "狼",
+          "meaning": "vargr 冠字（狼地）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 vargr；地名前缀"
+        },
+        {
+          "w": "熊",
+          "cn": "熊",
+          "meaning": "björn 冠字（熊地）",
+          "confidence": "史实",
+          "source": "古诺斯 björn；挪威 Bjørnøya 熊岛"
+        },
+        {
+          "w": "鹰",
+          "cn": "鹰",
+          "meaning": "ǫrn 冠字（鹰地）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 ǫrn；地名前缀"
+        },
+        {
+          "w": "鸦",
+          "cn": "鸦",
+          "meaning": "hrafn 冠字（鸦地）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hrafn；地名前缀"
+        },
+        {
+          "w": "船",
+          "cn": "船",
+          "meaning": "skip 冠字（船地）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 skip；地名前缀"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "skjöldr 冠字（盾地）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 skjöldr；地名前缀"
+        },
+        {
+          "w": "锤",
+          "cn": "锤",
+          "meaning": "hamarr 冠字（锤地）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hamarr；地名前缀"
+        }
+      ]
+    },
+    "stateStem": {
+      "confidence": "推测",
+      "source": "第9章 挪威（NO） 国号译名切分",
+      "entries": [
+        {
+          "w": "挪威",
+          "cn": "挪威",
+          "meaning": "主流观点：*Norð(r)vegr = norðr（北）＋vegr（路、航路）＝\"向北的航路\"，原指沿挪威西海岸的航线，后转指土地与王国。另有少数说：nór =\"峡湾\"，但主流不接受。【学术推测：主流观点】",
+          "confidence": "推测",
+          "source": "https://www.abdn.ac.uk/staffpages/uploads/his237/2.2%20Brink.pdf"
+        },
+        {
+          "w": "西方",
+          "cn": "西方",
+          "meaning": "与 Norðvegr 平行的地理概念：Vestrvegr 指不列颠群岛方向，Austrvegr 指波罗的海方向，Suðrvegr 指大陆方向。【事实】",
+          "confidence": "推测",
+          "source": "https://www.abdn.ac.uk/staffpages/uploads/his237/2.2%20Brink.pdf"
+        },
+        {
+          "w": "约尔",
+          "cn": "约尔",
+          "meaning": "古诺斯语对约克城的称呼；为罗马名 Eboracum 的诺斯语化：Jór-（<Ebor-）＋-vík（海湾）＝\"约尔海湾\"。【事实/学术推测】",
+          "confidence": "推测",
+          "source": "https://thevikingherald.com/article/the-norse-imprint-how-to-spot-a-viking-place-name/658"
+        },
+        {
+          "w": "维克",
+          "cn": "维克",
+          "meaning": "古诺斯语对约克城的称呼；为罗马名 Eboracum 的诺斯语化：Jór-（<Ebor-）＋-vík（海湾）＝\"约尔海湾\"。【事实/学术推测】",
+          "confidence": "推测",
+          "source": "https://thevikingherald.com/article/the-norse-imprint-how-to-spot-a-viking-place-name/658"
+        },
+        {
+          "w": "都柏",
+          "cn": "都柏",
+          "meaning": "古诺斯语对爱尔兰 Dublin（爱尔兰语 Dubhlinn\"黑池\"）的转写；诺斯人在此建立海上王国。【事实】",
+          "confidence": "推测",
+          "source": "https://www.viking.no/e/heritage/eplacenames.htm"
+        },
+        {
+          "w": "北海",
+          "cn": "北海",
+          "meaning": "卡尔马联盟以瑞典小城 Kalmar（会议地点）命名；该时代已属中世纪拉丁-丹麦行政语，非纯古诺斯语。【事实】",
+          "confidence": "推测",
+          "source": "https://webharvest.gov/congress112th/20130104211221/http:/en.wikipedia.org/wiki/Norway"
+        },
+        {
+          "w": "西福",
+          "cn": "西福",
+          "meaning": "统一前挪威西海岸诸小王国（småriki）地名：Agðir（Agder）、Rygir（Rogaland\"Rygir 人的土地\"）、Vest-fjǫrðr（Vestfold\"西峡湾地\"）。【事实】",
+          "confidence": "推测",
+          "source": "https://www.uis.no/nb/forskning/utlendingar-gjorde-norge-til-norge"
+        },
+        {
+          "w": "维京",
+          "cn": "维京",
+          "meaning": "\"Viking\" 词源多解释：或与 vík（海湾）相关＝\"来自海湾者\"；或与 víkja（离开、远行）相关＝\"远行出走者\"；主流未定论。【学术推测/词源不确定】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/search?q=norse%20mythology&type=3"
+        }
+      ]
+    },
+    "deityStem": {
+      "confidence": "推测",
+      "source": "第9章 挪威（NO） 神名译名切分",
+      "entries": [
+        {
+          "w": "奥丁",
+          "cn": "奥丁",
+          "meaning": "原始日耳曼语 *Wōðanaz（古英语 Wōden、古高地德语 Wuotan），与 óðr（\"狂怒、灵感、诗\"）同源；意为\"狂怒之主\"或\"灵感之主\"。星期三（Wednesday）即 Wōden's day。【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/tw/word/Odin"
+        },
+        {
+          "w": "索尔",
+          "cn": "索尔",
+          "meaning": "原始日耳曼语 *Þunraz（古英语 Þunor、古高地德语 Donar）＝\"雷霆\"；与拉丁语 tonare（打雷）同源。星期四（Thursday）即 Þórsdagr。【事实】",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Thor"
+        },
+        {
+          "w": "提尔",
+          "cn": "提尔",
+          "meaning": "原始日耳曼语 *Tīwaz，与印欧语 *deywós（\"光明之神\"，对应希腊 Zeus、拉丁 Iuppiter、梵语 Dyauṣ）同源；在北欧神话中退化为战神/正义神。【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/search?q=norse%20mythology&type=3"
+        },
+        {
+          "w": "弗雷",
+          "cn": "弗雷",
+          "meaning": "Freyr 原义即\"老爷、主宰者\"（与古英语 frēa 同源）；Freyja = \"女主、贵妇\"；二者为兄妹，属 Vanir 神族。【事实】",
+          "confidence": "推测",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        },
+        {
+          "w": "洛基",
+          "cn": "洛基",
+          "meaning": "词源不确定；或与 hug-（\"心智\"）相关，或与 ǫl（\"缠绕\"）相关；主流未定论。【词源不确定】",
+          "confidence": "推测",
+          "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions"
+        },
+        {
+          "w": "阿萨",
+          "cn": "阿萨",
+          "meaning": "原始日耳曼语 *ansuz，卢恩字母 ᚨ 即其形；与印度-伊朗语 *asura（\"主、神\"）同源；Ás- 为人名高频前缀（Ás-gerðr, Ás-...）。【事实】",
+          "confidence": "推测",
+          "source": "https://lorenamer.com/blog/how-vikings-named-their-children/"
+        },
+        {
+          "w": "神族",
+          "cn": "神族",
+          "meaning": "原始日耳曼语 *ansuz，卢恩字母 ᚨ 即其形；与印度-伊朗语 *asura（\"主、神\"）同源；Ás- 为人名高频前缀（Ás-gerðr, Ás-...）。【事实】",
+          "confidence": "推测",
+          "source": "https://lorenamer.com/blog/how-vikings-named-their-children/"
+        },
+        {
+          "w": "吟唱",
+          "cn": "吟唱",
+          "meaning": "古诺斯语 skald；指冰岛/挪威宫廷诗人，以复杂隐喻（kenningar）作诗赞颂君主。【事实】",
+          "confidence": "推测",
+          "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/"
+        },
+        {
+          "w": "诗人",
+          "cn": "诗人",
+          "meaning": "古诺斯语 skald；指冰岛/挪威宫廷诗人，以复杂隐喻（kenningar）作诗赞颂君主。【事实】",
+          "confidence": "推测",
+          "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/"
+        },
+        {
+          "w": "雅尔",
+          "cn": "雅尔",
+          "meaning": "原始日耳曼语 *erlaz；与古英语 eorl（\"勇士、贵族\"）同源，后演变为英语 earl（伯爵）。【事实】",
+          "confidence": "推测",
+          "source": "https://talesofvalhalla.com/blogs/tales-of-valhalla-norse-mythology/more-than-jarls-and-thralls-decoding-the-viking-ranking-system"
+        },
+        {
+          "w": "议会",
+          "cn": "议会",
+          "meaning": "古诺斯语 þing = 公众集会、法庭；与古英语 þing（\"事务\"）同源，现代英语 thing 即由此来。冰岛 Alþingi（930年）为欧洲最老议会之一。【事实】",
+          "confidence": "推测",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        },
+        {
+          "w": "圣奥",
+          "cn": "圣奥",
+          "meaning": "Óláfr Haraldsson，1030年 Stiklestad 战死后被封圣，为挪威主保圣人；其名成为中世纪挪威王名层核心。【事实】",
+          "confidence": "推测",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        },
+        {
+          "w": "拉夫",
+          "cn": "拉夫",
+          "meaning": "Óláfr Haraldsson，1030年 Stiklestad 战死后被封圣，为挪威主保圣人；其名成为中世纪挪威王名层核心。【事实】",
+          "confidence": "推测",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        },
+        {
+          "w": "夫二",
+          "cn": "夫二",
+          "meaning": "Óláfr Haraldsson，1030年 Stiklestad 战死后被封圣，为挪威主保圣人；其名成为中世纪挪威王名层核心。【事实】",
+          "confidence": "推测",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        },
+        {
+          "w": "二世",
+          "cn": "二世",
+          "meaning": "Óláfr Haraldsson，1030年 Stiklestad 战死后被封圣，为挪威主保圣人；其名成为中世纪挪威王名层核心。【事实】",
+          "confidence": "推测",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        }
+      ]
+    },
+    "nameChar": {
+      "confidence": "推测",
+      "source": "第9章 挪威（NO） 译名用字重组",
+      "entries": [
+        {
+          "w": "索",
+          "cn": "索",
+          "meaning": "Þor-（雷神Þórr）＋steinn（石头）＝\"索尔之石\"，极常见人名。【事实】",
+          "confidence": "推测",
+          "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions"
+        },
+        {
+          "w": "尔",
+          "cn": "尔",
+          "meaning": "Þor-（雷神Þórr）＋steinn（石头）＝\"索尔之石\"，极常见人名。【事实】",
+          "confidence": "推测",
+          "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions"
+        },
+        {
+          "w": "斯",
+          "cn": "斯",
+          "meaning": "Þor-（雷神Þórr）＋steinn（石头）＝\"索尔之石\"，极常见人名。【事实】",
+          "confidence": "推测",
+          "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions"
+        },
+        {
+          "w": "坦",
+          "cn": "坦",
+          "meaning": "Þor-（雷神Þórr）＋steinn（石头）＝\"索尔之石\"，极常见人名。【事实】",
+          "confidence": "推测",
+          "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions"
+        },
+        {
+          "w": "西",
+          "cn": "西",
+          "meaning": "Sig-（sigr\"胜利\"）＋-vǫrðr（守护）＝\"胜利的守护者\"；挪威王室常用名。【事实】",
+          "confidence": "推测",
+          "source": "https://lorenamer.com/blog/how-vikings-named-their-children/"
+        },
+        {
+          "w": "格",
+          "cn": "格",
+          "meaning": "Sig-（sigr\"胜利\"）＋-vǫrðr（守护）＝\"胜利的守护者\"；挪威王室常用名。【事实】",
+          "confidence": "推测",
+          "source": "https://lorenamer.com/blog/how-vikings-named-their-children/"
+        },
+        {
+          "w": "德",
+          "cn": "德",
+          "meaning": "Sig-（sigr\"胜利\"）＋-vǫrðr（守护）＝\"胜利的守护者\"；挪威王室常用名。【事实】",
+          "confidence": "推测",
+          "source": "https://lorenamer.com/blog/how-vikings-named-their-children/"
+        },
+        {
+          "w": "阿",
+          "cn": "阿",
+          "meaning": "Ás-（ǫ́ss\"神，阿萨神族\"）＋-gerðr（围栏、保护）＝\"神所护围的\"。【事实】",
+          "confidence": "推测",
+          "source": "https://lorenamer.com/blog/how-vikings-named-their-children/"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "Haraldr：Har-（\"军队/民众\"，与日耳曼语 *harja-\"军队\"同源）＋-valdr（\"统治者\"）＝\"军队统治者\"；绰号 hár-fagri = hár（头发）＋fagri（美丽）＝\"金发\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.medievalists.net/2023/06/517-viking-nicknames/"
+        },
+        {
+          "w": "发",
+          "cn": "发",
+          "meaning": "Haraldr：Har-（\"军队/民众\"，与日耳曼语 *harja-\"军队\"同源）＋-valdr（\"统治者\"）＝\"军队统治者\"；绰号 hár-fagri = hár（头发）＋fagri（美丽）＝\"金发\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.medievalists.net/2023/06/517-viking-nicknames/"
+        },
+        {
+          "w": "哈",
+          "cn": "哈",
+          "meaning": "Haraldr：Har-（\"军队/民众\"，与日耳曼语 *harja-\"军队\"同源）＋-valdr（\"统治者\"）＝\"军队统治者\"；绰号 hár-fagri = hár（头发）＋fagri（美丽）＝\"金发\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.medievalists.net/2023/06/517-viking-nicknames/"
+        },
+        {
+          "w": "拉",
+          "cn": "拉",
+          "meaning": "Haraldr：Har-（\"军队/民众\"，与日耳曼语 *harja-\"军队\"同源）＋-valdr（\"统治者\"）＝\"军队统治者\"；绰号 hár-fagri = hár（头发）＋fagri（美丽）＝\"金发\"。【事实】",
+          "confidence": "推测",
+          "source": "https://www.medievalists.net/2023/06/517-viking-nicknames/"
+        },
+        {
+          "w": "血",
+          "cn": "血",
+          "meaning": "Eiríkr：Ei-（ei\"永远\"，与拉丁语 aevum 同源）＋-ríkr（\"统治者、强大\"）＝\"永远的统治者\"；绰号 blóð-øx = blóð（血）＋øx（斧）＝\"血斧\"。【事实】",
+          "confidence": "推测",
+          "source": "https://vikingsbrand.co/blogs/norse-news/viking-bynames-nicknames"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "Eiríkr：Ei-（ei\"永远\"，与拉丁语 aevum 同源）＋-ríkr（\"统治者、强大\"）＝\"永远的统治者\"；绰号 blóð-øx = blóð（血）＋øx（斧）＝\"血斧\"。【事实】",
+          "confidence": "推测",
+          "source": "https://vikingsbrand.co/blogs/norse-news/viking-bynames-nicknames"
+        },
+        {
+          "w": "埃",
+          "cn": "埃",
+          "meaning": "Eiríkr：Ei-（ei\"永远\"，与拉丁语 aevum 同源）＋-ríkr（\"统治者、强大\"）＝\"永远的统治者\"；绰号 blóð-øx = blóð（血）＋øx（斧）＝\"血斧\"。【事实】",
+          "confidence": "推测",
+          "source": "https://vikingsbrand.co/blogs/norse-news/viking-bynames-nicknames"
+        },
+        {
+          "w": "里",
+          "cn": "里",
+          "meaning": "Eiríkr：Ei-（ei\"永远\"，与拉丁语 aevum 同源）＋-ríkr（\"统治者、强大\"）＝\"永远的统治者\"；绰号 blóð-øx = blóð（血）＋øx（斧）＝\"血斧\"。【事实】",
+          "confidence": "推测",
+          "source": "https://vikingsbrand.co/blogs/norse-news/viking-bynames-nicknames"
+        },
+        {
+          "w": "克",
+          "cn": "克",
+          "meaning": "Eiríkr：Ei-（ei\"永远\"，与拉丁语 aevum 同源）＋-ríkr（\"统治者、强大\"）＝\"永远的统治者\"；绰号 blóð-øx = blóð（血）＋øx（斧）＝\"血斧\"。【事实】",
+          "confidence": "推测",
+          "source": "https://vikingsbrand.co/blogs/norse-news/viking-bynames-nicknames"
+        },
+        {
+          "w": "奥",
+          "cn": "奥",
+          "meaning": "词源多解释：或为 Anu-（先祖神？）＋-leifr（遗产、后代）＝\"先祖的遗产\"；基督教化后因圣奥拉夫而成为挪威最常见王名。【学术推测/词源不确定】",
+          "confidence": "推测",
+          "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions"
+        },
+        {
+          "w": "夫",
+          "cn": "夫",
+          "meaning": "词源多解释：或为 Anu-（先祖神？）＋-leifr（遗产、后代）＝\"先祖的遗产\"；基督教化后因圣奥拉夫而成为挪威最常见王名。【学术推测/词源不确定】",
+          "confidence": "推测",
+          "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions"
+        },
+        {
+          "w": "康",
+          "cn": "康",
+          "meaning": "Hái-（\"高大、崇高\"？或与 hár\"头发\"相关）＋-konr（\"氏族、子嗣\"，与 konungr\"王\"同源）＝\"崇高的子嗣\"。【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        },
+        {
+          "w": "博",
+          "cn": "博",
+          "meaning": "Bǫl-（\"厄运、恶\"，与德语 Übel 同源）＋-verkr（\"工作者、执行者\"）＝\"作恶者\"；神话中奥丁曾化名 Bǫlverkr。【事实】",
+          "confidence": "推测",
+          "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions"
+        },
+        {
+          "w": "维",
+          "cn": "维",
+          "meaning": "Bǫl-（\"厄运、恶\"，与德语 Übel 同源）＋-verkr（\"工作者、执行者\"）＝\"作恶者\"；神话中奥丁曾化名 Bǫlverkr。【事实】",
+          "confidence": "推测",
+          "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions"
+        },
+        {
+          "w": "贡",
+          "cn": "贡",
+          "meaning": "Gunn-（gunnr\"战斗\"）＋-hildr（\"战斗\"）＝\"战斗-战斗\"；双素名中两要素语义重复是常见现象（dithematic 不要求两要素逻辑互补）。【事实】",
+          "confidence": "推测",
+          "source": "https://kenningnames.com/viking/"
+        },
+        {
+          "w": "希",
+          "cn": "希",
+          "meaning": "Gunn-（gunnr\"战斗\"）＋-hildr（\"战斗\"）＝\"战斗-战斗\"；双素名中两要素语义重复是常见现象（dithematic 不要求两要素逻辑互补）。【事实】",
+          "confidence": "推测",
+          "source": "https://kenningnames.com/viking/"
+        }
+      ]
+    },
+    "orgChar": {
+      "confidence": "推测",
+      "source": "第9章 挪威（NO） 译名用字重组",
+      "entries": [
+        {
+          "w": "国",
+          "cn": "国",
+          "meaning": "原始日耳曼语 *kuningaz，与 kúnni（\"氏族、亲属\"）同源；神话 Rígsþula 中 Konr ungr（\"年轻的子嗣\"）为其词源神话解释。【事实/民间词源混合】",
+          "confidence": "推测",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        },
+        {
+          "w": "王",
+          "cn": "王",
+          "meaning": "原始日耳曼语 *kuningaz，与 kúnni（\"氏族、亲属\"）同源；神话 Rígsþula 中 Konr ungr（\"年轻的子嗣\"）为其词源神话解释。【事实/民间词源混合】",
+          "confidence": "推测",
+          "source": "https://www.norsegods.org/texts/rigsthula"
+        },
+        {
+          "w": "首",
+          "cn": "首",
+          "meaning": "词源不确定；或与 herja（\"率军侵袭\"）相关，为地区级军事首领。【学术推测】",
+          "confidence": "推测",
+          "source": "https://forum.paradoxplaza.com/forum/threads/ck3-community-title-project-and-character-name-packs.1415003/page-14"
+        },
+        {
+          "w": "领",
+          "cn": "领",
+          "meaning": "词源不确定；或与 herja（\"率军侵袭\"）相关，为地区级军事首领。【学术推测】",
+          "confidence": "推测",
+          "source": "https://forum.paradoxplaza.com/forum/threads/ck3-community-title-project-and-character-name-packs.1415003/page-14"
+        },
+        {
+          "w": "家",
+          "cn": "家",
+          "meaning": "古诺斯语 hirð = 国王扈从、近卫队；与 hertoga（\"公爵\"，英语 duke 的远祖）相关。【事实】",
+          "confidence": "推测",
+          "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/"
+        },
+        {
+          "w": "卫",
+          "cn": "卫",
+          "meaning": "古诺斯语 hirð = 国王扈从、近卫队；与 hertoga（\"公爵\"，英语 duke 的远祖）相关。【事实】",
+          "confidence": "推测",
+          "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "古诺斯语 hirð = 国王扈从、近卫队；与 hertoga（\"公爵\"，英语 duke 的远祖）相关。【事实】",
+          "confidence": "推测",
+          "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/"
+        },
+        {
+          "w": "地",
+          "cn": "地",
+          "meaning": "挪威中世纪王室的地方官职，受 konungr 委派管理地区。【事实】",
+          "confidence": "推测",
+          "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/"
+        },
+        {
+          "w": "方",
+          "cn": "方",
+          "meaning": "挪威中世纪王室的地方官职，受 konungr 委派管理地区。【事实】",
+          "confidence": "推测",
+          "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/"
+        },
+        {
+          "w": "行",
+          "cn": "行",
+          "meaning": "挪威中世纪王室的地方官职，受 konungr 委派管理地区。【事实】",
+          "confidence": "推测",
+          "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/"
+        },
+        {
+          "w": "政",
+          "cn": "政",
+          "meaning": "挪威中世纪王室的地方官职，受 konungr 委派管理地区。【事实】",
+          "confidence": "推测",
+          "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/"
+        },
+        {
+          "w": "官",
+          "cn": "官",
+          "meaning": "挪威中世纪王室的地方官职，受 konungr 委派管理地区。【事实】",
+          "confidence": "推测",
+          "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/"
+        },
+        {
+          "w": "狂",
+          "cn": "狂",
+          "meaning": "狂暴战士 berserkr 冠字（字面\"披熊皮者\"，文献层）",
+          "confidence": "史实",
+          "source": "诗体《埃达》《格里姆尼尔语录》；《萨迦》中 berserkr 条目"
+        },
+        {
+          "w": "狼",
+          "cn": "狼",
+          "meaning": "狼皮战士 úlfheðnar 冠字（披狼皮战士团，文献层）",
+          "confidence": "通识·待核对",
+          "source": "〈挪威王列传〉(Heimskringla) 中 úlfheðnar 条目"
+        },
+        {
+          "w": "熊",
+          "cn": "熊",
+          "meaning": "熊皮战士 ber- serkr 冠字（berserkr 词源之一）",
+          "confidence": "通识·待核对",
+          "source": "《希腊家事》(Skrímsl) 词源注；古诺斯语 ber(\"熊\")+serkr(\"上衣\")"
+        },
+        {
+          "w": "鸦",
+          "cn": "鸦",
+          "meaning": "奥丁双鸦 Huginn/Muninn 冠字（神话层实物符号）",
+          "confidence": "史实",
+          "source": "散文《埃达·高 metadata语录》(Hávamál) 第19句；《格里姆尼尔语录》"
+        },
+        {
+          "w": "鹰",
+          "cn": "鹰",
+          "meaning": "军旗/鹰幡冠字（古诺斯军号象征）",
+          "confidence": "通识·待核对",
+          "source": "维京时代银币与纹饰中的鹰形；萨迦中 eagle banner 记载"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "长船 dreki(\"龙\") 冠字；船首雕龙",
+          "confidence": "史实",
+          "source": "维京长船称 langskip/dreki；《萨迦》长船条目"
+        },
+        {
+          "w": "海",
+          "cn": "海",
+          "meaning": "海上/海盗船队冠字",
+          "confidence": "史实",
+          "source": "古诺斯 mar(\"海\")、sæ(\"海\") 构词"
+        },
+        {
+          "w": "风",
+          "cn": "风",
+          "meaning": "风航/季风冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 vindr(\"风\")；维京航海靠风信"
+        },
+        {
+          "w": "浪",
+          "cn": "浪",
+          "meaning": "浪队/船队冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 bøgr(\"浪\")、ægir(\"海\") 构词"
+        },
+        {
+          "w": "霜",
+          "cn": "霜",
+          "meaning": "霜巨人 hrímþurs 冠字（神话层）",
+          "confidence": "史实",
+          "source": "散文《埃达·欺骗古鲁》(Gylfaginning) 霜巨人条目"
+        },
+        {
+          "w": "雷",
+          "cn": "雷",
+          "meaning": "雷神 Thor/雷神锤冠字（神话层）",
+          "confidence": "史实",
+          "source": "诗体《埃达·索列克斯咒语》(Þrymskviða)；Mjöllnir 吊坠考古"
+        },
+        {
+          "w": "星",
+          "cn": "星",
+          "meaning": "星航/占星冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 stjarna(\"星\")；维京航海天文定位"
+        },
+        {
+          "w": "血",
+          "cn": "血",
+          "meaning": "血祭 blót 冠字（文献层祭祀用语）",
+          "confidence": "史实",
+          "source": "诗体《埃达·高 metadata语录》blót 条目；《挪威王列传》祭仪记载"
+        },
+        {
+          "w": "商",
+          "cn": "商",
+          "meaning": "商站 kaupang 冠字",
+          "confidence": "史实",
+          "source": "考庞 Kaupang 遗址（挪威 Vik ）；古诺斯 kaupa(\"买\")+ang"
+        },
+        {
+          "w": "港",
+          "cn": "港",
+          "meaning": "商港/船队冠字",
+          "confidence": "史实",
+          "source": "古诺斯 höfn(\"港\")；海德比 Hedeby 港址"
+        },
+        {
+          "w": "集",
+          "cn": "集",
+          "meaning": "集会 thing 冠字",
+          "confidence": "史实",
+          "source": "冰岛 Althing 930 年设立；平韦利尔 Þingvellir 遗址"
+        },
+        {
+          "w": "卫",
+          "cn": "卫",
+          "meaning": "亲兵侍卫 hirð 冠字",
+          "confidence": "史实",
+          "source": "古诺斯 hirð(\"宫廷/扈从\")；《挪威王列传》hirðmann 条目"
+        },
+        {
+          "w": "战",
+          "cn": "战",
+          "meaning": "战团 lið 冠字（勇士队/船队均可指）",
+          "confidence": "史实",
+          "source": "维京船博物馆资料：lið 指战士群体亦指船队"
+        },
+        {
+          "w": "舰",
+          "cn": "舰",
+          "meaning": "舰队 floti 冠字",
+          "confidence": "史实",
+          "source": "古诺斯 floti(\"船队/舰队\")；维京船博物馆 floti 条目"
+        },
+        {
+          "w": "舟",
+          "cn": "舟",
+          "meaning": "长船 skip 冠字",
+          "confidence": "史实",
+          "source": "古诺斯 skip(\"船\")；langskip 长船"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "神庙 hof 冠字（文献层）",
+          "confidence": "史实",
+          "source": "古诺斯 hof(\"神庙\")；《挪威王列传》Miðhof 等记载"
+        },
+        {
+          "w": "吟",
+          "cn": "吟",
+          "meaning": "吟游诗人 skald 冠字",
+          "confidence": "史实",
+          "source": "古诺斯 skald(\"吟唱诗人\")；《埃达》诗篇多为 skaldic"
+        },
+        {
+          "w": "符",
+          "cn": "符",
+          "meaning": "如尼符文 rune 冠字",
+          "confidence": "史实",
+          "source": "如尼文碑（Rök 石、Kalleby 石）；散文《埃达·诗集语法》"
+        },
+        {
+          "w": "橡",
+          "cn": "橡",
+          "meaning": "橡木船材冠字（造船主材）",
+          "confidence": "史实",
+          "source": "奥塞贝格船(Oseberg)、戈克斯塔船(Gokstad) 橡木遗骸"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金饰/宝藏冠字（安德瓦利宝藏）",
+          "confidence": "史实",
+          "source": "诗体《埃达·法夫尼尔语录》；Andvari 的诅咒金"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "银饰/银币冠字（阿拉伯银币经罗斯输入）",
+          "confidence": "史实",
+          "source": "西伯里安(Silverdale)等窖藏；大英博物馆维京窖藏条目"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁器/名剑冠字",
+          "confidence": "史实",
+          "source": "古诺斯 járn(\"铁\")；维京时代铁剑考古"
+        },
+        {
+          "w": "骨",
+          "cn": "骨",
+          "meaning": "骨器/卜骨冠字",
+          "confidence": "通识·待核对",
+          "source": "维京时代骨制工具与卜具考古"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "饮酒角/号角冠字",
+          "confidence": "史实",
+          "source": "维京时代饮酒角考古（如 Oseberg 墓出土角杯）"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾墙 skjaldborg 战阵冠字",
+          "confidence": "史实",
+          "source": "古诺斯 skjöldr(\"盾\")+borg(\"墙\")；《萨迦》战阵描写"
+        }
+      ]
+    },
+    "orgTail": {
+      "confidence": "推测",
+      "source": "中文组织通名（常见译法）",
+      "entries": [
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "堂",
+          "cn": "堂",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "卫",
+          "cn": "卫",
+          "meaning": "亲兵扈从 hirð 通名",
+          "confidence": "史实",
+          "source": "古诺斯 hirð；《挪威王列传》中 hirðmanna 条目"
+        },
+        {
+          "w": "庭",
+          "cn": "庭",
+          "meaning": "集会 thing 通名（冰岛 Althing）",
+          "confidence": "史实",
+          "source": "冰岛 Althing 930 年；《冰岛编年史》(Íslendingabók)"
+        },
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "民众集会 thing 通名（地方 fjord-thing）",
+          "confidence": "史实",
+          "source": "古诺斯 þing；各郡 várþing 春会"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "郡/民区 fylki 通名",
+          "confidence": "史实",
+          "source": "古诺斯 fylki(\"郡/部\")；挪威古代行政区划"
+        },
+        {
+          "w": "族",
+          "cn": "族",
+          "meaning": "氏族/家族 ætt 通名",
+          "confidence": "史实",
+          "source": "古诺斯 ætt(\"家族/血缘群\")；《冰岛萨迦》家族条目"
+        },
+        {
+          "w": "战团",
+          "cn": "战团",
+          "meaning": "勇士队 lið 通名",
+          "confidence": "史实",
+          "source": "古诺斯 lið(\"随从/战士队\")；维京船博物馆 lið 条目"
+        },
+        {
+          "w": "舰队",
+          "cn": "舰队",
+          "meaning": "船队 floti 通名",
+          "confidence": "史实",
+          "source": "古诺斯 floti(\"船队\")；维京船博物馆 floti 条目"
+        },
+        {
+          "w": "长船",
+          "cn": "长船",
+          "meaning": "langskip 通名（战船）",
+          "confidence": "史实",
+          "source": "古诺斯 langskip；奥塞贝格/戈克斯塔/提洞内(Tune)船墓"
+        },
+        {
+          "w": "货船",
+          "cn": "货船",
+          "meaning": "knarr 通名（商船）",
+          "confidence": "史实",
+          "source": "古诺斯 knarr(\"货船\")；维京船博物馆 knarr 条目"
+        },
+        {
+          "w": "商站",
+          "cn": "商站",
+          "meaning": "kaupang 通名（季节性商埠）",
+          "confidence": "史实",
+          "source": "考庞 Kaupang 遗址（挪威 Vestfold）"
+        },
+        {
+          "w": "商埠",
+          "cn": "商埠",
+          "meaning": "kaupstaðr 通名（永久商镇）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 kaupstaðr；海德比/比尔卡城址"
+        },
+        {
+          "w": "港",
+          "cn": "港",
+          "meaning": "höfn 通名",
+          "confidence": "史实",
+          "source": "古诺斯 höfn；海德比港址"
+        },
+        {
+          "w": "堡",
+          "cn": "堡",
+          "meaning": "防御寨堡 borg 通名",
+          "confidence": "史实",
+          "source": "古诺斯 borg(\"堡/城\")；丹麦特雷勒堡(Trelleborg)环堡"
+        },
+        {
+          "w": "厅",
+          "cn": "厅",
+          "meaning": "贵族大厅 höll/skáli 通名",
+          "confidence": "史实",
+          "source": "古诺斯 höll；《贝奥武夫》Heorot 厅（盎格鲁-撒克逊同源）"
+        },
+        {
+          "w": "神庙",
+          "cn": "神庙",
+          "meaning": "hof 通名（异教神庙，文献层）",
+          "confidence": "史实",
+          "source": "古诺斯 hof；《挪威王列传》Ladehof、Miðhof 记载"
+        },
+        {
+          "w": "圣坛",
+          "cn": "圣坛",
+          "meaning": "vé 通名（露天圣所）",
+          "confidence": "史实",
+          "source": "古诺斯 vé(\"圣所\")；如尼石 vé 铭文"
+        },
+        {
+          "w": "祭坛",
+          "cn": "祭坛",
+          "meaning": "blótstallr 通名（血祭台，文献层）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 blót(\"祭\")+stallr(\"台\")；《挪威王列传》祭仪描写"
+        },
+        {
+          "w": "营",
+          "cn": "营",
+          "meaning": "临时营帐 búðir 通名（集会棚）",
+          "confidence": "史实",
+          "source": "古诺斯 búð(\"棚/铺\")；平韦利尔 Althing 棚址"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "行会/共济会 félag 通名",
+          "confidence": "史实",
+          "source": "古诺斯 félag(\"合伙/行会\")；商船 félag 制"
+        },
+        {
+          "w": "兄弟会",
+          "cn": "兄弟会",
+          "meaning": "誓盟兄弟 eiðssdrengskapr 通名（文献层）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 eið(\"誓\")+drengskapr(\"兄弟谊\")；《萨迦》誓盟描写"
+        },
+        {
+          "w": "吟唱团",
+          "cn": "吟唱团",
+          "meaning": "skald 群体通名",
+          "confidence": "史实",
+          "source": "古诺斯 skald；《埃达》skaldic 诗人群体"
+        },
+        {
+          "w": "占卜团",
+          "cn": "占卜团",
+          "meaning": "völva 女预言者群体（文献层）",
+          "confidence": "史实",
+          "source": "诗体《埃达·瓦洛斯帕》(Völuspá) 开篇；《埃里克萨迦》völva 描写"
+        },
+        {
+          "w": "修道院",
+          "cn": "修道院",
+          "meaning": "klaustr 通名（皈依后，10 世纪后）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 klaustr(\"修道院\")；冰岛 Thingeyrar 修道院 1133 年"
+        },
+        {
+          "w": "教堂",
+          "cn": "教堂",
+          "meaning": "kirkja 通名（皈依后）",
+          "confidence": "史实",
+          "source": "古诺斯 kirkja；乌尔内斯木教堂(Urnes stave church) 1130 年"
+        },
+        {
+          "w": "环堡",
+          "cn": "环堡",
+          "meaning": "Trelleborg 式环形军堡通名",
+          "confidence": "史实",
+          "source": "丹麦特雷勒堡(Trelleborg)、Fyrkat、Aggersborg 环堡遗址"
+        }
+      ]
+    },
+    "deityTail": {
+      "confidence": "推测",
+      "source": "中文神号通名（常见译法）",
+      "entries": [
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "尊",
+          "cn": "尊",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "大神",
+          "cn": "大神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        }
+      ]
+    },
+    "stateForm": {
+      "confidence": "通识·待核对",
+      "source": "本章政体表",
+      "entries": [
+        {
+          "w": "帝国",
+          "cn": "帝国",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        }
+      ]
+    },
+    "itemChar": {
+      "confidence": "通识·待核对",
+      "source": "乌尔夫贝特(Ulfberht)剑铭文 +VLFBERH+T；9–11 世纪，约 40 柄；古诺斯 armbogi(\"臂环\")；萨迦中臂环效忠礼；古诺斯 bein(\"骨\")；维京时代骨制用具；古诺斯 bergkristall(\"山水晶\")；维京水晶琢片；古诺斯 eik(\"橡\")；戈克斯塔船橡木；古诺斯 eir(\"铜\")；维京时代铜锅考古；古诺斯 fura(\"松\")；北欧建筑用材；古诺斯 gler(\"玻璃\")；维京时代玻璃珠/玻璃碗；古诺斯 gull；Hoard of Silverdale 等金环窖藏；古诺斯 hate(\"煤玉\")；维京时代煤玉珠；古诺斯 horn；Oseberg 墓出土角杯残件；古诺斯 hringr(\"环/链\")；Hoard 金颈环；古诺斯 hvalross(\"海象\")；罗斯海峡象牙贸易；古诺斯 járn；维京时代铁剑/铁斧考古；古诺斯 leir(\"陶土\")；维京陶釜考古；古诺斯 leðr 鞣制法；萨迦皮革工艺描写；古诺斯 leðr(\"皮\")；维京时代皮甲/皮囊考古；古诺斯 lín(\"亚麻\")；维京时代亚麻织物；古诺斯 rav(\"琥珀\")；波罗的海琥珀之路；大英博物馆条目；古诺斯 reip(\"绳\")；维京船缆绳考古；古诺斯 se r(\"丝\")；比尔卡/海德比丝织品残件；古诺斯 silfr；大英博物馆维京窖藏条目；古诺斯 steinn；维京时代磨石、如尼石；古诺斯 ull(\"羊毛\")；冰岛羊毛织物；古诺斯 viðr；奥塞贝格船橡木遗骸；如尼文碑（Rök 石约 800 年）；散文《埃达·诗集语法》；维京时代剑柄银丝嵌；大英博物馆藏品条目；维京时代盾面彩绘残迹；Oseberg 木雕彩绘；维京时代金箔饰；Gullgubber 小金片（早期日耳曼）；维京时代陨铁器物研究；非普遍证据",
+      "entries": [
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁料/铁兵器冠字（járn）",
+          "confidence": "史实",
+          "source": "古诺斯 járn；维京时代铁剑/铁斧考古"
+        },
+        {
+          "w": "钢",
+          "cn": "钢",
+          "meaning": "坩埚钢名剑冠字（乌尔夫贝特剑）",
+          "confidence": "史实",
+          "source": "乌尔夫贝特(Ulfberht)剑铭文 +VLFBERH+T；9–11 世纪，约 40 柄"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金料/金饰冠字（gull）",
+          "confidence": "史实",
+          "source": "古诺斯 gull；Hoard of Silverdale 等金环窖藏"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "银料/银币冠字（silfr）",
+          "confidence": "史实",
+          "source": "古诺斯 silfr；大英博物馆维京窖藏条目"
+        },
+        {
+          "w": "铜",
+          "cn": "铜",
+          "meaning": "红铜/青铜冠字（eir/ kopar）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 eir(\"铜\")；维京时代铜锅考古"
+        },
+        {
+          "w": "陨",
+          "cn": "陨",
+          "meaning": "陨铁料冠字（学界有争议）",
+          "confidence": "推测",
+          "source": "维京时代陨铁器物研究；非普遍证据"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "木器/船材冠字（viðr）",
+          "confidence": "史实",
+          "source": "古诺斯 viðr；奥塞贝格船橡木遗骸"
+        },
+        {
+          "w": "橡",
+          "cn": "橡",
+          "meaning": "橡木船材冠字（eik）",
+          "confidence": "史实",
+          "source": "古诺斯 eik(\"橡\")；戈克斯塔船橡木"
+        },
+        {
+          "w": "松",
+          "cn": "松",
+          "meaning": "松木建材冠字（fura）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 fura(\"松\")；北欧建筑用材"
+        },
+        {
+          "w": "骨",
+          "cn": "骨",
+          "meaning": "骨器/卜骨冠字（bein）",
+          "confidence": "史实",
+          "source": "古诺斯 bein(\"骨\")；维京时代骨制用具"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "角器/饮酒角冠字（horn）",
+          "confidence": "史实",
+          "source": "古诺斯 horn；Oseberg 墓出土角杯残件"
+        },
+        {
+          "w": "牙",
+          "cn": "牙",
+          "meaning": "海象牙/象牙冠字（hvalross）",
+          "confidence": "史实",
+          "source": "古诺斯 hvalross(\"海象\")；罗斯海峡象牙贸易"
+        },
+        {
+          "w": "皮",
+          "cn": "皮",
+          "meaning": "皮料/皮甲冠字（leðr）",
+          "confidence": "史实",
+          "source": "古诺斯 leðr(\"皮\")；维京时代皮甲/皮囊考古"
+        },
+        {
+          "w": "鞣",
+          "cn": "鞣",
+          "meaning": "鞣制皮料冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 leðr 鞣制法；萨迦皮革工艺描写"
+        },
+        {
+          "w": "毛",
+          "cn": "毛",
+          "meaning": "羊毛衣料冠字（ull）",
+          "confidence": "史实",
+          "source": "古诺斯 ull(\"羊毛\")；冰岛羊毛织物"
+        },
+        {
+          "w": "麻",
+          "cn": "麻",
+          "meaning": "亚麻衣料冠字（lín）",
+          "confidence": "史实",
+          "source": "古诺斯 lín(\"亚麻\")；维京时代亚麻织物"
+        },
+        {
+          "w": "丝",
+          "cn": "丝",
+          "meaning": "丝料冠字（经罗斯贸易输入）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 se r(\"丝\")；比尔卡/海德比丝织品残件"
+        },
+        {
+          "w": "琥珀",
+          "cn": "琥珀",
+          "meaning": "琥珀料冠字（rav）",
+          "confidence": "史实",
+          "source": "古诺斯 rav(\"琥珀\")；波罗的海琥珀之路；大英博物馆条目"
+        },
+        {
+          "w": "琉璃",
+          "cn": "琉璃",
+          "meaning": "玻璃料冠字（gler）",
+          "confidence": "史实",
+          "source": "古诺斯 gler(\"玻璃\")；维京时代玻璃珠/玻璃碗"
+        },
+        {
+          "w": "晶石",
+          "cn": "晶石",
+          "meaning": "水晶料冠字（bergkristall）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 bergkristall(\"山水晶\")；维京水晶琢片"
+        },
+        {
+          "w": "煤",
+          "cn": "煤",
+          "meaning": "褐煤/煤玉饰料冠字（hate）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hate(\"煤玉\")；维京时代煤玉珠"
+        },
+        {
+          "w": "陶",
+          "cn": "陶",
+          "meaning": "陶料冠字（leirker）",
+          "confidence": "史实",
+          "source": "古诺斯 leir(\"陶土\")；维京陶釜考古"
+        },
+        {
+          "w": "石",
+          "cn": "石",
+          "meaning": "石料/磨石冠字（steinn）",
+          "confidence": "史实",
+          "source": "古诺斯 steinn；维京时代磨石、如尼石"
+        },
+        {
+          "w": "符文",
+          "cn": "符文",
+          "meaning": "如尼刻饰冠字（rún-）",
+          "confidence": "史实",
+          "source": "如尼文碑（Rök 石约 800 年）；散文《埃达·诗集语法》"
+        },
+        {
+          "w": "银线",
+          "cn": "银线",
+          "meaning": "银丝镶嵌冠字（名剑剑柄）",
+          "confidence": "通识·待核对",
+          "source": "维京时代剑柄银丝嵌；大英博物馆藏品条目"
+        },
+        {
+          "w": "镀金",
+          "cn": "镀金",
+          "meaning": "鎏金饰件冠字",
+          "confidence": "通识·待核对",
+          "source": "维京时代金箔饰；Gullgubber 小金片（早期日耳曼）"
+        },
+        {
+          "w": "编织",
+          "cn": "编织",
+          "meaning": "编绳/编链冠字",
+          "confidence": "史实",
+          "source": "古诺斯 reip(\"绳\")；维京船缆绳考古"
+        },
+        {
+          "w": "链",
+          "cn": "链",
+          "meaning": "项链/链饰冠字（hringr 链）",
+          "confidence": "史实",
+          "source": "古诺斯 hringr(\"环/链\")；Hoard 金颈环"
+        },
+        {
+          "w": "环",
+          "cn": "环",
+          "meaning": "臂环/颈环冠字（臂环为效忠信物）",
+          "confidence": "史实",
+          "source": "古诺斯 armbogi(\"臂环\")；萨迦中臂环效忠礼"
+        },
+        {
+          "w": "绘",
+          "cn": "绘",
+          "meaning": "彩绘饰冠字（盾面/船首）",
+          "confidence": "史实",
+          "source": "维京时代盾面彩绘残迹；Oseberg 木雕彩绘"
+        }
+      ]
+    },
+    "itemTail": {
+      "confidence": "通识·待核对",
+      "source": "Rök 石（约 800 年）；全斯堪的纳维亚约 3000 块；古诺斯 akkeri；Gokstad 船锚残件；古诺斯 askr(\"箱\")；Oseberg 木箱；古诺斯 beisl(\"辔\")；维京时代马具考古；古诺斯 bikarr(\"杯\")；维京时代玻璃杯；古诺斯 bogi；维京时代紫衫弓残件；古诺斯 brynja；Gjermundbu 墓锁子甲衫；古诺斯 drykkjuhorn；Oseberg 墓角杯残件；古诺斯 eski(\"匣\")；维京时代木匣；古诺斯 hengiskraut(\"悬挂饰\")；Mjöllnir 吊坠；古诺斯 hjálmr；Gjermundbu 头盔（约 970 年）；古诺斯 hringr；金/银臂环窖藏；古诺斯 ker(\"壶\")；维京铜釜考古；古诺斯 lúðr(\"号\")；丹麦青铜卢尔（更早，非维京时代）；古诺斯 merki(\"旗/徽\")；拉格纳· Lothbrok 战旗传说；古诺斯 mynt；阿拉伯迪拉姆银币窖藏；古诺斯 nagli(\"钉\")；维京船铁铆钉；古诺斯 perla(\"珠\")；比尔卡玻璃珠；古诺斯 reiðngerving(\"马具\")；Gjermundbu 马具；古诺斯 segl；Oseberg 船羊毛帆残迹；古诺斯 seiðr 仪式用鼓；萨米鼓传统（文化层交融）；古诺斯 seiðstafr；《埃里克萨迦》völva 持杖描写；古诺斯 skjöldr；Gokstad 墓出土 32 面盾；古诺斯 skál(\"碗\")；维京时代木碗/陶碗；古诺斯 smiðja(\"铁匠铺\")；海德比铁匠遗址；古诺斯 spjót；维京时代矛头考古；古诺斯 steðji(\"砧\")；维京铁匠铺遗址；古诺斯 stýri(\"舵\")；维京船舷侧舵；古诺斯 sverð；维京时代双刃剑考古；古诺斯 vágr(\"天平\")；比尔卡商人天平；古诺斯 ár(\"桨\")；Gokstad 船桨孔；古诺斯 ör；维京时代箭镞考古；古诺斯 øx；丹麦斧/手斧考古；考古出土约 1000 件锤形吊坠（丹麦国家博物馆统计）",
+      "entries": [
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑器通名（sverð）",
+          "confidence": "史实",
+          "source": "古诺斯 sverð；维京时代双刃剑考古"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "斧器通名（øx）",
+          "confidence": "史实",
+          "source": "古诺斯 øx；丹麦斧/手斧考古"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "矛器通名（spjót）",
+          "confidence": "史实",
+          "source": "古诺斯 spjót；维京时代矛头考古"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓器通名（bogi）",
+          "confidence": "史实",
+          "source": "古诺斯 bogi；维京时代紫衫弓残件"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭器通名（ör）",
+          "confidence": "史实",
+          "source": "古诺斯 ör；维京时代箭镞考古"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "圆盾通名（skjöldr）",
+          "confidence": "史实",
+          "source": "古诺斯 skjöldr；Gokstad 墓出土 32 面盾"
+        },
+        {
+          "w": "盔",
+          "cn": "盔",
+          "meaning": "头盔通名（hjálmr）",
+          "confidence": "史实",
+          "source": "古诺斯 hjálmr；Gjermundbu 头盔（约 970 年）"
+        },
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "锁子甲通名（brynja）",
+          "confidence": "史实",
+          "source": "古诺斯 brynja；Gjermundbu 墓锁子甲衫"
+        },
+        {
+          "w": "角杯",
+          "cn": "角杯",
+          "meaning": "饮酒角通名（drykkjuhorn）",
+          "confidence": "史实",
+          "source": "古诺斯 drykkjuhorn；Oseberg 墓角杯残件"
+        },
+        {
+          "w": "壶",
+          "cn": "壶",
+          "meaning": "陶/铜壶通名（ker）",
+          "confidence": "史实",
+          "source": "古诺斯 ker(\"壶\")；维京铜釜考古"
+        },
+        {
+          "w": "碗",
+          "cn": "碗",
+          "meaning": "食碗通名（skál）",
+          "confidence": "史实",
+          "source": "古诺斯 skál(\"碗\")；维京时代木碗/陶碗"
+        },
+        {
+          "w": "杯",
+          "cn": "杯",
+          "meaning": "角/木杯通名（bikarr）",
+          "confidence": "史实",
+          "source": "古诺斯 bikarr(\"杯\")；维京时代玻璃杯"
+        },
+        {
+          "w": "锚",
+          "cn": "锚",
+          "meaning": "船锚通名（akkeri）",
+          "confidence": "史实",
+          "source": "古诺斯 akkeri；Gokstad 船锚残件"
+        },
+        {
+          "w": "帆",
+          "cn": "帆",
+          "meaning": "船帆通名（segl）",
+          "confidence": "史实",
+          "source": "古诺斯 segl；Oseberg 船羊毛帆残迹"
+        },
+        {
+          "w": "桨",
+          "cn": "桨",
+          "meaning": "船桨通名（ár）",
+          "confidence": "史实",
+          "source": "古诺斯 ár(\"桨\")；Gokstad 船桨孔"
+        },
+        {
+          "w": "舵",
+          "cn": "舵",
+          "meaning": "舷舵通名（stýri）",
+          "confidence": "史实",
+          "source": "古诺斯 stýri(\"舵\")；维京船舷侧舵"
+        },
+        {
+          "w": "钉",
+          "cn": "钉",
+          "meaning": "船铆钉通名（nagli）",
+          "confidence": "史实",
+          "source": "古诺斯 nagli(\"钉\")；维京船铁铆钉"
+        },
+        {
+          "w": "环",
+          "cn": "环",
+          "meaning": "臂环/颈环通名（hringr）",
+          "confidence": "史实",
+          "source": "古诺斯 hringr；金/银臂环窖藏"
+        },
+        {
+          "w": "坠",
+          "cn": "坠",
+          "meaning": "护符吊坠通名（hengiskraut）",
+          "confidence": "史实",
+          "source": "古诺斯 hengiskraut(\"悬挂饰\")；Mjöllnir 吊坠"
+        },
+        {
+          "w": "珠",
+          "cn": "珠",
+          "meaning": "玻璃珠/琥珀珠通名（perla）",
+          "confidence": "史实",
+          "source": "古诺斯 perla(\"珠\")；比尔卡玻璃珠"
+        },
+        {
+          "w": "符文石",
+          "cn": "符文石",
+          "meaning": "rúnasteinn 通名",
+          "confidence": "史实",
+          "source": "Rök 石（约 800 年）；全斯堪的纳维亚约 3000 块"
+        },
+        {
+          "w": "锤",
+          "cn": "锤",
+          "meaning": "雷神锤吊坠通名（Mjöllnir）",
+          "confidence": "史实",
+          "source": "考古出土约 1000 件锤形吊坠（丹麦国家博物馆统计）"
+        },
+        {
+          "w": "杖",
+          "cn": "杖",
+          "meaning": "女巫法杖通名（seiðstafr，文献层）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 seiðstafr；《埃里克萨迦》völva 持杖描写"
+        },
+        {
+          "w": "号角",
+          "cn": "号角",
+          "meaning": "卢尔号/战号通名（lúðr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 lúðr(\"号\")；丹麦青铜卢尔（更早，非维京时代）"
+        },
+        {
+          "w": "旗",
+          "cn": "旗",
+          "meaning": "战旗通名（merki）",
+          "confidence": "史实",
+          "source": "古诺斯 merki(\"旗/徽\")；拉格纳· Lothbrok 战旗传说"
+        },
+        {
+          "w": "鞍",
+          "cn": "鞍",
+          "meaning": "马鞍通名（sess）",
+          "confidence": "史实",
+          "source": "古诺斯 reiðngerving(\"马具\")；Gjermundbu 马具"
+        },
+        {
+          "w": "辔",
+          "cn": "辔",
+          "meaning": "马辔通名（beisl）",
+          "confidence": "史实",
+          "source": "古诺斯 beisl(\"辔\")；维京时代马具考古"
+        },
+        {
+          "w": "箱",
+          "cn": "箱",
+          "meaning": "宝箱/储物箱通名（askr）",
+          "confidence": "史实",
+          "source": "古诺斯 askr(\"箱\")；Oseberg 木箱"
+        },
+        {
+          "w": "匣",
+          "cn": "匣",
+          "meaning": "首饰匣通名（eski）",
+          "confidence": "史实",
+          "source": "古诺斯 eski(\"匣\")；维京时代木匣"
+        },
+        {
+          "w": "钱",
+          "cn": "钱",
+          "meaning": "银币通名（mynt）",
+          "confidence": "史实",
+          "source": "古诺斯 mynt；阿拉伯迪拉姆银币窖藏"
+        },
+        {
+          "w": "秤",
+          "cn": "秤",
+          "meaning": "天平通名（vágr）",
+          "confidence": "史实",
+          "source": "古诺斯 vágr(\"天平\")；比尔卡商人天平"
+        },
+        {
+          "w": "砧",
+          "cn": "砧",
+          "meaning": "铁匠砧通名（steðji）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 steðji(\"砧\")；维京铁匠铺遗址"
+        },
+        {
+          "w": "炉",
+          "cn": "炉",
+          "meaning": "锻炉通名（smiðja）",
+          "confidence": "史实",
+          "source": "古诺斯 smiðja(\"铁匠铺\")；海德比铁匠遗址"
+        },
+        {
+          "w": "鼓",
+          "cn": "鼓",
+          "meaning": "赛德鼓通名（seiðr-drums，受萨米影响）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 seiðr 仪式用鼓；萨米鼓传统（文化层交融）"
+        }
+      ]
+    },
+    "weaponChar": {
+      "confidence": "通识·待核对",
+      "source": "《格雷蒂斯萨迦》(Grettis saga) 取墓剑；丹麦阔斧斧刃宽约 20–30 cm；古诺斯 Mjöllnir；战锤吊坠与战器名；古诺斯 danish axe；9–11 世纪长柄阔斧；古诺斯 herða(\"淬火\")；萨迦铸剑描写；古诺斯 hvítr(\"白\")；盾面涂色；古诺斯 kylfa(\"棒\")；维京时代木武器；古诺斯 lang-(\"长\")；langax 长斧；古诺斯 sax(\"单刃短刀\")；英格兰即得名 Saxon；古诺斯 stríðs(\"战\")；复合兵器名构词；古诺斯 svartr(\"黑\")；盾面涂色；古诺斯 veiðr(\"猎\")；萨迦狩猎描写；古诺斯 verva(\"投\")；萨迦中投掷斧描写；大英博物馆/德三国博物馆藏乌尔夫贝特剑；约 40 柄；如尼文刻剑；Langeid 剑剑柄铭文（约 1000 年）；散文《埃达·诗集语法》；Gram、Dáinnleif 等名剑；维京剑柄银丝镶嵌；大英博物馆藏品；维京复合弓残件；受萨珊/阿瓦尔影响；维京手斧考古；Gjermundbu 墓出两斧；维京早期剑刃花纹焊；考古金相分析；维京时代剑多为双刃；古诺斯 tvíeggja；维京时代骨制箭镞（早期/贫墓）；维京贵族金柄剑；Museum of Cultural History 藏品；萨迦中 raudr(\"红\")兵器描写；诗体《埃达》中剑断重铸；Gram 重铸母题",
+      "entries": [
+        {
+          "w": "乌尔夫贝特",
+          "cn": "乌尔夫贝特",
+          "meaning": "铭文剑品牌 +VLFBERH+T（9–11 世纪）",
+          "confidence": "史实",
+          "source": "大英博物馆/德三国博物馆藏乌尔夫贝特剑；约 40 柄"
+        },
+        {
+          "w": "丹",
+          "cn": "丹",
+          "meaning": "丹麦阔斧冠字（Dane axe）",
+          "confidence": "史实",
+          "source": "古诺斯 danish axe；9–11 世纪长柄阔斧"
+        },
+        {
+          "w": "手",
+          "cn": "手",
+          "meaning": "手斧冠字（hand axe）",
+          "confidence": "史实",
+          "source": "维京手斧考古；Gjermundbu 墓出两斧"
+        },
+        {
+          "w": "投",
+          "cn": "投",
+          "meaning": "投掷斧/投矛冠字",
+          "confidence": "史实",
+          "source": "古诺斯 verva(\"投\")；萨迦中投掷斧描写"
+        },
+        {
+          "w": "战",
+          "cn": "战",
+          "meaning": "战矛/战斧冠字",
+          "confidence": "史实",
+          "source": "古诺斯 stríðs(\"战\")；复合兵器名构词"
+        },
+        {
+          "w": "长",
+          "cn": "长",
+          "meaning": "长斧/长剑冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 lang-(\"长\")；langax 长斧"
+        },
+        {
+          "w": "阔",
+          "cn": "阔",
+          "meaning": "阔斧冠字",
+          "confidence": "史实",
+          "source": "丹麦阔斧斧刃宽约 20–30 cm"
+        },
+        {
+          "w": "双刃",
+          "cn": "双刃",
+          "meaning": "双刃长剑冠字",
+          "confidence": "史实",
+          "source": "维京时代剑多为双刃；古诺斯 tvíeggja"
+        },
+        {
+          "w": "单刃",
+          "cn": "单刃",
+          "meaning": "单刃短刀 sax 冠字",
+          "confidence": "史实",
+          "source": "古诺斯 sax(\"单刃短刀\")；英格兰即得名 Saxon"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "银饰剑柄冠字",
+          "confidence": "通识·待核对",
+          "source": "维京剑柄银丝镶嵌；大英博物馆藏品"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金饰剑柄冠字",
+          "confidence": "通识·待核对",
+          "source": "维京贵族金柄剑；Museum of Cultural History 藏品"
+        },
+        {
+          "w": "符文",
+          "cn": "符文",
+          "meaning": "刻如尼文剑冠字",
+          "confidence": "史实",
+          "source": "如尼文刻剑；Langeid 剑剑柄铭文（约 1000 年）"
+        },
+        {
+          "w": "名",
+          "cn": "名",
+          "meaning": "命名剑冠字（萨迦中剑多有名号）",
+          "confidence": "史实",
+          "source": "散文《埃达·诗集语法》；Gram、Dáinnleif 等名剑"
+        },
+        {
+          "w": "纹",
+          "cn": "纹",
+          "meaning": "焊接花纹钢冠字（pattern-welded）",
+          "confidence": "史实",
+          "source": "维京早期剑刃花纹焊；考古金相分析"
+        },
+        {
+          "w": "淬火",
+          "cn": "淬火",
+          "meaning": "淬火名剑冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 herða(\"淬火\")；萨迦铸剑描写"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "木棒/木矛冠字",
+          "confidence": "史实",
+          "source": "古诺斯 kylfa(\"棒\")；维京时代木武器"
+        },
+        {
+          "w": "骨",
+          "cn": "骨",
+          "meaning": "骨箭镞冠字",
+          "confidence": "通识·待核对",
+          "source": "维京时代骨制箭镞（早期/贫墓）"
+        },
+        {
+          "w": "猎",
+          "cn": "猎",
+          "meaning": "猎弓/猎矛冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 veiðr(\"猎\")；萨迦狩猎描写"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "角弓冠字（ composite bow）",
+          "confidence": "通识·待核对",
+          "source": "维京复合弓残件；受萨珊/阿瓦尔影响"
+        },
+        {
+          "w": "红",
+          "cn": "红",
+          "meaning": "涂红剑刃/盾冠字",
+          "confidence": "通识·待核对",
+          "source": "萨迦中 raudr(\"红\")兵器描写"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "涂白剑刃/盾冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hvítr(\"白\")；盾面涂色"
+        },
+        {
+          "w": "黑",
+          "cn": "黑",
+          "meaning": "涂黑兵器冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 svartr(\"黑\")；盾面涂色"
+        },
+        {
+          "w": "雷",
+          "cn": "雷",
+          "meaning": "雷神之锤形战锤冠字（神话层实物化）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 Mjöllnir；战锤吊坠与战器名"
+        },
+        {
+          "w": "断",
+          "cn": "断",
+          "meaning": "断剑重铸冠字（萨迦常见母题）",
+          "confidence": "通识·待核对",
+          "source": "诗体《埃达》中剑断重铸；Gram 重铸母题"
+        },
+        {
+          "w": "坟",
+          "cn": "坟",
+          "meaning": "墓中取剑冠字（墓中剑母题）",
+          "confidence": "通识·待核对",
+          "source": "《格雷蒂斯萨迦》(Grettis saga) 取墓剑"
+        }
+      ]
+    },
+    "weaponTail": {
+      "confidence": "通识·待核对",
+      "source": "古诺斯 atgeir(\"刺矛\")；萨迦长柄兵；古诺斯 bogi；古诺斯 brytja(\"箭袋\")；维京箭囊；古诺斯 hamarr(\"锤\")；Mjöllnir 即\"锤\"；古诺斯 krókr(\"钩\")；萨迦钩兵；古诺斯 kylfa(\"棒\")；古诺斯 rýtingr(\"匕首\")；古诺斯 sax；古诺斯 slöngva(\"投/索\")；维京投石索；古诺斯 spjót；古诺斯 spjótoddi；维京矛头考古；古诺斯 stafr(\"棍/杖\")；古诺斯 sverð；古诺斯 verpa øx；萨迦掷斧；古诺斯 ör；古诺斯 örvaroddi；维京箭镞；古诺斯 øx；古诺斯 øxarhöfuð；维京斧刃考古；古诺斯 镐类兵器；萨迦记载；古诺斯飞矛类；萨迦投掷描写",
+      "entries": [
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑类尾缀（sverð）",
+          "confidence": "史实",
+          "source": "古诺斯 sverð"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "斧类尾缀（øx）",
+          "confidence": "史实",
+          "source": "古诺斯 øx"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "矛类尾缀（spjót）",
+          "confidence": "史实",
+          "source": "古诺斯 spjót"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓类尾缀（bogi）",
+          "confidence": "史实",
+          "source": "古诺斯 bogi"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭类尾缀（ör）",
+          "confidence": "史实",
+          "source": "古诺斯 ör"
+        },
+        {
+          "w": "镖",
+          "cn": "镖",
+          "meaning": "投掷镖尾缀（hǫfuðspjót）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯飞矛类；萨迦投掷描写"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "单刃短刀尾缀（sax）",
+          "confidence": "史实",
+          "source": "古诺斯 sax"
+        },
+        {
+          "w": "匕首",
+          "cn": "匕首",
+          "meaning": "短剑尾缀（rýtingr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 rýtingr(\"匕首\")"
+        },
+        {
+          "w": "棒",
+          "cn": "棒",
+          "meaning": "木棒尾缀（kylfa）",
+          "confidence": "史实",
+          "source": "古诺斯 kylfa(\"棒\")"
+        },
+        {
+          "w": "棍",
+          "cn": "棍",
+          "meaning": "长棍尾缀（stafr）",
+          "confidence": "史实",
+          "source": "古诺斯 stafr(\"棍/杖\")"
+        },
+        {
+          "w": "锤",
+          "cn": "锤",
+          "meaning": "战锤尾缀（hamarr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hamarr(\"锤\")；Mjöllnir 即\"锤\""
+        },
+        {
+          "w": "投石索",
+          "cn": "投石索",
+          "meaning": "投石索尾缀（slöngva）",
+          "confidence": "史实",
+          "source": "古诺斯 slöngva(\"投/索\")；维京投石索"
+        },
+        {
+          "w": "矛尖",
+          "cn": "矛尖",
+          "meaning": "矛头尾缀（spjótoddi）",
+          "confidence": "史实",
+          "source": "古诺斯 spjótoddi；维京矛头考古"
+        },
+        {
+          "w": "箭镞",
+          "cn": "箭镞",
+          "meaning": "箭头尾缀（örvaroddi）",
+          "confidence": "史实",
+          "source": "古诺斯 örvaroddi；维京箭镞"
+        },
+        {
+          "w": "斧刃",
+          "cn": "斧刃",
+          "meaning": "斧头尾缀（øxarhöfuð）",
+          "confidence": "史实",
+          "source": "古诺斯 øxarhöfuð；维京斧刃考古"
+        },
+        {
+          "w": "钩",
+          "cn": "钩",
+          "meaning": "钩兵器尾缀（krókr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 krókr(\"钩\")；萨迦钩兵"
+        },
+        {
+          "w": "骑枪",
+          "cn": "骑枪",
+          "meaning": "长柄矛尾缀（atgeir）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 atgeir(\"刺矛\")；萨迦长柄兵"
+        },
+        {
+          "w": "箭囊",
+          "cn": "箭囊",
+          "meaning": "箭袋尾缀（brytja）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 brytja(\"箭袋\")；维京箭囊"
+        },
+        {
+          "w": "飞斧",
+          "cn": "飞斧",
+          "meaning": "投掷斧尾缀（kasthøx）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 verpa øx；萨迦掷斧"
+        },
+        {
+          "w": "战镐",
+          "cn": "战镐",
+          "meaning": "镐兵尾缀（ lýf）",
+          "confidence": "推测",
+          "source": "古诺斯 镐类兵器；萨迦记载"
+        }
+      ]
+    },
+    "armorChar": {
+      "confidence": "通识·待核对",
+      "source": "Gjermundbu 头盔护鼻与护颊片；乌尔内斯木教堂(Urnes) 雕刻；11–12 世纪；古诺斯 armleggr(\"臂\")；皮护臂；古诺斯 blekja(\"染\")；盾面彩色；古诺斯 blár(\"蓝\")；盾面色彩；古诺斯 brækr(\"裤\")；Oseberg 墓裤；古诺斯 dreki/or mr；Oseberg 木雕蛇；古诺斯 gulr(\"黄\")；盾面色彩；古诺斯 hringbrynja；Gjermundbu 锁子甲衫；古诺斯 hvítr(\"白\")；萨迦白盾；古诺斯 hǫttr(\"帽\")；维京毛帽；古诺斯 kappa(\"披风\")；维京羊毛披风；古诺斯 kyrtill(\"长衫\")；维京时代内衫；古诺斯 leggr(\"腿\")；皮护胫；古诺斯 leðr；盾面蒙皮；古诺斯 rauðr(\"红\")；萨迦红盾；古诺斯 skór(\"靴\")；维京皮鞋；古诺斯 svartr(\"黑\")；盾面色彩；古诺斯 ulfr(\"狼\")；纹章狼；古诺斯 ull(\"毛\")；衬毡软甲；奥斯陆文化历史博物馆 Gjermundbu 头盔（约 970 年）；维京圆盾直径约 80–90 cm；Gokstad 盾；维京头盔护颈锁甲；维京早期咬兽纹；奥斯贝格木刻；维京时代布衬软甲；锁子甲内衬；维京时代编织纹；如尼石刻纹；维京盾中心铁盾钮；边缘铁包边；维京盾多为松木/橡木蒙皮；维京盾面彩绘残迹；萨迦盾徽描写；维京纹饰鹰形；银币鹰纹",
+      "entries": [
+        {
+          "w": "格约",
+          "cn": "格约",
+          "meaning": "Gjermundbu 头盔冠字（唯一完整维京头盔）",
+          "confidence": "史实",
+          "source": "奥斯陆文化历史博物馆 Gjermundbu 头盔（约 970 年）"
+        },
+        {
+          "w": "圆",
+          "cn": "圆",
+          "meaning": "圆盾冠字",
+          "confidence": "史实",
+          "source": "维京圆盾直径约 80–90 cm；Gokstad 盾"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "木盾冠字",
+          "confidence": "史实",
+          "source": "维京盾多为松木/橡木蒙皮"
+        },
+        {
+          "w": "皮",
+          "cn": "皮",
+          "meaning": "皮盾/皮甲冠字",
+          "confidence": "史实",
+          "source": "古诺斯 leðr；盾面蒙皮"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁镶边盾冠字",
+          "confidence": "通识·待核对",
+          "source": "维京盾中心铁盾钮；边缘铁包边"
+        },
+        {
+          "w": "锁子",
+          "cn": "锁子",
+          "meaning": "锁子甲冠字（hringbrynja）",
+          "confidence": "史实",
+          "source": "古诺斯 hringbrynja；Gjermundbu 锁子甲衫"
+        },
+        {
+          "w": "染",
+          "cn": "染",
+          "meaning": "染盾面冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 blekja(\"染\")；盾面彩色"
+        },
+        {
+          "w": "绘",
+          "cn": "绘",
+          "meaning": "绘盾面冠字",
+          "confidence": "史实",
+          "source": "维京盾面彩绘残迹；萨迦盾徽描写"
+        },
+        {
+          "w": "红",
+          "cn": "红",
+          "meaning": "红盾冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 rauðr(\"红\")；萨迦红盾"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "白盾冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hvítr(\"白\")；萨迦白盾"
+        },
+        {
+          "w": "黄",
+          "cn": "黄",
+          "meaning": "黄盾冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 gulr(\"黄\")；盾面色彩"
+        },
+        {
+          "w": "蓝",
+          "cn": "蓝",
+          "meaning": "蓝盾冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 blár(\"蓝\")；盾面色彩"
+        },
+        {
+          "w": "黑",
+          "cn": "黑",
+          "meaning": "黑盾冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 svartr(\"黑\")；盾面色彩"
+        },
+        {
+          "w": "螺旋",
+          "cn": "螺旋",
+          "meaning": "乌尔内斯风格螺旋纹冠字",
+          "confidence": "史实",
+          "source": "乌尔内斯木教堂(Urnes) 雕刻；11–12 世纪"
+        },
+        {
+          "w": "结",
+          "cn": "结",
+          "meaning": "编织结饰冠字（urnes interlace）",
+          "confidence": "史实",
+          "source": "维京时代编织纹；如尼石刻纹"
+        },
+        {
+          "w": "兽",
+          "cn": "兽",
+          "meaning": "咬兽纹冠字（Gripping Beast）",
+          "confidence": "史实",
+          "source": "维京早期咬兽纹；奥斯贝格木刻"
+        },
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "蛇形纹冠字（Oseberg/Urnes 龙蛇）",
+          "confidence": "史实",
+          "source": "古诺斯 dreki/or mr；Oseberg 木雕蛇"
+        },
+        {
+          "w": "鹰",
+          "cn": "鹰",
+          "meaning": "鹰形纹冠字",
+          "confidence": "通识·待核对",
+          "source": "维京纹饰鹰形；银币鹰纹"
+        },
+        {
+          "w": "狼",
+          "cn": "狼",
+          "meaning": "狼形纹冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 ulfr(\"狼\")；纹章狼"
+        },
+        {
+          "w": "护",
+          "cn": "护",
+          "meaning": "护鼻/护颊冠字",
+          "confidence": "史实",
+          "source": "Gjermundbu 头盔护鼻与护颊片"
+        },
+        {
+          "w": "颈",
+          "cn": "颈",
+          "meaning": "护颈冠字",
+          "confidence": "通识·待核对",
+          "source": "维京头盔护颈锁甲"
+        },
+        {
+          "w": "臂",
+          "cn": "臂",
+          "meaning": "护臂冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 armleggr(\"臂\")；皮护臂"
+        },
+        {
+          "w": "胫",
+          "cn": "胫",
+          "meaning": "护胫冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 leggr(\"腿\")；皮护胫"
+        },
+        {
+          "w": "羊毛",
+          "cn": "羊毛",
+          "meaning": "羊毛毡甲冠字",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 ull(\"毛\")；衬毡软甲"
+        },
+        {
+          "w": "衬",
+          "cn": "衬",
+          "meaning": "衬垫软甲冠字（padded）",
+          "confidence": "通识·待核对",
+          "source": "维京时代布衬软甲；锁子甲内衬"
+        },
+        {
+          "w": "袍",
+          "cn": "袍",
+          "meaning": "披风/战袍冠字（kappe）",
+          "confidence": "史实",
+          "source": "古诺斯 kappa(\"披风\")；维京羊毛披风"
+        },
+        {
+          "w": "衫",
+          "cn": "衫",
+          "meaning": "亚麻内衫冠字（kyrtill）",
+          "confidence": "史实",
+          "source": "古诺斯 kyrtill(\"长衫\")；维京时代内衫"
+        },
+        {
+          "w": "裤",
+          "cn": "裤",
+          "meaning": "紧腿裤冠字（brækr）",
+          "confidence": "史实",
+          "source": "古诺斯 brækr(\"裤\")；Oseberg 墓裤"
+        },
+        {
+          "w": "靴",
+          "cn": "靴",
+          "meaning": "皮靴冠字（skór）",
+          "confidence": "史实",
+          "source": "古诺斯 skór(\"靴\")；维京皮鞋"
+        },
+        {
+          "w": "帽",
+          "cn": "帽",
+          "meaning": "毛帽冠字（hǫttr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hǫttr(\"帽\")；维京毛帽"
+        }
+      ]
+    },
+    "armorTail": {
+      "confidence": "通识·待核对",
+      "source": "Gjermundbu 头盔护鼻片；古诺斯 armbogan；皮护臂；古诺斯 belti(\"带\")；维京皮带；古诺斯 brynja；古诺斯 brækr；古诺斯 gríma(\"面罩\")；Gjermundbu 护颊；古诺斯 hjálmr；Gjermundbu；古诺斯 hringbrynja；Gjermundbu；古诺斯 hár(\"毛\")；毛织披肩；古诺斯 húfa(\"帽/巾\")；维京兜帽；古诺斯 hǫttr；古诺斯 kappa；古诺斯 kyrtill；古诺斯 leggr(\"腿\")；皮护胫；古诺斯 lǫkkr(\"扣\")；维京青铜带扣；古诺斯 skjöldr；古诺斯 skór；古诺斯 skór；维京皮鞋（与靴同根）；古诺斯 vǫglfr(\"手套\")；维京圆盾考古",
+      "entries": [
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "铠甲通名（brynja）",
+          "confidence": "史实",
+          "source": "古诺斯 brynja"
+        },
+        {
+          "w": "锁子甲",
+          "cn": "锁子甲",
+          "meaning": "锁子甲通名（hringbrynja）",
+          "confidence": "史实",
+          "source": "古诺斯 hringbrynja；Gjermundbu"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾牌通名（skjöldr）",
+          "confidence": "史实",
+          "source": "古诺斯 skjöldr"
+        },
+        {
+          "w": "圆盾",
+          "cn": "圆盾",
+          "meaning": "圆盾通名（kringlóttr skjöldr）",
+          "confidence": "史实",
+          "source": "维京圆盾考古"
+        },
+        {
+          "w": "盔",
+          "cn": "盔",
+          "meaning": "头盔通名（hjálmr）",
+          "confidence": "史实",
+          "source": "古诺斯 hjálmr；Gjermundbu"
+        },
+        {
+          "w": "护鼻",
+          "cn": "护鼻",
+          "meaning": "头盔护鼻通名（nefbjörg）",
+          "confidence": "通识·待核对",
+          "source": "Gjermundbu 头盔护鼻片"
+        },
+        {
+          "w": "面罩",
+          "cn": "面罩",
+          "meaning": "头盔面罩通名（gríma）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 gríma(\"面罩\")；Gjermundbu 护颊"
+        },
+        {
+          "w": "臂甲",
+          "cn": "臂甲",
+          "meaning": "护臂通名（vápna）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 armbogan；皮护臂"
+        },
+        {
+          "w": "胫甲",
+          "cn": "胫甲",
+          "meaning": "护胫通名（legghlíf）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 leggr(\"腿\")；皮护胫"
+        },
+        {
+          "w": "手套",
+          "cn": "手套",
+          "meaning": "皮手套通名（vǫglfr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 vǫglfr(\"手套\")"
+        },
+        {
+          "w": "靴",
+          "cn": "靴",
+          "meaning": "皮靴通名（skór）",
+          "confidence": "史实",
+          "source": "古诺斯 skór"
+        },
+        {
+          "w": "袍",
+          "cn": "袍",
+          "meaning": "披风通名（kappa）",
+          "confidence": "史实",
+          "source": "古诺斯 kappa"
+        },
+        {
+          "w": "衫",
+          "cn": "衫",
+          "meaning": "长衫通名（kyrtill）",
+          "confidence": "史实",
+          "source": "古诺斯 kyrtill"
+        },
+        {
+          "w": "裤",
+          "cn": "裤",
+          "meaning": "紧腿裤通名（brækr）",
+          "confidence": "史实",
+          "source": "古诺斯 brækr"
+        },
+        {
+          "w": "带",
+          "cn": "带",
+          "meaning": "腰带通名（belti）",
+          "confidence": "史实",
+          "source": "古诺斯 belti(\"带\")；维京皮带"
+        },
+        {
+          "w": "扣",
+          "cn": "扣",
+          "meaning": "带扣通名（lǫkkr）",
+          "confidence": "史实",
+          "source": "古诺斯 lǫkkr(\"扣\")；维京青铜带扣"
+        },
+        {
+          "w": "披",
+          "cn": "披",
+          "meaning": "披肩/毛织披巾通名",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hár(\"毛\")；毛织披肩"
+        },
+        {
+          "w": "帽",
+          "cn": "帽",
+          "meaning": "毛帽通名（hǫttr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hǫttr"
+        },
+        {
+          "w": "巾",
+          "cn": "巾",
+          "meaning": "兜帽通名（húfa）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 húfa(\"帽/巾\")；维京兜帽"
+        },
+        {
+          "w": "鞋",
+          "cn": "鞋",
+          "meaning": "皮鞋通名（skór）",
+          "confidence": "史实",
+          "source": "古诺斯 skór；维京皮鞋（与靴同根）"
+        }
+      ]
+    },
+    "charmChar": {
+      "confidence": "通识·待核对",
+      "source": "《埃里克萨迦》völva 持杖；Oseberg 法杖残件；北欧民间传说蛇鳞避邪（后期民俗层）；北欧民间寻物咒（后期民俗层）；古诺斯 binda(\"缚\")；如尼缚敌铭文；古诺斯 blót(\"祭\")；诗体《埃达》血祭；古诺斯 blót；祭仪用器；古诺斯 draumr(\"梦\")；《梦占书》(Draumkváða)；古诺斯 for(\"避\")；如尼文避邪铭文；古诺斯 gala(\"唱\")；galdr 咒语歌；古诺斯 galdr(\"歌咒\")；诗体《埃达·高 metadata语录》18 歌；古诺斯 goð(\"神\")；如尼石刻 goð 铭文；古诺斯 heilagr(\"圣\")；如尼石 heilagr 铭文；古诺斯 klukka(\"铃\")；维京时代小铜铃；古诺斯 læknir(\"疗者\")；如尼医疗铭文；古诺斯 sigling(\"航\")；海员护符；古诺斯 sigr(\"胜\")；如尼文胜利铭文；古诺斯 verja(\"护\")；如尼文 \"verja\" 铭文；如尼文护符；Kvinneby 如尼石护身符；如尼石刻护符；碎如尼石吊坠；散文《埃达》：Freyja 教奥丁 seiðr；玻璃珠护符；比尔卡玻璃珠；琥珀珠护符；波罗的海贸易；维京时代兽爪吊坠；维京时代兽牙吊坠考古；维京时代木雕护符；维京时代羽饰；Oseberg 墓鸟羽残迹；维京时代铁护符；维京时代铜护符；维京时代骨卜具；萨迦骨卜描写；维京时代鹿角护符考古；萨米鼓传统；维京时代文化交融；诗体《埃达·格里姆尼尔语录》；Týr 战神；诗体《埃达·索列克斯咒语》；考古锤形吊坠约 1000 件；诗体《埃达·高 metadata语录》；如尼文奥丁铭文；金质护符；Gullgubber 金箔片（早期）；银质 Mjöllnir 吊坠；丹麦国家博物馆",
+      "entries": [
+        {
+          "w": "雷神",
+          "cn": "雷神",
+          "meaning": "雷神锤 Mjöllnir 冠字（神话层实物）",
+          "confidence": "史实",
+          "source": "诗体《埃达·索列克斯咒语》；考古锤形吊坠约 1000 件"
+        },
+        {
+          "w": "奥丁",
+          "cn": "奥丁",
+          "meaning": "奥丁护符冠字（神话层）",
+          "confidence": "史实",
+          "source": "诗体《埃达·高 metadata语录》；如尼文奥丁铭文"
+        },
+        {
+          "w": "弗蕾亚",
+          "cn": "弗蕾亚",
+          "meaning": "赛德魔法女主冠字（神话层）",
+          "confidence": "史实",
+          "source": "散文《埃达》：Freyja 教奥丁 seiðr"
+        },
+        {
+          "w": "提尔",
+          "cn": "提尔",
+          "meaning": "战神提尔护符冠字（神话层）",
+          "confidence": "通识·待核对",
+          "source": "诗体《埃达·格里姆尼尔语录》；Týr 战神"
+        },
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神域护符冠字（goð）",
+          "confidence": "史实",
+          "source": "古诺斯 goð(\"神\")；如尼石刻 goð 铭文"
+        },
+        {
+          "w": "圣",
+          "cn": "圣",
+          "meaning": "圣所/圣物冠字（heilagr）",
+          "confidence": "史实",
+          "source": "古诺斯 heilagr(\"圣\")；如尼石 heilagr 铭文"
+        },
+        {
+          "w": "符文",
+          "cn": "符文",
+          "meaning": "如尼护符冠字（rún）",
+          "confidence": "史实",
+          "source": "如尼文护符；Kvinneby 如尼石护身符"
+        },
+        {
+          "w": "护",
+          "cn": "护",
+          "meaning": "护身护符冠字（verja）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 verja(\"护\")；如尼文 \"verja\" 铭文"
+        },
+        {
+          "w": "避",
+          "cn": "避",
+          "meaning": "避邪护符冠字（fraga）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 for(\"避\")；如尼文避邪铭文"
+        },
+        {
+          "w": "血",
+          "cn": "血",
+          "meaning": "血祭护符冠字（blót，文献层）",
+          "confidence": "史实",
+          "source": "古诺斯 blót(\"祭\")；诗体《埃达》血祭"
+        },
+        {
+          "w": "骨",
+          "cn": "骨",
+          "meaning": "骨卜/骨护符冠字",
+          "confidence": "通识·待核对",
+          "source": "维京时代骨卜具；萨迦骨卜描写"
+        },
+        {
+          "w": "牙",
+          "cn": "牙",
+          "meaning": "兽牙护符冠字（虎/狼牙）",
+          "confidence": "史实",
+          "source": "维京时代兽牙吊坠考古"
+        },
+        {
+          "w": "爪",
+          "cn": "爪",
+          "meaning": "兽爪护符冠字",
+          "confidence": "通识·待核对",
+          "source": "维京时代兽爪吊坠"
+        },
+        {
+          "w": "鳞",
+          "cn": "鳞",
+          "meaning": "蛇鳞护符冠字（神话层）",
+          "confidence": "推测",
+          "source": "北欧民间传说蛇鳞避邪（后期民俗层）"
+        },
+        {
+          "w": "羽",
+          "cn": "羽",
+          "meaning": "羽饰护符冠字",
+          "confidence": "通识·待核对",
+          "source": "维京时代羽饰；Oseberg 墓鸟羽残迹"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "鹿角护符冠字",
+          "confidence": "史实",
+          "source": "维京时代鹿角护符考古"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "木雕护符冠字",
+          "confidence": "通识·待核对",
+          "source": "维京时代木雕护符"
+        },
+        {
+          "w": "石",
+          "cn": "石",
+          "meaning": "石护符冠字（如尼石碎件）",
+          "confidence": "史实",
+          "source": "如尼石刻护符；碎如尼石吊坠"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁护符冠字",
+          "confidence": "通识·待核对",
+          "source": "维京时代铁护符"
+        },
+        {
+          "w": "铜",
+          "cn": "铜",
+          "meaning": "铜护符冠字",
+          "confidence": "通识·待核对",
+          "source": "维京时代铜护符"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "银护符冠字",
+          "confidence": "史实",
+          "source": "银质 Mjöllnir 吊坠；丹麦国家博物馆"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金护符冠字",
+          "confidence": "通识·待核对",
+          "source": "金质护符；Gullgubber 金箔片（早期）"
+        },
+        {
+          "w": "琥珀",
+          "cn": "琥珀",
+          "meaning": "琥珀护符冠字",
+          "confidence": "史实",
+          "source": "琥珀珠护符；波罗的海贸易"
+        },
+        {
+          "w": "琉璃",
+          "cn": "琉璃",
+          "meaning": "玻璃护符冠字",
+          "confidence": "史实",
+          "source": "玻璃珠护符；比尔卡玻璃珠"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "铃护符冠字（klukka）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 klukka(\"铃\")；维京时代小铜铃"
+        },
+        {
+          "w": "杖",
+          "cn": "杖",
+          "meaning": "赛德法杖冠字（seiðstafr，文献层）",
+          "confidence": "史实",
+          "source": "《埃里克萨迦》völva 持杖；Oseberg 法杖残件"
+        },
+        {
+          "w": "鼓",
+          "cn": "鼓",
+          "meaning": "赛德鼓冠字（受萨米影响）",
+          "confidence": "通识·待核对",
+          "source": "萨米鼓传统；维京时代文化交融"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "祭仪护符冠字（blót）",
+          "confidence": "史实",
+          "source": "古诺斯 blót；祭仪用器"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "咒语护符冠字（galdr）",
+          "confidence": "史实",
+          "source": "古诺斯 galdr(\"歌咒\")；诗体《埃达·高 metadata语录》18 歌"
+        },
+        {
+          "w": "歌",
+          "cn": "歌",
+          "meaning": "歌咒护符冠字（galdr）",
+          "confidence": "史实",
+          "source": "古诺斯 gala(\"唱\")；galdr 咒语歌"
+        },
+        {
+          "w": "梦",
+          "cn": "梦",
+          "meaning": "梦占护符冠字（draumr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 draumr(\"梦\")；《梦占书》(Draumkváða)"
+        },
+        {
+          "w": "战",
+          "cn": "战",
+          "meaning": "胜利护符冠字（sigur）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 sigr(\"胜\")；如尼文胜利铭文"
+        },
+        {
+          "w": "航",
+          "cn": "航",
+          "meaning": "航海护符冠字（sailing）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 sigling(\"航\")；海员护符"
+        },
+        {
+          "w": "疗",
+          "cn": "疗",
+          "meaning": "疗伤痛符冠字（lækning）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 læknir(\"疗者\")；如尼医疗铭文"
+        },
+        {
+          "w": "缚",
+          "cn": "缚",
+          "meaning": "缚敌咒符冠字 (binding)",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 binda(\"缚\")；如尼缚敌铭文"
+        },
+        {
+          "w": "寻",
+          "cn": "寻",
+          "meaning": "寻物咒符冠字（finding）",
+          "confidence": "推测",
+          "source": "北欧民间寻物咒（后期民俗层）"
+        }
+      ]
+    },
+    "charmTail": {
+      "confidence": "通识·待核对",
+      "source": "Rök 石；约 3000 块如尼石；《埃里克萨迦》völva 持杖；古诺斯 askr；宝藏箱；古诺斯 bikarr；仪式杯；古诺斯 brunnr(\"井\")；Mímisbrunnr 神话井；古诺斯 eið(\"誓\")；臂环效忠；古诺斯 eski；宝藏匣；古诺斯 galdr(\"咒\")；如尼护符；古诺斯 galdralag(\"歌咒韵律\")；《高 metadata语录》；古诺斯 galdr；《高 metadata语录》18 歌；古诺斯 gullgubber(\"小金人\")；早期日耳曼献祭片；古诺斯 hengiskraut；古诺斯 hof；《挪威王列传》；古诺斯 hálsmen(\"颈饰\")；金颈环窖藏；古诺斯 klukka；小铜铃；古诺斯 lind(\"泉\")；北欧圣泉传说；古诺斯 lúðr；仪式号；古诺斯 merki；战旗/圣旗；古诺斯 perla；玻璃珠/琥珀珠；古诺斯 seiðhjallr(\"赛德高座\")；《埃里克萨迦》；古诺斯 vé；露天圣所；维京仪式饮酒角；Oseberg 墓；维京妇女双椭圆胸针；比尔卡墓葬；考古锤形吊坠；丹麦国家博物馆；萨米鼓传统；文化交融层",
+      "entries": [
+        {
+          "w": "锤",
+          "cn": "锤",
+          "meaning": "雷神锤吊坠尾缀（Mjöllnir）",
+          "confidence": "史实",
+          "source": "考古锤形吊坠；丹麦国家博物馆"
+        },
+        {
+          "w": "坠",
+          "cn": "坠",
+          "meaning": "护符吊坠尾缀（hengiskraut）",
+          "confidence": "史实",
+          "source": "古诺斯 hengiskraut"
+        },
+        {
+          "w": "符",
+          "cn": "符",
+          "meaning": "护符尾缀（galdr/ fingers）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 galdr(\"咒\")；如尼护符"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "咒语尾缀（galdr）",
+          "confidence": "史实",
+          "source": "古诺斯 galdr；《高 metadata语录》18 歌"
+        },
+        {
+          "w": "诗",
+          "cn": "诗",
+          "meaning": "咒诗尾缀（galdralag）",
+          "confidence": "史实",
+          "source": "古诺斯 galdralag(\"歌咒韵律\")；《高 metadata语录》"
+        },
+        {
+          "w": "杖",
+          "cn": "杖",
+          "meaning": "女巫法杖尾缀（seiðstafr）",
+          "confidence": "史实",
+          "source": "《埃里克萨迦》völva 持杖"
+        },
+        {
+          "w": "鼓",
+          "cn": "鼓",
+          "meaning": "赛德鼓尾缀",
+          "confidence": "通识·待核对",
+          "source": "萨米鼓传统；文化交融层"
+        },
+        {
+          "w": "环",
+          "cn": "环",
+          "meaning": "誓约臂环尾缀（eiðveski）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 eið(\"誓\")；臂环效忠"
+        },
+        {
+          "w": "颈环",
+          "cn": "颈环",
+          "meaning": "颈环/项圈尾缀（hálsmen）",
+          "confidence": "史实",
+          "source": "古诺斯 hálsmen(\"颈饰\")；金颈环窖藏"
+        },
+        {
+          "w": "胸针",
+          "cn": "胸针",
+          "meaning": "椭圆胸针尾缀（spenna）",
+          "confidence": "史实",
+          "source": "维京妇女双椭圆胸针；比尔卡墓葬"
+        },
+        {
+          "w": "珠",
+          "cn": "珠",
+          "meaning": "念珠/串珠尾缀（perla）",
+          "confidence": "史实",
+          "source": "古诺斯 perla；玻璃珠/琥珀珠"
+        },
+        {
+          "w": "牌",
+          "cn": "牌",
+          "meaning": "金箔小人牌尾缀（gullgubber）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 gullgubber(\"小金人\")；早期日耳曼献祭片"
+        },
+        {
+          "w": "符文石",
+          "cn": "符文石",
+          "meaning": "如尼碑尾缀（rúnasteinn）",
+          "confidence": "史实",
+          "source": "Rök 石；约 3000 块如尼石"
+        },
+        {
+          "w": "祭坛",
+          "cn": "祭坛",
+          "meaning": "圣所祭坛尾缀（vé）",
+          "confidence": "史实",
+          "source": "古诺斯 vé；露天圣所"
+        },
+        {
+          "w": "神庙",
+          "cn": "神庙",
+          "meaning": "异教神庙尾缀（hof）",
+          "confidence": "史实",
+          "source": "古诺斯 hof；《挪威王列传》"
+        },
+        {
+          "w": "井",
+          "cn": "井",
+          "meaning": "圣井尾缀（brunnr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 brunnr(\"井\")；Mímisbrunnr 神话井"
+        },
+        {
+          "w": "泉",
+          "cn": "泉",
+          "meaning": "圣泉尾缀（lind）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 lind(\"泉\")；北欧圣泉传说"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "仪式饮酒角尾缀",
+          "confidence": "史实",
+          "source": "维京仪式饮酒角；Oseberg 墓"
+        },
+        {
+          "w": "杯",
+          "cn": "杯",
+          "meaning": "仪式杯尾缀（bikarr）",
+          "confidence": "史实",
+          "source": "古诺斯 bikarr；仪式杯"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "护符铃尾缀（klukka）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 klukka；小铜铃"
+        },
+        {
+          "w": "号角",
+          "cn": "号角",
+          "meaning": "仪式号角尾缀（lúðr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 lúðr；仪式号"
+        },
+        {
+          "w": "旗",
+          "cn": "旗",
+          "meaning": "圣旗尾缀（merki）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 merki；战旗/圣旗"
+        },
+        {
+          "w": "席",
+          "cn": "席",
+          "meaning": "赛德高座尾缀（seiðhjallr）",
+          "confidence": "史实",
+          "source": "古诺斯 seiðhjallr(\"赛德高座\")；《埃里克萨迦》"
+        },
+        {
+          "w": "匣",
+          "cn": "匣",
+          "meaning": "宝匣尾缀（eski）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 eski；宝藏匣"
+        },
+        {
+          "w": "箱",
+          "cn": "箱",
+          "meaning": "宝箱尾缀（askr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 askr；宝藏箱"
+        }
+      ]
+    },
+    "skillChar": {
+      "confidence": "通识·待核对",
+      "source": "古诺斯 binda；如尼缚咒；古诺斯 blót；祭仪；古诺斯 draumr；《梦占书》；古诺斯 flóð(\"潮\")；北欧潮汐；古诺斯 galdr；《高 metadata语录》18 歌；古诺斯 hamarr(\"锤\")；锻剑术；古诺斯 hnefatafl(\"王棋\")；奥塞贝格棋盘；古诺斯 járnsmiðja(\"铁匠铺\")；海德比铁匠遗址；古诺斯 kaupa(\"买\")；海德比贸易；古诺斯 kvæða(\"唱/吟\")；skaldic 吟唱；古诺斯 leiðangr(\"远航/征召船队\")；古诺斯 lækning(\"疗\")；如尼医疗咒；古诺斯 lög(\"法\")；Althing 律法宣讲；古诺斯 reið(\"骑\")；Gjermundbu 骑兵墓；古诺斯 rista(\"刻\")；如尼石刻；古诺斯 rœða(\"说\")；Althing 辩论；古诺斯 saga(\"故事/史\")；冰岛萨迦；古诺斯 segl(\"帆\")；驶帆技术；古诺斯 seiðr；诗体《埃达》seiðr；古诺斯 sigling(\"航行\")；维京航海；古诺斯 skaldskapr(\"诗艺\")；《埃达》skaldic；古诺斯 skjöldr+borg；萨迦盾墙战；古诺斯 smiðja(\"造\")；奥塞贝格船造船术；古诺斯 spinna(\"纺\")；维京纺锤；古诺斯 spá(\"预言\")；völva 预言；古诺斯 steypa(\"铸\")；维京铜铸；古诺斯 symja(\"泳\")；萨迦泳赛；古诺斯 trésmíði(\"木工\")；维京木作；古诺斯 vefnaðr(\"织\")；维京织机；古诺斯 verpa(\"投\")；萨迦投掷；古诺斯 vindr；风信航海；古诺斯 ár(\"桨\")；长船划桨；如尼文；散文《埃达·诗集语法》；维京剑刃花纹焊；金相考古；维京剑斗；《科马克尔萨迦》剑术描写；维京天文导航；太阳石传说；维京弓射；萨迦射术描写；维京斧战；萨迦斧斗描写；维京矛战；萨迦投矛描写",
+      "entries": [
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "斧术冠字（øx）",
+          "confidence": "史实",
+          "source": "维京斧战；萨迦斧斗描写"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑术冠字（sverð）",
+          "confidence": "史实",
+          "source": "维京剑斗；《科马克尔萨迦》剑术描写"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "矛术冠字（spjót）",
+          "confidence": "史实",
+          "source": "维京矛战；萨迦投矛描写"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "射术冠字（bogi）",
+          "confidence": "史实",
+          "source": "维京弓射；萨迦射术描写"
+        },
+        {
+          "w": "投",
+          "cn": "投",
+          "meaning": "投矛/投斧冠字（verpa）",
+          "confidence": "史实",
+          "source": "古诺斯 verpa(\"投\")；萨迦投掷"
+        },
+        {
+          "w": "骑",
+          "cn": "骑",
+          "meaning": "骑术冠字（reið）",
+          "confidence": "史实",
+          "source": "古诺斯 reið(\"骑\")；Gjermundbu 骑兵墓"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾墙战阵冠字（skjaldborg）",
+          "confidence": "史实",
+          "source": "古诺斯 skjöldr+borg；萨迦盾墙战"
+        },
+        {
+          "w": "船",
+          "cn": "船",
+          "meaning": "驾船术冠字（sigling）",
+          "confidence": "史实",
+          "source": "古诺斯 sigling(\"航行\")；维京航海"
+        },
+        {
+          "w": "帆",
+          "cn": "帆",
+          "meaning": "驶帆术冠字（segl）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 segl(\"帆\")；驶帆技术"
+        },
+        {
+          "w": "桨",
+          "cn": "桨",
+          "meaning": "划桨术冠字（ár）",
+          "confidence": "史实",
+          "source": "古诺斯 ár(\"桨\")；长船划桨"
+        },
+        {
+          "w": "航",
+          "cn": "航",
+          "meaning": "航海术冠字（leiðangr）",
+          "confidence": "史实",
+          "source": "古诺斯 leiðangr(\"远航/征召船队\")"
+        },
+        {
+          "w": "星",
+          "cn": "星",
+          "meaning": "星航定位冠字（stjarna）",
+          "confidence": "通识·待核对",
+          "source": "维京天文导航；太阳石传说"
+        },
+        {
+          "w": "风",
+          "cn": "风",
+          "meaning": "风信航法冠字（vindr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 vindr；风信航海"
+        },
+        {
+          "w": "潮",
+          "cn": "潮",
+          "meaning": "潮汐航法冠字（flóð）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 flóð(\"潮\")；北欧潮汐"
+        },
+        {
+          "w": "造",
+          "cn": "造",
+          "meaning": "造船术冠字（smiða skip）",
+          "confidence": "史实",
+          "source": "古诺斯 smiðja(\"造\")；奥塞贝格船造船术"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "木工匠艺冠字（trésmíði）",
+          "confidence": "史实",
+          "source": "古诺斯 trésmíði(\"木工\")；维京木作"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "冶铁术冠字（járnsmiðja）",
+          "confidence": "史实",
+          "source": "古诺斯 járnsmiðja(\"铁匠铺\")；海德比铁匠遗址"
+        },
+        {
+          "w": "铸",
+          "cn": "铸",
+          "meaning": "铸造术冠字（steypa）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 steypa(\"铸\")；维京铜铸"
+        },
+        {
+          "w": "锻",
+          "cn": "锻",
+          "meaning": "锻铁术冠字（hamra）",
+          "confidence": "史实",
+          "source": "古诺斯 hamarr(\"锤\")；锻剑术"
+        },
+        {
+          "w": "焊",
+          "cn": "焊",
+          "meaning": "花纹焊接冠字（pattern welding）",
+          "confidence": "史实",
+          "source": "维京剑刃花纹焊；金相考古"
+        },
+        {
+          "w": "刻",
+          "cn": "刻",
+          "meaning": "如尼雕刻冠字（rista rúnar）",
+          "confidence": "史实",
+          "source": "古诺斯 rista(\"刻\")；如尼石刻"
+        },
+        {
+          "w": "符",
+          "cn": "符",
+          "meaning": "如尼术冠字（rún）",
+          "confidence": "史实",
+          "source": "如尼文；散文《埃达·诗集语法》"
+        },
+        {
+          "w": "诗",
+          "cn": "诗",
+          "meaning": "吟游诗艺冠字（skaldskapr）",
+          "confidence": "史实",
+          "source": "古诺斯 skaldskapr(\"诗艺\")；《埃达》skaldic"
+        },
+        {
+          "w": "吟",
+          "cn": "吟",
+          "meaning": "吟唱冠字（kvæða）",
+          "confidence": "史实",
+          "source": "古诺斯 kvæða(\"唱/吟\")；skaldic 吟唱"
+        },
+        {
+          "w": "史",
+          "cn": "史",
+          "meaning": "史传冠字（saga）",
+          "confidence": "史实",
+          "source": "古诺斯 saga(\"故事/史\")；冰岛萨迦"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "律法冠字（lög）",
+          "confidence": "史实",
+          "source": "古诺斯 lög(\"法\")；Althing 律法宣讲"
+        },
+        {
+          "w": "辩",
+          "cn": "辩",
+          "meaning": "庭辩冠字（rœða）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 rœða(\"说\")；Althing 辩论"
+        },
+        {
+          "w": "占",
+          "cn": "占",
+          "meaning": "占卜冠字（spá）",
+          "confidence": "史实",
+          "source": "古诺斯 spá(\"预言\")；völva 预言"
+        },
+        {
+          "w": "梦",
+          "cn": "梦",
+          "meaning": "梦占冠字（draumr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 draumr；《梦占书》"
+        },
+        {
+          "w": "血",
+          "cn": "血",
+          "meaning": "血祭术冠字（blót，文献层）",
+          "confidence": "史实",
+          "source": "古诺斯 blót；祭仪"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "祭仪冠字（blót/ve）",
+          "confidence": "史实",
+          "source": "古诺斯 blót；祭仪"
+        },
+        {
+          "w": "巫",
+          "cn": "巫",
+          "meaning": "赛德巫术冠字（seiðr）",
+          "confidence": "史实",
+          "source": "古诺斯 seiðr；诗体《埃达》seiðr"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "歌咒术冠字（galdr）",
+          "confidence": "史实",
+          "source": "古诺斯 galdr；《高 metadata语录》18 歌"
+        },
+        {
+          "w": "缚",
+          "cn": "缚",
+          "meaning": "缚咒术冠字 (binding)",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 binda；如尼缚咒"
+        },
+        {
+          "w": "疗",
+          "cn": "疗",
+          "meaning": "疗伤痛术冠字（lækning）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 lækning(\"疗\")；如尼医疗咒"
+        },
+        {
+          "w": "织",
+          "cn": "织",
+          "meaning": "织布术冠字（vefnaðr）",
+          "confidence": "史实",
+          "source": "古诺斯 vefnaðr(\"织\")；维京织机"
+        },
+        {
+          "w": "纺",
+          "cn": "纺",
+          "meaning": "纺纱术冠字（spinna）",
+          "confidence": "史实",
+          "source": "古诺斯 spinna(\"纺\")；维京纺锤"
+        },
+        {
+          "w": "商",
+          "cn": "商",
+          "meaning": "经商术冠字（kaup）",
+          "confidence": "史实",
+          "source": "古诺斯 kaupa(\"买\")；海德比贸易"
+        },
+        {
+          "w": "棋",
+          "cn": "棋",
+          "meaning": "棋盘戏冠字（hnefatafl）",
+          "confidence": "史实",
+          "source": "古诺斯 hnefatafl(\"王棋\")；奥塞贝格棋盘"
+        },
+        {
+          "w": "泳",
+          "cn": "泳",
+          "meaning": "泳术冠字（symja）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 symja(\"泳\")；萨迦泳赛"
+        }
+      ]
+    },
+    "skillTail": {
+      "confidence": "通识·待核对",
+      "source": "古诺斯 binda；古诺斯 blót；古诺斯 bogi；射术；古诺斯 draumr；古诺斯 eiðr(\"誓\")；立誓；古诺斯 fylking(\"阵\")；盾墙阵；古诺斯 galdr；古诺斯 hnefatafl；古诺斯 hœfi(\"能\")；复合词尾；古诺斯 járnsmíði；古诺斯 kunnátta(\"知\")；复合词尾；古诺斯 kvæða；古诺斯 leið(\"路/航\")；Leiðangr；古诺斯 lækning；古诺斯 lög；古诺斯 reið；古诺斯 rista(\"刻\")；如尼刻；古诺斯 rún(\"文/秘\")；古诺斯 saga；古诺斯 seiðr；古诺斯 sigling；古诺斯 sjór(\"海\")；航海；古诺斯 skaldskapr；古诺斯 skipa-smiðja；造船；古诺斯 skipan(\"安排\")；驾船；古诺斯 smiðja；古诺斯 smiðja(\"艺\")；复合词尾；古诺斯 speki(\"智\")；Odin 的智慧；古诺斯 spjót；古诺斯 spá；古诺斯 spá；卜筮；古诺斯 steyping；古诺斯 sverð；剑斗；古诺斯 symja；古诺斯 víg(\"战\")；战技；古诺斯 íðrond(\"技艺\")；复合词尾；古诺斯 øx；斧斗；古诺斯 šot(\"射\")；射艺",
+      "entries": [
+        {
+          "w": "术",
+          "cn": "术",
+          "meaning": "技艺尾缀（íðrond/hæfi）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 íðrond(\"技艺\")；复合词尾"
+        },
+        {
+          "w": "技",
+          "cn": "技",
+          "meaning": "技能尾缀（hœfi）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hœfi(\"能\")；复合词尾"
+        },
+        {
+          "w": "艺",
+          "cn": "艺",
+          "meaning": "工艺尾缀（tré-smiði）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 smiðja(\"艺\")；复合词尾"
+        },
+        {
+          "w": "道",
+          "cn": "道",
+          "meaning": "道路/航道法尾缀（leið）",
+          "confidence": "史实",
+          "source": "古诺斯 leið(\"路/航\")；Leiðangr"
+        },
+        {
+          "w": "学",
+          "cn": "学",
+          "meaning": "学问尾缀（kunnátta）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 kunnátta(\"知\")；复合词尾"
+        },
+        {
+          "w": "知",
+          "cn": "知",
+          "meaning": "知识尾缀（speki）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 speki(\"智\")；Odin 的智慧"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑术尾缀（sverð）",
+          "confidence": "史实",
+          "source": "古诺斯 sverð；剑斗"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "斧术尾缀（øx）",
+          "confidence": "史实",
+          "source": "古诺斯 øx；斧斗"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "矛术尾缀（spjót）",
+          "confidence": "史实",
+          "source": "古诺斯 spjót"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "射术尾缀（bogi/ásgarðs）",
+          "confidence": "史实",
+          "source": "古诺斯 bogi；射术"
+        },
+        {
+          "w": "射",
+          "cn": "射",
+          "meaning": "射艺尾缀（ásgarðsvegr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 šot(\"射\")；射艺"
+        },
+        {
+          "w": "骑",
+          "cn": "骑",
+          "meaning": "骑术尾缀（reið）",
+          "confidence": "史实",
+          "source": "古诺斯 reið"
+        },
+        {
+          "w": "战",
+          "cn": "战",
+          "meaning": "战技尾缀（víg）",
+          "confidence": "史实",
+          "source": "古诺斯 víg(\"战\")；战技"
+        },
+        {
+          "w": "阵",
+          "cn": "阵",
+          "meaning": "战阵尾缀（ fylking）",
+          "confidence": "史实",
+          "source": "古诺斯 fylking(\"阵\")；盾墙阵"
+        },
+        {
+          "w": "航",
+          "cn": "航",
+          "meaning": "航海尾缀（sigling）",
+          "confidence": "史实",
+          "source": "古诺斯 sigling"
+        },
+        {
+          "w": "海",
+          "cn": "海",
+          "meaning": "航海尾缀（sjófari）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 sjór(\"海\")；航海"
+        },
+        {
+          "w": "船",
+          "cn": "船",
+          "meaning": "驾船尾缀（skipan）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 skipan(\"安排\")；驾船"
+        },
+        {
+          "w": "造",
+          "cn": "造",
+          "meaning": "造船尾缀（skipa-smiðja）",
+          "confidence": "史实",
+          "source": "古诺斯 skipa-smiðja；造船"
+        },
+        {
+          "w": "工",
+          "cn": "工",
+          "meaning": "工匠尾缀（smiðja）",
+          "confidence": "史实",
+          "source": "古诺斯 smiðja"
+        },
+        {
+          "w": "锻",
+          "cn": "锻",
+          "meaning": "锻术尾缀 (járnsmíði)",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 járnsmíði"
+        },
+        {
+          "w": "铸",
+          "cn": "铸",
+          "meaning": "铸术尾缀（steyping）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 steyping"
+        },
+        {
+          "w": "刻",
+          "cn": "刻",
+          "meaning": "刻术尾缀（rista）",
+          "confidence": "史实",
+          "source": "古诺斯 rista(\"刻\")；如尼刻"
+        },
+        {
+          "w": "文",
+          "cn": "文",
+          "meaning": "如尼文尾缀（rún）",
+          "confidence": "史实",
+          "source": "古诺斯 rún(\"文/秘\")"
+        },
+        {
+          "w": "诗",
+          "cn": "诗",
+          "meaning": "诗艺尾缀（skaldskapr）",
+          "confidence": "史实",
+          "source": "古诺斯 skaldskapr"
+        },
+        {
+          "w": "歌",
+          "cn": "歌",
+          "meaning": "歌咒尾缀（galdr）",
+          "confidence": "史实",
+          "source": "古诺斯 galdr"
+        },
+        {
+          "w": "吟",
+          "cn": "吟",
+          "meaning": "吟唱尾缀（kvæða）",
+          "confidence": "史实",
+          "source": "古诺斯 kvæða"
+        },
+        {
+          "w": "史",
+          "cn": "史",
+          "meaning": "史传尾缀（saga）",
+          "confidence": "史实",
+          "source": "古诺斯 saga"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "律法尾缀（lög）",
+          "confidence": "史实",
+          "source": "古诺斯 lög"
+        },
+        {
+          "w": "占",
+          "cn": "占",
+          "meaning": "占卜尾缀（spá）",
+          "confidence": "史实",
+          "source": "古诺斯 spá"
+        },
+        {
+          "w": "梦",
+          "cn": "梦",
+          "meaning": "梦占尾缀（draumr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 draumr"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "祭仪尾缀（blót）",
+          "confidence": "史实",
+          "source": "古诺斯 blót"
+        },
+        {
+          "w": "巫",
+          "cn": "巫",
+          "meaning": "赛德巫术尾缀（seiðr）",
+          "confidence": "史实",
+          "source": "古诺斯 seiðr"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "咒语尾缀（galdr）",
+          "confidence": "史实",
+          "source": "古诺斯 galdr"
+        },
+        {
+          "w": "缚",
+          "cn": "缚",
+          "meaning": "缚咒尾缀 (binding)",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 binda"
+        },
+        {
+          "w": "疗",
+          "cn": "疗",
+          "meaning": "疗术尾缀（lækning）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 lækning"
+        },
+        {
+          "w": "卜",
+          "cn": "卜",
+          "meaning": "卜筮尾缀（blót/spá）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 spá；卜筮"
+        },
+        {
+          "w": "誓",
+          "cn": "誓",
+          "meaning": "立誓尾缀（eiðr）",
+          "confidence": "史实",
+          "source": "古诺斯 eiðr(\"誓\")；立誓"
+        },
+        {
+          "w": "棋",
+          "cn": "棋",
+          "meaning": "王棋尾缀（hnefatafl）",
+          "confidence": "史实",
+          "source": "古诺斯 hnefatafl"
+        },
+        {
+          "w": "泳",
+          "cn": "泳",
+          "meaning": "泳术尾缀（symja）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 symja"
+        }
+      ]
+    },
+    "monsterStem": {
+      "confidence": "通识·待核对",
+      "source": "北欧民间 näck(水妖)；后期传说层；北欧民间 sjörå(\"海女\")；后期传说层；北欧民间 tomte/nisse；后期民俗层；北欧民间疫病精灵；后期民俗层；北欧民间阴影妖；后期民俗层；北欧神话多肢巨物；伊米尔肢体化生；古诺斯 aptrganga(\"回行者\")；《格雷蒂斯萨迦》；古诺斯 berg(\"岩\")；岩居者；古诺斯 bergrisi(\"山巨人\")；萨迦山巨人；古诺斯 draugr(\"回魂尸\")；《格雷蒂斯萨迦》；古诺斯 dreki(\"龙\")；Fáfnir；古诺斯 gráta(\"噬\")；巨兽命名；古诺斯 hafgufa(\"海雾/海怪\")；《Ørvar-Odds saga》海怪；古诺斯 haugbúi(\"冢居者\")；《格雷蒂斯萨迦》墓战；古诺斯 hellir(\"洞\")；穴居者；古诺斯 hvalr(\"鲸\")；海怪母题；古诺斯 ormr(\"蛇/虫\")；Jörmungandr；古诺斯 vargr(\"狼/荒原狼\")；Fenrir；古诺斯 álfr(\"精灵\")；光精灵/暗精灵；散文《埃达·欺骗古鲁》；Auðumbla；散文《埃达·欺骗古鲁》；dökkálfar；散文《埃达·欺骗古鲁》；ljósálfar；散文《埃达·欺骗古鲁》；世界树顶端之鹰；散文《埃达·欺骗古鲁》；诗体《埃达·希米斯语录》；散文《埃达·欺骗古鲁》；诗体《埃达·格里姆尼尔语录》；散文《埃达·欺骗古鲁》；诗体《埃达·瓦洛斯帕》；散文《埃达·诗集语法》；Freyr 的猪；散文《埃达》hrímþursar 条目；散文《埃达》；Freyja 隼羽衣；散文《埃达》；Sleipnir 八足马斯莱普尼尔；瑞典/北欧民间 skogsrå(\"林女\")；后期传说层；诗体《埃达·格里姆尼尔语录》；Eikþyrnir；诗体《埃达·格里姆尼尔语录》；Garmr；诗体《埃达·沃洛斯帕》(Völuspá)；《格里姆尼尔语录》；诗体《埃达·沃洛斯帕》矮人名录；dvergar；诗体《埃达·沃洛斯帕》；九界母题；诗体《埃达·法夫尼尔语录》(Fáfnismál)；《沃尔松格萨迦》；诗体《埃达·瓦洛斯帕》第 29 句；诗体《埃达·瓦洛斯帕》；Surtr 火巨人；诗体《埃达·高 metadata语录》第 19 句",
+      "entries": [
+        {
+          "w": "法夫纳",
+          "cn": "法夫纳",
+          "meaning": "巨龙 Fáfnir（神话层，原矮人化龙）",
+          "confidence": "史实",
+          "source": "诗体《埃达·法夫尼尔语录》(Fáfnismál)；《沃尔松格萨迦》"
+        },
+        {
+          "w": "耶梦加得",
+          "cn": "耶梦加得",
+          "meaning": "中庭巨蛇 Jörmungandr（神话层）",
+          "confidence": "史实",
+          "source": "散文《埃达·欺骗古鲁》；诗体《埃达·希米斯语录》"
+        },
+        {
+          "w": "芬里尔",
+          "cn": "芬里尔",
+          "meaning": "巨狼 Fenrir（神话层）",
+          "confidence": "史实",
+          "source": "散文《埃达·欺骗古鲁》；诗体《埃达·格里姆尼尔语录》"
+        },
+        {
+          "w": "尼德霍格",
+          "cn": "尼德霍格",
+          "meaning": "啃噬世界树根的巨蛇 Níðhöggr（神话层）",
+          "confidence": "史实",
+          "source": "诗体《埃达·沃洛斯帕》(Völuspá)；《格里姆尼尔语录》"
+        },
+        {
+          "w": "伊米尔",
+          "cn": "伊米尔",
+          "meaning": "原初巨人 Ymir（神话层）",
+          "confidence": "史实",
+          "source": "散文《埃达·欺骗古鲁》；诗体《埃达·瓦洛斯帕》"
+        },
+        {
+          "w": "贝格尔",
+          "cn": "贝格尔",
+          "meaning": "霜巨人 Bergelmir（神话层）",
+          "confidence": "通识·待核对",
+          "source": "诗体《埃达·瓦洛斯帕》第 29 句"
+        },
+        {
+          "w": "霜",
+          "cn": "霜",
+          "meaning": "霜巨人 hrímþurs 冠字（神话层）",
+          "confidence": "史实",
+          "source": "散文《埃达》hrímþursar 条目"
+        },
+        {
+          "w": "山",
+          "cn": "山",
+          "meaning": "山巨人 bergrisi 冠字（神话层）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 bergrisi(\"山巨人\")；萨迦山巨人"
+        },
+        {
+          "w": "火",
+          "cn": "火",
+          "meaning": "火巨人 Surtr 冠字（神话层）",
+          "confidence": "史实",
+          "source": "诗体《埃达·瓦洛斯帕》；Surtr 火巨人"
+        },
+        {
+          "w": "尸",
+          "cn": "尸",
+          "meaning": "尸鬼 draugr 冠字（文献层）",
+          "confidence": "史实",
+          "source": "古诺斯 draugr(\"回魂尸\")；《格雷蒂斯萨迦》"
+        },
+        {
+          "w": "墓",
+          "cn": "墓",
+          "meaning": "墓中尸鬼冠字 (haugbui)",
+          "confidence": "史实",
+          "source": "古诺斯 haugbúi(\"冢居者\")；《格雷蒂斯萨迦》墓战"
+        },
+        {
+          "w": "狼",
+          "cn": "狼",
+          "meaning": "巨狼 vargr/úlfr 冠字（神话层）",
+          "confidence": "史实",
+          "source": "古诺斯 vargr(\"狼/荒原狼\")；Fenrir"
+        },
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "巨蛇 ormr 冠字（神话层）",
+          "confidence": "史实",
+          "source": "古诺斯 ormr(\"蛇/虫\")；Jörmungandr"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "巨龙 dreki 冠字（神话层）",
+          "confidence": "史实",
+          "source": "古诺斯 dreki(\"龙\")；Fáfnir"
+        },
+        {
+          "w": "海",
+          "cn": "海",
+          "meaning": "海怪 hafgufa 冠字（文献层）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hafgufa(\"海雾/海怪\")；《Ørvar-Odds saga》海怪"
+        },
+        {
+          "w": "鲸",
+          "cn": "鲸",
+          "meaning": "巨鲸 hafgufa 冠字（传说层）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hvalr(\"鲸\")；海怪母题"
+        },
+        {
+          "w": "犬",
+          "cn": "犬",
+          "meaning": "冥犬 Garmr 冠字（神话层）",
+          "confidence": "史实",
+          "source": "诗体《埃达·格里姆尼尔语录》；Garmr"
+        },
+        {
+          "w": "马",
+          "cn": "马",
+          "meaning": "八足天 Sleipnir 冠字（神话层）",
+          "confidence": "史实",
+          "source": "散文《埃达》；Sleipnir 八足马斯莱普尼尔"
+        },
+        {
+          "w": "鹿",
+          "cn": "鹿",
+          "meaning": "圣鹿 Eikþyrnir 冠字（神话层）",
+          "confidence": "通识·待核对",
+          "source": "诗体《埃达·格里姆尼尔语录》；Eikþyrnir"
+        },
+        {
+          "w": "猪",
+          "cn": "猪",
+          "meaning": "金鬃猪 Gullinbursti 冠字（神话层）",
+          "confidence": "通识·待核对",
+          "source": "散文《埃达·诗集语法》；Freyr 的猪"
+        },
+        {
+          "w": "牛",
+          "cn": "牛",
+          "meaning": "原初巨牛 Auðumbla 冠字（神话层）",
+          "confidence": "通识·待核对",
+          "source": "散文《埃达·欺骗古鲁》；Auðumbla"
+        },
+        {
+          "w": "鹰",
+          "cn": "鹰",
+          "meaning": "维德佛尔尼尔之鹰 Veðrfölnir 冠字（神话层）",
+          "confidence": "通识·待核对",
+          "source": "散文《埃达·欺骗古鲁》；世界树顶端之鹰"
+        },
+        {
+          "w": "隼",
+          "cn": "隼",
+          "meaning": "芙蕾雅之隼羽饰 Valshamr 冠字（神话层）",
+          "confidence": "通识·待核对",
+          "source": "散文《埃达》；Freyja 隼羽衣"
+        },
+        {
+          "w": "鸦",
+          "cn": "鸦",
+          "meaning": "奥丁双鸦 Huginn/Muninn 冠字（神话层）",
+          "confidence": "史实",
+          "source": "诗体《埃达·高 metadata语录》第 19 句"
+        },
+        {
+          "w": "矮人",
+          "cn": "矮人",
+          "meaning": "矮人 dvergr 冠字（神话层）",
+          "confidence": "史实",
+          "source": "诗体《埃达·沃洛斯帕》矮人名录；dvergar"
+        },
+        {
+          "w": "精灵",
+          "cn": "精灵",
+          "meaning": "精灵 álfr 冠字（神话层）",
+          "confidence": "史实",
+          "source": "古诺斯 álfr(\"精灵\")；光精灵/暗精灵"
+        },
+        {
+          "w": "光",
+          "cn": "光",
+          "meaning": "光精灵 ljósálfr 冠字（神话层）",
+          "confidence": "史实",
+          "source": "散文《埃达·欺骗古鲁》；ljósálfar"
+        },
+        {
+          "w": "暗",
+          "cn": "暗",
+          "meaning": "暗精灵 dökkálfr 冠字（神话层）",
+          "confidence": "通识·待核对",
+          "source": "散文《埃达·欺骗古鲁》；dökkálfar"
+        },
+        {
+          "w": "穴",
+          "cn": "穴",
+          "meaning": "穴居矮人/巨人冠字 (hellir)",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hellir(\"洞\")；穴居者"
+        },
+        {
+          "w": "岩",
+          "cn": "岩",
+          "meaning": "岩居矮人/山精冠字（berg）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 berg(\"岩\")；岩居者"
+        },
+        {
+          "w": "林",
+          "cn": "林",
+          "meaning": "林妖 skogsrå 冠字（后期民俗层）",
+          "confidence": "通识·待核对",
+          "source": "瑞典/北欧民间 skogsrå(\"林女\")；后期传说层"
+        },
+        {
+          "w": "水",
+          "cn": "水",
+          "meaning": "水妖 näck 冠字（后期民俗层）",
+          "confidence": "通识·待核对",
+          "source": "北欧民间 näck(水妖)；后期传说层"
+        },
+        {
+          "w": "海妖",
+          "cn": "海妖",
+          "meaning": "海妖 sjörå 冠字（后期民俗层）",
+          "confidence": "通识·待核对",
+          "source": "北欧民间 sjörå(\"海女\")；后期传说层"
+        },
+        {
+          "w": "家",
+          "cn": "家",
+          "meaning": "家宅精灵 tomte/nisse 冠字（后期民俗层）",
+          "confidence": "通识·待核对",
+          "source": "北欧民间 tomte/nisse；后期民俗层"
+        },
+        {
+          "w": "疫",
+          "cn": "疫",
+          "meaning": "疫妖/pest 冠字（后期民俗层）",
+          "confidence": "推测",
+          "source": "北欧民间疫病精灵；后期民俗层"
+        },
+        {
+          "w": "影",
+          "cn": "影",
+          "meaning": "影妖/黑妖冠字（hattill）",
+          "confidence": "推测",
+          "source": "北欧民间阴影妖；后期民俗层"
+        },
+        {
+          "w": "报",
+          "cn": "报",
+          "meaning": "复仇尸鬼 aptrganga 冠字（文献层）",
+          "confidence": "史实",
+          "source": "古诺斯 aptrganga(\"回行者\")；《格雷蒂斯萨迦》"
+        },
+        {
+          "w": "噬",
+          "cn": "噬",
+          "meaning": "吞噬兽冠字（Gríðr 类）",
+          "confidence": "推测",
+          "source": "古诺斯 gráta(\"噬\")；巨兽命名"
+        },
+        {
+          "w": "千",
+          "cn": "千",
+          "meaning": "千手/千眼巨兽冠字（mythic 复合）",
+          "confidence": "推测",
+          "source": "北欧神话多肢巨物；伊米尔肢体化生"
+        },
+        {
+          "w": "九",
+          "cn": "九",
+          "meaning": "九界/九尾冠字（Nornir 三女神，非怪物）",
+          "confidence": "推测",
+          "source": "诗体《埃达·沃洛斯帕》；九界母题"
+        }
+      ]
+    },
+    "monsterTail": {
+      "confidence": "通识·待核对",
+      "source": "北欧民间蛛妖；后期民俗层；古诺斯 Sleipnir；八足马；古诺斯 Surtr；火巨人；古诺斯 aptrganga；古诺斯 aptrganga；鬼魂；古诺斯 arn(\"鹰\")；神鸟；古诺斯 bergrisi；古诺斯 draugr；《格雷蒂斯萨迦》；古诺斯 dreki；Fáfnir；古诺斯 dvergr；dvergar；古诺斯 dyr(\"兽\")；古诺斯 fiskr；巨鱼；古诺斯 garmr(\"犬\")；Garmr；古诺斯 gýgr(\"女巨人\")；萨迦女巨人；古诺斯 gýgr；女巨人；古诺斯 hafgufa；古诺斯 haugbúi；古诺斯 hrímþurs；hrímþursar；古诺斯 hvalr；古诺斯 jötunn；巨人形；古诺斯 jötunn；霜巨人；古诺斯 ormr；Jörmungandr；古诺斯 ormr；蛀根蛇；古诺斯 tröll(\"巨怪\")；tröll 复数；古诺斯 vargr；Fenrir；古诺斯 vættir(\"灵/精\")；landvættir 土地灵；古诺斯 vættir；北欧民间 rå；古诺斯 álfr；古诺斯 álfr；精怪；古诺斯 复合巨兽命名；散文《埃达》dökkálfar；散文《埃达》ljósálfar",
+      "entries": [
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "龙属尾缀（dreki）",
+          "confidence": "史实",
+          "source": "古诺斯 dreki；Fáfnir"
+        },
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "蛇属尾缀（ormr）",
+          "confidence": "史实",
+          "source": "古诺斯 ormr；Jörmungandr"
+        },
+        {
+          "w": "狼",
+          "cn": "狼",
+          "meaning": "狼属尾缀（úlfr/vargr）",
+          "confidence": "史实",
+          "source": "古诺斯 vargr；Fenrir"
+        },
+        {
+          "w": "巨人",
+          "cn": "巨人",
+          "meaning": "巨人属尾缀（jötunn）",
+          "confidence": "史实",
+          "source": "古诺斯 jötunn；霜巨人"
+        },
+        {
+          "w": "霜巨人",
+          "cn": "霜巨人",
+          "meaning": "霜巨人尾缀（hrímþurs）",
+          "confidence": "史实",
+          "source": "古诺斯 hrímþurs；hrímþursar"
+        },
+        {
+          "w": "山巨人",
+          "cn": "山巨人",
+          "meaning": "山巨人尾缀（bergrisi）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 bergrisi"
+        },
+        {
+          "w": "火巨人",
+          "cn": "火巨人",
+          "meaning": "火巨人尾缀（surts\")",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 Surtr；火巨人"
+        },
+        {
+          "w": "女巨人",
+          "cn": "女巨人",
+          "meaning": "女巨人尾缀（gýgr/gygjar）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 gýgr(\"女巨人\")；萨迦女巨人"
+        },
+        {
+          "w": "矮人",
+          "cn": "矮人",
+          "meaning": "矮人属尾缀（dvergr）",
+          "confidence": "史实",
+          "source": "古诺斯 dvergr；dvergar"
+        },
+        {
+          "w": "精灵",
+          "cn": "精灵",
+          "meaning": "精灵属尾缀（álfr）",
+          "confidence": "史实",
+          "source": "古诺斯 álfr"
+        },
+        {
+          "w": "光精灵",
+          "cn": "光精灵",
+          "meaning": "光精灵尾缀（ljósálfr）",
+          "confidence": "史实",
+          "source": "散文《埃达》ljósálfar"
+        },
+        {
+          "w": "暗精灵",
+          "cn": "暗精灵",
+          "meaning": "暗精灵尾缀（dökkálfr）",
+          "confidence": "通识·待核对",
+          "source": "散文《埃达》dökkálfar"
+        },
+        {
+          "w": "尸鬼",
+          "cn": "尸鬼",
+          "meaning": "回魂尸尾缀（draugr）",
+          "confidence": "史实",
+          "source": "古诺斯 draugr；《格雷蒂斯萨迦》"
+        },
+        {
+          "w": "墓鬼",
+          "cn": "墓鬼",
+          "meaning": "冢居者尾缀（haugbui）",
+          "confidence": "史实",
+          "source": "古诺斯 haugbúi"
+        },
+        {
+          "w": "行尸",
+          "cn": "行尸",
+          "meaning": "回行者尾缀（aptrganga）",
+          "confidence": "史实",
+          "source": "古诺斯 aptrganga"
+        },
+        {
+          "w": "海怪",
+          "cn": "海怪",
+          "meaning": "海怪尾缀（hafgufa）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hafgufa"
+        },
+        {
+          "w": "巨兽",
+          "cn": "巨兽",
+          "meaning": "巨兽尾缀（imo muni）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 复合巨兽命名"
+        },
+        {
+          "w": "兽",
+          "cn": "兽",
+          "meaning": "野兽尾缀（dyr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 dyr(\"兽\")"
+        },
+        {
+          "w": "怪",
+          "cn": "怪",
+          "meaning": "妖怪尾缀（tröll）",
+          "confidence": "史实",
+          "source": "古诺斯 tröll(\"巨怪\")；tröll 复数"
+        },
+        {
+          "w": "鬼",
+          "cn": "鬼",
+          "meaning": "鬼魂尾缀（spøkelse/afturganga）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 aptrganga；鬼魂"
+        },
+        {
+          "w": "灵",
+          "cn": "灵",
+          "meaning": "灵物尾缀（vættir）",
+          "confidence": "史实",
+          "source": "古诺斯 vættir(\"灵/精\")；landvættir 土地灵"
+        },
+        {
+          "w": "妖",
+          "cn": "妖",
+          "meaning": "妖精尾缀（vættir/rå）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 vættir；北欧民间 rå"
+        },
+        {
+          "w": "精",
+          "cn": "精",
+          "meaning": "精灵尾缀（álfr/vættr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 álfr；精怪"
+        },
+        {
+          "w": "犬",
+          "cn": "犬",
+          "meaning": "魔犬尾缀（Garmr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 garmr(\"犬\")；Garmr"
+        },
+        {
+          "w": "马",
+          "cn": "马",
+          "meaning": "神马尾缀（Sleipnir）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 Sleipnir；八足马"
+        },
+        {
+          "w": "鸟",
+          "cn": "鸟",
+          "meaning": "神鸟尾缀（arfr/hrafn）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 arn(\"鹰\")；神鸟"
+        },
+        {
+          "w": "鱼",
+          "cn": "鱼",
+          "meaning": "巨鱼尾缀（fiskr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 fiskr；巨鱼"
+        },
+        {
+          "w": "鲸",
+          "cn": "鲸",
+          "meaning": "巨鲸尾缀（hvalr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hvalr"
+        },
+        {
+          "w": "虫",
+          "cn": "虫",
+          "meaning": "蛀根巨虫尾缀（Níðhöggr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 ormr；蛀根蛇"
+        },
+        {
+          "w": "蛛",
+          "cn": "蛛",
+          "meaning": "巨蛛尾缀（rönd）",
+          "confidence": "推测",
+          "source": "北欧民间蛛妖；后期民俗层"
+        },
+        {
+          "w": "人",
+          "cn": "人",
+          "meaning": "巨人人形尾缀（jötunn）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 jötunn；巨人形"
+        },
+        {
+          "w": "妇",
+          "cn": "妇",
+          "meaning": "女巨/女妖尾缀（gýgr/rå）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 gýgr；女巨人"
+        }
+      ]
+    },
+    "placeTail": {
+      "confidence": "通识·待核对",
+      "source": "古诺斯 akr；古诺斯 borg；古诺斯 brú(\"桥\")；如尼石桥碑；古诺斯 búð；集会棚；古诺斯 býr；瑞典 -by 地名；古诺斯 dalr；古诺斯 eng；古诺斯 ey；古诺斯 fell/fjall；古诺斯 fjǫrðr；古诺斯 foss(\"瀑\")；挪威/冰岛 foss 地名；古诺斯 gata(\"街\")；城镇街；古诺斯 haugr；Gokstad 墓 haugr；古诺斯 haugr；船墓 haugr；古诺斯 heiðr；古诺斯 hof；异教神庙；古诺斯 höfn；古诺斯 höll；贵族厅；古诺斯 hús(\"屋\")；北欧 hus 地名；古诺斯 jǫkull；古诺斯 kaupang；考庞 Kaupang；古诺斯 kaupstaðr；古诺斯 kirkja；乌尔内斯木教堂；古诺斯 kot(\"小屋\")；英格兰 -cott；古诺斯 leið(\"路\")；Norðrvegr(挪威路)；古诺斯 lind；泉；古诺斯 mǫrk(\"林/荒\")；挪威 Møre 等；古诺斯 sandr；古诺斯 skógr；古诺斯 steinn；古诺斯 strönd；古诺斯 tindr(\"峰\")；挪威 tind 地名；古诺斯 torg(\"市场\")；北欧 torg；古诺斯 vatn；古诺斯 vé；圣所；古诺斯 vík；古诺斯 á/elfr；古诺斯 þing；平韦利尔 Þingvellir；古诺斯 þorp；如尼石；Rök 石",
+      "entries": [
+        {
+          "w": "峡",
+          "cn": "峡",
+          "meaning": "峡湾尾缀（fjǫrðr）",
+          "confidence": "史实",
+          "source": "古诺斯 fjǫrðr"
+        },
+        {
+          "w": "湾",
+          "cn": "湾",
+          "meaning": "小湾尾缀（vík）",
+          "confidence": "史实",
+          "source": "古诺斯 vík"
+        },
+        {
+          "w": "岛",
+          "cn": "岛",
+          "meaning": "岛屿尾缀（ey）",
+          "confidence": "史实",
+          "source": "古诺斯 ey"
+        },
+        {
+          "w": "山",
+          "cn": "山",
+          "meaning": "山地尾缀（fell/fjall）",
+          "confidence": "史实",
+          "source": "古诺斯 fell/fjall"
+        },
+        {
+          "w": "谷",
+          "cn": "谷",
+          "meaning": "谷地尾缀（dalr）",
+          "confidence": "史实",
+          "source": "古诺斯 dalr"
+        },
+        {
+          "w": "河",
+          "cn": "河",
+          "meaning": "河流尾缀（á/elfr）",
+          "confidence": "史实",
+          "source": "古诺斯 á/elfr"
+        },
+        {
+          "w": "湖",
+          "cn": "湖",
+          "meaning": "湖泊尾缀（vatn）",
+          "confidence": "史实",
+          "source": "古诺斯 vatn"
+        },
+        {
+          "w": "林",
+          "cn": "林",
+          "meaning": "林地尾缀（skógr）",
+          "confidence": "史实",
+          "source": "古诺斯 skógr"
+        },
+        {
+          "w": "原",
+          "cn": "原",
+          "meaning": "荒野尾缀（heiðr）",
+          "confidence": "史实",
+          "source": "古诺斯 heiðr"
+        },
+        {
+          "w": "荒",
+          "cn": "荒",
+          "meaning": "密林荒地尾缀（mǫrk）",
+          "confidence": "史实",
+          "source": "古诺斯 mǫrk(\"林/荒\")；挪威 Møre 等"
+        },
+        {
+          "w": "沙",
+          "cn": "沙",
+          "meaning": "沙地尾缀（sandr）",
+          "confidence": "史实",
+          "source": "古诺斯 sandr"
+        },
+        {
+          "w": "滩",
+          "cn": "滩",
+          "meaning": "海滩尾缀（strönd）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 strönd"
+        },
+        {
+          "w": "港",
+          "cn": "港",
+          "meaning": "港湾尾缀（höfn）",
+          "confidence": "史实",
+          "source": "古诺斯 höfn"
+        },
+        {
+          "w": "埠",
+          "cn": "埠",
+          "meaning": "商埠尾缀（kaupang）",
+          "confidence": "史实",
+          "source": "古诺斯 kaupang；考庞 Kaupang"
+        },
+        {
+          "w": "镇",
+          "cn": "镇",
+          "meaning": "商镇尾缀（kaupstaðr）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 kaupstaðr"
+        },
+        {
+          "w": "堡",
+          "cn": "堡",
+          "meaning": "堡城尾缀（borg）",
+          "confidence": "史实",
+          "source": "古诺斯 borg"
+        },
+        {
+          "w": "营",
+          "cn": "营",
+          "meaning": "营帐尾缀（búð）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 búð；集会棚"
+        },
+        {
+          "w": "村",
+          "cn": "村",
+          "meaning": "村落尾缀（þorp）",
+          "confidence": "史实",
+          "source": "古诺斯 þorp"
+        },
+        {
+          "w": "庄",
+          "cn": "庄",
+          "meaning": "农庄尾缀（býr）",
+          "confidence": "史实",
+          "source": "古诺斯 býr；瑞典 -by 地名"
+        },
+        {
+          "w": "田",
+          "cn": "田",
+          "meaning": "田地尾缀（akr）",
+          "confidence": "史实",
+          "source": "古诺斯 akr"
+        },
+        {
+          "w": "草",
+          "cn": "草",
+          "meaning": "草甸尾缀（eng）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 eng"
+        },
+        {
+          "w": "丘",
+          "cn": "丘",
+          "meaning": "冢丘尾缀（haugr）",
+          "confidence": "史实",
+          "source": "古诺斯 haugr；Gokstad 墓 haugr"
+        },
+        {
+          "w": "峰",
+          "cn": "峰",
+          "meaning": "山峰尾缀（tindr）",
+          "confidence": "史实",
+          "source": "古诺斯 tindr(\"峰\")；挪威 tind 地名"
+        },
+        {
+          "w": "石",
+          "cn": "石",
+          "meaning": "石地尾缀（steinn）",
+          "confidence": "史实",
+          "source": "古诺斯 steinn"
+        },
+        {
+          "w": "碑",
+          "cn": "碑",
+          "meaning": "如尼碑尾缀（rúnasteinn）",
+          "confidence": "史实",
+          "source": "如尼石；Rök 石"
+        },
+        {
+          "w": "坟",
+          "cn": "坟",
+          "meaning": "坟冢尾缀（haugr）",
+          "confidence": "史实",
+          "source": "古诺斯 haugr；船墓 haugr"
+        },
+        {
+          "w": "泉",
+          "cn": "泉",
+          "meaning": "泉尾缀（lind）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 lind；泉"
+        },
+        {
+          "w": "瀑",
+          "cn": "瀑",
+          "meaning": "瀑布尾缀（foss）",
+          "confidence": "史实",
+          "source": "古诺斯 foss(\"瀑\")；挪威/冰岛 foss 地名"
+        },
+        {
+          "w": "冰",
+          "cn": "冰",
+          "meaning": "冰川尾缀（jǫkull）",
+          "confidence": "史实",
+          "source": "古诺斯 jǫkull"
+        },
+        {
+          "w": "桥",
+          "cn": "桥",
+          "meaning": "桥尾缀（brú）",
+          "confidence": "史实",
+          "source": "古诺斯 brú(\"桥\")；如尼石桥碑"
+        },
+        {
+          "w": "路",
+          "cn": "路",
+          "meaning": "航路尾缀（leið）",
+          "confidence": "史实",
+          "source": "古诺斯 leið(\"路\")；Norðrvegr(挪威路)"
+        },
+        {
+          "w": "街",
+          "cn": "街",
+          "meaning": "街道尾缀（gata）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 gata(\"街\")；城镇街"
+        },
+        {
+          "w": "市",
+          "cn": "市",
+          "meaning": "集市尾缀（torg）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 torg(\"市场\")；北欧 torg"
+        },
+        {
+          "w": "集",
+          "cn": "集",
+          "meaning": "集会地尾缀（þing）",
+          "confidence": "史实",
+          "source": "古诺斯 þing；平韦利尔 Þingvellir"
+        },
+        {
+          "w": "厅",
+          "cn": "厅",
+          "meaning": "大厅尾缀（höll）",
+          "confidence": "史实",
+          "source": "古诺斯 höll；贵族厅"
+        },
+        {
+          "w": "屋",
+          "cn": "屋",
+          "meaning": "屋舍尾缀（hús）",
+          "confidence": "史实",
+          "source": "古诺斯 hús(\"屋\")；北欧 hus 地名"
+        },
+        {
+          "w": "舍",
+          "cn": "舍",
+          "meaning": "村舍尾缀（kot）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 kot(\"小屋\")；英格兰 -cott"
+        },
+        {
+          "w": "寺",
+          "cn": "寺",
+          "meaning": "教堂尾缀（kirkja）",
+          "confidence": "史实",
+          "source": "古诺斯 kirkja；乌尔内斯木教堂"
+        },
+        {
+          "w": "庙",
+          "cn": "庙",
+          "meaning": "神庙尾缀（hof）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 hof；异教神庙"
+        },
+        {
+          "w": "坛",
+          "cn": "坛",
+          "meaning": "圣坛尾缀（vé）",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 vé；圣所"
+        }
+      ]
+    }
+  },
+  "historical": [
+    {
+      "name": "索尔斯坦",
+      "original": "Þorsteinn",
+      "category": "person",
+      "era": "维京时代",
+      "meaning": "Þor-（雷神Þórr）＋steinn（石头）＝\"索尔之石\"，极常见人名。【事实】",
+      "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions",
+      "confidence": "史实"
+    },
+    {
+      "name": "西格德",
+      "original": "Sigurðr",
+      "category": "person",
+      "era": "维京时代",
+      "meaning": "Sig-（sigr\"胜利\"）＋-vǫrðr（守护）＝\"胜利的守护者\"；挪威王室常用名。【事实】",
+      "source": "https://lorenamer.com/blog/how-vikings-named-their-children/",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿斯格德",
+      "original": "Ásgerðr",
+      "category": "person",
+      "era": "维京时代（女）",
+      "meaning": "Ás-（ǫ́ss\"神，阿萨神族\"）＋-gerðr（围栏、保护）＝\"神所护围的\"。【事实】",
+      "source": "https://lorenamer.com/blog/how-vikings-named-their-children/",
+      "confidence": "史实"
+    },
+    {
+      "name": "金发哈拉尔德",
+      "original": "Haraldrhárfagri",
+      "category": "person",
+      "era": "维京时代（约850–932）",
+      "meaning": "Haraldr：Har-（\"军队/民众\"，与日耳曼语 *harja-\"军队\"同源）＋-valdr（\"统治者\"）＝\"军队统治者\"；绰号 hár-fagri = hár（头发）＋fagri（美丽）＝\"金发\"。【事实】",
+      "source": "https://www.medievalists.net/2023/06/517-viking-nicknames/",
+      "confidence": "史实"
+    },
+    {
+      "name": "血斧埃里克",
+      "original": "Eiríkrblóðøx",
+      "category": "person",
+      "era": "维京时代（约930–954）",
+      "meaning": "Eiríkr：Ei-（ei\"永远\"，与拉丁语 aevum 同源）＋-ríkr（\"统治者、强大\"）＝\"永远的统治者\"；绰号 blóð-øx = blóð（血）＋øx（斧）＝\"血斧\"。【事实】",
+      "source": "https://vikingsbrand.co/blogs/norse-news/viking-bynames-nicknames",
+      "confidence": "史实"
+    },
+    {
+      "name": "奥拉夫",
+      "original": "Óláfr",
+      "category": "person",
+      "era": "维京时代–中世纪",
+      "meaning": "词源多解释：或为 Anu-（先祖神？）＋-leifr（遗产、后代）＝\"先祖的遗产\"；基督教化后因圣奥拉夫而成为挪威最常见王名。【学术推测/词源不确定】",
+      "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions",
+      "confidence": "史实"
+    },
+    {
+      "name": "哈康",
+      "original": "Hákon",
+      "category": "person",
+      "era": "维京时代–中世纪",
+      "meaning": "Hái-（\"高大、崇高\"？或与 hár\"头发\"相关）＋-konr（\"氏族、子嗣\"，与 konungr\"王\"同源）＝\"崇高的子嗣\"。【学术推测】",
+      "source": "https://www.norsegods.org/texts/rigsthula",
+      "confidence": "史实"
+    },
+    {
+      "name": "博尔维尔克",
+      "original": "Bǫlverkr",
+      "category": "person",
+      "era": "维京时代",
+      "meaning": "Bǫl-（\"厄运、恶\"，与德语 Übel 同源）＋-verkr（\"工作者、执行者\"）＝\"作恶者\"；神话中奥丁曾化名 Bǫlverkr。【事实】",
+      "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions",
+      "confidence": "史实"
+    },
+    {
+      "name": "贡希尔德",
+      "original": "Gunnhildr",
+      "category": "person",
+      "era": "维京时代（女）",
+      "meaning": "Gunn-（gunnr\"战斗\"）＋-hildr（\"战斗\"）＝\"战斗-战斗\"；双素名中两要素语义重复是常见现象（dithematic 不要求两要素逻辑互补）。【事实】",
+      "source": "https://kenningnames.com/viking/",
+      "confidence": "史实"
+    },
+    {
+      "name": "挪威",
+      "original": "Nóregr",
+      "category": "country",
+      "era": "维京时代起",
+      "meaning": "主流观点：*Norð(r)vegr = norðr（北）＋vegr（路、航路）＝\"向北的航路\"，原指沿挪威西海岸的航线，后转指土地与王国。另有少数说：nór =\"峡湾\"，但主流不接受。【学术推测：主流观点】",
+      "source": "https://www.abdn.ac.uk/staffpages/uploads/his237/2.2%20Brink.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "西方路",
+      "original": "Vestrvegr",
+      "category": "country",
+      "era": "维京时代",
+      "meaning": "与 Norðvegr 平行的地理概念：Vestrvegr 指不列颠群岛方向，Austrvegr 指波罗的海方向，Suðrvegr 指大陆方向。【事实】",
+      "source": "https://www.abdn.ac.uk/staffpages/uploads/his237/2.2%20Brink.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "约尔维克",
+      "original": "Jórvík",
+      "category": "country",
+      "era": "维京时代（866–954）",
+      "meaning": "古诺斯语对约克城的称呼；为罗马名 Eboracum 的诺斯语化：Jór-（<Ebor-）＋-vík（海湾）＝\"约尔海湾\"。【事实/学术推测】",
+      "source": "https://thevikingherald.com/article/the-norse-imprint-how-to-spot-a-viking-place-name/658",
+      "confidence": "史实"
+    },
+    {
+      "name": "都柏林",
+      "original": "Dyflin",
+      "category": "country",
+      "era": "维京时代（9–10世纪）",
+      "meaning": "古诺斯语对爱尔兰 Dublin（爱尔兰语 Dubhlinn\"黑池\"）的转写；诺斯人在此建立海上王国。【事实】",
+      "source": "https://www.viking.no/e/heritage/eplacenames.htm",
+      "confidence": "史实"
+    },
+    {
+      "name": "北海帝国",
+      "original": "Knútlingaveldi",
+      "category": "country",
+      "era": "中世纪（1397起）",
+      "meaning": "卡尔马联盟以瑞典小城 Kalmar（会议地点）命名；该时代已属中世纪拉丁-丹麦行政语，非纯古诺斯语。【事实】",
+      "source": "https://webharvest.gov/congress112th/20130104211221/http:/en.wikipedia.org/wiki/Norway",
+      "confidence": "史实"
+    },
+    {
+      "name": "西福尔",
+      "original": "Vestfold",
+      "category": "country",
+      "era": "维京时代诸小王国",
+      "meaning": "统一前挪威西海岸诸小王国（småriki）地名：Agðir（Agder）、Rygir（Rogaland\"Rygir 人的土地\"）、Vest-fjǫrðr（Vestfold\"西峡湾地\"）。【事实】",
+      "source": "https://www.uis.no/nb/forskning/utlendingar-gjorde-norge-til-norge",
+      "confidence": "史实"
+    },
+    {
+      "name": "维京人",
+      "original": "Víkingr",
+      "category": "country",
+      "era": "维京时代",
+      "meaning": "\"Viking\" 词源多解释：或与 vík（海湾）相关＝\"来自海湾者\"；或与 víkja（离开、远行）相关＝\"远行出走者\"；主流未定论。【学术推测/词源不确定】",
+      "source": "https://www.etymonline.com/search?q=norse%20mythology&type=3",
+      "confidence": "史实"
+    },
+    {
+      "name": "奥斯陆",
+      "original": "Óslo",
+      "category": "place",
+      "era": "中世纪（约1040起）",
+      "meaning": "词源多解释并列：(1) Ás-（áss\"山、丘\"）＋lo（lœkr\"小河/草地\"）＝\"丘边草地\"；(2) Ás-（ǫ́ss\"神\"）＋lo＝\"神之草地\"；现代语言学倾向第一种，未定论。【学术推测/词源不确定】",
+      "source": "https://www.hyperlinked.wiki/wiki.php?slug=Capital_of_Norway",
+      "confidence": "史实"
+    },
+    {
+      "name": "斯塔万格",
+      "original": "Stafangr",
+      "category": "place",
+      "era": "维京时代–中世纪",
+      "meaning": "Staf-（stafr\"柱、桩\"）＋-angr（峡湾/小海湾）＝\"柱状海湾\"（指 Vågen 海湾狭长如柱）。【学术推测】",
+      "source": "https://www.uis.no/nb/forskning/utlendingar-gjorde-norge-til-norge",
+      "confidence": "史实"
+    },
+    {
+      "name": "博尔贡",
+      "original": "Borgund",
+      "category": "place",
+      "era": "中世纪",
+      "meaning": "Borg-（borg\"堡垒、山堡\"）＋-und（地点后缀）＝\"堡垒之地\"。【事实】",
+      "source": "https://www.viking.no/e/heritage/eplacenames.htm",
+      "confidence": "史实"
+    },
+    {
+      "name": "议会原",
+      "original": "Þingvǫllr",
+      "category": "place",
+      "era": "维京时代（930起）",
+      "meaning": "Þing（议会）＋vǫllr（草地、平原）＝\"议会之原\"；挪威本土也有大量 Þing- 地名（如 Tingvoll），标示古代集会地点。【事实】",
+      "source": "https://www.norsegods.org/texts/rigsthula",
+      "confidence": "史实"
+    },
+    {
+      "name": "奥丁",
+      "original": "Óðinn",
+      "category": "deity",
+      "era": "维京时代",
+      "meaning": "原始日耳曼语 *Wōðanaz（古英语 Wōden、古高地德语 Wuotan），与 óðr（\"狂怒、灵感、诗\"）同源；意为\"狂怒之主\"或\"灵感之主\"。星期三（Wednesday）即 Wōden's day。【事实】",
+      "source": "https://www.etymonline.com/tw/word/Odin",
+      "confidence": "史实"
+    },
+    {
+      "name": "索尔",
+      "original": "Þórr",
+      "category": "deity",
+      "era": "维京时代",
+      "meaning": "原始日耳曼语 *Þunraz（古英语 Þunor、古高地德语 Donar）＝\"雷霆\"；与拉丁语 tonare（打雷）同源。星期四（Thursday）即 Þórsdagr。【事实】",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Thor",
+      "confidence": "史实"
+    },
+    {
+      "name": "提尔",
+      "original": "Týr",
+      "category": "deity",
+      "era": "维京时代",
+      "meaning": "原始日耳曼语 *Tīwaz，与印欧语 *deywós（\"光明之神\"，对应希腊 Zeus、拉丁 Iuppiter、梵语 Dyauṣ）同源；在北欧神话中退化为战神/正义神。【事实】",
+      "source": "https://www.etymonline.com/search?q=norse%20mythology&type=3",
+      "confidence": "史实"
+    },
+    {
+      "name": "弗雷",
+      "original": "Freyr",
+      "category": "deity",
+      "era": "维京时代",
+      "meaning": "Freyr 原义即\"老爷、主宰者\"（与古英语 frēa 同源）；Freyja = \"女主、贵妇\"；二者为兄妹，属 Vanir 神族。【事实】",
+      "source": "https://www.norsegods.org/texts/rigsthula",
+      "confidence": "史实"
+    },
+    {
+      "name": "洛基",
+      "original": "Loki",
+      "category": "deity",
+      "era": "维京时代",
+      "meaning": "词源不确定；或与 hug-（\"心智\"）相关，或与 ǫl（\"缠绕\"）相关；主流未定论。【词源不确定】",
+      "source": "https://genname.io/gen/viking-names/viking-name-meanings-and-traditions",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿萨神族",
+      "original": "Áss",
+      "category": "deity",
+      "era": "维京时代",
+      "meaning": "原始日耳曼语 *ansuz，卢恩字母 ᚨ 即其形；与印度-伊朗语 *asura（\"主、神\"）同源；Ás- 为人名高频前缀（Ás-gerðr, Ás-...）。【事实】",
+      "source": "https://lorenamer.com/blog/how-vikings-named-their-children/",
+      "confidence": "史实"
+    },
+    {
+      "name": "国王",
+      "original": "Konungr",
+      "category": "deity",
+      "era": "维京时代",
+      "meaning": "原始日耳曼语 *kuningaz，与 kúnni（\"氏族、亲属\"）同源；神话 Rígsþula 中 Konr ungr（\"年轻的子嗣\"）为其词源神话解释。【事实/民间词源混合】",
+      "source": "https://www.norsegods.org/texts/rigsthula",
+      "confidence": "史实"
+    },
+    {
+      "name": "吟唱诗人",
+      "original": "Skald",
+      "category": "deity",
+      "era": "维京时代",
+      "meaning": "古诺斯语 skald；指冰岛/挪威宫廷诗人，以复杂隐喻（kenningar）作诗赞颂君主。【事实】",
+      "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/",
+      "confidence": "史实"
+    },
+    {
+      "name": "自由农",
+      "original": "Bóndi",
+      "category": "deity",
+      "era": "维京时代",
+      "meaning": "Rígsþula 神话中 Heimdall（化名 Ríg）三子：Þræll（奴隶）、Karl（自由农）、Jarl（贵族），对应社会三阶层。Karl 亦为常见男性人名。【事实/民间词源混合】",
+      "source": "https://www.norsegods.org/texts/rigsthula",
+      "confidence": "史实"
+    },
+    {
+      "name": "雅尔",
+      "original": "Jarl",
+      "category": "deity",
+      "era": "维京时代",
+      "meaning": "原始日耳曼语 *erlaz；与古英语 eorl（\"勇士、贵族\"）同源，后演变为英语 earl（伯爵）。【事实】",
+      "source": "https://talesofvalhalla.com/blogs/tales-of-valhalla-norse-mythology/more-than-jarls-and-thralls-decoding-the-viking-ranking-system",
+      "confidence": "史实"
+    },
+    {
+      "name": "议会",
+      "original": "Þing",
+      "category": "deity",
+      "era": "维京时代起",
+      "meaning": "古诺斯语 þing = 公众集会、法庭；与古英语 þing（\"事务\"）同源，现代英语 thing 即由此来。冰岛 Alþingi（930年）为欧洲最老议会之一。【事实】",
+      "source": "https://www.norsegods.org/texts/rigsthula",
+      "confidence": "史实"
+    },
+    {
+      "name": "圣奥拉夫二世",
+      "original": "Óláfrinnhelgi",
+      "category": "deity",
+      "era": "中世纪（约995–1030）",
+      "meaning": "Óláfr Haraldsson，1030年 Stiklestad 战死后被封圣，为挪威主保圣人；其名成为中世纪挪威王名层核心。【事实】",
+      "source": "https://www.norsegods.org/texts/rigsthula",
+      "confidence": "史实"
+    },
+    {
+      "name": "首领",
+      "original": "Hersir",
+      "category": "org",
+      "era": "维京时代",
+      "meaning": "词源不确定；或与 herja（\"率军侵袭\"）相关，为地区级军事首领。【学术推测】",
+      "source": "https://forum.paradoxplaza.com/forum/threads/ck3-community-title-project-and-character-name-packs.1415003/page-14",
+      "confidence": "史实"
+    },
+    {
+      "name": "王家卫队",
+      "original": "Hirð",
+      "category": "org",
+      "era": "维京时代–中世纪",
+      "meaning": "古诺斯语 hirð = 国王扈从、近卫队；与 hertoga（\"公爵\"，英语 duke 的远祖）相关。【事实】",
+      "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/",
+      "confidence": "史实"
+    },
+    {
+      "name": "地方行政官",
+      "original": "Landvissi",
+      "category": "org",
+      "era": "中世纪",
+      "meaning": "挪威中世纪王室的地方官职，受 konungr 委派管理地区。【事实】",
+      "source": "https://fjorntheskald.com/2016/07/09/viking-age-society/",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿尔庭",
+      "original": "Althingi",
+      "category": "org",
+      "era": "930 年起",
+      "meaning": "冰岛全体自由民年度大会，设于平韦利尔 Þingvellir，世界最早议会之一",
+      "source": "《冰岛编年史》(Íslendingabók)；UNESCO 维京时代遗址名录",
+      "confidence": "史实"
+    },
+    {
+      "name": "侍卫扈从",
+      "original": "hirð",
+      "category": "org",
+      "era": "维京时代",
+      "meaning": "国王/贵族的亲兵扈从队，hirðmenn 为其成员",
+      "source": "《挪威王列传》(Heimskringla)；古诺斯 hirð",
+      "confidence": "史实"
+    },
+    {
+      "name": "乌尔夫贝特剑",
+      "original": "Ulfberht",
+      "category": "item",
+      "era": "9—11 世纪",
+      "meaning": "剑刃铭文 +VLFBERH+T 的坩埚钢名剑，约 40 柄存世",
+      "source": "大英博物馆/德国博物馆藏；National Geographic 条目",
+      "confidence": "史实"
+    },
+    {
+      "name": "格约头盔",
+      "original": "Gjermundbu hjálmr",
+      "category": "item",
+      "era": "约 970 年",
+      "meaning": "世界现存最完整维京头盔，出土于挪威 Ringerike Gjermundbu 武士墓",
+      "source": "奥斯陆文化历史博物馆《VÍKINGR》展陈",
+      "confidence": "史实"
+    },
+    {
+      "name": "雷神锤吊坠",
+      "original": "Mjöllnir amulet",
+      "category": "item",
+      "era": "维京时代",
+      "meaning": "雷神锤形护符（神话层实物），出土约 1000 件（铁/银/铜），与十字架并存",
+      "source": "丹麦国家博物馆统计；考古条目",
+      "confidence": "史实"
+    },
+    {
+      "name": "赛德巫术",
+      "original": "seiðr",
+      "category": "skill",
+      "era": "维京时代（文献层）",
+      "meaning": "北欧萨满式巫术，预言/附身/操控命运，多由 völva 女先知施行",
+      "source": "诗体《埃达·瓦洛斯帕》；《埃里克萨迦》；散文《埃达》",
+      "confidence": "史实"
+    },
+    {
+      "name": "如尼文",
+      "original": "rún",
+      "category": "skill",
+      "era": "约 200 年—中世纪",
+      "meaning": "日耳曼如尼字母书写术，Rök 石为最长如尼铭文",
+      "source": "Rök 石（约 800 年）；散文《埃达·诗集语法》",
+      "confidence": "史实"
+    },
+    {
+      "name": "法夫纳",
+      "original": "Fáfnir",
+      "category": "monster",
+      "era": "神话层（文献 13 世纪）",
+      "meaning": "矮人化身为守护诅咒金的巨龙，被 Sigurð 所杀",
+      "source": "诗体《埃达·法夫尼尔语录》；《沃尔松格萨迦》",
+      "confidence": "史实"
+    }
+  ],
+  "famous": [],
+  "roleNotes": [
+    "中世纪古诺斯语（约1050–1350年）：基督教化后改用拉丁字母，留下王室萨迦（Heimskringla）、埃达诗、冰岛家族萨迦等文献。",
+    "贵族平民规则差异**：贵族与平民共用同一套双素名词汇，无\"贵族专用名\"。但王室成员常以著名祖先名（如 Haraldr, Óláfr, Hákon）重复命名；绰号（byname）在王室成员中尤为发达，因为多人同名（如五位 Óláfr、多位 Eiríkr）必须靠绰号区分。【事实】",
+    "王室/贵族家族**：古诺斯时期无世袭姓氏，王室以\"个人名＋父名 -son\"标识（如 Haraldr Hálfdanarson\"哈拉尔德，半丹之子\"）；现代挪威史家以\"金发王朝\"（Hårfagreætta）回溯命名，但这是现代学术称谓，非当时自称。【事实】",
+    "主要语义来源**：(1) 神祇（Ás-, Þor-）；(2) 战争与胜利（Sig-, Gunn-, Hild-, -ríkr）；(3) 野兽（-bjǫrn 熊, -úlfr 狼, Arn- 鹰, Orn-）；(4) 自然物（-steinn 石, -mundr 手/保护, -leifr 遗产）；(5) 社会等级（-konr 子嗣, -valdr 统治者）。",
+    "13. https://www.norsegods.org/texts/rigsthula — Rígsþula 社会阶层神话（Þræll/Karl/Jarl/Konr ungr）。",
+    "20. https://talesofvalhalla.com/blogs/tales-of-valhalla-norse-mythology/more-than-jarls-and-thralls-decoding-the-viking-ranking-system — 社会阶层三划分。"
+  ],
+  "rolesCovered": false,
+  "rules": {
+    "person": [
+      {
+        "id": "norse-person",
+        "template": [
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          }
+        ],
+        "filters": {},
+        "note": "用字重组（不等于资料里的史实名）"
+      }
+    ],
+    "country": [
+      {
+        "id": "norse-country",
+        "template": [
+          {
+            "pool": "stateStem"
+          },
+          {
+            "pool": "stateForm"
+          }
+        ],
+        "filters": {},
+        "note": "国号语素 + 政体通名（组合生成，非史实名）"
+      }
+    ],
+    "place": [
+      {
+        "id": "norse-place",
+        "template": [
+          {
+            "pool": "placeStem"
+          }
+        ],
+        "filters": {},
+        "note": "地名词素（组合生成）"
+      }
+    ],
+    "deity": [
+      {
+        "id": "norse-deity",
+        "template": [
+          {
+            "pool": "deityStem"
+          },
+          {
+            "pool": "deityTail"
+          }
+        ],
+        "filters": {},
+        "note": "神名词素 + 神号通名（组合生成，非史实名）"
+      }
+    ],
+    "org": [
+      {
+        "id": "org-imported",
+        "template": [
+          {
+            "pool": "orgChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "军事组织通名（卫/战团/舰队/长船）与行政集会通名（庭/会/部/族）分层使用，不混用；商埠类（商站/商埠/港）与军堡类（堡/环堡/营）按设定势力性质选用；宗教类（神庙/圣坛/祭坛）为文献层异教组织，皈依后用（教堂/修道院），不混用；誓盟兄弟会（兄弟会）与扈从卫（卫）语感不同，前者为武士盟后者为王宫扈从。"
+      }
+    ],
+    "item": [
+      {
+        "id": "item-imported",
+        "template": [
+          {
+            "pool": "itemChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "材料名与器物名分开（材料字如铁/金/木/琥珀只作冠字，通名如剑/壶/环收在 itemTail）；武器细类用 weaponChar＋weaponTail（如\"乌尔夫贝特＋剑\"\"丹＋斧\"），护具用 armorChar＋armorTail（如\"格约＋盔\"\"圆＋盾\"），法器用 charmChar＋charmTail（如\"雷神＋锤＋坠\"\"赛德＋杖\"）；名剑名斧多为\"铭文/产地/典故＋器名\"（如\"乌尔夫贝特＋剑\"\"格约＋盔\"），可直接整体入 weaponChar 或 armorChar；考古实物（Gjermundbu 头盔、乌尔夫贝特剑、Mjöllnir 吊坠）与神话层器物（Mjöllnir 本身、Sleipnir）须在含义列标注层次。"
+      }
+    ],
+    "skill": [
+      {
+        "id": "skill-imported",
+        "template": [
+          {
+            "pool": "skillChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "武技尾缀（剑/斧/弓/骑/阵）与术法尾缀（咒/巫/祭/卜/缚/疗）分层使用；航海造船类（航/海/船/造/工）为北欧特色技艺池，独立于武技与术法；仪式类（祭/咒/歌/梦/占）多为文献层（埃达/萨迦记载），须在含义列标注\"文献层\"；著名固定术名（seiðr 赛德、galdr 歌咒、blót 血祭、hnefatafl 王棋）可整体引用，不强行拆尾。"
+      }
+    ],
+    "monster": [
+      {
+        "id": "monster-imported",
+        "template": [
+          {
+            "pool": "monsterStem",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "北欧怪物分三层——神话层（埃达/萨迦明载：Fáfnir、Jörmungandr、Fenrir、Níðhöggr、Ymir、Jötunn、Dvergr、Álfr、Draugr）为最高可信度；文献层（萨迦母题：haugbui、aptrganga、hafgufa）次之；后期民俗层（skogsrå、näck、tomte 等中世纪后民间传说）须在含义列标注\"后期民俗层\"；成词的巨人名（法夫纳/芬里尔/尼德霍格）本身即完整词形，不再拆尾缀；不把基督教恶魔/现代科幻怪物混入。"
+      }
+    ]
+  }
+}

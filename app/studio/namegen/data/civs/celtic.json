@@ -1,0 +1,3693 @@
+{
+  "schema": "skiman.namegen.civ/1",
+  "id": "celtic",
+  "name": "凯尔特／盎格鲁-撒克逊",
+  "note": "由《第5章 英国：布立吞-拉丁-古英语-古诺斯-诺曼五层命名体系（UK）》自动转换：中文写法取自该章中文译名；阶层只在资料明确时提供说明，不编造阶层规则。；已合并豆包「补充_celtic」的 org/item/skill/monster 资料。；已合并豆包「补充_celtic」的 org/item/skill/monster 资料。；已合并豆包「补充_celtic」的 org/item/skill/monster 资料。",
+  "chapter": "第5章 英国：布立吞-拉丁-古英语-古诺斯-诺曼五层命名体系（UK）",
+  "sources": [
+    {
+      "title": "豆包《十三文明历史命名体系资料库》第5章 英国：布立吞-拉丁-古英语-古诺斯-诺曼五层命名体系（UK）"
+    },
+    {
+      "title": "《盎格鲁-撒克逊编年史》（Earle-Plummer 校注本）"
+    },
+    {
+      "title": "《贝奥武夫》（Old English Text Society 校注本；Heaney 英译对照本）"
+    },
+    {
+      "title": "塔西佗《日耳曼尼亚志》（商务印书馆/哈佛大学 Loeb 本）"
+    },
+    {
+      "title": "盖乌斯·尤利乌斯·恺撒《高卢战记》第六卷（德鲁伊记载）"
+    },
+    {
+      "title": "老普林尼《自然史》第十六卷（德鲁伊槲寄生仪式）"
+    },
+    {
+      "title": "比德《英吉利教会史》（Bede, Ecclesiastical History of the English People）"
+    },
+    {
+      "title": "《马比诺吉昂》（Mabinogion，威尔士中世纪传说集；Gantz 英译）"
+    },
+    {
+      "title": "Lacnunga (British Library Harley MS 585)，含《九草咒》"
+    },
+    {
+      "title": "Lindisfarne Gospels（约700年，大英图书馆）"
+    },
+    {
+      "title": "Sutton Hoo 船葬遗址（大英博物馆永久展陈；Martin Carver 考古报告）"
+    },
+    {
+      "title": "Snettisham Hoard（大英博物馆）"
+    },
+    {
+      "title": "Benty Grange Helmet（谢菲尔德 Weston Park Museum / 大英博物馆复制品）"
+    },
+    {
+      "title": "Stenton, F. M. *Anglo-Saxon England*. 3rd ed. Oxford: Clarendon Press, 1971."
+    },
+    {
+      "title": "Gelling, Margaret. *Signposts to the Past: Place-Names and the History of England*. 2nd ed. Phillimore, 1988."
+    },
+    {
+      "title": "Hall, Alaric. *Elves in Anglo-Saxon England*. Boydell Press, 2007."
+    },
+    {
+      "title": "大英博物馆（britishmuseum.org）条目：Sutton Hoo helmet / purse lid / shield / drinking horns / brooches / torcs"
+    },
+    {
+      "title": "大都会博物馆（metmuseum.org）条目：Celtic Gold Neck Ring"
+    },
+    {
+      "title": "大英图书馆（bl.uk）条目：Lindisfarne Gospels"
+    },
+    {
+      "title": "World History Encyclopedia 条目：Druid / Celtic Torcs / Runes"
+    },
+    {
+      "title": "Historic UK \"The Witan\"；Regia Anglorum \"Anglo-Saxon Military Organisation\"；ASHMOLEAN Museum Anglo-Saxon Discovery 条目"
+    }
+  ],
+  "lexicon": {
+    "givenName": {
+      "confidence": "通识·待核对",
+      "source": "第5章 英国：布立吞-拉丁-古英语-古诺斯-诺曼五层命名体系（UK） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "埃塞尔伍尔夫",
+          "cn": "埃塞尔伍尔夫",
+          "meaning": "æþel（高贵的）+wulf（狼）=\"高贵之狼\"；为阿尔弗雷德大王之父【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://historyofenglishpodcast.com/wp-content/uploads/2021/10/HOE-Transcript-Episode032.pdf"
+        },
+        {
+          "w": "阿尔弗雷德",
+          "cn": "阿尔弗雷德",
+          "meaning": "ælf（超自然精灵）+ræd（谋士/建议）=\"精灵的谋士/智慧者\"；\"the Great\"为后世尊号【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://leo.aichi-u.ac.jp/ic/aic/civilization21/files/conts018/tamoto.pdf"
+        },
+        {
+          "w": "埃塞尔斯坦",
+          "cn": "埃塞尔斯坦",
+          "meaning": "æþel（高贵）+stan（石头）=\"高贵之石\"；927年统一诺森布里亚后自称\"King of the English\"【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/word/england"
+        },
+        {
+          "w": "布狄卡",
+          "cn": "布狄卡",
+          "meaning": "来自原始凯尔特语*boudā（胜利）+阴性形容词后缀*-ikā=\"胜利者/胜利之女\"；威尔士语作Buddug【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Boudica"
+        },
+        {
+          "w": "卡拉塔库斯",
+          "cn": "卡拉塔库斯",
+          "meaning": "词源或来自凯尔特语*kar-（爱/亲爱）或*catu-（战斗）+*rix（王）=\"战斗之王\"，属学术推测【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/biography/Caratacus"
+        },
+        {
+          "w": "威廉一世",
+          "cn": "威廉一世",
+          "meaning": "来自原始日耳曼语wil（意愿/意志）+helm（头盔/保护）=\"意志的保护者\"；经古法语Guillaume进入英语作William【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/word/William"
+        },
+        {
+          "w": "奥法",
+          "cn": "奥法",
+          "meaning": "古英语名，词源不确定；与Offa's Dyke（奥法堤，威尔士边界）同名【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/biography/Offa-king-of-Mercia"
+        },
+        {
+          "w": "忏悔者爱德华",
+          "cn": "忏悔者爱德华",
+          "meaning": "ead（财富/繁荣/幸福）+weard（守护者）=\"财富的守护者\"；\"the Confessor\"为圣徒尊号【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/word/Edward"
+        }
+      ]
+    },
+    "placeName": {
+      "confidence": "通识·待核对",
+      "source": "第5章 英国：布立吞-拉丁-古英语-古诺斯-诺曼五层命名体系（UK） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "伦敦",
+          "cn": "伦敦",
+          "meaning": "主流重建为布立吞语*Londonjon，可能来自人名Londinos（含义不确定，或\"凶猛者\"）+聚落后缀*-jon；古英语作Lunden【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Etymology_of_London"
+        },
+        {
+          "w": "泰晤士河",
+          "cn": "泰晤士河",
+          "meaning": "原始凯尔特语*tamēssa，意为\"黑暗的/昏暗的\"，与梵语tamas（黑暗）、斯拉夫语temno同源；古英语作Temese【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://kolibri.teacherinabox.org.au/modules/en-wikipedia_for_schools-static/wp/r/River_Thames.htm"
+        },
+        {
+          "w": "约克",
+          "cn": "约克",
+          "meaning": "罗马名Eboracum或来自布立吞语*eborakon（紫杉木之地）；古英语改作Eoforwīc（野猪庄园）；维京人作Jorvik；现代York【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/York-England"
+        },
+        {
+          "w": "温彻斯特",
+          "cn": "温彻斯特",
+          "meaning": "Venta为布立吞语\"集市\"；Belgarum=贝尔盖人（Belgae部落）属格；古英语取Venta音+ceaster=Wintanceaster【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Winchester-England"
+        },
+        {
+          "w": "切斯特",
+          "cn": "切斯特",
+          "meaning": "Deva为布立吞语\"女神/水神\"（此处指守护迪河的女神）；古英语简称ceaster（堡垒），现代作Chester【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Chester-England"
+        },
+        {
+          "w": "巴斯",
+          "cn": "巴斯",
+          "meaning": "罗马名Aquae Sulis=苏利丝女神（Sulis，凯尔特温泉女神）之水；古英语作Baðian（温泉，与格复数），现代Bath【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Bath-England"
+        },
+        {
+          "w": "诺维奇",
+          "cn": "诺维奇",
+          "meaning": "norð（北）+wīc（贸易站/临时聚落）=\"北镇\"；为东盎格利亚主要贸易港【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Norwich-England"
+        },
+        {
+          "w": "牛津",
+          "cn": "牛津",
+          "meaning": "oxa（牛）+ford（浅滩/涉渡处）=\"牛可以涉渡的浅滩\"；为泰晤士河与查韦尔河交汇处古渡口【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Oxford-England"
+        },
+        {
+          "w": "坎特伯雷",
+          "cn": "坎特伯雷",
+          "meaning": "Cantware（肯特人Cant-ware）+burh（堡垒）=\"肯特人的堡垒\"；罗马名Durovernum意为\"桤木渡\"（Duro-=门/渡，-vernum=桤木）【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Canterbury-England"
+        },
+        {
+          "w": "什鲁斯伯里",
+          "cn": "什鲁斯伯里",
+          "meaning": "词源不确定；传统解释为Scrobb（灌木树丛）+burh（堡垒）=\"灌木林中的堡垒\"，属学术推测【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Shrewsbury-England"
+        }
+      ]
+    },
+    "stateName": {
+      "confidence": "通识·待核对",
+      "source": "第5章 英国：布立吞-拉丁-古英语-古诺斯-诺曼五层命名体系（UK） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "韦塞克斯",
+          "cn": "韦塞克斯",
+          "meaning": "west（西）+Seaxe（撒克逊人，来自seax单手刀）=\"西撒克逊人之地\"；与东撒克逊（Essex）、南撒克逊（Sussex）对称【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/word/wessex"
+        },
+        {
+          "w": "麦西亚",
+          "cn": "麦西亚",
+          "meaning": "意为\"边境人民/边民\"，来自mearc（边界，与mark、march同源）；因位于威尔士（不列颠人）边境得名【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://kolibri.teacherinabox.org.au/modules/en-wikipedia_for_schools-static/wp/m/Mercia.htm"
+        },
+        {
+          "w": "诺森布里亚",
+          "cn": "诺森布里亚",
+          "meaning": "norð（北）+Humbrian（亨伯河Humber以北的人）=\"亨伯河以北之人的土地\"【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Northumbria"
+        },
+        {
+          "w": "东盎格利亚",
+          "cn": "东盎格利亚",
+          "meaning": "east（东）+Engle（盎格鲁人）=\"东盎格鲁人之地\"【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/East-Anglia"
+        },
+        {
+          "w": "丹麦法区",
+          "cn": "丹麦法区",
+          "meaning": "Dena（丹麦人的，属格复数）+lagu（法律）=\"丹麦人的法律（适用区）\"，指维京人按丹麦法统治的英格兰东北区域【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Danelaw"
+        },
+        {
+          "w": "英格兰",
+          "cn": "英格兰",
+          "meaning": "Engla（盎格鲁人Engel的属格复数）+land（土地）=\"盎格鲁人的土地\"；与Angelcynn（盎格鲁人的种族）并行使用；Cnut（克努特）是首位自称\"King of England\"的国王【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/word/england"
+        },
+        {
+          "w": "不列颠尼亚",
+          "cn": "不列颠尼亚",
+          "meaning": "来自布立吞语Priteni/Pretani（\"彩绘人/纹身人\"，因凯尔特人有纹身习惯），罗马人转写为Britannia【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Britannia-Roman-province"
+        },
+        {
+          "w": "肯特",
+          "cn": "肯特",
+          "meaning": "拉丁语Cantium来自布立吞语Canton，词源不确定；或意为\"边缘/海岸之地\"；古英语Cantware=肯特人+burh堡垒【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Kent"
+        }
+      ]
+    },
+    "deityName": {
+      "confidence": "通识·待核对",
+      "source": "第5章 英国：布立吞-拉丁-古英语-古诺斯-诺曼五层命名体系（UK） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "沃登",
+          "cn": "沃登",
+          "meaning": "原始日耳曼语*Wōdanaz，与古诺斯Óðinn（奥丁）同源；本义\"狂怒者/注入灵感者\"；Wednesday=Wōdnesdæg（沃登之日）【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-0254.2007.00213.x"
+        },
+        {
+          "w": "索诺",
+          "cn": "索诺",
+          "meaning": "原始日耳曼语*Þunraz，与古诺斯Þórr（Thor）同源；本义\"雷鸣/雷声\"；Thursday=Þunresdæg（索诺之日）【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.historic-uk.com/CultureUK/Days-Of-The-Week/"
+        },
+        {
+          "w": "提乌",
+          "cn": "提乌",
+          "meaning": "原始日耳曼语*Tīwaz，与古诺斯Týr、拉丁语deus、梵语deva同源，来自PIE*deywós（神/闪耀者）；Tuesday=Tīwesdæg（提乌之日）【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://ahdictionary.com/word/search.html?q=wednesdays"
+        },
+        {
+          "w": "芙丽嘉",
+          "cn": "芙丽嘉",
+          "meaning": "原始日耳曼语*Frijjō，与古诺斯Frigg同源；本义\"挚爱者/亲爱者\"；Friday=Frīgedæg（芙丽嘉之日）【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-0254.2007.00213.x"
+        },
+        {
+          "w": "明斯特",
+          "cn": "明斯特",
+          "meaning": "来自拉丁语monasterium（修道院）；-minster后缀见于Westminster（西修道院）、minster教堂等【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Westminster"
+        },
+        {
+          "w": "圣徒",
+          "cn": "圣徒",
+          "meaning": "拉丁语sanctus（神圣的/被祝圣的）；用于圣徒名前（St. Augustine、St. Edmund）；取代异教人名【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/word/saint"
+        }
+      ]
+    },
+    "title": {
+      "confidence": "通识·待核对",
+      "source": "第5章 英国：布立吞-拉丁-古英语-古诺斯-诺曼五层命名体系（UK） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "方伯",
+          "cn": "方伯",
+          "meaning": "ealdor（长者/首领，来自eald老）+man（人）=\"长者/领袖\"；为国王之下最高地方长官，管辖ealdordom【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.oed.com/dictionary/earl_n"
+        },
+        {
+          "w": "塞恩",
+          "cn": "塞恩",
+          "meaning": "本义\"侍从/仆人/随从\"，与古诺斯þegn、古高地德语degan同源；因持土地为国王服役而升格为贵族等级【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Thegn"
+        },
+        {
+          "w": "伯爵",
+          "cn": "伯爵",
+          "meaning": "古英语eorl本义\"勇士/贵族/年轻人\"；10世纪后被古诺斯jarl取代，后演变为Earl伯爵称号【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.oed.com/dictionary/earl_n"
+        },
+        {
+          "w": "刻尔",
+          "cn": "刻尔",
+          "meaning": "本义\"人/丈夫/自由民\"；地位下降后成为现代churl（粗野汉）的来源【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/ceorl"
+        },
+        {
+          "w": "骑士",
+          "cn": "骑士",
+          "meaning": "本义\"男孩/仆人/侍从\"；诺曼法语后与chevalier融合，演变为现代Knight（骑士）【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/word/knight"
+        }
+      ]
+    },
+    "placeStem": {
+      "confidence": "推测",
+      "source": "第5章 英国：布立吞-拉丁-古英语-古诺斯-诺曼五层命名体系（UK） 地名译名切分",
+      "entries": [
+        {
+          "w": "伦敦",
+          "cn": "伦敦",
+          "meaning": "主流重建为布立吞语*Londonjon，可能来自人名Londinos（含义不确定，或\"凶猛者\"）+聚落后缀*-jon；古英语作Lunden【学术推测】",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Etymology_of_London"
+        },
+        {
+          "w": "泰晤",
+          "cn": "泰晤",
+          "meaning": "原始凯尔特语*tamēssa，意为\"黑暗的/昏暗的\"，与梵语tamas（黑暗）、斯拉夫语temno同源；古英语作Temese【学术推测】",
+          "confidence": "推测",
+          "source": "https://kolibri.teacherinabox.org.au/modules/en-wikipedia_for_schools-static/wp/r/River_Thames.htm"
+        },
+        {
+          "w": "约克",
+          "cn": "约克",
+          "meaning": "罗马名Eboracum或来自布立吞语*eborakon（紫杉木之地）；古英语改作Eoforwīc（野猪庄园）；维京人作Jorvik；现代York【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/York-England"
+        },
+        {
+          "w": "温彻",
+          "cn": "温彻",
+          "meaning": "Venta为布立吞语\"集市\"；Belgarum=贝尔盖人（Belgae部落）属格；古英语取Venta音+ceaster=Wintanceaster【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Winchester-England"
+        },
+        {
+          "w": "斯特",
+          "cn": "斯特",
+          "meaning": "Venta为布立吞语\"集市\"；Belgarum=贝尔盖人（Belgae部落）属格；古英语取Venta音+ceaster=Wintanceaster【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Winchester-England"
+        },
+        {
+          "w": "切斯",
+          "cn": "切斯",
+          "meaning": "Deva为布立吞语\"女神/水神\"（此处指守护迪河的女神）；古英语简称ceaster（堡垒），现代作Chester【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Chester-England"
+        },
+        {
+          "w": "巴斯",
+          "cn": "巴斯",
+          "meaning": "罗马名Aquae Sulis=苏利丝女神（Sulis，凯尔特温泉女神）之水；古英语作Baðian（温泉，与格复数），现代Bath【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Bath-England"
+        },
+        {
+          "w": "诺维",
+          "cn": "诺维",
+          "meaning": "norð（北）+wīc（贸易站/临时聚落）=\"北镇\"；为东盎格利亚主要贸易港【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Norwich-England"
+        },
+        {
+          "w": "牛津",
+          "cn": "牛津",
+          "meaning": "oxa（牛）+ford（浅滩/涉渡处）=\"牛可以涉渡的浅滩\"；为泰晤士河与查韦尔河交汇处古渡口【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Oxford-England"
+        },
+        {
+          "w": "坎特",
+          "cn": "坎特",
+          "meaning": "Cantware（肯特人Cant-ware）+burh（堡垒）=\"肯特人的堡垒\"；罗马名Durovernum意为\"桤木渡\"（Duro-=门/渡，-vernum=桤木）【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Canterbury-England"
+        },
+        {
+          "w": "伯雷",
+          "cn": "伯雷",
+          "meaning": "Cantware（肯特人Cant-ware）+burh（堡垒）=\"肯特人的堡垒\"；罗马名Durovernum意为\"桤木渡\"（Duro-=门/渡，-vernum=桤木）【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Canterbury-England"
+        },
+        {
+          "w": "什鲁",
+          "cn": "什鲁",
+          "meaning": "词源不确定；传统解释为Scrobb（灌木树丛）+burh（堡垒）=\"灌木林中的堡垒\"，属学术推测【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Shrewsbury-England"
+        },
+        {
+          "w": "斯伯",
+          "cn": "斯伯",
+          "meaning": "词源不确定；传统解释为Scrobb（灌木树丛）+burh（堡垒）=\"灌木林中的堡垒\"，属学术推测【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Shrewsbury-England"
+        },
+        {
+          "w": "伯里",
+          "cn": "伯里",
+          "meaning": "词源不确定；传统解释为Scrobb（灌木树丛）+burh（堡垒）=\"灌木林中的堡垒\"，属学术推测【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Shrewsbury-England"
+        }
+      ]
+    },
+    "stateStem": {
+      "confidence": "推测",
+      "source": "第5章 英国：布立吞-拉丁-古英语-古诺斯-诺曼五层命名体系（UK） 国号译名切分",
+      "entries": [
+        {
+          "w": "韦塞",
+          "cn": "韦塞",
+          "meaning": "west（西）+Seaxe（撒克逊人，来自seax单手刀）=\"西撒克逊人之地\"；与东撒克逊（Essex）、南撒克逊（Sussex）对称【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/wessex"
+        },
+        {
+          "w": "克斯",
+          "cn": "克斯",
+          "meaning": "west（西）+Seaxe（撒克逊人，来自seax单手刀）=\"西撒克逊人之地\"；与东撒克逊（Essex）、南撒克逊（Sussex）对称【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/wessex"
+        },
+        {
+          "w": "麦西",
+          "cn": "麦西",
+          "meaning": "意为\"边境人民/边民\"，来自mearc（边界，与mark、march同源）；因位于威尔士（不列颠人）边境得名【事实】",
+          "confidence": "推测",
+          "source": "https://kolibri.teacherinabox.org.au/modules/en-wikipedia_for_schools-static/wp/m/Mercia.htm"
+        },
+        {
+          "w": "诺森",
+          "cn": "诺森",
+          "meaning": "norð（北）+Humbrian（亨伯河Humber以北的人）=\"亨伯河以北之人的土地\"【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Northumbria"
+        },
+        {
+          "w": "布里",
+          "cn": "布里",
+          "meaning": "norð（北）+Humbrian（亨伯河Humber以北的人）=\"亨伯河以北之人的土地\"【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Northumbria"
+        },
+        {
+          "w": "里亚",
+          "cn": "里亚",
+          "meaning": "norð（北）+Humbrian（亨伯河Humber以北的人）=\"亨伯河以北之人的土地\"【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Northumbria"
+        },
+        {
+          "w": "东盎",
+          "cn": "东盎",
+          "meaning": "east（东）+Engle（盎格鲁人）=\"东盎格鲁人之地\"【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/East-Anglia"
+        },
+        {
+          "w": "格利",
+          "cn": "格利",
+          "meaning": "east（东）+Engle（盎格鲁人）=\"东盎格鲁人之地\"【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/East-Anglia"
+        },
+        {
+          "w": "利亚",
+          "cn": "利亚",
+          "meaning": "east（东）+Engle（盎格鲁人）=\"东盎格鲁人之地\"【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/East-Anglia"
+        },
+        {
+          "w": "丹麦",
+          "cn": "丹麦",
+          "meaning": "Dena（丹麦人的，属格复数）+lagu（法律）=\"丹麦人的法律（适用区）\"，指维京人按丹麦法统治的英格兰东北区域【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Danelaw"
+        },
+        {
+          "w": "法区",
+          "cn": "法区",
+          "meaning": "Dena（丹麦人的，属格复数）+lagu（法律）=\"丹麦人的法律（适用区）\"，指维京人按丹麦法统治的英格兰东北区域【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Danelaw"
+        },
+        {
+          "w": "英格",
+          "cn": "英格",
+          "meaning": "Engla（盎格鲁人Engel的属格复数）+land（土地）=\"盎格鲁人的土地\"；与Angelcynn（盎格鲁人的种族）并行使用；Cnut（克努特）是首位自称\"King of England\"的国王【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/england"
+        },
+        {
+          "w": "不列",
+          "cn": "不列",
+          "meaning": "来自布立吞语Priteni/Pretani（\"彩绘人/纹身人\"，因凯尔特人有纹身习惯），罗马人转写为Britannia【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Britannia-Roman-province"
+        },
+        {
+          "w": "颠尼",
+          "cn": "颠尼",
+          "meaning": "来自布立吞语Priteni/Pretani（\"彩绘人/纹身人\"，因凯尔特人有纹身习惯），罗马人转写为Britannia【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Britannia-Roman-province"
+        },
+        {
+          "w": "尼亚",
+          "cn": "尼亚",
+          "meaning": "来自布立吞语Priteni/Pretani（\"彩绘人/纹身人\"，因凯尔特人有纹身习惯），罗马人转写为Britannia【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Britannia-Roman-province"
+        },
+        {
+          "w": "肯特",
+          "cn": "肯特",
+          "meaning": "拉丁语Cantium来自布立吞语Canton，词源不确定；或意为\"边缘/海岸之地\"；古英语Cantware=肯特人+burh堡垒【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Kent"
+        }
+      ]
+    },
+    "deityStem": {
+      "confidence": "推测",
+      "source": "第5章 英国：布立吞-拉丁-古英语-古诺斯-诺曼五层命名体系（UK） 神名译名切分",
+      "entries": [
+        {
+          "w": "沃登",
+          "cn": "沃登",
+          "meaning": "原始日耳曼语*Wōdanaz，与古诺斯Óðinn（奥丁）同源；本义\"狂怒者/注入灵感者\"；Wednesday=Wōdnesdæg（沃登之日）【事实】",
+          "confidence": "推测",
+          "source": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-0254.2007.00213.x"
+        },
+        {
+          "w": "索诺",
+          "cn": "索诺",
+          "meaning": "原始日耳曼语*Þunraz，与古诺斯Þórr（Thor）同源；本义\"雷鸣/雷声\"；Thursday=Þunresdæg（索诺之日）【事实】",
+          "confidence": "推测",
+          "source": "https://www.historic-uk.com/CultureUK/Days-Of-The-Week/"
+        },
+        {
+          "w": "提乌",
+          "cn": "提乌",
+          "meaning": "原始日耳曼语*Tīwaz，与古诺斯Týr、拉丁语deus、梵语deva同源，来自PIE*deywós（神/闪耀者）；Tuesday=Tīwesdæg（提乌之日）【事实】",
+          "confidence": "推测",
+          "source": "https://ahdictionary.com/word/search.html?q=wednesdays"
+        },
+        {
+          "w": "芙丽",
+          "cn": "芙丽",
+          "meaning": "原始日耳曼语*Frijjō，与古诺斯Frigg同源；本义\"挚爱者/亲爱者\"；Friday=Frīgedæg（芙丽嘉之日）【事实】",
+          "confidence": "推测",
+          "source": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-0254.2007.00213.x"
+        },
+        {
+          "w": "明斯",
+          "cn": "明斯",
+          "meaning": "来自拉丁语monasterium（修道院）；-minster后缀见于Westminster（西修道院）、minster教堂等【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Westminster"
+        },
+        {
+          "w": "圣徒",
+          "cn": "圣徒",
+          "meaning": "拉丁语sanctus（神圣的/被祝圣的）；用于圣徒名前（St. Augustine、St. Edmund）；取代异教人名【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/saint"
+        }
+      ]
+    },
+    "nameChar": {
+      "confidence": "推测",
+      "source": "第5章 英国：布立吞-拉丁-古英语-古诺斯-诺曼五层命名体系（UK） 译名用字重组",
+      "entries": [
+        {
+          "w": "埃",
+          "cn": "埃",
+          "meaning": "æþel（高贵的）+wulf（狼）=\"高贵之狼\"；为阿尔弗雷德大王之父【事实】",
+          "confidence": "推测",
+          "source": "https://historyofenglishpodcast.com/wp-content/uploads/2021/10/HOE-Transcript-Episode032.pdf"
+        },
+        {
+          "w": "塞",
+          "cn": "塞",
+          "meaning": "æþel（高贵的）+wulf（狼）=\"高贵之狼\"；为阿尔弗雷德大王之父【事实】",
+          "confidence": "推测",
+          "source": "https://historyofenglishpodcast.com/wp-content/uploads/2021/10/HOE-Transcript-Episode032.pdf"
+        },
+        {
+          "w": "尔",
+          "cn": "尔",
+          "meaning": "æþel（高贵的）+wulf（狼）=\"高贵之狼\"；为阿尔弗雷德大王之父【事实】",
+          "confidence": "推测",
+          "source": "https://historyofenglishpodcast.com/wp-content/uploads/2021/10/HOE-Transcript-Episode032.pdf"
+        },
+        {
+          "w": "伍",
+          "cn": "伍",
+          "meaning": "æþel（高贵的）+wulf（狼）=\"高贵之狼\"；为阿尔弗雷德大王之父【事实】",
+          "confidence": "推测",
+          "source": "https://historyofenglishpodcast.com/wp-content/uploads/2021/10/HOE-Transcript-Episode032.pdf"
+        },
+        {
+          "w": "夫",
+          "cn": "夫",
+          "meaning": "æþel（高贵的）+wulf（狼）=\"高贵之狼\"；为阿尔弗雷德大王之父【事实】",
+          "confidence": "推测",
+          "source": "https://historyofenglishpodcast.com/wp-content/uploads/2021/10/HOE-Transcript-Episode032.pdf"
+        },
+        {
+          "w": "阿",
+          "cn": "阿",
+          "meaning": "ælf（超自然精灵）+ræd（谋士/建议）=\"精灵的谋士/智慧者\"；\"the Great\"为后世尊号【事实】",
+          "confidence": "推测",
+          "source": "https://leo.aichi-u.ac.jp/ic/aic/civilization21/files/conts018/tamoto.pdf"
+        },
+        {
+          "w": "弗",
+          "cn": "弗",
+          "meaning": "ælf（超自然精灵）+ræd（谋士/建议）=\"精灵的谋士/智慧者\"；\"the Great\"为后世尊号【事实】",
+          "confidence": "推测",
+          "source": "https://leo.aichi-u.ac.jp/ic/aic/civilization21/files/conts018/tamoto.pdf"
+        },
+        {
+          "w": "雷",
+          "cn": "雷",
+          "meaning": "ælf（超自然精灵）+ræd（谋士/建议）=\"精灵的谋士/智慧者\"；\"the Great\"为后世尊号【事实】",
+          "confidence": "推测",
+          "source": "https://leo.aichi-u.ac.jp/ic/aic/civilization21/files/conts018/tamoto.pdf"
+        },
+        {
+          "w": "德",
+          "cn": "德",
+          "meaning": "ælf（超自然精灵）+ræd（谋士/建议）=\"精灵的谋士/智慧者\"；\"the Great\"为后世尊号【事实】",
+          "confidence": "推测",
+          "source": "https://leo.aichi-u.ac.jp/ic/aic/civilization21/files/conts018/tamoto.pdf"
+        },
+        {
+          "w": "斯",
+          "cn": "斯",
+          "meaning": "æþel（高贵）+stan（石头）=\"高贵之石\"；927年统一诺森布里亚后自称\"King of the English\"【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/england"
+        },
+        {
+          "w": "坦",
+          "cn": "坦",
+          "meaning": "æþel（高贵）+stan（石头）=\"高贵之石\"；927年统一诺森布里亚后自称\"King of the English\"【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/england"
+        },
+        {
+          "w": "布",
+          "cn": "布",
+          "meaning": "来自原始凯尔特语*boudā（胜利）+阴性形容词后缀*-ikā=\"胜利者/胜利之女\"；威尔士语作Buddug【事实】",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Boudica"
+        },
+        {
+          "w": "狄",
+          "cn": "狄",
+          "meaning": "来自原始凯尔特语*boudā（胜利）+阴性形容词后缀*-ikā=\"胜利者/胜利之女\"；威尔士语作Buddug【事实】",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Boudica"
+        },
+        {
+          "w": "卡",
+          "cn": "卡",
+          "meaning": "来自原始凯尔特语*boudā（胜利）+阴性形容词后缀*-ikā=\"胜利者/胜利之女\"；威尔士语作Buddug【事实】",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Boudica"
+        },
+        {
+          "w": "拉",
+          "cn": "拉",
+          "meaning": "词源或来自凯尔特语*kar-（爱/亲爱）或*catu-（战斗）+*rix（王）=\"战斗之王\"，属学术推测【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Caratacus"
+        },
+        {
+          "w": "塔",
+          "cn": "塔",
+          "meaning": "词源或来自凯尔特语*kar-（爱/亲爱）或*catu-（战斗）+*rix（王）=\"战斗之王\"，属学术推测【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Caratacus"
+        },
+        {
+          "w": "库",
+          "cn": "库",
+          "meaning": "词源或来自凯尔特语*kar-（爱/亲爱）或*catu-（战斗）+*rix（王）=\"战斗之王\"，属学术推测【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Caratacus"
+        },
+        {
+          "w": "威",
+          "cn": "威",
+          "meaning": "来自原始日耳曼语wil（意愿/意志）+helm（头盔/保护）=\"意志的保护者\"；经古法语Guillaume进入英语作William【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/William"
+        },
+        {
+          "w": "廉",
+          "cn": "廉",
+          "meaning": "来自原始日耳曼语wil（意愿/意志）+helm（头盔/保护）=\"意志的保护者\"；经古法语Guillaume进入英语作William【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/William"
+        },
+        {
+          "w": "一",
+          "cn": "一",
+          "meaning": "来自原始日耳曼语wil（意愿/意志）+helm（头盔/保护）=\"意志的保护者\"；经古法语Guillaume进入英语作William【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/William"
+        },
+        {
+          "w": "世",
+          "cn": "世",
+          "meaning": "来自原始日耳曼语wil（意愿/意志）+helm（头盔/保护）=\"意志的保护者\"；经古法语Guillaume进入英语作William【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/William"
+        },
+        {
+          "w": "奥",
+          "cn": "奥",
+          "meaning": "古英语名，词源不确定；与Offa's Dyke（奥法堤，威尔士边界）同名【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Offa-king-of-Mercia"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "古英语名，词源不确定；与Offa's Dyke（奥法堤，威尔士边界）同名【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Offa-king-of-Mercia"
+        },
+        {
+          "w": "忏",
+          "cn": "忏",
+          "meaning": "ead（财富/繁荣/幸福）+weard（守护者）=\"财富的守护者\"；\"the Confessor\"为圣徒尊号【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/Edward"
+        },
+        {
+          "w": "悔",
+          "cn": "悔",
+          "meaning": "ead（财富/繁荣/幸福）+weard（守护者）=\"财富的守护者\"；\"the Confessor\"为圣徒尊号【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/Edward"
+        },
+        {
+          "w": "者",
+          "cn": "者",
+          "meaning": "ead（财富/繁荣/幸福）+weard（守护者）=\"财富的守护者\"；\"the Confessor\"为圣徒尊号【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/Edward"
+        },
+        {
+          "w": "爱",
+          "cn": "爱",
+          "meaning": "ead（财富/繁荣/幸福）+weard（守护者）=\"财富的守护者\"；\"the Confessor\"为圣徒尊号【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/Edward"
+        },
+        {
+          "w": "华",
+          "cn": "华",
+          "meaning": "ead（财富/繁荣/幸福）+weard（守护者）=\"财富的守护者\"；\"the Confessor\"为圣徒尊号【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/Edward"
+        }
+      ]
+    },
+    "orgChar": {
+      "confidence": "推测",
+      "source": "第5章 英国：布立吞-拉丁-古英语-古诺斯-诺曼五层命名体系（UK） 译名用字重组",
+      "entries": [
+        {
+          "w": "方",
+          "cn": "方",
+          "meaning": "ealdor（长者/首领，来自eald老）+man（人）=\"长者/领袖\"；为国王之下最高地方长官，管辖ealdordom【事实】",
+          "confidence": "推测",
+          "source": "https://www.oed.com/dictionary/earl_n"
+        },
+        {
+          "w": "伯",
+          "cn": "伯",
+          "meaning": "ealdor（长者/首领，来自eald老）+man（人）=\"长者/领袖\"；为国王之下最高地方长官，管辖ealdordom【事实】",
+          "confidence": "推测",
+          "source": "https://www.oed.com/dictionary/earl_n"
+        },
+        {
+          "w": "塞",
+          "cn": "塞",
+          "meaning": "本义\"侍从/仆人/随从\"，与古诺斯þegn、古高地德语degan同源；因持土地为国王服役而升格为贵族等级【事实】",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Thegn"
+        },
+        {
+          "w": "恩",
+          "cn": "恩",
+          "meaning": "本义\"侍从/仆人/随从\"，与古诺斯þegn、古高地德语degan同源；因持土地为国王服役而升格为贵族等级【事实】",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Thegn"
+        },
+        {
+          "w": "爵",
+          "cn": "爵",
+          "meaning": "古英语eorl本义\"勇士/贵族/年轻人\"；10世纪后被古诺斯jarl取代，后演变为Earl伯爵称号【事实】",
+          "confidence": "推测",
+          "source": "https://www.oed.com/dictionary/earl_n"
+        },
+        {
+          "w": "刻",
+          "cn": "刻",
+          "meaning": "本义\"人/丈夫/自由民\"；地位下降后成为现代churl（粗野汉）的来源【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/ceorl"
+        },
+        {
+          "w": "尔",
+          "cn": "尔",
+          "meaning": "本义\"人/丈夫/自由民\"；地位下降后成为现代churl（粗野汉）的来源【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/ceorl"
+        },
+        {
+          "w": "骑",
+          "cn": "骑",
+          "meaning": "本义\"男孩/仆人/侍从\"；诺曼法语后与chevalier融合，演变为现代Knight（骑士）【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/knight"
+        },
+        {
+          "w": "士",
+          "cn": "士",
+          "meaning": "本义\"男孩/仆人/侍从\"；诺曼法语后与chevalier融合，演变为现代Knight（骑士）【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/knight"
+        },
+        {
+          "w": "贤人",
+          "cn": "贤人",
+          "meaning": "古英语 witan（智者）冠名，贤人会议成员",
+          "confidence": "史实",
+          "source": "古英语 witena gemōt（贤人会议）；Historic UK \"The Witan\" 条目"
+        },
+        {
+          "w": "民",
+          "cn": "民",
+          "meaning": "古英语 fyrd（民军）冠字，本义\"远征/征召\"",
+          "confidence": "史实",
+          "source": "Regia Anglorum \"Anglo-Saxon Military Organisation\"；《盎格鲁-撒克逊编年史》中 fyrd 多次出现"
+        },
+        {
+          "w": "侍卫",
+          "cn": "侍卫",
+          "meaning": "古诺斯语 húskarl / 古英语 húscarl（家士/侍卫）冠名",
+          "confidence": "史实",
+          "source": "Hyperlinked Wiki \"Housecarl\"；11世纪克努特王朝王室侍卫队"
+        },
+        {
+          "w": "隐修",
+          "cn": "隐修",
+          "meaning": "拉丁语 monasterium → 古英语 mynster（修道院）冠字",
+          "confidence": "史实",
+          "source": "大英百科 \"Westminster\" 条目；mynster 后缀见于 Westminster"
+        },
+        {
+          "w": "德鲁伊",
+          "cn": "德鲁伊",
+          "meaning": "凯尔特祭司阶层名，罗马文献转写 druidae，词源或与希腊语 drys（橡树）相关",
+          "confidence": "史实",
+          "source": "恺撒《高卢战记》第六卷；老普林尼《自然史》第十六卷（文献层，希腊-罗马人记述高卢-不列颠凯尔特祭司）"
+        },
+        {
+          "w": "橡",
+          "cn": "橡",
+          "meaning": "德鲁伊圣树，橡树（古英语 āc；拉丁语 quercus）冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》第十六卷 249 节（德鲁伊视橡与槲寄生为至圣）"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金项圈 torc、金饰冠字，标示战士-祭司身份",
+          "confidence": "史实",
+          "source": "World History Encyclopedia \"Ancient Celtic Torcs\"；Snettisham 大项圈（约前75年，诺福克）"
+        },
+        {
+          "w": "战",
+          "cn": "战",
+          "meaning": "古英语 here（军/战团）冠字，如 herepath（行军路）",
+          "confidence": "史实",
+          "source": "《贝奥武夫》古英语原文 here 多次出现；OED here 条"
+        },
+        {
+          "w": "兄弟",
+          "cn": "兄弟",
+          "meaning": "古英语 gegildan（互保行会兄弟）冠字",
+          "confidence": "通识·待核对",
+          "source": "中古早期 gegild 行会制度（Stenton《Anglo-Saxon England》相关条目）"
+        },
+        {
+          "w": "百户",
+          "cn": "百户",
+          "meaning": "古英语 hundred（百户区，行政分区）冠字",
+          "confidence": "史实",
+          "source": "Regia Anglorum \"Anglo-Saxon Military Organisation\"（fyrd 按 hundred 征发）"
+        },
+        {
+          "w": "郡",
+          "cn": "郡",
+          "meaning": "古英语 scir（郡/shire）冠字",
+          "confidence": "史实",
+          "source": "OED shire 条；盎格鲁-撒克逊后期行政分区"
+        },
+        {
+          "w": "方伯",
+          "cn": "方伯",
+          "meaning": "古英语 ealdorman（方伯/郡长）冠字",
+          "confidence": "史实",
+          "source": "OED earl 条；UK 章 UK-MG-07"
+        },
+        {
+          "w": "塞恩",
+          "cn": "塞恩",
+          "meaning": "古英语 þegn（侍从武士）冠字",
+          "confidence": "史实",
+          "source": "Wikipedia \"Thegn\"；UK 章 UK-MG-08"
+        },
+        {
+          "w": "伯爵",
+          "cn": "伯爵",
+          "meaning": "古英语 eorl / 古诺斯 jarl（10世纪后取代 ealdorman）",
+          "confidence": "史实",
+          "source": "OED earl 条；UK 章 UK-MG-09"
+        },
+        {
+          "w": "主教",
+          "cn": "主教",
+          "meaning": "希腊语 episkopos → 古英语 biscop 冠字",
+          "confidence": "史实",
+          "source": "比德《英吉利教会史》；坎特伯雷主教座"
+        },
+        {
+          "w": "修道",
+          "cn": "修道",
+          "meaning": "拉丁语 abba（父）→ 古英语 abbod（修道院长）冠字",
+          "confidence": "史实",
+          "source": "OED abbot 条；Lindisfarne 修道院院长序列"
+        },
+        {
+          "w": "狼",
+          "cn": "狼",
+          "meaning": "古英语 wulf（狼）冠名语素，战士名与战团意象",
+          "confidence": "史实",
+          "source": "UK 章 UK-RT-02（-wulf 人名后缀）；《贝奥武夫》wulf 多次入人名"
+        },
+        {
+          "w": "鸦",
+          "cn": "鸦",
+          "meaning": "乌鸦为 Wōden/Óðinn 圣鸟，维京战幡 raven banner 冠字",
+          "confidence": "史实",
+          "source": "维京时代 raven banner 记载（10-11世纪《盎格鲁-撒克逊编年史》、Orkneyinga Saga）"
+        },
+        {
+          "w": "熊",
+          "cn": "熊",
+          "meaning": "古诺斯 berserkr（熊皮战士）冠字，借词层",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 ber（熊）+ serkr（衫）；Ynglinga Saga 等萨迦文献"
+        },
+        {
+          "w": "猪",
+          "cn": "猪",
+          "meaning": "野猪为头盔冠饰常见母题（Benty Grange 头盔）",
+          "confidence": "史实",
+          "source": "大英博物馆 Benty Grange helmet 条目（7世纪，青铜野猪冠）"
+        },
+        {
+          "w": "鹰",
+          "cn": "鹰",
+          "meaning": "猛禽为萨顿胡盾饰母题",
+          "confidence": "史实",
+          "source": "萨顿胡盾复原，Birds of prey mount（大英博物馆）"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "古英语 wyrm/ dragon，盾饰与旗幡母题",
+          "confidence": "史实",
+          "source": "萨顿胡盾 dragon mount；《贝奥武夫》终章恶龙"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "古英语 shield/truma，盾墙 shield-wall 战术冠字",
+          "confidence": "史实",
+          "source": "1066年黑斯廷斯战役记载；《贝奥武夫》盾墙描写"
+        },
+        {
+          "w": "丹麦",
+          "cn": "丹麦",
+          "meaning": "古英语 Dene（丹麦人）冠字，Danelaw 丹麦法区",
+          "confidence": "史实",
+          "source": "大英百科 \"Danelaw\"；UK 章 UK-PT-05"
+        },
+        {
+          "w": "维京",
+          "cn": "维京",
+          "meaning": "古诺斯 víkingr（海盗/远征者）借词，9世纪后入不列颠",
+          "confidence": "通识·待核对",
+          "source": "OED viking 条；维京时代 793年林迪斯法恩劫掠起"
+        },
+        {
+          "w": "湖",
+          "cn": "湖",
+          "meaning": "古英语 mere/lacu，圣岛、修道院多临湖海",
+          "confidence": "史实",
+          "source": "Lindisfarne（Holy Island）、Iona 岛修道院选址"
+        },
+        {
+          "w": "岛",
+          "cn": "岛",
+          "meaning": "古英语 ēg/ēa（岛），隐修选址偏好孤岛",
+          "confidence": "史实",
+          "source": "Lindisfarne、Iona、Ely（\"孤岛\"）等地名"
+        }
+      ]
+    },
+    "orgTail": {
+      "confidence": "推测",
+      "source": "中文组织通名（常见译法）",
+      "entries": [
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "堂",
+          "cn": "堂",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "会议",
+          "cn": "会议",
+          "meaning": "古英语 gemōt/mōt（集会/议事会）通名，如 witenagemot",
+          "confidence": "史实",
+          "source": "Historic UK \"The Witan\"；1066.co.nz \"Witenagemot\""
+        },
+        {
+          "w": "民军",
+          "cn": "民军",
+          "meaning": "古英语 fyrd（征召民军）通名",
+          "confidence": "史实",
+          "source": "Regia Anglorum \"Anglo-Saxon Military Organisation\""
+        },
+        {
+          "w": "侍卫队",
+          "cn": "侍卫队",
+          "meaning": "古英语/古诺斯 húscarl（王室侍卫队）通名",
+          "confidence": "史实",
+          "source": "Hyperlinked Wiki \"Housecarl\""
+        },
+        {
+          "w": "修道院",
+          "cn": "修道院",
+          "meaning": "古英语 mynster / 拉丁语 monasterium 通名",
+          "confidence": "史实",
+          "source": "大英百科 \"Westminster\"；Lindisfarne Gospels 条目"
+        },
+        {
+          "w": "隐修院",
+          "cn": "隐修院",
+          "meaning": "孤岛/荒野隐修之所，凯尔特教会特色",
+          "confidence": "通识·待核对",
+          "source": "Lindisfarne 修道院（635年 Aidan 创立）；Iona 修道院（Columba，563年）"
+        },
+        {
+          "w": "主教座",
+          "cn": "主教座",
+          "meaning": "拉丁语 sedes（座席）→ see，主教教区中心",
+          "confidence": "通识·待核对",
+          "source": "比德《英吉利教会史》（坎特伯雷、约克主教座）"
+        },
+        {
+          "w": "战团",
+          "cn": "战团",
+          "meaning": "拉丁语 comitatus（扈从军）/ 古英语 here/lið 通名",
+          "confidence": "史实",
+          "source": "塔西佗《日耳曼尼亚志》第十一-十三章（comitatus）；古诺斯 lið（远征队）"
+        },
+        {
+          "w": "行会",
+          "cn": "行会",
+          "meaning": "古英语 gegildan / 后期 guild 通名",
+          "confidence": "通识·待核对",
+          "source": "Stenton《Anglo-Saxon England》行会相关条目"
+        },
+        {
+          "w": "百户区",
+          "cn": "百户区",
+          "meaning": "古英语 hundred 行政分区通名",
+          "confidence": "史实",
+          "source": "Regia Anglorum（fyrd 按 hundred 征发）"
+        },
+        {
+          "w": "郡",
+          "cn": "郡",
+          "meaning": "古英语 scir/shire 通名",
+          "confidence": "史实",
+          "source": "OED shire 条"
+        },
+        {
+          "w": "堡",
+          "cn": "堡",
+          "meaning": "古英语 burh（设防据点/城）通名，现代 bury/borough",
+          "confidence": "史实",
+          "source": "UK 章 5.4（-burh 后缀）；牛津大学 \"Place-Names\" 讲义"
+        },
+        {
+          "w": "丘堡",
+          "cn": "丘堡",
+          "meaning": "凯尔特 hillfort / 古英语 dun 通名，铁器时代山堡",
+          "confidence": "史实",
+          "source": "Maiden Castle、Danebury 等铁器时代丘堡考古条目"
+        },
+        {
+          "w": "圆屋",
+          "cn": "圆屋",
+          "meaning": "凯尔特 roundhouse（圆形木泥屋）通名",
+          "confidence": "史实",
+          "source": "大英博物馆 Celtic roundhouse 复原条目；Butser Ancient Farm 复原"
+        },
+        {
+          "w": "船葬",
+          "cn": "船葬",
+          "meaning": "维京-盎格鲁船葬 ritual burial 通名，如萨顿胡",
+          "confidence": "史实",
+          "source": "大英博物馆 Sutton Hoo 条目（约625年船葬）"
+        },
+        {
+          "w": "圈地",
+          "cn": "圈地",
+          "meaning": "古英语 tūn（围场/庄园）通名，现代 -ton",
+          "confidence": "史实",
+          "source": "UK 章 UK-RT-07（-tūn 后缀）"
+        },
+        {
+          "w": "家宅",
+          "cn": "家宅",
+          "meaning": "古英语 hām（家/村落）通名，现代 -ham",
+          "confidence": "史实",
+          "source": "UK 章 UK-RT-06（-hām 后缀）"
+        },
+        {
+          "w": "浅滩",
+          "cn": "浅滩",
+          "meaning": "古英语 ford（浅滩/渡口）通名",
+          "confidence": "史实",
+          "source": "UK 章 UK-RT-08（-ford 后缀；Oxford=牛之浅滩）"
+        },
+        {
+          "w": "军营",
+          "cn": "军营",
+          "meaning": "古英语 -ceaster < 拉丁语 castra（罗马军营）通名，现代 -chester/-caster",
+          "confidence": "史实",
+          "source": "UK 章 UK-RT-10（-ceaster 后缀；Winchester、Chester）"
+        },
+        {
+          "w": "林",
+          "cn": "林",
+          "meaning": "古英语 lēah（林地空地）通名，现代 -ley/-leigh",
+          "confidence": "史实",
+          "source": "圣安德鲁斯大学 Place-Names 讲义（-lēah 后缀）"
+        },
+        {
+          "w": "岛",
+          "cn": "岛",
+          "meaning": "古英语 ēg（岛）通名，现代 -ey",
+          "confidence": "史实",
+          "source": "圣安德鲁斯大学 Place-Names 讲义（-ēg 后缀；Ely=岛）"
+        },
+        {
+          "w": "农场",
+          "cn": "农场",
+          "meaning": "古诺斯 býr（农场/村庄）通名，现代 -by，丹麦法区",
+          "confidence": "史实",
+          "source": "UK 章 UK-RT-09（-býr 后缀；Derby、Grimsby）"
+        },
+        {
+          "w": "次村",
+          "cn": "次村",
+          "meaning": "古诺斯 þorp（次级村落/边缘农场）通名，现代 -thorp",
+          "confidence": "史实",
+          "source": "knowyourlondon.wordpress.com Anglo-Saxon words 条目（-thorp 后缀）"
+        },
+        {
+          "w": "开垦地",
+          "cn": "开垦地",
+          "meaning": "古诺斯 þwaite（林间开垦地）通名，现代 -thwaite",
+          "confidence": "通识·待核对",
+          "source": "圣安德鲁斯大学 Place-Names 讲义（丹麦法区后缀）"
+        },
+        {
+          "w": "议事会",
+          "cn": "议事会",
+          "meaning": "古英语 folkmōt（民众大会）通名，witan 的前身",
+          "confidence": "通识·待核对",
+          "source": "1066.co.nz \"Witenagemot\"（源于古日耳曼 folkmoot）"
+        }
+      ]
+    },
+    "deityTail": {
+      "confidence": "推测",
+      "source": "中文神号通名（常见译法）",
+      "entries": [
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "尊",
+          "cn": "尊",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "大神",
+          "cn": "大神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        }
+      ]
+    },
+    "stateForm": {
+      "confidence": "通识·待核对",
+      "source": "本章政体表",
+      "entries": [
+        {
+          "w": "国",
+          "cn": "国",
+          "meaning": "中文政体通名",
+          "confidence": "推测",
+          "source": "中文政体通名（资料未给出时兜底）"
+        },
+        {
+          "w": "王国",
+          "cn": "王国",
+          "meaning": "中文政体通名",
+          "confidence": "推测",
+          "source": "中文政体通名（资料未给出时兜底）"
+        },
+        {
+          "w": "联盟",
+          "cn": "联盟",
+          "meaning": "中文政体通名",
+          "confidence": "推测",
+          "source": "中文政体通名（资料未给出时兜底）"
+        }
+      ]
+    },
+    "itemChar": {
+      "confidence": "通识·待核对",
+      "source": "Hall of Ancient Warriors \"Saxon Warrior Gear\"（mail byrnie，数千铆接铁环）；Lacnunga Harley MS 585《九草咒》原文 wegbrade；Viking Age arms and armour 条目（fir, alder, poplar shield boards）；World History Encyclopedia \"Ancient Celtic Torcs\"（bronze torcs）；同上 Viking Age arms and armour 条目；同上 textiles 条目；同上《九草咒》原文 attorlaðan；同上《九草咒》原文 fille（学界考订不一）；同上《九草咒》原文 finul；同上《九草咒》原文 mageðan；同上《九草咒》原文 mugcwyrt（物种鉴定学界有争议）；同上《九草咒》原文 netelan；同上《九草咒》原文 wudusuræppel；大英博物馆 Anglo-Saxon amber beads 条目；大英博物馆 Anglo-Saxon bone comb 条目；大英博物馆 Anglo-Saxon silver 条目（如 Tremp 银饰）；大英博物馆 Anglo-Saxon textiles 条目（woolen cloak）；大英博物馆 Sutton Hoo helmet 条目（tinned copper alloy）；大英博物馆 antler comb 条目；大都会博物馆 \"Gold Neck Ring\"（Celtic）条目；Snettisham 大项圈；老普林尼《自然史》第十六卷 249-251 节；老普林尼《自然史》第十六卷（德鲁伊圣橡）；维京长船多用橡木；萨顿胡 purse lid（gold cloisonné with garnets），大英博物馆条目；萨顿胡头盔（iron and tinned copper alloy）；大英博物馆条目；萨顿胡盾 gilded mounts（Oxford Woruldhord 教学资料）；萨顿胡盾 leather stretched over board（复原）；萨顿胡盾复原：lime wood board（牛津 Woruldhord 教学资料）",
+      "entries": [
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "黄金材料字，凯尔特金项圈、撒克逊金饰",
+          "confidence": "史实",
+          "source": "大都会博物馆 \"Gold Neck Ring\"（Celtic）条目；Snettisham 大项圈"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "白银材料字",
+          "confidence": "史实",
+          "source": "大英博物馆 Anglo-Saxon silver 条目（如 Tremp 银饰）"
+        },
+        {
+          "w": "青铜",
+          "cn": "青铜",
+          "meaning": "青铜材料字，凯尔特早期主要金属",
+          "confidence": "史实",
+          "source": "World History Encyclopedia \"Ancient Celtic Torcs\"（bronze torcs）"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁材料字，剑、头盔、盾心",
+          "confidence": "史实",
+          "source": "萨顿胡头盔（iron and tinned copper alloy）；大英博物馆条目"
+        },
+        {
+          "w": "镀锡",
+          "cn": "镀锡",
+          "meaning": "镀锡铜合金，萨顿胡头盔表面处理",
+          "confidence": "史实",
+          "source": "大英博物馆 Sutton Hoo helmet 条目（tinned copper alloy）"
+        },
+        {
+          "w": "石灰木",
+          "cn": "石灰木",
+          "meaning": "椴木/欧椴，萨顿胡盾板用材",
+          "confidence": "史实",
+          "source": "萨顿胡盾复原：lime wood board（牛津 Woruldhord 教学资料）"
+        },
+        {
+          "w": "杨木",
+          "cn": "杨木",
+          "meaning": "杨木，维京圆盾常见用材",
+          "confidence": "史实",
+          "source": "Viking Age arms and armour 条目（fir, alder, poplar shield boards）"
+        },
+        {
+          "w": "桤木",
+          "cn": "桤木",
+          "meaning": "桤木，圆盾用材",
+          "confidence": "史实",
+          "source": "同上 Viking Age arms and armour 条目"
+        },
+        {
+          "w": "橡木",
+          "cn": "橡木",
+          "meaning": "橡木，德鲁伊圣树兼造船用材",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》第十六卷（德鲁伊圣橡）；维京长船多用橡木"
+        },
+        {
+          "w": "骨",
+          "cn": "骨",
+          "meaning": "兽骨材料字，骨梳、骨筹码",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 Anglo-Saxon bone comb 条目"
+        },
+        {
+          "w": "鹿角",
+          "cn": "鹿角",
+          "meaning": "鹿角材料字，梳、饮角装具",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 antler comb 条目"
+        },
+        {
+          "w": "琥珀",
+          "cn": "琥珀",
+          "meaning": "琥珀材料字，饰品、串珠",
+          "confidence": "史实",
+          "source": "大英博物馆 Anglo-Saxon amber beads 条目"
+        },
+        {
+          "w": "石榴石",
+          "cn": "石榴石",
+          "meaning": "石榴石，撒克逊 cloisonné 镶嵌主要宝石",
+          "confidence": "史实",
+          "source": "萨顿胡 purse lid（gold cloisonné with garnets），大英博物馆条目"
+        },
+        {
+          "w": "镀金",
+          "cn": "镀金",
+          "meaning": "鎏金/镀金铜合金饰件",
+          "confidence": "史实",
+          "source": "萨顿胡盾 gilded mounts（Oxford Woruldhord 教学资料）"
+        },
+        {
+          "w": "羊毛",
+          "cn": "羊毛",
+          "meaning": "羊毛织物材料字，英伦主要衣料",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 Anglo-Saxon textiles 条目（woolen cloak）"
+        },
+        {
+          "w": "亚麻",
+          "cn": "亚麻",
+          "meaning": "亚麻织物材料字，内衣",
+          "confidence": "通识·待核对",
+          "source": "同上 textiles 条目"
+        },
+        {
+          "w": "皮革",
+          "cn": "皮革",
+          "meaning": "皮革材料字，靴、带、盾覆面",
+          "confidence": "史实",
+          "source": "萨顿胡盾 leather stretched over board（复原）"
+        },
+        {
+          "w": "锁环",
+          "cn": "锁环",
+          "meaning": "锁子甲铁环，byrnie",
+          "confidence": "史实",
+          "source": "Hall of Ancient Warriors \"Saxon Warrior Gear\"（mail byrnie，数千铆接铁环）"
+        },
+        {
+          "w": "槲寄生",
+          "cn": "槲寄生",
+          "meaning": "德鲁伊圣草，老普林尼记载金镰采集",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》第十六卷 249-251 节"
+        },
+        {
+          "w": "车前草",
+          "cn": "车前草",
+          "meaning": "古英语 wegbrade（九草咒九草之一）",
+          "confidence": "史实",
+          "source": "Lacnunga Harley MS 585《九草咒》原文 wegbrade"
+        },
+        {
+          "w": "荨麻",
+          "cn": "荨麻",
+          "meaning": "古英语 netel（九草咒九草之一）",
+          "confidence": "史实",
+          "source": "同上《九草咒》原文 netelan"
+        },
+        {
+          "w": "甘菊",
+          "cn": "甘菊",
+          "meaning": "古英语 mægðe（mayweed/野甘菊，九草咒之一）",
+          "confidence": "史实",
+          "source": "同上《九草咒》原文 mageðan"
+        },
+        {
+          "w": "接骨木",
+          "cn": "接骨木",
+          "meaning": "古英语 wudusuræppel（wood sour apple，九草咒之一）",
+          "confidence": "史实",
+          "source": "同上《九草咒》原文 wudusuræppel"
+        },
+        {
+          "w": "茴香",
+          "cn": "茴香",
+          "meaning": "古英语 finul（九草咒九草之一）",
+          "confidence": "史实",
+          "source": "同上《九草咒》原文 finul"
+        },
+        {
+          "w": "爵床",
+          "cn": "爵床",
+          "meaning": "古英语 attorlaðe（\"毒拒\"，九草咒之一）",
+          "confidence": "史实",
+          "source": "同上《九草咒》原文 attorlaðan"
+        },
+        {
+          "w": "霉草",
+          "cn": "霉草",
+          "meaning": "古英语 mugcwyrt（chamomile/mayweed 一说，九草咒之一）",
+          "confidence": "通识·待核对",
+          "source": "同上《九草咒》原文 mugcwyrt（物种鉴定学界有争议）"
+        },
+        {
+          "w": "鸬酸模",
+          "cn": "酢浆草",
+          "meaning": "古英语 fille（field base？九草咒之一，物种存疑）",
+          "confidence": "推测",
+          "source": "同上《九草咒》原文 fille（学界考订不一）"
+        }
+      ]
+    },
+    "itemTail": {
+      "confidence": "通识·待核对",
+      "source": "Ashmolean Museum \"aex/aesc\" 条目；Ashmolean Museum \"seax\" 条目；《盎格鲁-撒克逊编年史》西撒克逊 Wessex 词源；Ashmolean Museum weapons 条目；《贝奥武夫》gār 多次；Ashmolean Museum weapons 条目；盎格鲁-撒克逊弓出土记录；Bath（Aquae Sulis，苏利丝女神温泉）；UK 章 UK-PL-06；Gundestrup cauldron（丹麦出土，凯尔特人风格；大英博物馆/丹麦国家博物馆条目）；Hall of Ancient Warriors \"byrnie\" 条目；萨顿胡墓出残存锁甲；Lindisfarne Gospels（约700年），大英图书馆条目；World History Encyclopedia \"Celtic Torcs\"（armrings 类）；《贝奥武夫》hearpan sweg（竖琴之声）多次出现；《贝奥武夫》古英语 sweord 多次；Ashmolean Museum Anglo-Saxon weapons 条目；同上 Ashmolean 条目；大英博物馆 Anglo-Saxon brooches 条目（如 Sutton Hoo 鸟形胸针）；大英博物馆 Anglo-Saxon buckle 条目（如 Sutton Hoo 镀金皮带扣）；大英博物馆 Anglo-Saxon finger ring 条目；大英博物馆 Anglo-Saxon weights 条目（含萨顿胡碗形砝码）；大英博物馆 Sutton Hoo \"sceptre/standard\" 条目；大英博物馆 Sutton Hoo purse lid 条目；大英博物馆 bone/antler comb 条目；大都会博物馆 \"Gold Neck Ring (Celtic)\"；Snettisham Great Torc（约前75年）；比德《英吉利教会史》（St Cuthbert 圣髑）；萨顿胡墓 gaming pieces（银/玛瑙/玻璃），大英博物馆条目；萨顿胡墓 pair of drinking horns；大英博物馆条目；萨顿胡头盔（约625年），大英博物馆条目；萨顿胡盾复原；Viking Age arms and armour 条目（linden round shield）",
+      "entries": [
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "古英语 sweord，长剑通名",
+          "confidence": "史实",
+          "source": "《贝奥武夫》古英语 sweord 多次；Ashmolean Museum Anglo-Saxon weapons 条目"
+        },
+        {
+          "w": "短刀",
+          "cn": "短刀",
+          "meaning": "古英语 seax，单手短刀/半剑，撒克逊人得名所自",
+          "confidence": "史实",
+          "source": "Ashmolean Museum \"seax\" 条目；《盎格鲁-撒克逊编年史》西撒克逊 Wessex 词源"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "古英语 gār/ār，长矛通名",
+          "confidence": "史实",
+          "source": "Ashmolean Museum weapons 条目；《贝奥武夫》gār 多次"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "古英语 æx/aesc，单手斧通名；维京双手丹麦斧另见 weaponChar",
+          "confidence": "史实",
+          "source": "Ashmolean Museum \"aex/aesc\" 条目"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "古英语 boga，弓通名",
+          "confidence": "通识·待核对",
+          "source": "Ashmolean Museum weapons 条目；盎格鲁-撒克逊弓出土记录"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "古英语 stræl/arw，箭通名",
+          "confidence": "通识·待核对",
+          "source": "同上 Ashmolean 条目"
+        },
+        {
+          "w": "圆盾",
+          "cn": "圆盾",
+          "meaning": "古英语 bord/seolh，圆盾通名",
+          "confidence": "史实",
+          "source": "萨顿胡盾复原；Viking Age arms and armour 条目（linden round shield）"
+        },
+        {
+          "w": "头盔",
+          "cn": "头盔",
+          "meaning": "古英语 helm，头盔通名",
+          "confidence": "史实",
+          "source": "萨顿胡头盔（约625年），大英博物馆条目"
+        },
+        {
+          "w": "锁子甲",
+          "cn": "锁子甲",
+          "meaning": "古英语 byrnie / brimla，锁子衫通名",
+          "confidence": "史实",
+          "source": "Hall of Ancient Warriors \"byrnie\" 条目；萨顿胡墓出残存锁甲"
+        },
+        {
+          "w": "项圈",
+          "cn": "项圈",
+          "meaning": "凯尔特 torc/torque，刚性金/青铜颈环通名",
+          "confidence": "史实",
+          "source": "大都会博物馆 \"Gold Neck Ring (Celtic)\"；Snettisham Great Torc（约前75年）"
+        },
+        {
+          "w": "胸针",
+          "cn": "胸针",
+          "meaning": "古英语 broc/fibula，环形/鸟形胸针通名",
+          "confidence": "史实",
+          "source": "大英博物馆 Anglo-Saxon brooches 条目（如 Sutton Hoo 鸟形胸针）"
+        },
+        {
+          "w": "扣环",
+          "cn": "扣环",
+          "meaning": "古英语 buckle，带扣通名",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 Anglo-Saxon buckle 条目（如 Sutton Hoo 镀金皮带扣）"
+        },
+        {
+          "w": "钱袋盖",
+          "cn": "钱袋盖",
+          "meaning": "萨顿胡 purse lid，金嵌石榴石钱袋盖通名",
+          "confidence": "史实",
+          "source": "大英博物馆 Sutton Hoo purse lid 条目"
+        },
+        {
+          "w": "权杖",
+          "cn": "权杖",
+          "meaning": "萨顿胡 金币杖/标准器，standard/sceptre 通名",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 Sutton Hoo \"sceptre/standard\" 条目"
+        },
+        {
+          "w": "角杯",
+          "cn": "角杯",
+          "meaning": "古英语 horn，饮牛角杯通名",
+          "confidence": "通识·待核对",
+          "source": "萨顿胡墓 pair of drinking horns；大英博物馆条目"
+        },
+        {
+          "w": "竖琴",
+          "cn": "竖琴",
+          "meaning": "古英语 hearpe，吟游伴奏竖琴通名",
+          "confidence": "史实",
+          "source": "《贝奥武夫》hearpan sweg（竖琴之声）多次出现"
+        },
+        {
+          "w": "福音书",
+          "cn": "福音书",
+          "meaning": "拉丁语 evangelium，彩绘福音书通名",
+          "confidence": "史实",
+          "source": "Lindisfarne Gospels（约700年），大英图书馆条目"
+        },
+        {
+          "w": "圣髑",
+          "cn": "圣髑",
+          "meaning": "拉丁语 reliquiae，圣徒遗骸通名",
+          "confidence": "通识·待核对",
+          "source": "比德《英吉利教会史》（St Cuthbert 圣髑）"
+        },
+        {
+          "w": "圣井",
+          "cn": "圣井",
+          "meaning": "凯尔特 holy well，温泉/圣泉通名",
+          "confidence": "通识·待核对",
+          "source": "Bath（Aquae Sulis，苏利丝女神温泉）；UK 章 UK-PL-06"
+        },
+        {
+          "w": "手镯",
+          "cn": "手镯",
+          "meaning": "凯尔特 armlet，金臂环通名",
+          "confidence": "史实",
+          "source": "World History Encyclopedia \"Celtic Torcs\"（armrings 类）"
+        },
+        {
+          "w": "戒指",
+          "cn": "戒指",
+          "meaning": "古英语 hring，指环通名",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 Anglo-Saxon finger ring 条目"
+        },
+        {
+          "w": "梳",
+          "cn": "梳",
+          "meaning": "骨/鹿角梳通名",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 bone/antler comb 条目"
+        },
+        {
+          "w": "大锅",
+          "cn": "大锅",
+          "meaning": "凯尔特 cauldron，仪式用大铁锅通名",
+          "confidence": "通识·待核对",
+          "source": "Gundestrup cauldron（丹麦出土，凯尔特人风格；大英博物馆/丹麦国家博物馆条目）"
+        },
+        {
+          "w": "筹码",
+          "cn": "筹码",
+          "meaning": "古英语 tæfl，棋盘游戏筹码通名",
+          "confidence": "通识·待核对",
+          "source": "萨顿胡墓 gaming pieces（银/玛瑙/玻璃），大英博物馆条目"
+        },
+        {
+          "w": "砝码",
+          "cn": "砝码",
+          "meaning": "古英语 weight，天平砝码通名",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 Anglo-Saxon weights 条目（含萨顿胡碗形砝码）"
+        }
+      ]
+    },
+    "weaponChar": {
+      "confidence": "通识·待核对",
+      "source": "10-11世纪《盎格鲁-撒克逊编年史》记载维京军队 raven banner；Orkneyinga Saga；10-11世纪维京-丹麦时代长斧；10-11世纪维京-盎格鲁丹麦斧（two-handed broad axe）；Ashmolean Museum seax 条目；UK 章 UK-PT-01（Westseaxe=西撒克逊）；《贝奥武夫》hildebord（战盾）等复合词；《贝奥武夫》sundwudu（海木=船）类复合构词法；《贝奥武夫》wæl 多次入复合词（wæl-rāw 尸堆）；《贝奥武夫》古英语原文 line 1457 起 Hrunting；《贝奥武夫》古英语原文 line 2680 起 Nægling；中世纪后期英国 dragon banner 传统溯及撒克逊（学界有争议）；同上亚瑟王传奇；《湖上兰斯洛特》法语罗曼司层；圣杯传说层：蒙茅斯的杰弗里《不列颠诸王史》、马洛礼《亚瑟之死》；小说/传说，仅作风格参照；大英博物馆 Anglo-Saxon ring-hilt sword 条目；大英博物馆 Benty Grange helmet（7世纪，青铜野猪冠）；维京宽刃剑（Ulfberht 类，法兰克产）出土记录；萨顿胡剑鞘 fittings 残件含 garnet cloisonné（大英博物馆）；萨顿胡盾 gilded mounts（bird of prey + dragon）；萨顿胡盾 iron boss（牛津 Woruldhord 教学资料）；萨顿胡盾 linden board；Viking Age arms and armour（sagas 记 linden 盾）",
+      "entries": [
+        {
+          "w": "断钢",
+          "cn": "断钢",
+          "meaning": "Excalibur，古威尔士语 Caledfwlch / 中古拉丁语 Caliburnus，\"断钢\"意，湖中剑",
+          "confidence": "架空词素",
+          "source": "圣杯传说层：蒙茅斯的杰弗里《不列颠诸王史》、马洛礼《亚瑟之死》；小说/传说，仅作风格参照"
+        },
+        {
+          "w": "湖中",
+          "cn": "湖中",
+          "meaning": "湖中夫人所授剑，Lady of the Lake 母题",
+          "confidence": "架空词素",
+          "source": "同上亚瑟王传奇；《湖上兰斯洛特》法语罗曼司层"
+        },
+        {
+          "w": "赫伦汀",
+          "cn": "赫伦汀",
+          "meaning": "Hrunting，Unferth 赠予贝奥武夫的古名剑",
+          "confidence": "史实",
+          "source": "《贝奥武夫》古英语原文 line 1457 起 Hrunting"
+        },
+        {
+          "w": "奈格林",
+          "cn": "奈格林",
+          "meaning": "Nægling，贝奥武夫晚年屠龙所佩剑",
+          "confidence": "史实",
+          "source": "《贝奥武夫》古英语原文 line 2680 起 Nægling"
+        },
+        {
+          "w": "鸦幡",
+          "cn": "鸦幡",
+          "meaning": "Raven banner，维京战幡，传三头乌鸦绣成",
+          "confidence": "通识·待核对",
+          "source": "10-11世纪《盎格鲁-撒克逊编年史》记载维京军队 raven banner；Orkneyinga Saga"
+        },
+        {
+          "w": "野猪",
+          "cn": "野猪",
+          "meaning": "野猪冠头盔，Benty Grange 式",
+          "confidence": "史实",
+          "source": "大英博物馆 Benty Grange helmet（7世纪，青铜野猪冠）"
+        },
+        {
+          "w": "龙旗",
+          "cn": "龙旗",
+          "meaning": "古英语 dragon standard，威塞克斯王室战旗",
+          "confidence": "通识·待核对",
+          "source": "中世纪后期英国 dragon banner 传统溯及撒克逊（学界有争议）"
+        },
+        {
+          "w": "圆环",
+          "cn": "圆环",
+          "meaning": "环首剑柄，ring-hilt sword 冠字",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 Anglo-Saxon ring-hilt sword 条目"
+        },
+        {
+          "w": "双手",
+          "cn": "双手",
+          "meaning": "双手长斧，丹麦斧 Dane axe 冠字",
+          "confidence": "史实",
+          "source": "10-11世纪维京-盎格鲁丹麦斧（two-handed broad axe）"
+        },
+        {
+          "w": "宽刃",
+          "cn": "宽刃",
+          "meaning": "宽刃剑/斧冠字",
+          "confidence": "通识·待核对",
+          "source": "维京宽刃剑（Ulfberht 类，法兰克产）出土记录"
+        },
+        {
+          "w": "撒克逊",
+          "cn": "撒克逊",
+          "meaning": "seax 短刀冠字，西撒克逊人得名所自",
+          "confidence": "史实",
+          "source": "Ashmolean Museum seax 条目；UK 章 UK-PT-01（Westseaxe=西撒克逊）"
+        },
+        {
+          "w": "丹麦",
+          "cn": "丹麦",
+          "meaning": "丹麦斧/Dane axe 冠字",
+          "confidence": "史实",
+          "source": "10-11世纪维京-丹麦时代长斧"
+        },
+        {
+          "w": "石灰木",
+          "cn": "石灰木",
+          "meaning": "椴木圆盾冠字",
+          "confidence": "史实",
+          "source": "萨顿胡盾 linden board；Viking Age arms and armour（sagas 记 linden 盾）"
+        },
+        {
+          "w": "铁盾心",
+          "cn": "铁盾心",
+          "meaning": "铁盾脐 boss，圆盾中央铁突起",
+          "confidence": "史实",
+          "source": "萨顿胡盾 iron boss（牛津 Woruldhord 教学资料）"
+        },
+        {
+          "w": "镀金",
+          "cn": "镀金",
+          "meaning": "镀金盾饰 mount 冠字",
+          "confidence": "史实",
+          "source": "萨顿胡盾 gilded mounts（bird of prey + dragon）"
+        },
+        {
+          "w": "石榴石",
+          "cn": "石榴石",
+          "meaning": "石榴石嵌剑鞘/剑柄冠字",
+          "confidence": "通识·待核对",
+          "source": "萨顿胡剑鞘 fittings 残件含 garnet cloisonné（大英博物馆）"
+        },
+        {
+          "w": "战",
+          "cn": "战",
+          "meaning": "古英语 hilde-/guð-（战）前缀，复合剑名",
+          "confidence": "通识·待核对",
+          "source": "《贝奥武夫》hildebord（战盾）等复合词"
+        },
+        {
+          "w": "尸",
+          "cn": "尸",
+          "meaning": "古英语 carc-/wæl-（尸/战场）前缀，如 wælsweord（屠剑）",
+          "confidence": "通识·待核对",
+          "source": "《贝奥武夫》wæl 多次入复合词（wæl-rāw 尸堆）"
+        },
+        {
+          "w": "海",
+          "cn": "海",
+          "meaning": "古英语 sund-/mere- 前缀，海剑/海矛意象",
+          "confidence": "推测",
+          "source": "《贝奥武夫》sundwudu（海木=船）类复合构词法"
+        }
+      ]
+    },
+    "weaponTail": {
+      "confidence": "通识·待核对",
+      "source": "10-11世纪维京丹麦斧出土；Ashmolean \"aex\" 条目；Ashmolean seax 条目；Ashmolean weapons 条目；raven banner 记载；dragon standard；《贝奥武夫》gār/æesc；《贝奥武夫》sweord；Ashmolean 条目；同上；同上 axehead 条目；塔西佗《日耳曼尼亚志》（日耳曼投矛）；angon 为法兰克/日耳曼长投矛；大英博物馆 Anglo-Saxon spearhead 条目；萨顿胡盾复原",
+      "entries": [
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "长剑类尾缀",
+          "confidence": "史实",
+          "source": "《贝奥武夫》sweord；Ashmolean 条目"
+        },
+        {
+          "w": "短刀",
+          "cn": "短刀",
+          "meaning": "seax 类尾缀",
+          "confidence": "史实",
+          "source": "Ashmolean seax 条目"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "长矛类尾缀",
+          "confidence": "史实",
+          "source": "《贝奥武夫》gār/æesc"
+        },
+        {
+          "w": "丹麦斧",
+          "cn": "丹麦斧",
+          "meaning": "双手长斧类尾缀",
+          "confidence": "史实",
+          "source": "10-11世纪维京丹麦斧出土"
+        },
+        {
+          "w": "单手斧",
+          "cn": "单手斧",
+          "meaning": "单手短斧类尾缀",
+          "confidence": "史实",
+          "source": "Ashmolean \"aex\" 条目"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓类尾缀",
+          "confidence": "通识·待核对",
+          "source": "Ashmolean weapons 条目"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭类尾缀",
+          "confidence": "通识·待核对",
+          "source": "同上"
+        },
+        {
+          "w": "圆盾",
+          "cn": "圆盾",
+          "meaning": "圆盾类尾缀",
+          "confidence": "史实",
+          "source": "萨顿胡盾复原"
+        },
+        {
+          "w": "矛尖",
+          "cn": "矛尖",
+          "meaning": "spearhead 尾缀",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 Anglo-Saxon spearhead 条目"
+        },
+        {
+          "w": "斧刃",
+          "cn": "斧刃",
+          "meaning": "axehead 尾缀",
+          "confidence": "通识·待核对",
+          "source": "同上 axehead 条目"
+        },
+        {
+          "w": "战幡",
+          "cn": "战幡",
+          "meaning": "banner/pennant 尾缀",
+          "confidence": "通识·待核对",
+          "source": "raven banner 记载；dragon standard"
+        },
+        {
+          "w": "投矛",
+          "cn": "投矛",
+          "meaning": "javelin/angon 尾缀",
+          "confidence": "通识·待核对",
+          "source": "塔西佗《日耳曼尼亚志》（日耳曼投矛）；angon 为法兰克/日耳曼长投矛"
+        }
+      ]
+    },
+    "armorChar": {
+      "confidence": "通识·待核对",
+      "source": "Benty Grange helmet 青铜野猪冠；Hall of Ancient Warriors \"byrnie\"（数千铆接铁环）；Hall of Ancient Warriors \"riveted rings\"；同上 Sutton Hoo helmet reconstruction；大英博物馆 Anglo-Saxon woolen cloak 条目；大英博物馆 Sutton Hoo helmet（iron + tinned copper alloy）；萨顿胡头盔 face mask（mustache + dragon eyebrows）；萨顿胡头盔 reconstruction 结构；萨顿胡盾 bird-of-prey mount；萨顿胡盾 boss 上 pairs of intertwined horses（牛津 Woruldhord）；萨顿胡盾 dragon mount；萨顿胡盾 gilded mounts；purse lid gold；萨顿胡盾 iron boss；萨顿胡盾 leather over board；萨顿胡盾 linden board",
+      "entries": [
+        {
+          "w": "锁子",
+          "cn": "锁子",
+          "meaning": "锁子甲 byrnie 冠字",
+          "confidence": "史实",
+          "source": "Hall of Ancient Warriors \"byrnie\"（数千铆接铁环）"
+        },
+        {
+          "w": "镀锡",
+          "cn": "镀锡",
+          "meaning": "镀锡头盔冠字，萨顿胡式",
+          "confidence": "史实",
+          "source": "大英博物馆 Sutton Hoo helmet（iron + tinned copper alloy）"
+        },
+        {
+          "w": "面罩",
+          "cn": "面罩",
+          "meaning": "人面形头盔面罩冠字，萨顿胡式",
+          "confidence": "史实",
+          "source": "萨顿胡头盔 face mask（mustache + dragon eyebrows）"
+        },
+        {
+          "w": "护颊",
+          "cn": "护颊",
+          "meaning": "头盔护颊片 cheek guards 冠字",
+          "confidence": "通识·待核对",
+          "source": "萨顿胡头盔 reconstruction 结构"
+        },
+        {
+          "w": "护颈",
+          "cn": "护颈",
+          "meaning": "头盔护颈片 neck guard 冠字",
+          "confidence": "通识·待核对",
+          "source": "同上 Sutton Hoo helmet reconstruction"
+        },
+        {
+          "w": "石灰木",
+          "cn": "石灰木",
+          "meaning": "椴木盾板冠字",
+          "confidence": "史实",
+          "source": "萨顿胡盾 linden board"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁盾心/铁甲冠字",
+          "confidence": "史实",
+          "source": "萨顿胡盾 iron boss"
+        },
+        {
+          "w": "镀金",
+          "cn": "镀金",
+          "meaning": "镀金盾饰/带扣冠字",
+          "confidence": "史实",
+          "source": "萨顿胡盾 gilded mounts；purse lid gold"
+        },
+        {
+          "w": "鸟",
+          "cn": "鸟",
+          "meaning": "猛禽盾饰冠字",
+          "confidence": "史实",
+          "source": "萨顿胡盾 bird-of-prey mount"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "龙形盾饰冠字",
+          "confidence": "史实",
+          "source": "萨顿胡盾 dragon mount"
+        },
+        {
+          "w": "马",
+          "cn": "马",
+          "meaning": "交马纹盾心饰冠字",
+          "confidence": "史实",
+          "source": "萨顿胡盾 boss 上 pairs of intertwined horses（牛津 Woruldhord）"
+        },
+        {
+          "w": "野猪",
+          "cn": "野猪",
+          "meaning": "野猪头盔冠饰冠字",
+          "confidence": "史实",
+          "source": "Benty Grange helmet 青铜野猪冠"
+        },
+        {
+          "w": "羊毛",
+          "cn": "羊毛",
+          "meaning": "羊毛战衣冠字",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 Anglo-Saxon woolen cloak 条目"
+        },
+        {
+          "w": "皮革",
+          "cn": "皮革",
+          "meaning": "皮革盾面/皮靴冠字",
+          "confidence": "史实",
+          "source": "萨顿胡盾 leather over board"
+        },
+        {
+          "w": "环",
+          "cn": "环",
+          "meaning": "铆接铁环冠字，byrnie 基本构件",
+          "confidence": "史实",
+          "source": "Hall of Ancient Warriors \"riveted rings\""
+        }
+      ]
+    },
+    "armorTail": {
+      "confidence": "通识·待核对",
+      "source": "Hall of Ancient Warriors byrnie 条目；同上；大英博物馆 Anglo-Saxon brooches；大英博物馆 Anglo-Saxon cloak 条目；大英博物馆 leather shoe 条目（莫斯山墓出土）；大英博物馆 tunic 条目；盎格鲁-撒克逊服饰复原资料；萨顿胡 gold belt buckle；萨顿胡头盔 face mask；萨顿胡头盔 reconstruction；萨顿胡头盔；Benty Grange 头盔；萨顿胡盾 iron boss；萨顿胡盾；维京圆盾",
+      "entries": [
+        {
+          "w": "锁子甲",
+          "cn": "锁子甲",
+          "meaning": "byrnie/mail shirt 尾缀",
+          "confidence": "史实",
+          "source": "Hall of Ancient Warriors byrnie 条目"
+        },
+        {
+          "w": "头盔",
+          "cn": "头盔",
+          "meaning": "helm 尾缀",
+          "confidence": "史实",
+          "source": "萨顿胡头盔；Benty Grange 头盔"
+        },
+        {
+          "w": "面罩",
+          "cn": "面罩",
+          "meaning": "face mask 尾缀",
+          "confidence": "史实",
+          "source": "萨顿胡头盔 face mask"
+        },
+        {
+          "w": "护颊",
+          "cn": "护颊",
+          "meaning": "cheek guard 尾缀",
+          "confidence": "通识·待核对",
+          "source": "萨顿胡头盔 reconstruction"
+        },
+        {
+          "w": "护颈",
+          "cn": "护颈",
+          "meaning": "neck guard 尾缀",
+          "confidence": "通识·待核对",
+          "source": "同上"
+        },
+        {
+          "w": "圆盾",
+          "cn": "圆盾",
+          "meaning": "round shield 尾缀",
+          "confidence": "史实",
+          "source": "萨顿胡盾；维京圆盾"
+        },
+        {
+          "w": "盾心",
+          "cn": "盾心",
+          "meaning": "shield boss 尾缀",
+          "confidence": "史实",
+          "source": "萨顿胡盾 iron boss"
+        },
+        {
+          "w": "胸针",
+          "cn": "胸针",
+          "meaning": "brooch/fibula 尾缀",
+          "confidence": "史实",
+          "source": "大英博物馆 Anglo-Saxon brooches"
+        },
+        {
+          "w": "扣环",
+          "cn": "扣环",
+          "meaning": "buckle 尾缀",
+          "confidence": "通识·待核对",
+          "source": "萨顿胡 gold belt buckle"
+        },
+        {
+          "w": "腰带",
+          "cn": "腰带",
+          "meaning": "belt 尾缀",
+          "confidence": "通识·待核对",
+          "source": "同上"
+        },
+        {
+          "w": "披风",
+          "cn": "披风",
+          "meaning": "cloak 尾缀",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 Anglo-Saxon cloak 条目"
+        },
+        {
+          "w": "内衫",
+          "cn": "内衫",
+          "meaning": "tunic 尾缀",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 tunic 条目"
+        },
+        {
+          "w": "裤",
+          "cn": "裤",
+          "meaning": "trousers 尾缀",
+          "confidence": "通识·待核对",
+          "source": "盎格鲁-撒克逊服饰复原资料"
+        },
+        {
+          "w": "靴",
+          "cn": "靴",
+          "meaning": "leather boots 尾缀",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 leather shoe 条目（莫斯山墓出土）"
+        }
+      ]
+    },
+    "charmChar": {
+      "confidence": "通识·待核对",
+      "source": "Anglo-Saxon Futhorc 如尼字母；Kiddle \"Anglo-Saxon runes\" 条目；Bath Aquae Sulis；UK 章 UK-PL-06；Lacnunga Harley MS 585《九草咒》Nigon Wyrta Galdor；Lindisfarne Gospels（约700年），大英图书馆；Lindisfarne（Holy Island）、Iona；Snettisham 金项圈；老普林尼载金镰采槲寄生；UK 章 UK-MG-06（sanctus）；比德《英吉利教会史》；凯尔特高十字（High Cross），Iona、Monasterboice 等；卡拉尼石圈（外赫布里底）；巨石阵（更早新石器时代，非凯尔特但英伦圣所传统）；同上《自然史》（tauro albo 两头白公牛）；大英博物馆 Anglo-Saxon amulets 条目（如龙齿、兽牙护符）；大英博物馆 standing stone 条目；卡拉尼石圈（Callanish）；恺撒《高卢战记》第六卷（德鲁伊在林中集会）；比德《英吉利教会史》（St Cuthbert 圣髑）；盎格鲁-撒克逊墓冢（如 Sutton Hoo 土丘）；《贝奥武夫》barrow mound；老普林尼《自然史》第十六卷 249-251；老普林尼《自然史》第十六卷（falce aurea 金镰）；老普林尼《自然史》第十六卷（德鲁伊视橡为至圣）；老普林尼《自然史》（白衫祭司攀橡）；老普林尼《自然史》（第六日新月/满月采槲寄生）",
+      "entries": [
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金项圈/金镰/金饰圣物冠字",
+          "confidence": "史实",
+          "source": "Snettisham 金项圈；老普林尼载金镰采槲寄生"
+        },
+        {
+          "w": "橡",
+          "cn": "橡",
+          "meaning": "德鲁伊圣橡冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》第十六卷（德鲁伊视橡为至圣）"
+        },
+        {
+          "w": "槲",
+          "cn": "槲",
+          "meaning": "槲寄生冠字，德鲁伊万灵药",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》第十六卷 249-251"
+        },
+        {
+          "w": "圣",
+          "cn": "圣",
+          "meaning": "拉丁语 sanctus 冠字，圣徒/圣物",
+          "confidence": "史实",
+          "source": "UK 章 UK-MG-06（sanctus）；比德《英吉利教会史》"
+        },
+        {
+          "w": "福音",
+          "cn": "福音",
+          "meaning": "彩绘福音书冠字",
+          "confidence": "史实",
+          "source": "Lindisfarne Gospels（约700年），大英图书馆"
+        },
+        {
+          "w": "圣髑",
+          "cn": "圣髑",
+          "meaning": "圣徒遗骸冠字",
+          "confidence": "通识·待核对",
+          "source": "比德《英吉利教会史》（St Cuthbert 圣髑）"
+        },
+        {
+          "w": "圣井",
+          "cn": "圣井",
+          "meaning": "凯尔特圣井/温泉冠字",
+          "confidence": "通识·待核对",
+          "source": "Bath Aquae Sulis；UK 章 UK-PL-06"
+        },
+        {
+          "w": "十字架",
+          "cn": "十字架",
+          "meaning": "凯尔特十字/高十字冠字",
+          "confidence": "通识·待核对",
+          "source": "凯尔特高十字（High Cross），Iona、Monasterboice 等"
+        },
+        {
+          "w": "护符",
+          "cn": "护符",
+          "meaning": "amulet 冠字",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 Anglo-Saxon amulets 条目（如龙齿、兽牙护符）"
+        },
+        {
+          "w": "如尼",
+          "cn": "如尼",
+          "meaning": "古英语 rūnstæf（如尼文字符）冠字",
+          "confidence": "史实",
+          "source": "Anglo-Saxon Futhorc 如尼字母；Kiddle \"Anglo-Saxon runes\" 条目"
+        },
+        {
+          "w": "九",
+          "cn": "九",
+          "meaning": "九草咒冠字，古英语 nigon（九）",
+          "confidence": "史实",
+          "source": "Lacnunga Harley MS 585《九草咒》Nigon Wyrta Galdor"
+        },
+        {
+          "w": "月",
+          "cn": "月",
+          "meaning": "德鲁伊按月相举行仪式冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》（第六日新月/满月采槲寄生）"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "白袍德鲁伊祭司冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》（白衫祭司攀橡）"
+        },
+        {
+          "w": "金镰",
+          "cn": "金镰",
+          "meaning": "金镰采槲寄生冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》第十六卷（falce aurea 金镰）"
+        },
+        {
+          "w": "公牛",
+          "cn": "公牛",
+          "meaning": "两头白公牛献祭冠字",
+          "confidence": "史实",
+          "source": "同上《自然史》（tauro albo 两头白公牛）"
+        },
+        {
+          "w": "立石",
+          "cn": "立石",
+          "meaning": "凯尔特 standing stone 冠字",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 standing stone 条目；卡拉尼石圈（Callanish）"
+        },
+        {
+          "w": "石圈",
+          "cn": "石圈",
+          "meaning": "凯尔特 stone circle 冠字",
+          "confidence": "通识·待核对",
+          "source": "卡拉尼石圈（外赫布里底）；巨石阵（更早新石器时代，非凯尔特但英伦圣所传统）"
+        },
+        {
+          "w": "圣岛",
+          "cn": "圣岛",
+          "meaning": "凯尔特隐修圣岛冠字",
+          "confidence": "史实",
+          "source": "Lindisfarne（Holy Island）、Iona"
+        },
+        {
+          "w": "林",
+          "cn": "林",
+          "meaning": "德鲁伊林间圣所 nemus 冠字",
+          "confidence": "通识·待核对",
+          "source": "恺撒《高卢战记》第六卷（德鲁伊在林中集会）"
+        },
+        {
+          "w": "墓冢",
+          "cn": "墓冢",
+          "meaning": "古英语 barrow/hlaew，先贤墓冢冠字",
+          "confidence": "通识·待核对",
+          "source": "盎格鲁-撒克逊墓冢（如 Sutton Hoo 土丘）；《贝奥武夫》barrow mound"
+        }
+      ]
+    },
+    "charmTail": {
+      "confidence": "通识·待核对",
+      "source": "Bath Aquae Sulis；凯尔特圣井传统；Gundestrup cauldron（丹麦出土，凯尔特风格）；Iona、Monasterboice、Kells 高十字；Lacnunga《九草咒》galdor 原文；Lindisfarne Gospels；Book of Durrow；Book of Kells（爱尔兰）；Lindisfarne、Iona；Sutton Hoo 土丘；《贝奥武夫》Beowulf's barrow；World History Encyclopedia Celtic torcs（armrings）；不列颠立石传统；中世纪早期圣髑盒（如 St Cuthbert 圣髑盒）；凯尔特高十字（Iona、Monasterboice）；卡拉尼石圈；巨石阵；大英博物馆 Anglo-Saxon amulets 条目；大英博物馆 Anglo-Saxon necklace 条目（琥珀/珠串）；大英博物馆 finger ring 条目；大都会博物馆 Celtic gold neck ring；Snettisham Great Torc；恺撒《高卢战记》德鲁伊形象；后期基督教 pastoral staff 之祖型；罗马-凯尔特神庙（如 Bath Sulis 祭坛）；老普林尼《自然史》金镰采槲寄生；萨顿胡 drinking horns，大英博物馆",
+      "entries": [
+        {
+          "w": "项圈",
+          "cn": "项圈",
+          "meaning": "torc 尾缀",
+          "confidence": "史实",
+          "source": "大都会博物馆 Celtic gold neck ring；Snettisham Great Torc"
+        },
+        {
+          "w": "护符",
+          "cn": "护符",
+          "meaning": "amulet 尾缀",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 Anglo-Saxon amulets 条目"
+        },
+        {
+          "w": "符咒",
+          "cn": "符咒",
+          "meaning": "古英语 galdor/charm 尾缀，如 Nigon Wyrta Galdor",
+          "confidence": "史实",
+          "source": "Lacnunga《九草咒》galdor 原文"
+        },
+        {
+          "w": "福音书",
+          "cn": "福音书",
+          "meaning": "Gospel book 尾缀",
+          "confidence": "史实",
+          "source": "Lindisfarne Gospels；Book of Durrow；Book of Kells（爱尔兰）"
+        },
+        {
+          "w": "圣髑盒",
+          "cn": "圣髑盒",
+          "meaning": "reliquary 尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪早期圣髑盒（如 St Cuthbert 圣髑盒）"
+        },
+        {
+          "w": "圣井",
+          "cn": "圣井",
+          "meaning": "holy well 尾缀",
+          "confidence": "通识·待核对",
+          "source": "Bath Aquae Sulis；凯尔特圣井传统"
+        },
+        {
+          "w": "十字架",
+          "cn": "十字架",
+          "meaning": "Celtic cross 尾缀",
+          "confidence": "通识·待核对",
+          "source": "凯尔特高十字（Iona、Monasterboice）"
+        },
+        {
+          "w": "项链",
+          "cn": "项链",
+          "meaning": "necklace 尾缀",
+          "confidence": "史实",
+          "source": "大英博物馆 Anglo-Saxon necklace 条目（琥珀/珠串）"
+        },
+        {
+          "w": "手镯",
+          "cn": "手镯",
+          "meaning": "armlet 尾缀",
+          "confidence": "史实",
+          "source": "World History Encyclopedia Celtic torcs（armrings）"
+        },
+        {
+          "w": "戒指",
+          "cn": "戒指",
+          "meaning": "ring 尾缀",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 finger ring 条目"
+        },
+        {
+          "w": "角杯",
+          "cn": "角杯",
+          "meaning": "drinking horn 尾缀",
+          "confidence": "通识·待核对",
+          "source": "萨顿胡 drinking horns，大英博物馆"
+        },
+        {
+          "w": "大锅",
+          "cn": "大锅",
+          "meaning": "cauldron 尾缀",
+          "confidence": "通识·待核对",
+          "source": "Gundestrup cauldron（丹麦出土，凯尔特风格）"
+        },
+        {
+          "w": "镰",
+          "cn": "镰",
+          "meaning": "金镰（sickle）尾缀",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》金镰采槲寄生"
+        },
+        {
+          "w": "杖",
+          "cn": "杖",
+          "meaning": "祭司杖/权杖 staff 尾缀",
+          "confidence": "推测",
+          "source": "恺撒《高卢战记》德鲁伊形象；后期基督教 pastoral staff 之祖型"
+        },
+        {
+          "w": "石圈",
+          "cn": "石圈",
+          "meaning": "stone circle 尾缀",
+          "confidence": "通识·待核对",
+          "source": "卡拉尼石圈；巨石阵"
+        },
+        {
+          "w": "立石",
+          "cn": "立石",
+          "meaning": "standing stone 尾缀",
+          "confidence": "通识·待核对",
+          "source": "不列颠立石传统"
+        },
+        {
+          "w": "墓冢",
+          "cn": "墓冢",
+          "meaning": "barrow 尾缀",
+          "confidence": "通识·待核对",
+          "source": "Sutton Hoo 土丘；《贝奥武夫》Beowulf's barrow"
+        },
+        {
+          "w": "祭坛",
+          "cn": "祭坛",
+          "meaning": "altar 尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗马-凯尔特神庙（如 Bath Sulis 祭坛）"
+        },
+        {
+          "w": "圣岛",
+          "cn": "圣岛",
+          "meaning": "holy island 尾缀",
+          "confidence": "史实",
+          "source": "Lindisfarne、Iona"
+        },
+        {
+          "w": "高十字",
+          "cn": "高十字",
+          "meaning": "high cross 尾缀",
+          "confidence": "通识·待核对",
+          "source": "Iona、Monasterboice、Kells 高十字"
+        }
+      ]
+    },
+    "skillChar": {
+      "confidence": "通识·待核对",
+      "source": "1066年黑斯廷斯战役记载；《贝奥武夫》盾墙描写；Anglo-Saxon Futhorc；Kiddle runes 条目（rūnstæf）；Anglo-Saxon runestones（如 Ruthwell Cross 如尼铭文）；Lacnunga Harley MS 585（10世纪）；Lacnunga（古英语\"药方\"）；Old English leechcraft；Lacnunga（药方集）；Old English leechbook；Ynglinga Saga 等萨迦文献；《贝奥武夫》\"ealde gesegen\"（古昔传说）；《贝奥武夫》\"swutol sang scopes\"（清晰的吟游之歌）；LibreTexts Beowulf 条目；《贝奥武夫》gidd（叙事歌）；scop 传统；《贝奥武夫》hearpan sweg（竖琴之声）；古英语 wulf 入人名与战士昵称；wulfheofung 等学者讨论；同上；同上（第六日月相）；塔西佗《日耳曼尼亚志》第十章（日耳曼人签卜）；塔西佗《日耳曼尼亚志》（扈从对首领宣誓）；大英博物馆 Anglo-Saxon textiles 条目；大英博物馆 bone comb / gaming piece 条目；盎格鲁-撒克逊法（阿尔弗雷德法典、克努特法典）；盎格鲁-撒克逊王室猎场（如新森林 New Forest）；盎格鲁-撒克逊铁匠墓（如 7世纪 swordsmith 墓）；盎格鲁-撒克逊骑马作战（黑斯廷斯诺曼骑兵对比）；维京长船航海；《贝奥武夫》船航段落；老普林尼《自然史》第十六卷；萨顿胡船（约27米木船）；维京长船建造传统；萨顿胡金器（皇家作坊 workshop），大英博物馆",
+      "entries": [
+        {
+          "w": "九草",
+          "cn": "九草",
+          "meaning": "九草咒冠字，Nigon Wyrta Galdor",
+          "confidence": "史实",
+          "source": "Lacnunga Harley MS 585（10世纪）"
+        },
+        {
+          "w": "如尼",
+          "cn": "如尼",
+          "meaning": "如尼刻写术冠字",
+          "confidence": "史实",
+          "source": "Anglo-Saxon Futhorc；Kiddle runes 条目（rūnstæf）"
+        },
+        {
+          "w": "吟游",
+          "cn": "吟游",
+          "meaning": "古英语 scop（吟游诗人）冠字",
+          "confidence": "史实",
+          "source": "《贝奥武夫》\"swutol sang scopes\"（清晰的吟游之歌）；LibreTexts Beowulf 条目"
+        },
+        {
+          "w": "竖琴",
+          "cn": "竖琴",
+          "meaning": "古英语 hearpe 伴奏冠字",
+          "confidence": "史实",
+          "source": "《贝奥武夫》hearpan sweg（竖琴之声）"
+        },
+        {
+          "w": "草药",
+          "cn": "草药",
+          "meaning": "古英语 læcecræft（疗愈术）冠字",
+          "confidence": "史实",
+          "source": "Lacnunga（古英语\"药方\"）；Old English leechcraft"
+        },
+        {
+          "w": "橡",
+          "cn": "橡",
+          "meaning": "德鲁伊橡林仪式冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》第十六卷"
+        },
+        {
+          "w": "槲",
+          "cn": "槲",
+          "meaning": "槲寄生采集冠字",
+          "confidence": "史实",
+          "source": "同上"
+        },
+        {
+          "w": "月",
+          "cn": "月",
+          "meaning": "按月相举行祭仪冠字",
+          "confidence": "史实",
+          "source": "同上（第六日月相）"
+        },
+        {
+          "w": "盾墙",
+          "cn": "盾墙",
+          "meaning": "古英语 shield-wall/schiltron 战术冠字",
+          "confidence": "史实",
+          "source": "1066年黑斯廷斯战役记载；《贝奥武夫》盾墙描写"
+        },
+        {
+          "w": "狼",
+          "cn": "狼",
+          "meaning": "古英语 wulfheah（狼战士）意象冠字",
+          "confidence": "推测",
+          "source": "古英语 wulf 入人名与战士昵称；wulfheofung 等学者讨论"
+        },
+        {
+          "w": "熊",
+          "cn": "熊",
+          "meaning": "古诺斯 berserkr（熊皮战士）冠字，借词层",
+          "confidence": "通识·待核对",
+          "source": "Ynglinga Saga 等萨迦文献"
+        },
+        {
+          "w": "诗",
+          "cn": "诗",
+          "meaning": "古英语 sang/gidd 诗歌吟唱冠字",
+          "confidence": "史实",
+          "source": "《贝奥武夫》gidd（叙事歌）；scop 传统"
+        },
+        {
+          "w": "史",
+          "cn": "史",
+          "meaning": "古英语 ealdgesegen（古传故事）冠字",
+          "confidence": "史实",
+          "source": "《贝奥武夫》\"ealde gesegen\"（古昔传说）"
+        },
+        {
+          "w": "律",
+          "cn": "律",
+          "meaning": "古英语 dom/law，口述律法冠字",
+          "confidence": "通识·待核对",
+          "source": "盎格鲁-撒克逊法（阿尔弗雷德法典、克努特法典）"
+        },
+        {
+          "w": "刻",
+          "cn": "刻",
+          "meaning": "如尼刻石术冠字",
+          "confidence": "史实",
+          "source": "Anglo-Saxon runestones（如 Ruthwell Cross 如尼铭文）"
+        },
+        {
+          "w": "织",
+          "cn": "织",
+          "meaning": "古英语 wefan，织造术冠字",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 Anglo-Saxon textiles 条目"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金匠工艺冠字",
+          "confidence": "通识·待核对",
+          "source": "萨顿胡金器（皇家作坊 workshop），大英博物馆"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁匠工艺冠字",
+          "confidence": "通识·待核对",
+          "source": "盎格鲁-撒克逊铁匠墓（如 7世纪 swordsmith 墓）"
+        },
+        {
+          "w": "船造",
+          "cn": "船造",
+          "meaning": "古英语 scipcraft，造船术冠字",
+          "confidence": "通识·待核对",
+          "source": "萨顿胡船（约27米木船）；维京长船建造传统"
+        },
+        {
+          "w": "骨",
+          "cn": "骨",
+          "meaning": "骨雕工艺冠字",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 bone comb / gaming piece 条目"
+        },
+        {
+          "w": "医",
+          "cn": "医",
+          "meaning": "古英语 læce（医师）冠字",
+          "confidence": "史实",
+          "source": "Lacnunga（药方集）；Old English leechbook"
+        },
+        {
+          "w": "誓",
+          "cn": "誓",
+          "meaning": "古英语 āþ，宣誓/效忠冠字",
+          "confidence": "通识·待核对",
+          "source": "塔西佗《日耳曼尼亚志》（扈从对首领宣誓）"
+        },
+        {
+          "w": "卜",
+          "cn": "卜",
+          "meaning": "古英语 tæl/rūn，签卜冠字",
+          "confidence": "通识·待核对",
+          "source": "塔西佗《日耳曼尼亚志》第十章（日耳曼人签卜）"
+        },
+        {
+          "w": "航",
+          "cn": "航",
+          "meaning": "古英语 sælād，航海术冠字",
+          "confidence": "通识·待核对",
+          "source": "维京长船航海；《贝奥武夫》船航段落"
+        },
+        {
+          "w": "骑",
+          "cn": "骑",
+          "meaning": "古英语 hors，骑马术冠字",
+          "confidence": "通识·待核对",
+          "source": "盎格鲁-撒克逊骑马作战（黑斯廷斯诺曼骑兵对比）"
+        },
+        {
+          "w": "猎",
+          "cn": "猎",
+          "meaning": "古英语 hunten，狩猎术冠字",
+          "confidence": "通识·待核对",
+          "source": "盎格鲁-撒克逊王室猎场（如新森林 New Forest）"
+        }
+      ]
+    },
+    "skillTail": {
+      "confidence": "通识·待核对",
+      "source": "Alfred's Doom（阿尔弗雷德法典）；Ashmolean weapons 条目；Lacnunga/leechbook 传统；Lacnunga《九草咒》galdor；Lindisfarne Gospels 抄书传统；Ruthwell Cross 如尼铭文；《九草咒》九种草药；《贝奥武夫》gidd；《贝奥武夫》sang 多次；古英语 cræft 构词法；swordcraft 学界复原用语；古英语 cræft（leechcraft 疗术、swordcraft 剑术）；古诺斯 saga；《贝奥武夫》ealde gesegen；同上；同上 cræft 构词法；塔西佗《日耳曼尼亚志》comitatus 宣誓；塔西佗《日耳曼尼亚志》第十章；塔西佗《日耳曼尼亚志》（日耳曼献祭）；大英博物馆 textiles 条目；盎格鲁-撒克逊 smith 墓；盎格鲁-撒克逊法典（Alfred's Doom）；老普林尼载德鲁伊仪式流程；萨顿胡金器皇家作坊",
+      "entries": [
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "galdor/charm 尾缀",
+          "confidence": "史实",
+          "source": "Lacnunga《九草咒》galdor"
+        },
+        {
+          "w": "歌",
+          "cn": "歌",
+          "meaning": "sang/leoþ 尾缀",
+          "confidence": "史实",
+          "source": "《贝奥武夫》sang 多次"
+        },
+        {
+          "w": "诗",
+          "cn": "诗",
+          "meaning": "gidd/song 尾缀",
+          "confidence": "史实",
+          "source": "《贝奥武夫》gidd"
+        },
+        {
+          "w": "史",
+          "cn": "史",
+          "meaning": "ealdgesegen/saga 尾缀",
+          "confidence": "通识·待核对",
+          "source": "古诺斯 saga；《贝奥武夫》ealde gesegen"
+        },
+        {
+          "w": "术",
+          "cn": "术",
+          "meaning": "古英语 cræft（技艺/ craft）尾缀",
+          "confidence": "史实",
+          "source": "古英语 cræft（leechcraft 疗术、swordcraft 剑术）"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "古英语 dom/æ 法律-法术双义尾缀",
+          "confidence": "通识·待核对",
+          "source": "盎格鲁-撒克逊法典（Alfred's Doom）"
+        },
+        {
+          "w": "仪",
+          "cn": "仪",
+          "meaning": "仪式/ritual 尾缀",
+          "confidence": "通识·待核对",
+          "source": "老普林尼载德鲁伊仪式流程"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "古英语 blōtan（献祭）尾缀",
+          "confidence": "通识·待核对",
+          "source": "塔西佗《日耳曼尼亚志》（日耳曼献祭）"
+        },
+        {
+          "w": "弓术",
+          "cn": "弓术",
+          "meaning": "archery 尾缀",
+          "confidence": "通识·待核对",
+          "source": "Ashmolean weapons 条目"
+        },
+        {
+          "w": "剑术",
+          "cn": "剑术",
+          "meaning": "古英语 sweordcræft 尾缀",
+          "confidence": "推测",
+          "source": "古英语 cræft 构词法；swordcraft 学界复原用语"
+        },
+        {
+          "w": "骑术",
+          "cn": "骑术",
+          "meaning": "horscræft 尾缀",
+          "confidence": "推测",
+          "source": "同上 cræft 构词法"
+        },
+        {
+          "w": "航术",
+          "cn": "航术",
+          "meaning": "ship-craft 尾缀",
+          "confidence": "推测",
+          "source": "同上"
+        },
+        {
+          "w": "疗",
+          "cn": "疗",
+          "meaning": "læcecræft 尾缀",
+          "confidence": "史实",
+          "source": "Lacnunga/leechbook 传统"
+        },
+        {
+          "w": "草",
+          "cn": "草",
+          "meaning": "草药方尾缀",
+          "confidence": "史实",
+          "source": "《九草咒》九种草药"
+        },
+        {
+          "w": "刻",
+          "cn": "刻",
+          "meaning": "如尼刻写尾缀",
+          "confidence": "史实",
+          "source": "Ruthwell Cross 如尼铭文"
+        },
+        {
+          "w": "书",
+          "cn": "书",
+          "meaning": "古英语 bōc/styfrm，书写尾缀",
+          "confidence": "通识·待核对",
+          "source": "Lindisfarne Gospels 抄书传统"
+        },
+        {
+          "w": "律",
+          "cn": "律",
+          "meaning": "法典尾缀",
+          "confidence": "通识·待核对",
+          "source": "Alfred's Doom（阿尔弗雷德法典）"
+        },
+        {
+          "w": "誓",
+          "cn": "誓",
+          "meaning": "效忠宣誓尾缀",
+          "confidence": "通识·待核对",
+          "source": "塔西佗《日耳曼尼亚志》comitatus 宣誓"
+        },
+        {
+          "w": "卜",
+          "cn": "卜",
+          "meaning": "签卜尾缀",
+          "confidence": "通识·待核对",
+          "source": "塔西佗《日耳曼尼亚志》第十章"
+        },
+        {
+          "w": "织",
+          "cn": "织",
+          "meaning": "织造尾缀",
+          "confidence": "通识·待核对",
+          "source": "大英博物馆 textiles 条目"
+        },
+        {
+          "w": "金工",
+          "cn": "金工",
+          "meaning": "goldsmithing 尾缀",
+          "confidence": "通识·待核对",
+          "source": "萨顿胡金器皇家作坊"
+        },
+        {
+          "w": "铁匠",
+          "cn": "铁匠",
+          "meaning": "smithing 尾缀",
+          "confidence": "通识·待核对",
+          "source": "盎格鲁-撒克逊 smith 墓"
+        }
+      ]
+    },
+    "monsterStem": {
+      "confidence": "通识·待核对",
+      "source": "OED mare 条；古英语 demonology；《库勒奇与奥尔温》Ysbaddaden Bencawr（巨人酋长）；Timeless Myths 条目；《库勒奇与奥尔温》（Culhwch ac Olwen），《马比诺吉昂》；《贝奥武夫》feond（仇敌）多次；基督教化后恶魔意象；《贝奥武夫》line 1258 起 (Grendles modor)；《贝奥武夫》line 2200 起 (wyrm/draca)；《贝奥武夫》line 422 nicoras（湖中水怪群）；《贝奥武夫》mērewif（海妇/水妖）；爱尔兰 merrow 民俗；《贝奥武夫》古英语原文 line 102 起 Grendel；《马比诺吉昂》Pwyll Prince of Dyfed；Welsh Whispers 条目；《马比诺吉昂》及威尔士地方传说；Wikipedia \"Afanc\"；中世纪早期博物志（后世编纂，非早期撒克逊本土文献）；古英语 dweorg 见医学文献（dweorg=致病魔）；北欧神话同源；古英语 gast 见医学与宗教文献；现代 ghost；古英语 hel 见《基督魔鬼》（Christ and Satan）；古英语 werewulf 见法律文献（Will of Æthelstan 等）；古英语 wuduwasa 见《埃克塞特书》Riddles；后世 woodwose；古英语 Ælf- 人名前缀（Ælfred=精灵谋士）；Alaric Hall 学术研究；古英语诗歌《奇迹》（Exeter Book）海怪描写；爱尔兰民俗 banshee 条目；Kidelight \"Celtic mythical creatures\"；苏格兰民俗 Kelpie 条目；Live Breathe Scotland \"Scottish Mythical Beasts\"；苏格兰民俗 cat-sith 条目；Live Breathe Scotland",
+      "entries": [
+        {
+          "w": "格伦德尔",
+          "cn": "格伦德尔",
+          "meaning": "Grendel，《贝奥武夫》水泽食人魔",
+          "confidence": "史实",
+          "source": "《贝奥武夫》古英语原文 line 102 起 Grendel"
+        },
+        {
+          "w": "格伦德尔之母",
+          "cn": "格伦德尔之母",
+          "meaning": "Grendel's mother，\"女妖/狼泳者\"",
+          "confidence": "史实",
+          "source": "《贝奥武夫》line 1258 起 (Grendles modor)"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "古英语 wyrm/draca，《贝奥武夫》终章喷火恶龙",
+          "confidence": "史实",
+          "source": "《贝奥武夫》line 2200 起 (wyrm/draca)"
+        },
+        {
+          "w": "精灵",
+          "cn": "精灵",
+          "meaning": "古英语 ælf，日耳曼超自然精灵",
+          "confidence": "史实",
+          "source": "古英语 Ælf- 人名前缀（Ælfred=精灵谋士）；Alaric Hall 学术研究"
+        },
+        {
+          "w": "矮人",
+          "cn": "矮人",
+          "meaning": "古英语 dweorg，日耳曼矮人",
+          "confidence": "通识·待核对",
+          "source": "古英语 dweorg 见医学文献（dweorg=致病魔）；北欧神话同源"
+        },
+        {
+          "w": "水鬼",
+          "cn": "水鬼",
+          "meaning": "古英语 nicor，水怪/水精灵",
+          "confidence": "史实",
+          "source": "《贝奥武夫》line 422 nicoras（湖中水怪群）"
+        },
+        {
+          "w": "水马",
+          "cn": "水马",
+          "meaning": "苏格兰盖尔 each uisge/kelpie，水马精",
+          "confidence": "通识·待核对",
+          "source": "苏格兰民俗 Kelpie 条目；Live Breathe Scotland \"Scottish Mythical Beasts\""
+        },
+        {
+          "w": "报丧女妖",
+          "cn": "报丧女妖",
+          "meaning": "爱尔兰盖尔 bean sídhe（仙丘之女），报丧哭号女妖",
+          "confidence": "通识·待核对",
+          "source": "爱尔兰民俗 banshee 条目；Kidelight \"Celtic mythical creatures\""
+        },
+        {
+          "w": "阿凡克",
+          "cn": "阿凡克",
+          "meaning": "威尔士 afanc，湖怪（似鳄/海狸/侏儒，说法不一）",
+          "confidence": "通识·待核对",
+          "source": "《马比诺吉昂》及威尔士地方传说；Wikipedia \"Afanc\""
+        },
+        {
+          "w": "巨人",
+          "cn": "巨人",
+          "meaning": "威尔士 Welsh `cawr`/古英语 eoten/þyrs，巨人",
+          "confidence": "通识·待核对",
+          "source": "《库勒奇与奥尔温》Ysbaddaden Bencawr（巨人酋长）；Timeless Myths 条目"
+        },
+        {
+          "w": "林鬼",
+          "cn": "林鬼",
+          "meaning": "古英语 wudewasa/wuduwasa（林野人）",
+          "confidence": "通识·待核对",
+          "source": "古英语 wuduwasa 见《埃克塞特书》Riddles；后世 woodwose"
+        },
+        {
+          "w": "夜魇",
+          "cn": "夜魇",
+          "meaning": "古英语 mare（压床女魔），现代 nightmare 之源",
+          "confidence": "通识·待核对",
+          "source": "OED mare 条；古英语 demonology"
+        },
+        {
+          "w": "饿狼",
+          "cn": "饿狼",
+          "meaning": "古英语 werewulf（人狼）",
+          "confidence": "通识·待核对",
+          "source": "古英语 werewulf 见法律文献（Will of Æthelstan 等）"
+        },
+        {
+          "w": "食尸鬼",
+          "cn": "食尸鬼",
+          "meaning": "古英语 gast/gāst（灵/鬼）",
+          "confidence": "通识·待核对",
+          "source": "古英语 gast 见医学与宗教文献；现代 ghost"
+        },
+        {
+          "w": "野猪魔",
+          "cn": "野猪魔",
+          "meaning": "威尔士 Twrch Trwyth，被诅咒化为野猪的王者",
+          "confidence": "通识·待核对",
+          "source": "《库勒奇与奥尔温》（Culhwch ac Olwen），《马比诺吉昂》"
+        },
+        {
+          "w": "瑞安农之鸟",
+          "cn": "瑞安农之鸟",
+          "meaning": "Adar Rhiannon，威尔士女神瑞安农之鸟，能唤醒死者、安眠生者",
+          "confidence": "通识·待核对",
+          "source": "《马比诺吉昂》Pwyll Prince of Dyfed；Welsh Whispers 条目"
+        },
+        {
+          "w": "猫妖",
+          "cn": "猫妖",
+          "meaning": "苏格兰盖尔 cat-sìth（仙猫）",
+          "confidence": "通识·待核对",
+          "source": "苏格兰民俗 cat-sith 条目；Live Breathe Scotland"
+        },
+        {
+          "w": "人鱼",
+          "cn": "人鱼",
+          "meaning": "爱尔兰 merrow / 古英语 merewif",
+          "confidence": "通识·待核对",
+          "source": "《贝奥武夫》mērewif（海妇/水妖）；爱尔兰 merrow 民俗"
+        },
+        {
+          "w": "海僧",
+          "cn": "海僧",
+          "meaning": "中世纪博物志 sea monk 海怪",
+          "confidence": "推测",
+          "source": "中世纪早期博物志（后世编纂，非早期撒克逊本土文献）"
+        },
+        {
+          "w": "巨海蟒",
+          "cn": "巨海蟒",
+          "meaning": "古英语 merehlað/leviathan 类海怪",
+          "confidence": "推测",
+          "source": "古英语诗歌《奇迹》（Exeter Book）海怪描写"
+        },
+        {
+          "w": "魔",
+          "cn": "魔",
+          "meaning": "古英语 deofol/feond（恶魔/仇敌）",
+          "confidence": "史实",
+          "source": "《贝奥武夫》feond（仇敌）多次；基督教化后恶魔意象"
+        },
+        {
+          "w": "地狱",
+          "cn": "地狱",
+          "meaning": "古英语 hel/helle，异界/地底",
+          "confidence": "通识·待核对",
+          "source": "古英语 hel 见《基督魔鬼》（Christ and Satan）"
+        }
+      ]
+    },
+    "monsterTail": {
+      "confidence": "通识·待核对",
+      "source": "OED mare 条；Ysbaddaden Bencawr；古英语 eoten；《埃克塞特书》Riddles；《贝奥武夫》\"ellengæst\"（Grendel 异乡之鬼）；《贝奥武夫》merewif；《贝奥武夫》nicoras；《贝奥武夫》终章恶龙；古英语 deofol；古英语 deor（野兽）；《贝奥武夫》；古英语 dweorg；古英语 gast；古英语 werewulf 法律文献；古英语 wyrm 兼指蛇/龙；古英语 Ælf- 人名前缀；早期日耳曼无统一\"怪物\"通名，多以专名指代；爱尔兰民俗；爱尔兰神话 Tuatha Dé Danann 民间层；苏格兰民俗",
+      "entries": [
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "wyrm/draca 尾缀",
+          "confidence": "史实",
+          "source": "《贝奥武夫》终章恶龙"
+        },
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "serpent 尾缀",
+          "confidence": "通识·待核对",
+          "source": "古英语 wyrm 兼指蛇/龙"
+        },
+        {
+          "w": "鬼",
+          "cn": "鬼",
+          "meaning": "gast/gāst 尾缀",
+          "confidence": "通识·待核对",
+          "source": "古英语 gast"
+        },
+        {
+          "w": "妖",
+          "cn": "妖",
+          "meaning": "feond/ellengæst（异乡鬼）尾缀",
+          "confidence": "史实",
+          "source": "《贝奥武夫》\"ellengæst\"（Grendel 异乡之鬼）"
+        },
+        {
+          "w": "精",
+          "cn": "精",
+          "meaning": "ælf（精灵）尾缀",
+          "confidence": "史实",
+          "source": "古英语 Ælf- 人名前缀"
+        },
+        {
+          "w": "矮人",
+          "cn": "矮人",
+          "meaning": "dweorg 尾缀",
+          "confidence": "通识·待核对",
+          "source": "古英语 dweorg"
+        },
+        {
+          "w": "水怪",
+          "cn": "水怪",
+          "meaning": "nicor 尾缀",
+          "confidence": "史实",
+          "source": "《贝奥武夫》nicoras"
+        },
+        {
+          "w": "水马",
+          "cn": "水马",
+          "meaning": "kelpie/each uisge 尾缀",
+          "confidence": "通识·待核对",
+          "source": "苏格兰民俗"
+        },
+        {
+          "w": "女妖",
+          "cn": "女妖",
+          "meaning": "banshee/bean sídhe 尾缀",
+          "confidence": "通识·待核对",
+          "source": "爱尔兰民俗"
+        },
+        {
+          "w": "巨人",
+          "cn": "巨人",
+          "meaning": "cawr/eoten/þyrs 尾缀",
+          "confidence": "通识·待核对",
+          "source": "Ysbaddaden Bencawr；古英语 eoten"
+        },
+        {
+          "w": "林怪",
+          "cn": "林怪",
+          "meaning": "wudewasa 尾缀",
+          "confidence": "通识·待核对",
+          "source": "《埃克塞特书》Riddles"
+        },
+        {
+          "w": "夜魔",
+          "cn": "夜魔",
+          "meaning": "mare 尾缀",
+          "confidence": "通识·待核对",
+          "source": "OED mare 条"
+        },
+        {
+          "w": "人狼",
+          "cn": "人狼",
+          "meaning": "werewulf 尾缀",
+          "confidence": "通识·待核对",
+          "source": "古英语 werewulf 法律文献"
+        },
+        {
+          "w": "兽",
+          "cn": "兽",
+          "meaning": "deor 尾缀",
+          "confidence": "通识·待核对",
+          "source": "古英语 deor（野兽）；《贝奥武夫》"
+        },
+        {
+          "w": "海怪",
+          "cn": "海怪",
+          "meaning": "merewif/hafstr 尾缀",
+          "confidence": "通识·待核对",
+          "source": "《贝奥武夫》merewif"
+        },
+        {
+          "w": "仙",
+          "cn": "仙",
+          "meaning": "爱尔兰 aes sídhe（仙丘民）尾缀",
+          "confidence": "通识·待核对",
+          "source": "爱尔兰神话 Tuatha Dé Danann 民间层"
+        },
+        {
+          "w": "魔",
+          "cn": "魔",
+          "meaning": "deofol 尾缀",
+          "confidence": "史实",
+          "source": "古英语 deofol"
+        },
+        {
+          "w": "怪",
+          "cn": "怪",
+          "meaning": "古英语 cuad/cwide？不常用；现代 monster 译法",
+          "confidence": "推测",
+          "source": "早期日耳曼无统一\"怪物\"通名，多以专名指代"
+        }
+      ]
+    }
+  },
+  "historical": [
+    {
+      "name": "埃塞尔伍尔夫",
+      "original": "Æþelwulf",
+      "category": "person",
+      "era": "韦塞克斯国王，839-858年在位",
+      "meaning": "æþel（高贵的）+wulf（狼）=\"高贵之狼\"；为阿尔弗雷德大王之父【事实】",
+      "source": "https://historyofenglishpodcast.com/wp-content/uploads/2021/10/HOE-Transcript-Episode032.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿尔弗雷德",
+      "original": "Ælfred",
+      "category": "person",
+      "era": "韦塞克斯国王，871-899年在位",
+      "meaning": "ælf（超自然精灵）+ræd（谋士/建议）=\"精灵的谋士/智慧者\"；\"the Great\"为后世尊号【事实】",
+      "source": "https://leo.aichi-u.ac.jp/ic/aic/civilization21/files/conts018/tamoto.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "埃塞尔斯坦",
+      "original": "Æþelstan",
+      "category": "person",
+      "era": "首位全英格兰国王，927-939年在位",
+      "meaning": "æþel（高贵）+stan（石头）=\"高贵之石\"；927年统一诺森布里亚后自称\"King of the English\"【事实】",
+      "source": "https://www.etymonline.com/word/england",
+      "confidence": "史实"
+    },
+    {
+      "name": "布狄卡",
+      "original": "Boudica",
+      "category": "person",
+      "era": "爱西尼女王，60-61年起义",
+      "meaning": "来自原始凯尔特语*boudā（胜利）+阴性形容词后缀*-ikā=\"胜利者/胜利之女\"；威尔士语作Buddug【事实】",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Boudica",
+      "confidence": "史实"
+    },
+    {
+      "name": "卡拉塔库斯",
+      "original": "Caratacus",
+      "category": "person",
+      "era": "卡图维劳尼部落首领，约40-50年抗罗",
+      "meaning": "词源或来自凯尔特语*kar-（爱/亲爱）或*catu-（战斗）+*rix（王）=\"战斗之王\"，属学术推测【学术推测】",
+      "source": "https://www.britannica.com/biography/Caratacus",
+      "confidence": "史实"
+    },
+    {
+      "name": "威廉一世",
+      "original": "Gulielm",
+      "category": "person",
+      "era": "诺曼王朝，1066-1087年在位",
+      "meaning": "来自原始日耳曼语wil（意愿/意志）+helm（头盔/保护）=\"意志的保护者\"；经古法语Guillaume进入英语作William【事实】",
+      "source": "https://www.etymonline.com/word/William",
+      "confidence": "史实"
+    },
+    {
+      "name": "克努特大帝",
+      "original": "Knútr→Cnut",
+      "category": "person",
+      "era": "丹麦王朝英格兰王，1016-1035年",
+      "meaning": "古诺斯语Knútr，词源不确定；或意为\"结/绳\"，或与knýta（打结）有关【学术推测】",
+      "source": "https://www.britannica.com/biography/Cnut",
+      "confidence": "史实"
+    },
+    {
+      "name": "奥法",
+      "original": "Offa",
+      "category": "person",
+      "era": "麦西亚国王，757-796年在位",
+      "meaning": "古英语名，词源不确定；与Offa's Dyke（奥法堤，威尔士边界）同名【学术推测】",
+      "source": "https://www.britannica.com/biography/Offa-king-of-Mercia",
+      "confidence": "史实"
+    },
+    {
+      "name": "忏悔者爱德华",
+      "original": "Ēadweard",
+      "category": "person",
+      "era": "盎格鲁-撒克逊末期国王，1042-1066年在位",
+      "meaning": "ead（财富/繁荣/幸福）+weard（守护者）=\"财富的守护者\"；\"the Confessor\"为圣徒尊号【事实】",
+      "source": "https://www.etymonline.com/word/Edward",
+      "confidence": "史实"
+    },
+    {
+      "name": "韦塞克斯",
+      "original": "Westseaxe",
+      "category": "country",
+      "era": "519-927年王国",
+      "meaning": "west（西）+Seaxe（撒克逊人，来自seax单手刀）=\"西撒克逊人之地\"；与东撒克逊（Essex）、南撒克逊（Sussex）对称【事实】",
+      "source": "https://www.etymonline.com/word/wessex",
+      "confidence": "史实"
+    },
+    {
+      "name": "麦西亚",
+      "original": "Mierce",
+      "category": "country",
+      "era": "527-918年王国",
+      "meaning": "意为\"边境人民/边民\"，来自mearc（边界，与mark、march同源）；因位于威尔士（不列颠人）边境得名【事实】",
+      "source": "https://kolibri.teacherinabox.org.au/modules/en-wikipedia_for_schools-static/wp/m/Mercia.htm",
+      "confidence": "史实"
+    },
+    {
+      "name": "诺森布里亚",
+      "original": "Norðhymbraland",
+      "category": "country",
+      "era": "654-954年王国",
+      "meaning": "norð（北）+Humbrian（亨伯河Humber以北的人）=\"亨伯河以北之人的土地\"【事实】",
+      "source": "https://www.britannica.com/place/Northumbria",
+      "confidence": "史实"
+    },
+    {
+      "name": "东盎格利亚",
+      "original": "Eastengle",
+      "category": "country",
+      "era": "6世纪-918年王国",
+      "meaning": "east（东）+Engle（盎格鲁人）=\"东盎格鲁人之地\"【事实】",
+      "source": "https://www.britannica.com/place/East-Anglia",
+      "confidence": "史实"
+    },
+    {
+      "name": "丹麦法区",
+      "original": "Denalagu",
+      "category": "country",
+      "era": "886-1016年法律区",
+      "meaning": "Dena（丹麦人的，属格复数）+lagu（法律）=\"丹麦人的法律（适用区）\"，指维京人按丹麦法统治的英格兰东北区域【事实】",
+      "source": "https://www.britannica.com/place/Danelaw",
+      "confidence": "史实"
+    },
+    {
+      "name": "英格兰",
+      "original": "Englaland",
+      "category": "country",
+      "era": "10世纪末起国名",
+      "meaning": "Engla（盎格鲁人Engel的属格复数）+land（土地）=\"盎格鲁人的土地\"；与Angelcynn（盎格鲁人的种族）并行使用；Cnut（克努特）是首位自称\"King of England\"的国王【事实】",
+      "source": "https://www.etymonline.com/word/england",
+      "confidence": "史实"
+    },
+    {
+      "name": "不列颠尼亚",
+      "original": "Britannia",
+      "category": "country",
+      "era": "罗马行省，43-410年",
+      "meaning": "来自布立吞语Priteni/Pretani（\"彩绘人/纹身人\"，因凯尔特人有纹身习惯），罗马人转写为Britannia【学术推测】",
+      "source": "https://www.britannica.com/place/Britannia-Roman-province",
+      "confidence": "史实"
+    },
+    {
+      "name": "肯特",
+      "original": "Cantwareburh",
+      "category": "country",
+      "era": "455-825年王国",
+      "meaning": "拉丁语Cantium来自布立吞语Canton，词源不确定；或意为\"边缘/海岸之地\"；古英语Cantware=肯特人+burh堡垒【学术推测】",
+      "source": "https://www.britannica.com/place/Kent",
+      "confidence": "史实"
+    },
+    {
+      "name": "伦敦",
+      "original": "Londinium<*Londonjon",
+      "category": "place",
+      "era": "约43年罗马建城至今",
+      "meaning": "主流重建为布立吞语*Londonjon，可能来自人名Londinos（含义不确定，或\"凶猛者\"）+聚落后缀*-jon；古英语作Lunden【学术推测】",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Etymology_of_London",
+      "confidence": "史实"
+    },
+    {
+      "name": "泰晤士河",
+      "original": "Tamesis<*Tamēssa",
+      "category": "place",
+      "era": "史前至今",
+      "meaning": "原始凯尔特语*tamēssa，意为\"黑暗的/昏暗的\"，与梵语tamas（黑暗）、斯拉夫语temno同源；古英语作Temese【学术推测】",
+      "source": "https://kolibri.teacherinabox.org.au/modules/en-wikipedia_for_schools-static/wp/r/River_Thames.htm",
+      "confidence": "史实"
+    },
+    {
+      "name": "约克",
+      "original": "Eboracum<Eoforwīc<Jorvík",
+      "category": "place",
+      "era": "71年罗马建城至今",
+      "meaning": "罗马名Eboracum或来自布立吞语*eborakon（紫杉木之地）；古英语改作Eoforwīc（野猪庄园）；维京人作Jorvik；现代York【事实】",
+      "source": "https://www.britannica.com/place/York-England",
+      "confidence": "史实"
+    },
+    {
+      "name": "温彻斯特",
+      "original": "VentaBelgarum<Wintaceaster",
+      "category": "place",
+      "era": "约70年罗马建城至今",
+      "meaning": "Venta为布立吞语\"集市\"；Belgarum=贝尔盖人（Belgae部落）属格；古英语取Venta音+ceaster=Wintanceaster【事实】",
+      "source": "https://www.britannica.com/place/Winchester-England",
+      "confidence": "史实"
+    },
+    {
+      "name": "切斯特",
+      "original": "Deva<Ceaster",
+      "category": "place",
+      "era": "79年罗马建城至今",
+      "meaning": "Deva为布立吞语\"女神/水神\"（此处指守护迪河的女神）；古英语简称ceaster（堡垒），现代作Chester【学术推测】",
+      "source": "https://www.britannica.com/place/Chester-England",
+      "confidence": "史实"
+    },
+    {
+      "name": "巴斯",
+      "original": "Baðian<AquaeSulis",
+      "category": "place",
+      "era": "约60年罗马建城至今",
+      "meaning": "罗马名Aquae Sulis=苏利丝女神（Sulis，凯尔特温泉女神）之水；古英语作Baðian（温泉，与格复数），现代Bath【事实】",
+      "source": "https://www.britannica.com/place/Bath-England",
+      "confidence": "史实"
+    },
+    {
+      "name": "诺维奇",
+      "original": "Norðwīc",
+      "category": "place",
+      "era": "约10世纪首次记录",
+      "meaning": "norð（北）+wīc（贸易站/临时聚落）=\"北镇\"；为东盎格利亚主要贸易港【事实】",
+      "source": "https://www.britannica.com/place/Norwich-England",
+      "confidence": "史实"
+    },
+    {
+      "name": "牛津",
+      "original": "Oxanforda",
+      "category": "place",
+      "era": "约911年首次记录",
+      "meaning": "oxa（牛）+ford（浅滩/涉渡处）=\"牛可以涉渡的浅滩\"；为泰晤士河与查韦尔河交汇处古渡口【事实】",
+      "source": "https://www.britannica.com/place/Oxford-England",
+      "confidence": "史实"
+    },
+    {
+      "name": "坎特伯雷",
+      "original": "Cantwareburh<Durovernum",
+      "category": "place",
+      "era": "罗马时代至今",
+      "meaning": "Cantware（肯特人Cant-ware）+burh（堡垒）=\"肯特人的堡垒\"；罗马名Durovernum意为\"桤木渡\"（Duro-=门/渡，-vernum=桤木）【事实】",
+      "source": "https://www.britannica.com/place/Canterbury-England",
+      "confidence": "史实"
+    },
+    {
+      "name": "什鲁斯伯里",
+      "original": "Scrobbesburh",
+      "category": "place",
+      "era": "约9世纪",
+      "meaning": "词源不确定；传统解释为Scrobb（灌木树丛）+burh（堡垒）=\"灌木林中的堡垒\"，属学术推测【学术推测】",
+      "source": "https://www.britannica.com/place/Shrewsbury-England",
+      "confidence": "史实"
+    },
+    {
+      "name": "沃登",
+      "original": "Wōden",
+      "category": "deity",
+      "era": "盎格鲁-撒克逊异教主神",
+      "meaning": "原始日耳曼语*Wōdanaz，与古诺斯Óðinn（奥丁）同源；本义\"狂怒者/注入灵感者\"；Wednesday=Wōdnesdæg（沃登之日）【事实】",
+      "source": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-0254.2007.00213.x",
+      "confidence": "史实"
+    },
+    {
+      "name": "索诺",
+      "original": "Þunor",
+      "category": "deity",
+      "era": "盎格鲁-撒克逊异教",
+      "meaning": "原始日耳曼语*Þunraz，与古诺斯Þórr（Thor）同源；本义\"雷鸣/雷声\"；Thursday=Þunresdæg（索诺之日）【事实】",
+      "source": "https://www.historic-uk.com/CultureUK/Days-Of-The-Week/",
+      "confidence": "史实"
+    },
+    {
+      "name": "提乌",
+      "original": "Tīw",
+      "category": "deity",
+      "era": "盎格鲁-撒克逊异教",
+      "meaning": "原始日耳曼语*Tīwaz，与古诺斯Týr、拉丁语deus、梵语deva同源，来自PIE*deywós（神/闪耀者）；Tuesday=Tīwesdæg（提乌之日）【事实】",
+      "source": "https://ahdictionary.com/word/search.html?q=wednesdays",
+      "confidence": "史实"
+    },
+    {
+      "name": "芙丽嘉",
+      "original": "Frīg",
+      "category": "deity",
+      "era": "盎格鲁-撒克逊异教天后",
+      "meaning": "原始日耳曼语*Frijjō，与古诺斯Frigg同源；本义\"挚爱者/亲爱者\"；Friday=Frīgedæg（芙丽嘉之日）【事实】",
+      "source": "https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1468-0254.2007.00213.x",
+      "confidence": "史实"
+    },
+    {
+      "name": "明斯特",
+      "original": "mynster<monasterium",
+      "category": "deity",
+      "era": "基督教化后（7世纪起）",
+      "meaning": "来自拉丁语monasterium（修道院）；-minster后缀见于Westminster（西修道院）、minster教堂等【事实】",
+      "source": "https://www.britannica.com/place/Westminster",
+      "confidence": "史实"
+    },
+    {
+      "name": "圣徒",
+      "original": "sanctus",
+      "category": "deity",
+      "era": "基督教化后",
+      "meaning": "拉丁语sanctus（神圣的/被祝圣的）；用于圣徒名前（St. Augustine、St. Edmund）；取代异教人名【事实】",
+      "source": "https://www.etymonline.com/word/saint",
+      "confidence": "史实"
+    },
+    {
+      "name": "方伯",
+      "original": "ealdorman",
+      "category": "org",
+      "era": "盎格鲁-撒克逊时期",
+      "meaning": "ealdor（长者/首领，来自eald老）+man（人）=\"长者/领袖\"；为国王之下最高地方长官，管辖ealdordom【事实】",
+      "source": "https://www.oed.com/dictionary/earl_n",
+      "confidence": "史实"
+    },
+    {
+      "name": "塞恩",
+      "original": "þegn",
+      "category": "org",
+      "era": "盎格鲁-撒克逊时期",
+      "meaning": "本义\"侍从/仆人/随从\"，与古诺斯þegn、古高地德语degan同源；因持土地为国王服役而升格为贵族等级【事实】",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Thegn",
+      "confidence": "史实"
+    },
+    {
+      "name": "伯爵",
+      "original": "eorl",
+      "category": "org",
+      "era": "盎格鲁-撒克逊时期→丹麦法区",
+      "meaning": "古英语eorl本义\"勇士/贵族/年轻人\"；10世纪后被古诺斯jarl取代，后演变为Earl伯爵称号【事实】",
+      "source": "https://www.oed.com/dictionary/earl_n",
+      "confidence": "史实"
+    },
+    {
+      "name": "刻尔",
+      "original": "ceorl",
+      "category": "org",
+      "era": "盎格鲁-撒克逊时期",
+      "meaning": "本义\"人/丈夫/自由民\"；地位下降后成为现代churl（粗野汉）的来源【事实】",
+      "source": "https://www.britannica.com/topic/ceorl",
+      "confidence": "史实"
+    },
+    {
+      "name": "骑士",
+      "original": "cniht",
+      "category": "org",
+      "era": "盎格鲁-撒克逊时期",
+      "meaning": "本义\"男孩/仆人/侍从\"；诺曼法语后与chevalier融合，演变为现代Knight（骑士）【事实】",
+      "source": "https://www.etymonline.com/word/knight",
+      "confidence": "史实"
+    },
+    {
+      "name": "林迪斯法恩修道院",
+      "original": "Lindisfarne monastery",
+      "category": "org",
+      "era": "635年",
+      "meaning": "爱尔兰僧侣 Aidan 在诺森布里亚王 Oswald 支持下于圣岛创立的凯尔特-撒克逊混合修道院，793年遭维京劫掠",
+      "source": "大英百科 \"Lindisfarne Gospels\"；lindisfarne.org.uk Aidan 条目",
+      "confidence": "史实"
+    },
+    {
+      "name": "贤人会议",
+      "original": "Witenagemot (wita gemōt)",
+      "category": "org",
+      "era": "7—11世纪",
+      "meaning": "盎格鲁-撒克逊国王召集的主教+方伯+塞恩议事会，司立法、司法、土地转让与新王推选",
+      "source": "Historic UK \"The Witan\"；owiki \"Witan\"",
+      "confidence": "史实"
+    },
+    {
+      "name": "萨顿胡头盔",
+      "original": "Sutton Hoo helmet",
+      "category": "item",
+      "era": "约625年",
+      "meaning": "东盎格利亚国王（或疑为 Rædwald）船葬出土铁盔，镀锡铜板、人面形面罩、龙眉与野猪纹饰，现藏大英博物馆",
+      "source": "大英博物馆 Sutton Hoo helmet 条目；LibreTexts SmartHistory 条目",
+      "confidence": "史实"
+    },
+    {
+      "name": "斯内蒂舍姆大金项圈",
+      "original": "Snettisham Great Torc",
+      "category": "item",
+      "era": "约前75年",
+      "meaning": "诺福克出土金质颈环，重约1公斤，64股金丝绞编，为不列颠凯尔特金工代表作",
+      "source": "World History Encyclopedia \"Celtic Torcs\"；大英博物馆 Snettisham Hoard 条目",
+      "confidence": "史实"
+    },
+    {
+      "name": "九草咒",
+      "original": "Nigon Wyrta Galdor (Nine Herbs Charm)",
+      "category": "skill",
+      "era": "10世纪",
+      "meaning": "古英语草药咒诗，载于 Lacnunga（Harley MS 585），诵 Woden 分蛇、配九草解毒，异教-基督教混合文本",
+      "source": "British Library Harley MS 585；mimisbrunnr.info \"Nigon Wyrta Galdor\"",
+      "confidence": "史实"
+    },
+    {
+      "name": "格伦德尔",
+      "original": "Grendel",
+      "category": "monster",
+      "era": "约700—1000年（成诗）",
+      "meaning": "《贝奥武夫》中居沼泽、怨神乐而夜袭 Heorot 大厅的食人魔，被贝奥武夫徒手撕下臂",
+      "source": "《贝奥武夫》古英语原文 line 102 起",
+      "confidence": "史实"
+    },
+    {
+      "name": "水马",
+      "original": "Kelpie (each uisge)",
+      "category": "monster",
+      "era": "苏格兰民俗层（近代记录）",
+      "meaning": "苏格兰河湖水马精，诱诱人骑背即拖入深水吞噬；湿鬃为标志",
+      "source": "Live Breathe Scotland \"Scottish Mythical Beasts\"；Glasgow 学区 Scottish Myths and Legends 资料",
+      "confidence": "史实"
+    },
+    {
+      "name": "断钢剑（湖中剑）",
+      "original": "Excalibur (Welsh Caledfwlch)",
+      "category": "item",
+      "era": "传说/小说，仅作风格参照",
+      "meaning": "亚瑟王自湖中夫人处所得、阿瓦隆精灵所铸之圣剑，刃可断钢；9世纪后威尔士-法语罗曼司层，非5—6世纪实物",
+      "source": "蒙茅斯的杰弗里《不列颠诸王史》；马洛礼《亚瑟之死》；Pitt 大学 Arthur 条目",
+      "confidence": "史实"
+    }
+  ],
+  "famous": [],
+  "roleNotes": [
+    "第五层：古法语/诺曼语（1066年后）。属罗曼语族，成为王室、法庭、贵族阶层语言至14世纪。",
+    "影响命名的文化因素**：(1) 日耳曼部落迁徙（盎格鲁/撒克逊/朱特人带来西日耳曼人名系统）；(2) 基督教化（7世纪起大量圣徒名从拉丁语/希腊语进入，如Eadward本为异教名，但同时引入John/Mary/Peter等圣经名）；(3) 维京入侵与丹麦法区（古诺斯语地名后缀-byr/-thorp进入）；(4) 诺曼征服（法语人名William/Robert/Henry取代古英语王室名）；(5) 凯尔特底层残留（河流名与最早一批城市名）",
+    "诺曼/法语人名层**：1066年后王室与大贵族改用日耳曼语在大陆的形式（如Wilhelm→Guillaume→William），以及圣经人名（John、Matthew、Mary）。古英语原生名（如Æthelred、Wulfstan）在11-12世纪迅速消失。",
+    "贵族等级（盎格鲁-撒克逊）**：King（国王，原意为部族首领）→Ealdorman（方伯，管一个或几个郡的王族贵胄）→Thegn（塞恩，国王/贵族的侍从武士，约4000户）→Ceorl（刻尔，自由农）→Servant/Thrall（奴隶）。10世纪后Ealdorman被古诺斯语jarl（ Earl伯爵）取代。",
+    "修道院与教会**：Abbot（修道院长，来自亚兰语abba=父）、Abbess（女院长）、Bishop（主教，希腊语episkopos=监督者）、Priest（祭司，希腊语presbyter=长者）。"
+  ],
+  "rolesCovered": false,
+  "rules": {
+    "person": [
+      {
+        "id": "celtic-person",
+        "template": [
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          }
+        ],
+        "filters": {},
+        "note": "用字重组（不等于资料里的史实名）"
+      }
+    ],
+    "country": [
+      {
+        "id": "celtic-country",
+        "template": [
+          {
+            "pool": "stateStem"
+          }
+        ],
+        "filters": {},
+        "note": "国号语素（组合生成）"
+      }
+    ],
+    "place": [
+      {
+        "id": "celtic-place",
+        "template": [
+          {
+            "pool": "placeStem"
+          }
+        ],
+        "filters": {},
+        "note": "地名词素（组合生成）"
+      }
+    ],
+    "deity": [
+      {
+        "id": "celtic-deity",
+        "template": [
+          {
+            "pool": "deityStem"
+          },
+          {
+            "pool": "deityTail"
+          }
+        ],
+        "filters": {},
+        "note": "神名词素 + 神号通名（组合生成，非史实名）"
+      }
+    ],
+    "org": [
+      {
+        "id": "org-imported",
+        "template": [
+          {
+            "pool": "orgChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "本层通名与中国/东方体系不可混叠——盎格鲁-撒克逊风组织通名走\"会议/民军/侍卫队/修道院/战团/百户区/堡/丘堡/圆屋/船葬\"一组，凯尔特底层走\"丘堡/圆屋/石圈/圣岛/高十字\"一组，维京借词层走\"农场(-by)/次村(-thorp)/开垦地(-thwaite)/战幡\"一组。三层按设定势力的族属来源选用，不混用；宗教组织（修道院/主教座/隐修院）与军事组织（民军/侍卫队/战团）分层，不混称\"××教军\"。德鲁伊相关冠名（橡/槲/金/白/月）只用于祭司团，不混入骑士/战团冠名。"
+      }
+    ],
+    "item": [
+      {
+        "id": "item-imported",
+        "template": [
+          {
+            "pool": "itemChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "材料字与器物名分池（材料字如金/铁/青铜/石灰木/石榴石只作冠字，通名如剑/短刀/矛/头盔/项圈/福音书收在 itemTail）；武器细类用 weaponChar＋weaponTail（如\"撒克逊＋短刀\"\"丹麦＋斧\"\"赫伦汀\"为固定剑名整体入 weaponChar），护具用 armorChar＋armorTail（如\"锁子＋甲\"\"镀金＋胸针\"\"野猪＋头盔\"），圣物/法器用 charmChar＋charmTail（如\"金＋项圈\"\"九＋咒\"\"圣＋福音书\"\"金镰\"为固定词形）。名剑多为\"典故/出处＋器名\"（如\"赫伦汀\"\"奈格林\"\"湖中＋断钢\"），可整体入 weaponChar；其中亚瑟王系（Excalibur/湖中剑）属传说层，必须标\"传说/小说，仅作风格参照\"。"
+      }
+    ],
+    "skill": [
+      {
+        "id": "skill-imported",
+        "template": [
+          {
+            "pool": "skillChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "本层尾缀走\"咒/歌/诗/史/术/法/仪/祭/疗/刻/律/誓/卜\"一组，与东方\"剑法/刀法/拳/掌\"分层——阿瓦隆风武技不写\"××剑法\"，改写\"××术\"（如\"剑术\"按古英语 sweordcræft 复原构词，标推测）。真实文献招式名（九草咒 Nigon Wyrta Galdor）为固定词形可整体引用；德鲁伊仪式（橡/槲/月/白/金镰）属恺撒-老普林尼文献层，写作时须意识到这是罗马人记述高卢-不列颠凯尔特祭司，不是盎格鲁-撒克逊本土文献。"
+      }
+    ],
+    "monster": [
+      {
+        "id": "monster-imported",
+        "template": [
+          {
+            "pool": "monsterStem",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "本层通名走\"龙/蛇/鬼/妖/精/矮人/水怪/水马/女妖/巨人/林怪/人狼/海怪/魔\"一组，与东方\"龙/兽/妖/鬼/精/魔/魍魉\"分层，不可混叠；文献成词的专名（Grendel/Grendel's mother/Nægling/Hrunting 中的怪物侧、Afanc/Ysbaddaden/Twrch Trwyth/Adar Rhiannon）本身即完整词形，不再拆尾缀。注意：古英语本土异教神名（Wōden/Þunor/Tīw/Frīg）已入星期与地名，本池不收神名；把亚瑟王传奇里的 Morgan le Fay、九仙女等当\"6世纪真实怪物\"属时代错误，须标\"传说层\"。水怪类分三层——古英语 nicor（《贝奥武夫》文献层）、苏格兰 kelpie/each uisge（盖尔民俗层）、威尔士 afanc（《马比诺吉昂》文献层），按设定地域选用。"
+      }
+    ]
+  }
+}

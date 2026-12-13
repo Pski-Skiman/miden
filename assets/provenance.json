@@ -1,0 +1,1044 @@
+[
+ {
+  "file": "ui/blossom.png",
+  "bytes": 214,
+  "sha256": "eb44ef6316a28601cb184f5c4db044dedc88012b4351e6c73fb9f82b541e20fd",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/book.png",
+  "bytes": 176,
+  "sha256": "33c5a8a70733352a10288dabdbb5d9654ee2522fd7b2343946d38ba500a4c18f",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/button.png",
+  "bytes": 145,
+  "sha256": "2fda7ebee5ce6c275911d47ff3a8f81291ab2702d035529428c05cdfada031f7",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/chapter.png",
+  "bytes": 192,
+  "sha256": "992d2407acd47ed91fb152e68a66c1593dc2c5ca74d1dc5547fe0f20251c25a5",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/character.png",
+  "bytes": 209,
+  "sha256": "eb6acc800695e5f1643644aaf8ebf42cf92333820783d6d007e7ebb4a156e37c",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/chart.png",
+  "bytes": 195,
+  "sha256": "a29b15eb40b06730c99fa0148f6a9f3ad1e0ab9413368b9d9f6aeb70b5018951",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/clock.png",
+  "bytes": 307,
+  "sha256": "9556ee763f280c8e7eaee408ed8dd11cba71bd5b9214870386647003b7955e61",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/compass.png",
+  "bytes": 302,
+  "sha256": "f6b86caeaed29f54a803ada93d7d8e68f806c223ff23146cfcf3c7636b239fce",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/gem.png",
+  "bytes": 233,
+  "sha256": "4786472a6ca77326ae8e32e17da11778d445bc561313970d14165c9000e678b5",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/grass.png",
+  "bytes": 163,
+  "sha256": "3e12b3caa395ebe79c09aaa46855289e6bb25b3790ead8899b79a89371a0b404",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/lantern.png",
+  "bytes": 292,
+  "sha256": "bf0dab5de6ddccd3c42b5ac014b221dbca2db51ccf89184142e91e39410c00c4",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/link.png",
+  "bytes": 255,
+  "sha256": "49eacc559982e3a21c8a72cb8149cd89af2846161460e9650739cf918169cbff",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/map.png",
+  "bytes": 250,
+  "sha256": "ad6f304283abc7566b6786d1aec65906b4f6bb9c78463a5847369f5564e13329",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/moss.png",
+  "bytes": 272,
+  "sha256": "d438caccbff4501edf56cc502d851fd9a8339e8b91c717d300f9ae21cc096679",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/player.png",
+  "bytes": 311,
+  "sha256": "63708c1f9c16fa36d77b95d1e174762e966f4c21ea70bbd4dd5f7d273d619fa8",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/plum.png",
+  "bytes": 226,
+  "sha256": "76d1a7497a791e5b27be477f2a2e0e608a12efca3f721aae4e4451cde18cc20b",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/quill.png",
+  "bytes": 149,
+  "sha256": "ccd92d142ee5450a02b584396e674808cb62ff31b6776d7dd6a980826c2070b3",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/record.png",
+  "bytes": 269,
+  "sha256": "ab842a0e5393e79a4bcff21b87106830c9155d9f92d656af1e84f2b84dbb0c3f",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/rule.png",
+  "bytes": 278,
+  "sha256": "df6fbfb7a8558dc5ab41d30cbd833b6ba757c55cceb9ad603de3ab4e50cf1bd1",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/sand.png",
+  "bytes": 173,
+  "sha256": "6930761ca77b4eef8466d43e0c11559237844c0238355a54b3b746f1063597d3",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/slate.png",
+  "bytes": 188,
+  "sha256": "1286be7bed123f2cb5d780e346b49ff8df6bb0ed97590f2f8f6e1afb28a9ddcc",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/snow.png",
+  "bytes": 206,
+  "sha256": "476a1bc9b808063eaceb71466c2ab86c7bd381936b4c59b4ef10b233325cb923",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/sprout.png",
+  "bytes": 169,
+  "sha256": "d44e8a5a9add10716dc9c9a7318e7febf9b5bb200d393bb986cab7c9eea0cf83",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/stone.png",
+  "bytes": 174,
+  "sha256": "d3cf592bc4b06aec8764e70e6d6844f47ad01c9e6928a3c0c71552eb6e91eace",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/tag.png",
+  "bytes": 171,
+  "sha256": "017161b97d216bae1be525536eb784eb7d641fc0508b2873e3fe732dd6bf1a3a",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/water.png",
+  "bytes": 153,
+  "sha256": "f3d9389895d74f35bb2a6947f7fcd7007b12041dca1ed757afbf3ffc8f22dbe8",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/wood.png",
+  "bytes": 189,
+  "sha256": "f603317e43435fc67f6f638a90c809b747e2587a05c96c17ceb0539f1fa1c5e3",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/ash_rock.png",
+  "bytes": 497,
+  "sha256": "76c4a7e079c4fc84561e800a99366bdb2dbab615f3bd3f43c6ccb30ce909a28e",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/ash_rock_x4.png",
+  "bytes": 702,
+  "sha256": "909b7325d4c41e452d91bde5150e7c01133a84232ad5898575653f6d037b5cb8",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/ashen_sand.png",
+  "bytes": 522,
+  "sha256": "fb180a229e66d001a64b642b10d1ac8272a89ecc9fe27b5c51a1b753235db90f",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/ashen_sand_x4.png",
+  "bytes": 739,
+  "sha256": "5dc03d2514db7a249ad44e219a6c9ccd45a815d214781335780045f1963da10b",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/basalt.png",
+  "bytes": 529,
+  "sha256": "85f5ebee2eeee0f24afd878691041ad8fa5c7efcdf75a217e10f69147bf76ef9",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/basalt_x4.png",
+  "bytes": 720,
+  "sha256": "7ac6149c968b2eb32abcd1a7c3ce3c410ac0af6ccd3e17c145be5200b973c618",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/coarse_soil.png",
+  "bytes": 493,
+  "sha256": "417014d515e4589a4959447e4d7be2319c924ee7bd0ccb298f5a6b3aa39507a9",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/coarse_soil_x4.png",
+  "bytes": 707,
+  "sha256": "61dcb1eca2f50f2d7640833695eec1ff27e7280bd74e20c5bd39d52906bc1deb",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/deep_rock.png",
+  "bytes": 532,
+  "sha256": "5fcf83f55ebcae88f5cbbba8a7b7d6ccffae3134be059b412b34c77934af451c",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/deep_rock_x4.png",
+  "bytes": 735,
+  "sha256": "2160788cbad0c9425c31884e245e52c43be5431e02f4fb8f37b402f4141025ae",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/ember_moss.png",
+  "bytes": 518,
+  "sha256": "425b6fa093f7561e564e646f59c6436e05dbb9d99e569daaa7314c32f0202ea5",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/ember_moss_x4.png",
+  "bytes": 743,
+  "sha256": "ae25662a0d8791f45be1900413b96ff2c9c3a126549c1c64556691ee4d3a86df",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/gravel.png",
+  "bytes": 487,
+  "sha256": "eb569d2b35d0dbb1427c133da58c8004abb26d7b1dd6b12c8b283c0ec2b2c755",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/gravel_x4.png",
+  "bytes": 684,
+  "sha256": "b7a9c6af440a8ee9f01067acbecfab63f00a9d133cedaea42d2fc86309c94a24",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/hill_grass.png",
+  "bytes": 532,
+  "sha256": "0de79f4a71fe379fb454afe74f994e5b7c327fb47225514ef5efd56a3616b608",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/hill_grass_x4.png",
+  "bytes": 734,
+  "sha256": "37771dabd2251727e39741f3a6e1bda86d997bbaa44eba3fbf075e4473ac7d12",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/ice.png",
+  "bytes": 528,
+  "sha256": "0e90ebb0df55a4d95b87b79fdcc4579dd7c1d74ca9fd78a21b17e34e7894838b",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/ice_x4.png",
+  "bytes": 740,
+  "sha256": "8a82523b13103ede88b90ee3046695682cbd52efb657526b51610189cab73cd5",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/jungle_floor.png",
+  "bytes": 548,
+  "sha256": "87dd0b84abcb17b36cb8b47b9bc030d08bc2260a1be4acf802c20cfbf28365f7",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/jungle_floor_x4.png",
+  "bytes": 746,
+  "sha256": "3b8e5fce59c92e32863fc210cdafce775b8a90e398ddbc358294307e7808f208",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/jungle_leaves.png",
+  "bytes": 568,
+  "sha256": "79663f651d82ff2297a3cb1281963fda07d4c471320ecab197850f98f57f88a9",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/jungle_leaves_x4.png",
+  "bytes": 776,
+  "sha256": "db3154f56c78d8103130f437e166237273509720d58731be96c2f269c2c479c0",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/meadow_grass.png",
+  "bytes": 526,
+  "sha256": "be620948d3d492964e02e8cd6618f92ef00db714ead62ad88bbe8efb8c3e4480",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/moss_ground.png",
+  "bytes": 537,
+  "sha256": "0e4191ed98c05b6373a2178ae6b89ffd4e4b06fcb5143e4f05c0a8c083d8d865",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/moss_ground_x4.png",
+  "bytes": 759,
+  "sha256": "8631b9a6115244539cccb2936e727ffecabab44eb4a983d2dacc26b1cff860ad",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/mud.png",
+  "bytes": 536,
+  "sha256": "58b6d6d8b766849aebeb25dbbb03a0c23889bafd668eeb1d5d5be746c0b623f9",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/mud_x4.png",
+  "bytes": 745,
+  "sha256": "e5779a5ac3b3c1dedfb54a74abdf002bfb469963387188c1fbc50a260c43bd9e",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/oak_leaves.png",
+  "bytes": 543,
+  "sha256": "e8357ce28a63cff382b8eaba30bb2fbc13be5a478764001e94675d6d9512a6f4",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/oak_leaves_x4.png",
+  "bytes": 757,
+  "sha256": "453e3d47c3238be906bdead509a80b693f66ff3ba25ad4df0063eac78743510d",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/obsidian.png",
+  "bytes": 498,
+  "sha256": "0588971ee7539cf574b23a21ccb1b1dfeb9ca934e4fa071e3b11bc57b2f4320e",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/obsidian_x4.png",
+  "bytes": 692,
+  "sha256": "702ffeadc03b84a62fcfd810604f606a71a46c825a0c2fdcdc33fcea3ed2a93b",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/pine_floor.png",
+  "bytes": 519,
+  "sha256": "413ff275c55222275b2a3bb36390d9f2eae1aed1f250e5e706f63b5cadb41ad6",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/pine_floor_x4.png",
+  "bytes": 727,
+  "sha256": "4fe2f2c22d846c816c9183ec54612cd524843abb5a23a8f47616467616374022",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/plateau_stone.png",
+  "bytes": 522,
+  "sha256": "2d46d67d292f3298ecc6c66a564c28b272907c7e1b9be7a2879c39431b12cc61",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/plateau_stone_x4.png",
+  "bytes": 724,
+  "sha256": "11fe2d2287f7d6bf82a607ba96dd774d29771bca6df70849da5f65a1d60e9bdc",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/sand.png",
+  "bytes": 503,
+  "sha256": "f3f148e9c4c83dfc5cff08583d69a66ed370d497d4dd958911556a8fe4f703d9",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/sand_x4.png",
+  "bytes": 729,
+  "sha256": "c5da9b776c6f213631293429146a1927cfd2c56d1bf330db090d92ae83c5150f",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/snow.png",
+  "bytes": 517,
+  "sha256": "c7ebb7b9274298bc1de0090ce86804d4c30cf71dc7f6b8a18b11d6b50e6a6b07",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/snow_x4.png",
+  "bytes": 741,
+  "sha256": "edb5b6985a84bae0e7d8823d82e00b9298dc38b1ea4b47cd29d3a0ae5bbc51f4",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/spruce_leaves.png",
+  "bytes": 547,
+  "sha256": "18dd009b0365ea1a469fc42f20d422d22bd60ddee03dcea53cdc731f2ffebe0c",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/spruce_leaves_x4.png",
+  "bytes": 739,
+  "sha256": "cb12a4e8d3e67bfe94584e378e0db27cee65135e9272208d759bfc833f9e02a9",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/steppe_grass.png",
+  "bytes": 505,
+  "sha256": "79f8eee513ed17cb9fdc322249ca88c08bce1bf8e8849a3f1d6d38a9ae56e73f",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/steppe_grass_x4.png",
+  "bytes": 723,
+  "sha256": "c857d0386f3d333446e71c2612fc52ea3a2fb7043faff737de028ce131948e3f",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/stone.png",
+  "bytes": 501,
+  "sha256": "faf97745c6e35f491f95c806c90b450a8264089601fa3cc92970de49509ee9b1",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/stone_x4.png",
+  "bytes": 719,
+  "sha256": "3879308687827fe714a9d87db1ccdbab2c288c0fe9601d7ffc82832830257c70",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/trail_top.png",
+  "bytes": 516,
+  "sha256": "40f3fff4641544a4b008024a27896e5f10defc44ff757b630e20d833da8a74a5",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/trail_top_x4.png",
+  "bytes": 740,
+  "sha256": "ee0e94195072eb0d3f307bdd92d3c964155dd458bbdf13df6296e4c08ecee12c",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/turf_top.png",
+  "bytes": 514,
+  "sha256": "6388ff48dcacf4a805d000bc2a469055f3e23209377c3e42b4fd5a6f0e81288b",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/turf_top_x4.png",
+  "bytes": 742,
+  "sha256": "211d215bfe67d9b36bffcae789502a3e7d8a45c806bb717462c42f4e0740a753",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/water.png",
+  "bytes": 566,
+  "sha256": "bc6326a944c57790df8f7596fc62fc37ff0ab3d6bbb4674c00698aba81a35b10",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "terrain/water_x4.png",
+  "bytes": 742,
+  "sha256": "0065fe7566d41570c36aa42b8edd87d4724003f6176ac0d1865d3a117efc779e",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "cover/blossom_planks.png",
+  "bytes": 310,
+  "sha256": "bd7c547c7bf8646ada2ebf81c4f12ebf26464e6514a5452d10ada2be835af5d8",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "cover/book.png",
+  "bytes": 267,
+  "sha256": "905b1a4b66228d73845a14346c163446d86029a6a80ea9398e79785459343fa9",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "cover/bookshelf.png",
+  "bytes": 395,
+  "sha256": "5f0ff36e17599da58b69c714765e8846c280d58fbe18fa6324c1a940e2c43769",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "cover/clock.png",
+  "bytes": 554,
+  "sha256": "49e181a6c1a2b62922ef8709d48ad3bec06f2459eb80a7be7f5cf301470c0f9a",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "cover/compass.png",
+  "bytes": 561,
+  "sha256": "3d885c3b99909dfd856fd5953b55f295ed1225947a2ab669a91271be2180c3d6",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "cover/ink_bottle.png",
+  "bytes": 289,
+  "sha256": "db46eb8824db9ed67735cc539ecd8b1fb6299c2cfe2272d96e1460a7bbf8505c",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "cover/jade.png",
+  "bytes": 512,
+  "sha256": "2005c79f7ac182a328bd91cf6a266fd57252952e1d53bd0c7e2f1c950a8c38e4",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "cover/map.png",
+  "bytes": 452,
+  "sha256": "110bace187abc04c495b6e8472e0da58b448f56cc0e692c7a27fec02ef3368e6",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "cover/name_tag.png",
+  "bytes": 199,
+  "sha256": "f0dd11aae0dcef1f449b0be04b38f779c93e6fafdc0d3211a3a7a1a0fc05c6d4",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "cover/plum_block.png",
+  "bytes": 276,
+  "sha256": "38d6a138a5afd01e74b169219243981e4b78ed2cb535e3cbccde90726cc69d37",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "cover/quill.png",
+  "bytes": 236,
+  "sha256": "bccae4cf7cc1dd4dbd95918fd34283f1c7b98292e73961c033fc03956c7e3ce1",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "cover/writable_book.png",
+  "bytes": 241,
+  "sha256": "6e733f450e71f8f04e6e73625f7695b1330cbb42b1948f03f7c131af6f09f064",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "cover/written_book.png",
+  "bytes": 267,
+  "sha256": "905b1a4b66228d73845a14346c163446d86029a6a80ea9398e79785459343fa9",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "background/panorama.png",
+  "bytes": 5151,
+  "sha256": "7efa2d89477ff80fa6a730c053f20c64de1a999dc26ece8ea8e07c97308d5806",
+  "source": "assets-src (Aseprite)",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "lua-drawn/exported"
+ },
+ {
+  "file": "ui/directory_tree.png",
+  "bytes": 413,
+  "sha256": "7b574c65df2f8f423642dd55c62b345646eb6bbcbc56209c6545db2e9d9f0557",
+  "source": "assets-src/ui/directory_tree.aseprite",
+  "sourceSha256": "eee11ecf026a3756f84afe4a44037771131bab3908f19d1dea244fec0c184b12",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/folder_closed.png",
+  "bytes": 218,
+  "sha256": "8b0d12608574254cb7a8794a7574b5eccd5431eda6ef51597e74b045daa48eb0",
+  "source": "assets-src/ui/folder_closed.aseprite",
+  "sourceSha256": "f590ac4da44ac307eaaffe2de35af1b6e034ec6906120f0a559fb04e1dac581c",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/folder_open.png",
+  "bytes": 307,
+  "sha256": "8da764f4c8a7556cea819585fe357661f8e1f91e15b3a627c770a6305e8a33d4",
+  "source": "assets-src/ui/folder_open.aseprite",
+  "sourceSha256": "4ec68a5a4ae17d697eee54f97fce0fffacd0eeb1252c94a462ae96beaed393a8",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/lamp.png",
+  "bytes": 332,
+  "sha256": "9e7436b0f278fb2128f2d2753b15650d038f4d00262f61d2acb36cb1565edfae",
+  "source": "assets-src/ui/lamp.aseprite",
+  "sourceSha256": "c55b37a49d53f96c65c3c533a9abab8c4e5941fbf202044369752079bb1f2abd",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/library_shelf.png",
+  "bytes": 408,
+  "sha256": "ff7eba6b307bd09e7ab9b961dced7ab29993361b493b51b3e313b9fd60d45dc8",
+  "source": "assets-src/ui/library_shelf.aseprite",
+  "sourceSha256": "94879303c445cad16a98e2c0c4364c66402d43463db24d5b2f98eb90ceb37ad2",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/draft_paper.png",
+  "bytes": 305,
+  "sha256": "3d21563787809335636a04e39e8103fafff198f6075e5482dd311100859beaf6",
+  "source": "assets-src/ui/draft_paper.aseprite",
+  "sourceSha256": "88c101e72b6ac1ee2e43f5a9bc945b481bb1a6da24eec884cb69006c11757385",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/toolbox.png",
+  "bytes": 330,
+  "sha256": "43d2b235a3b4fd13ba5d1e5deacd96a7dbcd0ad6fb80810ccd311744e0a2c17d",
+  "source": "assets-src/ui/toolbox.aseprite",
+  "sourceSha256": "43163137b37c00e6e3322cbe6b6dead8787b92748dc06ae7cf15cfce4a65f09e",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/gear.png",
+  "bytes": 450,
+  "sha256": "58b6005efa70c550f0b4228a2a0b51c7745fa5bd4cca63841119438217a36766",
+  "source": "assets-src/ui/gear.aseprite",
+  "sourceSha256": "3b05507772e2f245c98e2d1b551d4e1ab89a120aef7a9395929c28c72d586172",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/chapter_page.png",
+  "bytes": 255,
+  "sha256": "9a01a23ed59c1396a94cf7bdf12ccc7486b2b2a2e562f1ee4ca10e1fa81c8268",
+  "source": "assets-src/ui/chapter_page.aseprite",
+  "sourceSha256": "d168410f0b35575be5273b97efd72ef0330be0798823c0b916ddb1fb6fd48dfe",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/feather.png",
+  "bytes": 365,
+  "sha256": "15f3bc1395cf9893b43d370e00a13c3801036c5ff3e71d5fbe3c00c8de980a4f",
+  "source": "assets-src/ui/feather.aseprite",
+  "sourceSha256": "cd0354980391ae971198e671ea02a748fd779d962da3a3e7524017c01ddc950e",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/portrait.png",
+  "bytes": 429,
+  "sha256": "d31fbf59ab2b831b8cfa4e93d9009b8cc222eaa89f859a4c93604b9b3222203b",
+  "source": "assets-src/ui/portrait.aseprite",
+  "sourceSha256": "f3fcefa7c114a61b8ac1354e06f0837a8d830f81b880071c687884d21761ccc1",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/atlas.png",
+  "bytes": 435,
+  "sha256": "5b58bc8df8137c221e2d8e330ee00a562c9a90b5e3dc92d9c6067938f29aa636",
+  "source": "assets-src/ui/atlas.aseprite",
+  "sourceSha256": "be65aa399d4d1445e7545df2ca060870d81b7af431ce146e83e43429d6b30212",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/location.png",
+  "bytes": 361,
+  "sha256": "a17116dab133882e0505843e8de02ec7f76d928a8ac13c32bbfe4f196bb3126c",
+  "source": "assets-src/ui/location.aseprite",
+  "sourceSha256": "077b9f5021a81e8dcb9332564011b6bab98814402f7910d52e4edd45e8c14965",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/connections.png",
+  "bytes": 311,
+  "sha256": "f813c635cfbd03f92527df31bb07892317dd00d25651ac588da0833ad0ef1a60",
+  "source": "assets-src/ui/connections.aseprite",
+  "sourceSha256": "196772cb7287d2f7c37c3a56bcefa0ca2c0586e394642b291518003fa65de03a",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/journal.png",
+  "bytes": 334,
+  "sha256": "c61673e63483180c117af13e5e0dee141e3f80dd990cbb388170bd5bd78d1527",
+  "source": "assets-src/ui/journal.aseprite",
+  "sourceSha256": "571d25b92f1861e9dd543398c6d7c164f25a583ae52277e83ef65a79211bcf55",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/manuscript.png",
+  "bytes": 242,
+  "sha256": "5ffa10b5888c26c8104da35ec59006a56d94bbc304798ad0784ab600ca1d10ac",
+  "source": "assets-src/ui/manuscript.aseprite",
+  "sourceSha256": "6b2f34891ebd04d341c4bd8257efe7139f67c47a0616704148155cd20de93c4f",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/abacus.png",
+  "bytes": 392,
+  "sha256": "8202704161bde2b15a4c993f1725facc48c740008116b7b7b14a0d3bbac20d36",
+  "source": "assets-src/ui/abacus.aseprite",
+  "sourceSha256": "d0414564303306d6f2599a6f7bbaec28450b60f2ae632094a5a17cce4b88480f",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/index_cards.png",
+  "bytes": 294,
+  "sha256": "250647383e60288635015d25b4c16d28849321af51eaf1d2077ae074a6545c79",
+  "source": "assets-src/ui/index_cards.aseprite",
+  "sourceSha256": "da0c94495cf36598a486cf92a8afe2e5ede43d96b3a9abf4b5fc9f4625182d19",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/chart_bars.png",
+  "bytes": 272,
+  "sha256": "4a094815c33f55b6a3d33586f98ee9c66cd8f45030bfb1f07ae2be1963b55989",
+  "source": "assets-src/ui/chart_bars.aseprite",
+  "sourceSha256": "c90f8f2a1568ce867b7985a4a9ba591af0ff6def00074bea749bf1fd7d9161db",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/note_pin.png",
+  "bytes": 338,
+  "sha256": "d8566ea20ff09a598995e3fb15af640225a6a050c470b0b21346f293c519b289",
+  "source": "assets-src/ui/note_pin.aseprite",
+  "sourceSha256": "0d3ce1de6952fb80a9ae232b3e4bf307e49535b94a992ef434c14401413141cc",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/scene_board.png",
+  "bytes": 282,
+  "sha256": "a010b85fc35a7e3317d6ff6f6e5d7ba85da4e258d58d8dfdc4f3e187a38029bb",
+  "source": "assets-src/ui/scene_board.aseprite",
+  "sourceSha256": "788881a8a1ce988b9d5261a7850b654eeed7c89c5661f0fd53814c5eeef3815c",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/fountain_pen.png",
+  "bytes": 272,
+  "sha256": "d9ca088b1a8a16db981c7624c05a6b7e1c81fbd5478e139c893f78709aaf9766",
+  "source": "assets-src/ui/fountain_pen.aseprite",
+  "sourceSha256": "da34198a3389b2f18c0f2fa71230d87be65e00a61a44fb9f75f9062d7e65a40b",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/scroll_case.png",
+  "bytes": 304,
+  "sha256": "37219d02fb1957c5a161054c3faaa6312f6e9580383bec923dbe0559b06c687e",
+  "source": "assets-src/ui/scroll_case.aseprite",
+  "sourceSha256": "129f3192b0dc6f4f9bdd698692e1750809f7e1811538a086c943465622fed2b4",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/clan_flag.png",
+  "bytes": 291,
+  "sha256": "9bc5ef84f81324e49f6a9fc9e7ef8ea5b33a69d0ade0a8d7b4b4129f41e3873f",
+  "source": "assets-src/ui/clan_flag.aseprite",
+  "sourceSha256": "4eb13421192b338f34e4a8642b72329a3a9218a1870a6ee2fb83ae83fc5635a7",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/timeline.png",
+  "bytes": 373,
+  "sha256": "8ab158528e6abe5cdb2628fb716d4d8f95cab78edfb1960241d7eee586634164",
+  "source": "assets-src/ui/timeline.aseprite",
+  "sourceSha256": "42713cc505d42082b3f479ba92477144a0274af45e6143cbe6bda9a6ad9ea162",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/branch_tree.png",
+  "bytes": 281,
+  "sha256": "df7cdc03e3c3b093894005fe06f86211d971f7015f0d3702a20eaebdb8479a91",
+  "source": "assets-src/ui/branch_tree.aseprite",
+  "sourceSha256": "20cfbbb180f658ac6fb229628ebe7090c477b4c8c21af5fe4155cdb01786de57",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/inbox.png",
+  "bytes": 286,
+  "sha256": "4ac9509f23763e9381c2224cd0836596081d8a3179be61171899ccbd8421213a",
+  "source": "assets-src/ui/inbox.aseprite",
+  "sourceSha256": "a873e69efe64b12f5d6cee86b8b2908a1d4550eb7c0a26745ee3129f46177074",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "ui/restore_bin.png",
+  "bytes": 237,
+  "sha256": "1647e457eb857f57a4ddcb0bf050784445b0b9e1bc61bfc45cde22c6f47518f9",
+  "source": "assets-src/ui/restore_bin.aseprite",
+  "sourceSha256": "233425124700eae3178db1f5c56e86506fe26c1999f3e8c648e6568541c6ae74",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "cover/moon_volume.png",
+  "bytes": 543,
+  "sha256": "223aa28528bedea383778225e542f4707b7f82c4a66aa8799ed34aaa1e113c54",
+  "source": "assets-src/cover/moon_volume.aseprite",
+  "sourceSha256": "2ba6acf1f53ffa3907c3203e9e595391928d9dd699289dc1538f868d92796f4d",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "cover/leaf_volume.png",
+  "bytes": 510,
+  "sha256": "028311314ba6996ac96971cb8de7e54550fe2fcf1efcaa973ca87835254076ac",
+  "source": "assets-src/cover/leaf_volume.aseprite",
+  "sourceSha256": "93479b620f09d085e561a3c9301c77707d380c18d0234c348fc364ff7687539f",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "cover/sun_volume.png",
+  "bytes": 485,
+  "sha256": "748553a1a6779716d0f61f5a9da33cbcffa2874e2eb43ac9828a64e3f09423c3",
+  "source": "assets-src/cover/sun_volume.aseprite",
+  "sourceSha256": "d8d9d3daca52bcd042179b5ba6d3764a44d22e82ae6d37a915166b588f1c3f0b",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "cover/star_volume.png",
+  "bytes": 462,
+  "sha256": "aae679cfa5099305078a07afd62762a851e24ee1f6b27159676ea243654eaa6f",
+  "source": "assets-src/cover/star_volume.aseprite",
+  "sourceSha256": "1b05b6f7096bb4d113ffd695a7ad39a0c2b660c5dfe62fbcb62536c47e1adb2c",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "background/lakeside_day.png",
+  "bytes": 16866,
+  "sha256": "adc58ecd778f13cb941c388a34ae935a71d7ef6feab7c014bd07b79afa868c9b",
+  "source": "assets-src/background/lakeside_day.aseprite",
+  "sourceSha256": "310e2f52ab0888d32888048c9bd042835d061cd5817bb7daba6ffaf26c6be561",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ },
+ {
+  "file": "background/lakeside_night.png",
+  "bytes": 17201,
+  "sha256": "4cbd19a3c27ef893ff42a5846d97d3c4bc2d7c830d1ee3afaa93aea17792bedc",
+  "source": "assets-src/background/lakeside_night.aseprite",
+  "sourceSha256": "6c476044a048d9d892bad16a43017dc631a9a8ebacce34f953081e5b8a66bfae",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "conversion": "Aseprite Lua, RGBA PNG"
+ }
+]

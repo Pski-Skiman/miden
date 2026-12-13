@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>地图 · MIDEN</title>
+<link rel="stylesheet" href="style.css">
+<style>
+ html,body{margin:0;height:100%;overflow:hidden;background:var(--paper);color:var(--text);font-family:var(--ui-font,sans-serif)}
+ body{display:flex;flex-direction:column}
+ .mapwin-bar{flex:none;display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:6px 12px;background:var(--panel);border-bottom:1px solid var(--line)}
+ .mapwin-bar strong{font-size:14px;min-width:0;overflow-wrap:anywhere}
+ .mapwin-bar .spacer{flex:1}
+ .mapwin-bar button{font-size:12px;padding:5px 10px}
+ #mapwinStatus{font-size:12px;color:var(--muted)}
+ #mapwinRoot{flex:1;min-height:0;overflow:hidden}
+ #mapwinRoot .map-editor{height:100%;padding:8px}
+</style>
+</head>
+<body>
+<div class="mapwin-bar">
+  <strong id="mapwinTitle">地图</strong>
+  <span id="mapwinStatus" role="status">载入中…</span>
+  <span class="spacer"></span>
+  <button type="button" id="mapwinSave" disabled>保存</button>
+  <button type="button" id="mapwinExport" disabled>导出图片</button>
+  <button type="button" id="mapwinClose">关闭窗口</button>
+</div>
+<div id="mapwinRoot"></div>
+<script src="vendor/d3-array.min.js"></script>
+<script src="vendor/d3-geo.min.js"></script>
+<script src="vendor/d3-geo-projection.min.js"></script>
+<script src="assets/library.js"></script>
+<script src="media.js"></script>
+<script src="map-symbols.js"></script>
+<script src="globe-cartography.js"></script>
+<script src="globe-view.js"></script>
+<script src="terrain-textures.js"></script>
+<script src="resource-views.js"></script>
+<script src="workspace-session.js"></script>
+<script src="map-window.js"></script>
+</body>
+</html>

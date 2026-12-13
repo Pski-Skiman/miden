@@ -1,0 +1,56 @@
+{
+  "name": "Versilian Studios Chamber Orchestra 2 Community Edition",
+  "homepage": "https://versilian-studios.com/vsco-community/",
+  "repository": "https://github.com/sgossner/VSCO-2-CE",
+  "commit": "440300901dfe9275fd84e0b7763af1f8443ae62e",
+  "license": "CC0-1.0",
+  "recordists": [
+    "Sam Gossner / Versilian Studios",
+    "Simon Dalzell / Ivy Audio"
+  ],
+  "editing": "Elan Hickler / Soundemote",
+  "samples": {
+    "marimba": {
+      "path": "Percussion/Marimba/Marimba_hit_Outrigger_C4_loud_01.wav",
+      "fileSha256": "4af539d47a452d7fad26e171b1c8adcca272cee97191f040d192680462c880b8",
+      "firstFrame": 0,
+      "frames": 44100,
+      "excerptSha256": "fe098091fae0f3a2f7a918b74a255b7afe17d5f4c55bd830cbd752cf0b653c6b"
+    },
+    "cello": {
+      "path": "Strings/Cello Section/pizzT/pizzT_A2_v1_RR1.wav",
+      "fileSha256": "3ef328e9c07e58797bb65831edef89b1fc946013a736826b6e380776c91b1f83",
+      "firstFrame": 0,
+      "frames": 44100,
+      "excerptSha256": "60144f760cfb8ac1d023a5211b5f86201d82ec259966057eea2ed343060a0e75"
+    },
+    "harp_a": {
+      "path": "Strings/Harp/KSHarp_A4_mf.wav",
+      "fileSha256": "3665f3975cad4a33f46784aa4f896f4b4319ba2b7831e892d975bc38c9f09f23",
+      "firstFrame": 0,
+      "frames": 44100,
+      "excerptSha256": "566fe48f380ae16f5f9da022416b08efd0581fbc6a53b2ab3c560a8b94e37262"
+    },
+    "harp_d": {
+      "path": "Strings/Harp/KSHarp_D4_mf.wav",
+      "fileSha256": "ebfde8aab4411019e37e3426f4dd88d6a52a38c2d0261d7f10ec63d8ff584dc7",
+      "firstFrame": 0,
+      "frames": 44100,
+      "excerptSha256": "28a5d6f08df848b404237871a04bf680d7ba16dd767517cc43826877fe08ae9a"
+    },
+    "harp_e": {
+      "path": "Strings/Harp/KSHarp_E3_mf.wav",
+      "fileSha256": "aafa9d41ec0f77da8f2891055af8b3f9557e0ba1f1df93d53ae6e1fda07afae5",
+      "firstFrame": 0,
+      "frames": 44100,
+      "excerptSha256": "863e9ac29be42413b469ea39f5f70b3d73d2b79a8b953839b8eb67f298bae8fe"
+    },
+    "harp_g": {
+      "path": "Strings/Harp/KSHarp_G3_mf.wav",
+      "fileSha256": "62600eb1b37bc2829ca65351f7ca7e506c9ae472abd5bea0765a8b8fa7df2772",
+      "firstFrame": 0,
+      "frames": 44100,
+      "excerptSha256": "7401f96345d4be454635013f796a45f85ceae013838bb18ebc6d33a3b5436d67"
+    }
+  }
+}

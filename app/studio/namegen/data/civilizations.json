@@ -1,0 +1,243 @@
+{
+ "schema": "skiman.namegen.civilizations/1",
+ "updated": "2026-11-01",
+ "note": "13 个文明的资料已从豆包《十三文明历史命名体系资料库》拆分入库（资料库/命名研究/），并由 工具/import_naming_library.py 转成 data/civs/*.json。词条为中文写法，confidence 标「通识·待核对」；史实条目均带出处。阶层只在资料明确时提供说明，不编造阶层规则。",
+ "importContract": "docs/命名器_需求确认与框架规划.md#数据契约（给豆包）",
+ "civilizations": [
+  {
+   "id": "han",
+   "name": "华夏",
+   "group": "东方",
+   "languages": [
+    "文言/中古汉语"
+   ],
+   "status": "ready",
+   "dataFile": "civs/han.json",
+   "types": [
+    "country",
+    "deity",
+    "person",
+    "place"
+   ],
+   "pools": 17,
+   "historical": 33
+  },
+  {
+   "id": "mongol",
+   "name": "蒙古",
+   "group": "东方",
+   "languages": [
+    "蒙古语"
+   ],
+   "status": "ready",
+   "dataFile": "civs/mongol.json",
+   "types": [
+    "country",
+    "deity",
+    "person",
+    "place"
+   ],
+   "pools": 13,
+   "historical": 43
+  },
+  {
+   "id": "japanese",
+   "name": "大和日本",
+   "group": "东方",
+   "languages": [
+    "日语（和训/汉字）"
+   ],
+   "status": "ready",
+   "dataFile": "civs/japanese.json",
+   "types": [
+    "country",
+    "deity",
+    "person",
+    "place"
+   ],
+   "pools": 15,
+   "historical": 44
+  },
+  {
+   "id": "indian",
+   "name": "古印度",
+   "group": "东方",
+   "languages": [
+    "梵语"
+   ],
+   "status": "ready",
+   "dataFile": "civs/indian.json",
+   "types": [
+    "country",
+    "deity",
+    "person",
+    "place"
+   ],
+   "pools": 13,
+   "historical": 40
+  },
+  {
+   "id": "celtic",
+   "name": "凯尔特／盎格鲁-撒克逊",
+   "group": "西方",
+   "languages": [
+    "古英语",
+    "凯尔特语"
+   ],
+   "status": "ready",
+   "dataFile": "civs/celtic.json",
+   "types": [
+    "country",
+    "deity",
+    "person",
+    "place"
+   ],
+   "pools": 13,
+   "historical": 38
+  },
+  {
+   "id": "frankish",
+   "name": "法兰克",
+   "group": "西方",
+   "languages": [
+    "古法兰克语"
+   ],
+   "status": "ready",
+   "dataFile": "civs/frankish.json",
+   "types": [
+    "country",
+    "deity",
+    "person",
+    "place"
+   ],
+   "pools": 13,
+   "historical": 35
+  },
+  {
+   "id": "roman",
+   "name": "古罗马",
+   "group": "西方",
+   "languages": [
+    "拉丁语"
+   ],
+   "status": "ready",
+   "dataFile": "civs/roman.json",
+   "types": [
+    "country",
+    "deity",
+    "person",
+    "place"
+   ],
+   "pools": 13,
+   "historical": 34
+  },
+  {
+   "id": "greek",
+   "name": "古希腊",
+   "group": "西方",
+   "languages": [
+    "古希腊语"
+   ],
+   "status": "ready",
+   "dataFile": "civs/greek.json",
+   "types": [
+    "country",
+    "deity",
+    "person",
+    "place"
+   ],
+   "pools": 13,
+   "historical": 42
+  },
+  {
+   "id": "norse",
+   "name": "古诺斯",
+   "group": "西方",
+   "languages": [
+    "古诺斯语"
+   ],
+   "status": "ready",
+   "dataFile": "civs/norse.json",
+   "types": [
+    "country",
+    "deity",
+    "person",
+    "place"
+   ],
+   "pools": 13,
+   "historical": 35
+  },
+  {
+   "id": "slavic",
+   "name": "东斯拉夫／古罗斯",
+   "group": "中央",
+   "languages": [
+    "古东斯拉夫语"
+   ],
+   "status": "ready",
+   "dataFile": "civs/slavic.json",
+   "types": [
+    "country",
+    "deity",
+    "person",
+    "place"
+   ],
+   "pools": 14,
+   "historical": 33
+  },
+  {
+   "id": "egyptian",
+   "name": "古埃及",
+   "group": "中央",
+   "languages": [
+    "埃及语"
+   ],
+   "status": "ready",
+   "dataFile": "civs/egyptian.json",
+   "types": [
+    "country",
+    "deity",
+    "person",
+    "place"
+   ],
+   "pools": 13,
+   "historical": 37
+  },
+  {
+   "id": "malay",
+   "name": "古马来",
+   "group": "海洋",
+   "languages": [
+    "古马来语"
+   ],
+   "status": "ready",
+   "dataFile": "civs/malay.json",
+   "types": [
+    "country",
+    "deity",
+    "person",
+    "place"
+   ],
+   "pools": 13,
+   "historical": 33
+  },
+  {
+   "id": "polynesian",
+   "name": "毛利／东波利尼西亚",
+   "group": "海洋",
+   "languages": [
+    "毛利语"
+   ],
+   "status": "ready",
+   "dataFile": "civs/polynesian.json",
+   "types": [
+    "country",
+    "deity",
+    "person",
+    "place"
+   ],
+   "pools": 13,
+   "historical": 38
+  }
+ ]
+}

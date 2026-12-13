@@ -1,0 +1,3060 @@
+{
+  "schema": "skiman.namegen.civ/1",
+  "id": "egyptian",
+  "name": "古埃及",
+  "note": "由《第11章 埃及（EG）》自动转换：中文写法取自该章中文译名；阶层只在资料明确时提供说明，不编造阶层规则。；已合并豆包「补充_egyptian」的 org/item/skill/monster 资料。；已合并豆包「补充_egyptian」的 org/item/skill/monster 资料。；已合并豆包「补充_egyptian」的 org/item/skill/monster 资料。",
+  "chapter": "第11章 埃及（EG）",
+  "sources": [
+    {
+      "title": "豆包《十三文明历史命名体系资料库》第11章 埃及（EG）"
+    },
+    {
+      "title": "Alan H. Gardiner, *Egyptian Grammar*, Oxford Griffith Institute（圣书体语法与 Sign-list T1-T7 武器符）"
+    },
+    {
+      "title": "Sir Ernest A. Wallis Budge, *The Book of the Dead: The Papyrus of Ani*, Dover（《亡灵书》英译）"
+    },
+    {
+      "title": "《亡灵书》各章（大英博物馆藏纸草卷）；HandWiki *Religion: Book of the Dead*"
+    },
+    {
+      "title": "卡迭石战役碑铭（拉美西斯二世战纪，阿蒙/拉/普塔/赛特四军团）"
+    },
+    {
+      "title": "戴尔·巴哈里（Deir el-Bahari）哈特谢普苏特祭庙蓬特远征浮雕"
+    },
+    {
+      "title": "Medinet Habu 拉美西斯三世祭庙 Sea Peoples 浮雕"
+    },
+    {
+      "title": "Deir el-Medina（德尔·麦地那）工匠村考古；光明日报《麦地纳工匠村：古埃及国家地方治理一瞥》"
+    },
+    {
+      "title": "埃德温·史密斯外科纸草（Edwin Smith Papyrus，大英博物馆）；莱因德数学纸草（Rhind Papyrus）"
+    },
+    {
+      "title": "开罗博物馆图坦卡蒙墓文物条目（金面具、金棺、陨铁匕首、卡诺匹斯罐）"
+    },
+    {
+      "title": "埃及旅游文物部 egypt-monuments.gov.eg canopic jars 条目；比亚历山大古物博物馆 antiquities.bibalex.org Afterlife 馆藏"
+    },
+    {
+      "title": "World History Encyclopedia：*Ancient Egyptian Symbols*（ankh/djed/was）、*Egyptian Empire*（composite bow/chariot/khopesh）"
+    },
+    {
+      "title": "egypt-museum.com/ammit；ancientsociety.com *Book of the Dead Spell 7*；egyptologyhub.com *Demons in Book of the Dead*"
+    },
+    {
+      "title": "salimbeti.com *Greek Age of Bronze - Sea Peoples*（Sherden horned helmet）；Hellenic Armors *Egyptian Scale Armor*（TT93 Qenamun 墓壁画复原）"
+    },
+    {
+      "title": "The Past *Hilary Wilson on… Axes*；eScholarship *Mace*（mnw/ḥḏ mace）"
+    }
+  ],
+  "lexicon": {
+    "givenName": {
+      "confidence": "通识·待核对",
+      "source": "第11章 埃及（EG） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "图特摩斯",
+          "cn": "图特摩斯",
+          "meaning": "神名 Ḏḥwty（托特）加 msj（\"所生、哺育\"），意为\"托特所生\"；希腊转写 Thutmose【事实】",
+          "confidence": "通识·待核对",
+          "source": "Behind the Name Thutmose"
+        },
+        {
+          "w": "拉美西斯",
+          "cn": "拉美西斯",
+          "meaning": "Rꜥ（太阳神拉）加 ms-sw（\"他哺育了他\"），意为\"拉哺育了他/拉所生\"；希腊转写 Ramesses【事实】",
+          "confidence": "通识·待核对",
+          "source": "Behind the Name Ramesses"
+        },
+        {
+          "w": "阿蒙霍特普",
+          "cn": "阿蒙霍特普",
+          "meaning": "Jmn（阿蒙神）加 ḥtp（\"满意、平和\"），意为\"阿蒙是满意的/阿蒙使安宁\"；后埃赫那吞曾改其读音去阿蒙化【事实】",
+          "confidence": "通识·待核对",
+          "source": "Behind the Name Amenhotep"
+        },
+        {
+          "w": "哈特谢普苏特",
+          "cn": "哈特谢普苏特",
+          "meaning": "ḥꜣt（\"前端、首要\"）加 špswt（\"高贵女士\"复数），意为\"高贵女士们的首领/最高贵的女性\"；女王【事实】",
+          "confidence": "通识·待核对",
+          "source": "intervoyager hieroglyph lesson 6"
+        },
+        {
+          "w": "纳芙蒂蒂",
+          "cn": "纳芙蒂蒂",
+          "meaning": "nfr.t（\"美丽者\"阴性）加 jtty（\"已来临\"），意为\"美丽者已到来\"；词源主流如此，细节有争议【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "Behind the Name Nefertiti"
+        },
+        {
+          "w": "埃赫那吞",
+          "cn": "埃赫那吞",
+          "meaning": "ꜣḫ（\"有效用、荣耀之光\"）加 itn（阿吞神），意为\"对阿吞有效用者/阿吞之荣光\"；宗教改革法老【事实】",
+          "confidence": "通识·待核对",
+          "source": "bibalex.org Royal Names"
+        },
+        {
+          "w": "图坦卡蒙",
+          "cn": "图坦卡蒙",
+          "meaning": "twt（\"塑像、形象\"）加 ꜣnḫ（\"生命\"）加 Jmn（阿蒙），意为\"阿蒙的活的形象\"；原名图坦卡吞（Tutankhaten）后改【事实】",
+          "confidence": "通识·待核对",
+          "source": "ancient-egypt.co.uk Tutankhamun"
+        },
+        {
+          "w": "克利奥帕特拉",
+          "cn": "克利奥帕特拉",
+          "meaning": "马其顿希腊名：kleos（\"荣耀\"）加 patēr（\"父亲\"），意为\"父亲的荣耀\"；托勒密王室通用希腊名，非埃及语原生名【事实】",
+          "confidence": "通识·待核对",
+          "source": "Behind the Name Cleopatra"
+        },
+        {
+          "w": "普塔霍特普",
+          "cn": "普塔霍特普",
+          "meaning": "Ptḥ（孟菲斯主神普塔）加 ḥtp（\"满意\"），意为\"普塔是满意的\"；为《普塔霍特普箴言》作者维齐尔之名【事实】",
+          "confidence": "通识·待核对",
+          "source": "古埃及人名通说"
+        },
+        {
+          "w": "胡夫",
+          "cn": "胡夫",
+          "meaning": "全名或为 Khnum-khufwy\"赫努姆神守护我\"的缩写；吉萨大金字塔建造者；希腊人作 Cheops【事实】",
+          "confidence": "通识·待核对",
+          "source": "Behind the Name Khufu"
+        }
+      ]
+    },
+    "placeName": {
+      "confidence": "通识·待核对",
+      "source": "第11章 埃及（EG） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "孟菲斯",
+          "cn": "孟菲斯",
+          "meaning": "最早名 Inbu-hedj\"白墙\"（hedj\"白\"，指白色砖砌王宫围墙）；后名 Men-nefer（\"美好的建立\"，源自佩皮一世金字塔名），希腊转写 Memphis【事实】",
+          "confidence": "通识·待核对",
+          "source": "everydaygeo.com key cities ; mythopouch Memphis"
+        },
+        {
+          "w": "底比斯",
+          "cn": "底比斯",
+          "meaning": "埃及语原名 Waset（\"权杖之地\"）；希腊人改称 Thebai/Thebes；新王国首都，阿蒙崇拜中心【事实】",
+          "confidence": "通识·待核对",
+          "source": "古埃及地名通说"
+        },
+        {
+          "w": "赫利奥波利斯",
+          "cn": "赫利奥波利斯",
+          "meaning": "埃及语 Iunu（\"柱/柱石之地\"，太阳崇拜中心）；希腊语 Heliopolis 意为\"太阳城\"；今开罗附近马特利亚【事实】",
+          "confidence": "通识·待核对",
+          "source": "tripsinegypt.com ancient cities"
+        },
+        {
+          "w": "尼罗河",
+          "cn": "尼罗河",
+          "meaning": "埃及语称河流为 iterw/iteru（\"大河/河\"），为通名而非专名；\"尼罗河\"Nile 来自希腊语 Neilos，词源不确定【事实/词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "古埃及地理通说"
+        },
+        {
+          "w": "卢克索",
+          "cn": "卢克索",
+          "meaning": "阿拉伯语 al-Uqsur 为 al-qaṣr\"宫殿\"的复数，指古底比斯宫殿遗址；其地埃及古名即 Waset（南段）；此为阿拉伯语层，非古埃及名【事实】",
+          "confidence": "通识·待核对",
+          "source": "卢克索地名通说"
+        },
+        {
+          "w": "阿马尔纳",
+          "cn": "阿马尔纳",
+          "meaning": "ꜣḫt（\"地平线\"）加 itn（阿吞神），意为\"阿吞的地平线\"；埃赫那吞新建都城；现代名阿马尔纳（Amarna）为阿拉伯语附近村名【事实】",
+          "confidence": "通识·待核对",
+          "source": "阿马尔纳遗址通说"
+        },
+        {
+          "w": "阿拜多斯",
+          "cn": "阿拜多斯",
+          "meaning": "埃及语 Abedju，奥西里斯崇拜中心，重要王陵圣地；希腊人转写 Abydos【事实】",
+          "confidence": "通识·待核对",
+          "source": "古埃及地名通说"
+        },
+        {
+          "w": "赫尔莫波利斯",
+          "cn": "赫尔莫波利斯",
+          "meaning": "埃及语 Khmunu（\"八[神]之城\"，与八元神创世神话相关）；希腊人因崇奉托特（对应希腊神赫尔墨斯）改称 Hermopolis\"赫尔墨斯之城\"【事实】",
+          "confidence": "通识·待核对",
+          "source": "古埃及地名通说"
+        },
+        {
+          "w": "亚历山大城",
+          "cn": "亚历山大城",
+          "meaning": "希腊化建城，以亚历山大大帝命名；希腊语专名，非埃及语原生地名【事实】",
+          "confidence": "通识·待核对",
+          "source": "希腊化地理通说"
+        },
+        {
+          "w": "吉萨",
+          "cn": "吉萨",
+          "meaning": "吉萨高原大金字塔墓地；其古埃及专名未确考，现代名 Giza 为阿拉伯语层，不属古埃及命名【词源不确定/阿拉伯语层】",
+          "confidence": "通识·待核对",
+          "source": "吉萨遗址通说"
+        }
+      ]
+    },
+    "stateName": {
+      "confidence": "通识·待核对",
+      "source": "第11章 埃及（EG） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "凯麦特",
+          "cn": "凯麦特",
+          "meaning": "km（\"黑\"）加 t（阴性/土地后缀），指尼罗河泛滥沉积的黑沃土，与荒漠 deshret 相对；埃及人自称国土【事实】",
+          "confidence": "通识·待核对",
+          "source": "onomastikon.org/civilizations/egypt"
+        },
+        {
+          "w": "埃及",
+          "cn": "埃及",
+          "meaning": "一般认为源自孟菲斯神庙名 Hwt-ka-Ptah（\"普塔的卡之殿\"）的希腊转写；希腊人先指孟菲斯、后指全国；埃及人不用此名【学术推测，主流说】",
+          "confidence": "通识·待核对",
+          "source": "spanish.egyptfortravel.com/kemet-egypt"
+        },
+        {
+          "w": "两土地",
+          "cn": "两土地",
+          "meaning": "上埃及（南，tꜣ-šmꜣw\"莲花/莎草之地\"）与下埃及（北，tꜣ-mḥw\"纸草/蜜蜂之地\"）；统一后国王戴双冠，王衔 nswt-bjtj 即\"上下埃及之王\"【事实】",
+          "confidence": "通识·待核对",
+          "source": "ancient-egypt.co.uk cartouche"
+        },
+        {
+          "w": "上下埃及之王",
+          "cn": "上下埃及之王",
+          "meaning": "王衔公式：nswt（莎草，上埃及）加 bjt（蜜蜂，下埃及），写于王名圈，是国王的正式即位名【事实】",
+          "confidence": "通识·待核对",
+          "source": "hyperlinked.wiki Fivefold titulary"
+        },
+        {
+          "w": "托勒密王朝",
+          "cn": "托勒密王朝",
+          "meaning": "马其顿希腊将领托勒密一世建立；王室用希腊名（Ptolemaios、Kleopatra），同时保留埃及五名制王衔【事实】",
+          "confidence": "通识·待核对",
+          "source": "希腊化埃及史通说"
+        }
+      ]
+    },
+    "deityName": {
+      "confidence": "通识·待核对",
+      "source": "第11章 埃及（EG） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "拉",
+          "cn": "拉",
+          "meaning": "太阳神；名本义或与\"口/创世言语\"相关，词源有争议；新王国与阿蒙融合为 Amun-Ra【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "埃及学通说"
+        },
+        {
+          "w": "阿蒙",
+          "cn": "阿蒙",
+          "meaning": "本义\"那隐藏者\"（jmn\"隐藏\"）；底比斯主神，后与拉融合为阿蒙-拉【事实】",
+          "confidence": "通识·待核对",
+          "source": "埃及学通说"
+        },
+        {
+          "w": "奥西里斯",
+          "cn": "奥西里斯",
+          "meaning": "埃及语 Wsjr（或 ꜣsjr），具体词源不确定，一说与\"强大者\"相关；希腊转写 Osiris；亡灵与丰饶之神【学术推测，词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "kiwix Osiris"
+        },
+        {
+          "w": "伊西斯",
+          "cn": "伊西斯",
+          "meaning": "埃及语 ꜣst/Ast，原名含义不确定（或与\"王座\"相关）；希腊转写 Isis；母护与魔法女神【学术推测，词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "intervoyager hieroglyph lesson 8"
+        },
+        {
+          "w": "荷鲁斯",
+          "cn": "荷鲁斯",
+          "meaning": "埃及语 Ḥr，本义\"远方者/高处者/天空者\"；王权守护神，法老即尘世荷鲁斯【事实】",
+          "confidence": "通识·待核对",
+          "source": "埃及学通说"
+        },
+        {
+          "w": "托特",
+          "cn": "托特",
+          "meaning": "埃及语 Ḏḥwty，月神、书写与智慧之神，朱鹮首；希腊转写 Thoth（对应赫尔墨斯）【事实】",
+          "confidence": "通识·待核对",
+          "source": "Behind the Name Djehuti/Thoth"
+        },
+        {
+          "w": "维齐尔",
+          "cn": "维齐尔",
+          "meaning": "埃及语 ṯꜣty，为最高行政长官（宰相）职位名；\"维齐尔\"一词本身是现代阿拉伯语借词，非古埃及语【事实】",
+          "confidence": "通识·待核对",
+          "source": "古埃及官制通说"
+        },
+        {
+          "w": "塞拉皮斯",
+          "cn": "塞拉皮斯",
+          "meaning": "托勒密王朝创制的融合神：融合埃及 Osiris-Apis 与希腊 Zeus/Hades，以统合希埃两族；希腊语专名【事实】",
+          "confidence": "通识·待核对",
+          "source": "希腊化宗教史通说"
+        }
+      ]
+    },
+    "title": {
+      "confidence": "通识·待核对",
+      "source": "第11章 埃及（EG） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "法老",
+          "cn": "法老",
+          "meaning": "见 EG·PT-07；原\"大房子/王宫\"，后转指国王；为头衔非私名【事实】",
+          "confidence": "通识·待核对",
+          "source": "egypt-museum.com/pharaoh"
+        }
+      ]
+    },
+    "placeStem": {
+      "confidence": "推测",
+      "source": "第11章 埃及（EG） 地名译名切分",
+      "entries": [
+        {
+          "w": "孟菲",
+          "cn": "孟菲",
+          "meaning": "最早名 Inbu-hedj\"白墙\"（hedj\"白\"，指白色砖砌王宫围墙）；后名 Men-nefer（\"美好的建立\"，源自佩皮一世金字塔名），希腊转写 Memphis【事实】",
+          "confidence": "推测",
+          "source": "everydaygeo.com key cities ; mythopouch Memphis"
+        },
+        {
+          "w": "底比",
+          "cn": "底比",
+          "meaning": "埃及语原名 Waset（\"权杖之地\"）；希腊人改称 Thebai/Thebes；新王国首都，阿蒙崇拜中心【事实】",
+          "confidence": "推测",
+          "source": "古埃及地名通说"
+        },
+        {
+          "w": "赫利",
+          "cn": "赫利",
+          "meaning": "埃及语 Iunu（\"柱/柱石之地\"，太阳崇拜中心）；希腊语 Heliopolis 意为\"太阳城\"；今开罗附近马特利亚【事实】",
+          "confidence": "推测",
+          "source": "tripsinegypt.com ancient cities"
+        },
+        {
+          "w": "奥波",
+          "cn": "奥波",
+          "meaning": "埃及语 Iunu（\"柱/柱石之地\"，太阳崇拜中心）；希腊语 Heliopolis 意为\"太阳城\"；今开罗附近马特利亚【事实】",
+          "confidence": "推测",
+          "source": "tripsinegypt.com ancient cities"
+        },
+        {
+          "w": "波利",
+          "cn": "波利",
+          "meaning": "埃及语 Iunu（\"柱/柱石之地\"，太阳崇拜中心）；希腊语 Heliopolis 意为\"太阳城\"；今开罗附近马特利亚【事实】",
+          "confidence": "推测",
+          "source": "tripsinegypt.com ancient cities"
+        },
+        {
+          "w": "利斯",
+          "cn": "利斯",
+          "meaning": "埃及语 Iunu（\"柱/柱石之地\"，太阳崇拜中心）；希腊语 Heliopolis 意为\"太阳城\"；今开罗附近马特利亚【事实】",
+          "confidence": "推测",
+          "source": "tripsinegypt.com ancient cities"
+        },
+        {
+          "w": "尼罗",
+          "cn": "尼罗",
+          "meaning": "埃及语称河流为 iterw/iteru（\"大河/河\"），为通名而非专名；\"尼罗河\"Nile 来自希腊语 Neilos，词源不确定【事实/词源不确定】",
+          "confidence": "推测",
+          "source": "古埃及地理通说"
+        },
+        {
+          "w": "卢克",
+          "cn": "卢克",
+          "meaning": "阿拉伯语 al-Uqsur 为 al-qaṣr\"宫殿\"的复数，指古底比斯宫殿遗址；其地埃及古名即 Waset（南段）；此为阿拉伯语层，非古埃及名【事实】",
+          "confidence": "推测",
+          "source": "卢克索地名通说"
+        },
+        {
+          "w": "阿马",
+          "cn": "阿马",
+          "meaning": "ꜣḫt（\"地平线\"）加 itn（阿吞神），意为\"阿吞的地平线\"；埃赫那吞新建都城；现代名阿马尔纳（Amarna）为阿拉伯语附近村名【事实】",
+          "confidence": "推测",
+          "source": "阿马尔纳遗址通说"
+        },
+        {
+          "w": "尔纳",
+          "cn": "尔纳",
+          "meaning": "ꜣḫt（\"地平线\"）加 itn（阿吞神），意为\"阿吞的地平线\"；埃赫那吞新建都城；现代名阿马尔纳（Amarna）为阿拉伯语附近村名【事实】",
+          "confidence": "推测",
+          "source": "阿马尔纳遗址通说"
+        },
+        {
+          "w": "阿拜",
+          "cn": "阿拜",
+          "meaning": "埃及语 Abedju，奥西里斯崇拜中心，重要王陵圣地；希腊人转写 Abydos【事实】",
+          "confidence": "推测",
+          "source": "古埃及地名通说"
+        },
+        {
+          "w": "多斯",
+          "cn": "多斯",
+          "meaning": "埃及语 Abedju，奥西里斯崇拜中心，重要王陵圣地；希腊人转写 Abydos【事实】",
+          "confidence": "推测",
+          "source": "古埃及地名通说"
+        },
+        {
+          "w": "赫尔",
+          "cn": "赫尔",
+          "meaning": "埃及语 Khmunu（\"八[神]之城\"，与八元神创世神话相关）；希腊人因崇奉托特（对应希腊神赫尔墨斯）改称 Hermopolis\"赫尔墨斯之城\"【事实】",
+          "confidence": "推测",
+          "source": "古埃及地名通说"
+        },
+        {
+          "w": "莫波",
+          "cn": "莫波",
+          "meaning": "埃及语 Khmunu（\"八[神]之城\"，与八元神创世神话相关）；希腊人因崇奉托特（对应希腊神赫尔墨斯）改称 Hermopolis\"赫尔墨斯之城\"【事实】",
+          "confidence": "推测",
+          "source": "古埃及地名通说"
+        },
+        {
+          "w": "亚历",
+          "cn": "亚历",
+          "meaning": "希腊化建城，以亚历山大大帝命名；希腊语专名，非埃及语原生地名【事实】",
+          "confidence": "推测",
+          "source": "希腊化地理通说"
+        },
+        {
+          "w": "山大",
+          "cn": "山大",
+          "meaning": "希腊化建城，以亚历山大大帝命名；希腊语专名，非埃及语原生地名【事实】",
+          "confidence": "推测",
+          "source": "希腊化地理通说"
+        },
+        {
+          "w": "吉萨",
+          "cn": "吉萨",
+          "meaning": "吉萨高原大金字塔墓地；其古埃及专名未确考，现代名 Giza 为阿拉伯语层，不属古埃及命名【词源不确定/阿拉伯语层】",
+          "confidence": "推测",
+          "source": "吉萨遗址通说"
+        }
+      ]
+    },
+    "stateStem": {
+      "confidence": "推测",
+      "source": "第11章 埃及（EG） 国号译名切分",
+      "entries": [
+        {
+          "w": "凯麦",
+          "cn": "凯麦",
+          "meaning": "km（\"黑\"）加 t（阴性/土地后缀），指尼罗河泛滥沉积的黑沃土，与荒漠 deshret 相对；埃及人自称国土【事实】",
+          "confidence": "推测",
+          "source": "onomastikon.org/civilizations/egypt"
+        },
+        {
+          "w": "埃及",
+          "cn": "埃及",
+          "meaning": "一般认为源自孟菲斯神庙名 Hwt-ka-Ptah（\"普塔的卡之殿\"）的希腊转写；希腊人先指孟菲斯、后指全国；埃及人不用此名【学术推测，主流说】",
+          "confidence": "推测",
+          "source": "spanish.egyptfortravel.com/kemet-egypt"
+        },
+        {
+          "w": "两土",
+          "cn": "两土",
+          "meaning": "上埃及（南，tꜣ-šmꜣw\"莲花/莎草之地\"）与下埃及（北，tꜣ-mḥw\"纸草/蜜蜂之地\"）；统一后国王戴双冠，王衔 nswt-bjtj 即\"上下埃及之王\"【事实】",
+          "confidence": "推测",
+          "source": "ancient-egypt.co.uk cartouche"
+        },
+        {
+          "w": "上下",
+          "cn": "上下",
+          "meaning": "王衔公式：nswt（莎草，上埃及）加 bjt（蜜蜂，下埃及），写于王名圈，是国王的正式即位名【事实】",
+          "confidence": "推测",
+          "source": "hyperlinked.wiki Fivefold titulary"
+        },
+        {
+          "w": "及之",
+          "cn": "及之",
+          "meaning": "王衔公式：nswt（莎草，上埃及）加 bjt（蜜蜂，下埃及），写于王名圈，是国王的正式即位名【事实】",
+          "confidence": "推测",
+          "source": "hyperlinked.wiki Fivefold titulary"
+        },
+        {
+          "w": "之王",
+          "cn": "之王",
+          "meaning": "王衔公式：nswt（莎草，上埃及）加 bjt（蜜蜂，下埃及），写于王名圈，是国王的正式即位名【事实】",
+          "confidence": "推测",
+          "source": "hyperlinked.wiki Fivefold titulary"
+        },
+        {
+          "w": "托勒",
+          "cn": "托勒",
+          "meaning": "马其顿希腊将领托勒密一世建立；王室用希腊名（Ptolemaios、Kleopatra），同时保留埃及五名制王衔【事实】",
+          "confidence": "推测",
+          "source": "希腊化埃及史通说"
+        }
+      ]
+    },
+    "deityStem": {
+      "confidence": "推测",
+      "source": "第11章 埃及（EG） 神名译名切分",
+      "entries": [
+        {
+          "w": "阿蒙",
+          "cn": "阿蒙",
+          "meaning": "本义\"那隐藏者\"（jmn\"隐藏\"）；底比斯主神，后与拉融合为阿蒙-拉【事实】",
+          "confidence": "推测",
+          "source": "埃及学通说"
+        },
+        {
+          "w": "奥西",
+          "cn": "奥西",
+          "meaning": "埃及语 Wsjr（或 ꜣsjr），具体词源不确定，一说与\"强大者\"相关；希腊转写 Osiris；亡灵与丰饶之神【学术推测，词源不确定】",
+          "confidence": "推测",
+          "source": "kiwix Osiris"
+        },
+        {
+          "w": "里斯",
+          "cn": "里斯",
+          "meaning": "埃及语 Wsjr（或 ꜣsjr），具体词源不确定，一说与\"强大者\"相关；希腊转写 Osiris；亡灵与丰饶之神【学术推测，词源不确定】",
+          "confidence": "推测",
+          "source": "kiwix Osiris"
+        },
+        {
+          "w": "伊西",
+          "cn": "伊西",
+          "meaning": "埃及语 ꜣst/Ast，原名含义不确定（或与\"王座\"相关）；希腊转写 Isis；母护与魔法女神【学术推测，词源不确定】",
+          "confidence": "推测",
+          "source": "intervoyager hieroglyph lesson 8"
+        },
+        {
+          "w": "荷鲁",
+          "cn": "荷鲁",
+          "meaning": "埃及语 Ḥr，本义\"远方者/高处者/天空者\"；王权守护神，法老即尘世荷鲁斯【事实】",
+          "confidence": "推测",
+          "source": "埃及学通说"
+        },
+        {
+          "w": "托特",
+          "cn": "托特",
+          "meaning": "埃及语 Ḏḥwty，月神、书写与智慧之神，朱鹮首；希腊转写 Thoth（对应赫尔墨斯）【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Djehuti/Thoth"
+        },
+        {
+          "w": "维齐",
+          "cn": "维齐",
+          "meaning": "埃及语 ṯꜣty，为最高行政长官（宰相）职位名；\"维齐尔\"一词本身是现代阿拉伯语借词，非古埃及语【事实】",
+          "confidence": "推测",
+          "source": "古埃及官制通说"
+        },
+        {
+          "w": "塞拉",
+          "cn": "塞拉",
+          "meaning": "托勒密王朝创制的融合神：融合埃及 Osiris-Apis 与希腊 Zeus/Hades，以统合希埃两族；希腊语专名【事实】",
+          "confidence": "推测",
+          "source": "希腊化宗教史通说"
+        },
+        {
+          "w": "皮斯",
+          "cn": "皮斯",
+          "meaning": "托勒密王朝创制的融合神：融合埃及 Osiris-Apis 与希腊 Zeus/Hades，以统合希埃两族；希腊语专名【事实】",
+          "confidence": "推测",
+          "source": "希腊化宗教史通说"
+        }
+      ]
+    },
+    "nameChar": {
+      "confidence": "推测",
+      "source": "第11章 埃及（EG） 译名用字重组",
+      "entries": [
+        {
+          "w": "图",
+          "cn": "图",
+          "meaning": "神名 Ḏḥwty（托特）加 msj（\"所生、哺育\"），意为\"托特所生\"；希腊转写 Thutmose【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Thutmose"
+        },
+        {
+          "w": "特",
+          "cn": "特",
+          "meaning": "神名 Ḏḥwty（托特）加 msj（\"所生、哺育\"），意为\"托特所生\"；希腊转写 Thutmose【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Thutmose"
+        },
+        {
+          "w": "摩",
+          "cn": "摩",
+          "meaning": "神名 Ḏḥwty（托特）加 msj（\"所生、哺育\"），意为\"托特所生\"；希腊转写 Thutmose【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Thutmose"
+        },
+        {
+          "w": "斯",
+          "cn": "斯",
+          "meaning": "神名 Ḏḥwty（托特）加 msj（\"所生、哺育\"），意为\"托特所生\"；希腊转写 Thutmose【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Thutmose"
+        },
+        {
+          "w": "拉",
+          "cn": "拉",
+          "meaning": "Rꜥ（太阳神拉）加 ms-sw（\"他哺育了他\"），意为\"拉哺育了他/拉所生\"；希腊转写 Ramesses【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Ramesses"
+        },
+        {
+          "w": "美",
+          "cn": "美",
+          "meaning": "Rꜥ（太阳神拉）加 ms-sw（\"他哺育了他\"），意为\"拉哺育了他/拉所生\"；希腊转写 Ramesses【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Ramesses"
+        },
+        {
+          "w": "西",
+          "cn": "西",
+          "meaning": "Rꜥ（太阳神拉）加 ms-sw（\"他哺育了他\"），意为\"拉哺育了他/拉所生\"；希腊转写 Ramesses【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Ramesses"
+        },
+        {
+          "w": "阿",
+          "cn": "阿",
+          "meaning": "Jmn（阿蒙神）加 ḥtp（\"满意、平和\"），意为\"阿蒙是满意的/阿蒙使安宁\"；后埃赫那吞曾改其读音去阿蒙化【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Amenhotep"
+        },
+        {
+          "w": "蒙",
+          "cn": "蒙",
+          "meaning": "Jmn（阿蒙神）加 ḥtp（\"满意、平和\"），意为\"阿蒙是满意的/阿蒙使安宁\"；后埃赫那吞曾改其读音去阿蒙化【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Amenhotep"
+        },
+        {
+          "w": "霍",
+          "cn": "霍",
+          "meaning": "Jmn（阿蒙神）加 ḥtp（\"满意、平和\"），意为\"阿蒙是满意的/阿蒙使安宁\"；后埃赫那吞曾改其读音去阿蒙化【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Amenhotep"
+        },
+        {
+          "w": "普",
+          "cn": "普",
+          "meaning": "Jmn（阿蒙神）加 ḥtp（\"满意、平和\"），意为\"阿蒙是满意的/阿蒙使安宁\"；后埃赫那吞曾改其读音去阿蒙化【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Amenhotep"
+        },
+        {
+          "w": "哈",
+          "cn": "哈",
+          "meaning": "ḥꜣt（\"前端、首要\"）加 špswt（\"高贵女士\"复数），意为\"高贵女士们的首领/最高贵的女性\"；女王【事实】",
+          "confidence": "推测",
+          "source": "intervoyager hieroglyph lesson 6"
+        },
+        {
+          "w": "谢",
+          "cn": "谢",
+          "meaning": "ḥꜣt（\"前端、首要\"）加 špswt（\"高贵女士\"复数），意为\"高贵女士们的首领/最高贵的女性\"；女王【事实】",
+          "confidence": "推测",
+          "source": "intervoyager hieroglyph lesson 6"
+        },
+        {
+          "w": "苏",
+          "cn": "苏",
+          "meaning": "ḥꜣt（\"前端、首要\"）加 špswt（\"高贵女士\"复数），意为\"高贵女士们的首领/最高贵的女性\"；女王【事实】",
+          "confidence": "推测",
+          "source": "intervoyager hieroglyph lesson 6"
+        },
+        {
+          "w": "纳",
+          "cn": "纳",
+          "meaning": "nfr.t（\"美丽者\"阴性）加 jtty（\"已来临\"），意为\"美丽者已到来\"；词源主流如此，细节有争议【学术推测】",
+          "confidence": "推测",
+          "source": "Behind the Name Nefertiti"
+        },
+        {
+          "w": "芙",
+          "cn": "芙",
+          "meaning": "nfr.t（\"美丽者\"阴性）加 jtty（\"已来临\"），意为\"美丽者已到来\"；词源主流如此，细节有争议【学术推测】",
+          "confidence": "推测",
+          "source": "Behind the Name Nefertiti"
+        },
+        {
+          "w": "蒂",
+          "cn": "蒂",
+          "meaning": "nfr.t（\"美丽者\"阴性）加 jtty（\"已来临\"），意为\"美丽者已到来\"；词源主流如此，细节有争议【学术推测】",
+          "confidence": "推测",
+          "source": "Behind the Name Nefertiti"
+        },
+        {
+          "w": "埃",
+          "cn": "埃",
+          "meaning": "ꜣḫ（\"有效用、荣耀之光\"）加 itn（阿吞神），意为\"对阿吞有效用者/阿吞之荣光\"；宗教改革法老【事实】",
+          "confidence": "推测",
+          "source": "bibalex.org Royal Names"
+        },
+        {
+          "w": "赫",
+          "cn": "赫",
+          "meaning": "ꜣḫ（\"有效用、荣耀之光\"）加 itn（阿吞神），意为\"对阿吞有效用者/阿吞之荣光\"；宗教改革法老【事实】",
+          "confidence": "推测",
+          "source": "bibalex.org Royal Names"
+        },
+        {
+          "w": "那",
+          "cn": "那",
+          "meaning": "ꜣḫ（\"有效用、荣耀之光\"）加 itn（阿吞神），意为\"对阿吞有效用者/阿吞之荣光\"；宗教改革法老【事实】",
+          "confidence": "推测",
+          "source": "bibalex.org Royal Names"
+        },
+        {
+          "w": "吞",
+          "cn": "吞",
+          "meaning": "ꜣḫ（\"有效用、荣耀之光\"）加 itn（阿吞神），意为\"对阿吞有效用者/阿吞之荣光\"；宗教改革法老【事实】",
+          "confidence": "推测",
+          "source": "bibalex.org Royal Names"
+        },
+        {
+          "w": "坦",
+          "cn": "坦",
+          "meaning": "twt（\"塑像、形象\"）加 ꜣnḫ（\"生命\"）加 Jmn（阿蒙），意为\"阿蒙的活的形象\"；原名图坦卡吞（Tutankhaten）后改【事实】",
+          "confidence": "推测",
+          "source": "ancient-egypt.co.uk Tutankhamun"
+        },
+        {
+          "w": "卡",
+          "cn": "卡",
+          "meaning": "twt（\"塑像、形象\"）加 ꜣnḫ（\"生命\"）加 Jmn（阿蒙），意为\"阿蒙的活的形象\"；原名图坦卡吞（Tutankhaten）后改【事实】",
+          "confidence": "推测",
+          "source": "ancient-egypt.co.uk Tutankhamun"
+        },
+        {
+          "w": "克",
+          "cn": "克",
+          "meaning": "马其顿希腊名：kleos（\"荣耀\"）加 patēr（\"父亲\"），意为\"父亲的荣耀\"；托勒密王室通用希腊名，非埃及语原生名【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Cleopatra"
+        },
+        {
+          "w": "利",
+          "cn": "利",
+          "meaning": "马其顿希腊名：kleos（\"荣耀\"）加 patēr（\"父亲\"），意为\"父亲的荣耀\"；托勒密王室通用希腊名，非埃及语原生名【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Cleopatra"
+        },
+        {
+          "w": "奥",
+          "cn": "奥",
+          "meaning": "马其顿希腊名：kleos（\"荣耀\"）加 patēr（\"父亲\"），意为\"父亲的荣耀\"；托勒密王室通用希腊名，非埃及语原生名【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Cleopatra"
+        },
+        {
+          "w": "帕",
+          "cn": "帕",
+          "meaning": "马其顿希腊名：kleos（\"荣耀\"）加 patēr（\"父亲\"），意为\"父亲的荣耀\"；托勒密王室通用希腊名，非埃及语原生名【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Cleopatra"
+        },
+        {
+          "w": "塔",
+          "cn": "塔",
+          "meaning": "Ptḥ（孟菲斯主神普塔）加 ḥtp（\"满意\"），意为\"普塔是满意的\"；为《普塔霍特普箴言》作者维齐尔之名【事实】",
+          "confidence": "推测",
+          "source": "古埃及人名通说"
+        },
+        {
+          "w": "胡",
+          "cn": "胡",
+          "meaning": "全名或为 Khnum-khufwy\"赫努姆神守护我\"的缩写；吉萨大金字塔建造者；希腊人作 Cheops【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Khufu"
+        },
+        {
+          "w": "夫",
+          "cn": "夫",
+          "meaning": "全名或为 Khnum-khufwy\"赫努姆神守护我\"的缩写；吉萨大金字塔建造者；希腊人作 Cheops【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Khufu"
+        }
+      ]
+    },
+    "orgChar": {
+      "confidence": "推测",
+      "source": "第11章 埃及（EG） 译名用字重组",
+      "entries": [
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "见 EG·PT-07；原\"大房子/王宫\"，后转指国王；为头衔非私名【事实】",
+          "confidence": "推测",
+          "source": "egypt-museum.com/pharaoh"
+        },
+        {
+          "w": "老",
+          "cn": "老",
+          "meaning": "见 EG·PT-07；原\"大房子/王宫\"，后转指国王；为头衔非私名【事实】",
+          "confidence": "推测",
+          "source": "egypt-museum.com/pharaoh"
+        },
+        {
+          "w": "阿蒙",
+          "cn": "阿蒙",
+          "meaning": "阿蒙神前缀；新王国四大军团之一即以阿蒙命名（Jmn-rꜥ 军团）",
+          "confidence": "史实",
+          "source": "卡迭石战役碑铭（拉美西斯二世战纪，四大军团名阿蒙/拉/普塔/赛特）；World History Encyclopedia \"Egyptian Empire\""
+        },
+        {
+          "w": "拉",
+          "cn": "拉",
+          "meaning": "太阳神前缀；四大军团之一\"拉军团\"",
+          "confidence": "史实",
+          "source": "卡迭石碑铭；冷兵器研究所《两大帝国的叙利亚争霸之路》引埃及战纪"
+        },
+        {
+          "w": "普塔",
+          "cn": "普塔",
+          "meaning": "孟菲斯主神前缀；四大军团之一\"普塔军团\"",
+          "confidence": "史实",
+          "source": "卡迭石碑铭（Ptḥ 军团）"
+        },
+        {
+          "w": "赛特",
+          "cn": "赛特",
+          "meaning": "荒漠/战神前缀；四大军团之一\"赛特军团\"",
+          "confidence": "史实",
+          "source": "卡迭石碑铭（Stẖ 军团）"
+        },
+        {
+          "w": "荷鲁斯",
+          "cn": "荷鲁斯",
+          "meaning": "王权神前缀；法老即尘世荷鲁斯，王庭机构常冠此",
+          "confidence": "史实",
+          "source": "埃及学通说（五名制之 Horus name）；Griffith Institute *Pharaoh*"
+        },
+        {
+          "w": "真理",
+          "cn": "真理",
+          "meaning": "\"玛亚特 Maat\"真理/秩序概念；底比斯西岸工匠村埃及语称 Set Maat\"真理之地\"",
+          "confidence": "史实",
+          "source": "光明日报《麦地纳工匠村：古埃及国家地方治理一瞥》；Deir el-Medina 考古通说"
+        },
+        {
+          "w": "王",
+          "cn": "王",
+          "meaning": "王庭、王家工坊前缀（pr-ꜥ\"大屋\"引申）",
+          "confidence": "史实",
+          "source": "古埃及官制通说（王家仓库 pr-ḥḏ 等）"
+        },
+        {
+          "w": "神庙",
+          "cn": "神庙",
+          "meaning": "神庙经济与祭司组织前缀",
+          "confidence": "史实",
+          "source": "新王国神庙地产与阿蒙祭司团通说"
+        },
+        {
+          "w": "书",
+          "cn": "书",
+          "meaning": "书吏机构前缀（sš\"书写者\"）",
+          "confidence": "史实",
+          "source": "第11章 EG·MG-09；古埃及官僚制度通说"
+        },
+        {
+          "w": "工匠",
+          "cn": "工匠",
+          "meaning": "底比斯工匠村（Deir el-Medina）石匠/画匠团体",
+          "confidence": "史实",
+          "source": "Deir el-Medina 考古（大英博物馆、开罗博物馆藏工匠村文书）"
+        },
+        {
+          "w": "战车",
+          "cn": "战车",
+          "meaning": "战车兵组织前缀；新王国 maryannu 战车贵族",
+          "confidence": "史实",
+          "source": "宋知事《从美吉多到卡迭石，公元前15世纪埃及战车战术概览》"
+        },
+        {
+          "w": "边境",
+          "cn": "边境",
+          "meaning": "南部要塞（第二瀑布一带 Buhen、Semna）守军",
+          "confidence": "史实",
+          "source": "中王国努比亚要塞考古（Buhen、Semna 堡）通说"
+        },
+        {
+          "w": "远征",
+          "cn": "远征",
+          "meaning": "蓬特远征（Hatshepsut 戴尔·巴哈里祭庙浮雕）、西奈铜矿远征",
+          "confidence": "史实",
+          "source": "戴尔·巴哈里（Deir el-Bahari）哈特谢普苏特祭庙蓬特远征浮雕"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "王家金库、金矿远征队前缀",
+          "confidence": "通识·待核对",
+          "source": "古埃及金矿远征文献（Berenice、东沙漠道路）通说"
+        },
+        {
+          "w": "死",
+          "cn": "死",
+          "meaning": "墓地/亡灵相关机构前缀（死人城、墓地守卫）",
+          "confidence": "通识·待核对",
+          "source": "Deir el-Medina 墓地守卫制度通说"
+        },
+        {
+          "w": "底比斯",
+          "cn": "底比斯",
+          "meaning": "底比斯阿蒙神庙祭司团前缀（Waset）",
+          "confidence": "史实",
+          "source": "第11章 EG·PL-02；新王国阿蒙祭司团通说"
+        },
+        {
+          "w": "孟菲斯",
+          "cn": "孟菲斯",
+          "meaning": "孟菲斯普塔祭司与工匠中心前缀（Men-nefer）",
+          "confidence": "史实",
+          "source": "第11章 EG·PL-01；孟菲斯普塔神庙通说"
+        },
+        {
+          "w": "努比亚",
+          "cn": "努比亚",
+          "meaning": "南部边境驻军与金矿来源前缀",
+          "confidence": "史实",
+          "source": "中王国努比亚要塞（Buhen）碑铭"
+        },
+        {
+          "w": "蓬特",
+          "cn": "蓬特",
+          "meaning": "红海贸易远征目的地前缀",
+          "confidence": "史实",
+          "source": "戴尔·巴哈里蓬特远征浮雕"
+        },
+        {
+          "w": "太阳",
+          "cn": "太阳",
+          "meaning": "阿吞/拉崇拜相关前缀（埃赫那吞改革期神庙）",
+          "confidence": "史实",
+          "source": "阿马尔纳遗址（Akhetaten）通说；第11章 EG·PL-06"
+        },
+        {
+          "w": "维齐尔",
+          "cn": "维齐尔",
+          "meaning": "ṯꜣty 最高行政长官直辖机构前缀",
+          "confidence": "史实",
+          "source": "第11章 EG·MG-10；古埃及官制通说"
+        }
+      ]
+    },
+    "orgTail": {
+      "confidence": "推测",
+      "source": "中文组织通名（常见译法）",
+      "entries": [
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "堂",
+          "cn": "堂",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "军团",
+          "cn": "军团",
+          "meaning": "新王国以主神命名的野战军（约5000人，步兵4000+战车兵1000）",
+          "confidence": "史实",
+          "source": "卡迭石碑铭；冷兵器研究所引四大军团编制"
+        },
+        {
+          "w": "祭司团",
+          "cn": "祭司团",
+          "meaning": "神庙祭司集团（ḥm-nṯr\"神之仆\"），阿蒙祭司团势力最大",
+          "confidence": "史实",
+          "source": "第11章 EG·MG-08；新王国阿蒙祭司团通说"
+        },
+        {
+          "w": "神庙",
+          "cn": "神庙",
+          "meaning": "神庙机构通名（ḥwt-nṯr\"神之宅\"）",
+          "confidence": "史实",
+          "source": "埃及学通说"
+        },
+        {
+          "w": "书吏所",
+          "cn": "书吏所",
+          "meaning": "王家/神庙书吏文书机构（sš 阶层）",
+          "confidence": "史实",
+          "source": "古埃及官僚制度通说"
+        },
+        {
+          "w": "工匠村",
+          "cn": "工匠村",
+          "meaning": "Deir el-Medina 式国家规划工匠聚落，由维齐尔直辖",
+          "confidence": "史实",
+          "source": "光明日报《麦地纳工匠村》；学科网滚动训练18题"
+        },
+        {
+          "w": "工坊",
+          "cn": "工坊",
+          "meaning": "王家工坊（首饰、木器、石作）",
+          "confidence": "通识·待核对",
+          "source": "华中科技大学出版社《第三章 现世之乡》引珠宝工匠考古"
+        },
+        {
+          "w": "远征队",
+          "cn": "远征队",
+          "meaning": "蓬特、西奈、努比亚金矿远征队",
+          "confidence": "史实",
+          "source": "戴尔·巴哈里蓬特浮雕"
+        },
+        {
+          "w": "要塞",
+          "cn": "要塞",
+          "meaning": "边境驻军堡垒（Buhen、Semna 等泥砖堡）",
+          "confidence": "史实",
+          "source": "中王国努比亚要塞考古通说"
+        },
+        {
+          "w": "卫队",
+          "cn": "卫队",
+          "meaning": "法老近卫；新王国后期由 Sherden（沙尔丹）外族佣兵组成",
+          "confidence": "史实",
+          "source": "Medinet Habu 拉美西斯三世祭庙浮雕；salimbeti.com Sea Peoples"
+        },
+        {
+          "w": "营",
+          "cn": "营",
+          "meaning": "野战步兵营（新王国军制基层单位）",
+          "confidence": "通识·待核对",
+          "source": "新王国军制通说"
+        },
+        {
+          "w": "所",
+          "cn": "所",
+          "meaning": "官署通名（王家仓库、档案所）",
+          "confidence": "通识·待核对",
+          "source": "古埃及官制通说"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "神庙院落/医学院（埃德温·史密斯纸草所反映的书吏-医师传统）",
+          "confidence": "通识·待核对",
+          "source": "埃德温·史密斯外科纸草（Edwin Smith Papyrus）通说"
+        },
+        {
+          "w": "库",
+          "cn": "库",
+          "meaning": "王家仓库（pr-ḥḏ\"白屋\"国库）",
+          "confidence": "通识·待核对",
+          "source": "古埃及财政机构通说"
+        },
+        {
+          "w": "堡",
+          "cn": "堡",
+          "meaning": "泥砖要塞通名（Buhen 类）",
+          "confidence": "史实",
+          "source": "中王国努比亚要塞考古"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "战车团/战车队（战车兵 500 辆配属一军）",
+          "confidence": "史实",
+          "source": "卡迭石碑铭编制"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "远征队/巡逻队通名",
+          "confidence": "通识·待核对",
+          "source": "古埃及军队编制通说"
+        },
+        {
+          "w": "村",
+          "cn": "村",
+          "meaning": "工匠村、聚落通名（Deir el-Medina）",
+          "confidence": "史实",
+          "source": "Deir el-Medina 考古"
+        },
+        {
+          "w": "殿",
+          "cn": "殿",
+          "meaning": "祭庙/享殿通名（戴尔·巴哈里、拉美西姆）",
+          "confidence": "史实",
+          "source": "新王国祭庙建筑通说"
+        },
+        {
+          "w": "庭",
+          "cn": "庭",
+          "meaning": "王庭/神庙法庭通名（工匠村自治法庭即由工头与书吏组成）",
+          "confidence": "史实",
+          "source": "学科网滚动训练18题引工匠村自治法庭"
+        },
+        {
+          "w": "哨",
+          "cn": "哨",
+          "meaning": "沙漠巡逻哨；Medjay 麦德查人即努比亚裔沙漠斥候兼警察",
+          "confidence": "史实",
+          "source": "Hall of Ancient Warriors *Ancient Egyptian Warrior Hierarchies*"
+        }
+      ]
+    },
+    "deityTail": {
+      "confidence": "推测",
+      "source": "中文神号通名（常见译法）",
+      "entries": [
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "尊",
+          "cn": "尊",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "大神",
+          "cn": "大神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        }
+      ]
+    },
+    "stateForm": {
+      "confidence": "通识·待核对",
+      "source": "本章政体表",
+      "entries": [
+        {
+          "w": "王朝",
+          "cn": "王朝",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        }
+      ]
+    },
+    "itemChar": {
+      "confidence": "通识·待核对",
+      "source": "khopesh 青铜铸造通说（Hall of Ancient Warriors）；《亡灵书》纸草卷通说（大英博物馆藏）；古埃及武备通说；古埃及石作通说；古埃及金属材料通说；古埃及颜料通说（埃及蓝 Egyptian blue）；古埃及香料贸易通说；图坦卡蒙墓贴金木棺；图坦卡蒙墓首饰考古；古埃及贸易品通说；埃及旅游文物部 canopic jars 条目（egymonuments.gov.eg）；开罗博物馆图坦卡蒙墓文物条目；开罗博物馆费昂斯护符条目；木乃伊裹布考古通说；蓬特远征浮雕所载贡品（没药树）；蓬特远征浮雕所载贡品（象牙）；蓬特远征浮雕所载贡品（黑檀木）；西奈 Serabit el-Khadim 绿松石矿遗址；阿斯旺花岗岩采石场遗址；阿玛尔纳玻璃作坊遗址通说",
+      "entries": [
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "黄金材料字；图坦卡蒙墓金面具、金棺",
+          "confidence": "史实",
+          "source": "开罗博物馆图坦卡蒙墓文物条目"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "白银材料字（古埃及白银比金稀有，称\"白黄金\"）",
+          "confidence": "通识·待核对",
+          "source": "古埃及金属材料通说"
+        },
+        {
+          "w": "铜",
+          "cn": "铜",
+          "meaning": "青铜（铜+砷/锡）材料字；早中期武器多为铜",
+          "confidence": "史实",
+          "source": "khopesh 青铜铸造通说（Hall of Ancient Warriors）"
+        },
+        {
+          "w": "青金石",
+          "cn": "青金石",
+          "meaning": "天青石（lapis lazuli，来自阿富汗巴达克山），项链与眼妆材料",
+          "confidence": "史实",
+          "source": "图坦卡蒙墓首饰考古；古埃及贸易品通说"
+        },
+        {
+          "w": "绿松石",
+          "cn": "绿松石",
+          "meaning": "西奈半岛出产，护符与首饰材料",
+          "confidence": "史实",
+          "source": "西奈 Serabit el-Khadim 绿松石矿遗址"
+        },
+        {
+          "w": "乌木",
+          "cn": "乌木",
+          "meaning": "努比亚/蓬特进口黑檀木，家具与雕像材料",
+          "confidence": "史实",
+          "source": "蓬特远征浮雕所载贡品（黑檀木）"
+        },
+        {
+          "w": "象牙",
+          "cn": "象牙",
+          "meaning": "努比亚/蓬特贡品，刀柄、匙、雕像材料",
+          "confidence": "史实",
+          "source": "蓬特远征浮雕所载贡品（象牙）"
+        },
+        {
+          "w": "没药",
+          "cn": "没药",
+          "meaning": "蓬特进口香料，木乃伊防腐与焚香材料",
+          "confidence": "史实",
+          "source": "蓬特远征浮雕所载贡品（没药树）"
+        },
+        {
+          "w": "檀香",
+          "cn": "檀香",
+          "meaning": "焚香材料（蓬特/蓬特方向贸易品）",
+          "confidence": "通识·待核对",
+          "source": "古埃及香料贸易通说"
+        },
+        {
+          "w": "陶",
+          "cn": "陶",
+          "meaning": "陶材字；卡诺匹斯罐早期为陶制",
+          "confidence": "史实",
+          "source": "埃及旅游文物部 canopic jars 条目（egymonuments.gov.eg）"
+        },
+        {
+          "w": "石",
+          "cn": "石",
+          "meaning": "石材字；方尖碑、棺椁用花岗岩、玄武岩、雪花石膏",
+          "confidence": "史实",
+          "source": "古埃及石作通说"
+        },
+        {
+          "w": "雪花石膏",
+          "cn": "雪花石膏",
+          "meaning": "雪花石膏（alabaster），容器与雕像材料",
+          "confidence": "史实",
+          "source": "古埃及石作通说"
+        },
+        {
+          "w": "花岗岩",
+          "cn": "花岗岩",
+          "meaning": "红花岗岩，方尖碑与石棺材料",
+          "confidence": "史实",
+          "source": "阿斯旺花岗岩采石场遗址"
+        },
+        {
+          "w": "玄武岩",
+          "cn": "玄武岩",
+          "meaning": "玄武岩石棺材料",
+          "confidence": "通识·待核对",
+          "source": "古埃及石作通说"
+        },
+        {
+          "w": "彩陶",
+          "cn": "彩陶",
+          "meaning": "费昂斯（faience）彩陶，圣甲虫护符常见材料",
+          "confidence": "史实",
+          "source": "开罗博物馆费昂斯护符条目"
+        },
+        {
+          "w": "玻璃",
+          "cn": "玻璃",
+          "meaning": "新王国玻璃珠与器皿（琉璃）",
+          "confidence": "通识·待核对",
+          "source": "阿玛尔纳玻璃作坊遗址通说"
+        },
+        {
+          "w": "纸草",
+          "cn": "纸草",
+          "meaning": "纸莎草纸材料字；《亡灵书》即写于纸草",
+          "confidence": "史实",
+          "source": "《亡灵书》纸草卷通说（大英博物馆藏）"
+        },
+        {
+          "w": "亚麻",
+          "cn": "亚麻",
+          "meaning": "亚麻布（木乃伊裹布、祭服）",
+          "confidence": "史实",
+          "source": "木乃伊裹布考古通说"
+        },
+        {
+          "w": "皮革",
+          "cn": "皮革",
+          "meaning": "皮革盾、皮囊、弓鞘材料",
+          "confidence": "通识·待核对",
+          "source": "古埃及武备通说"
+        },
+        {
+          "w": "金箔",
+          "cn": "金箔",
+          "meaning": "金箔贴棺与神像材料",
+          "confidence": "史实",
+          "source": "图坦卡蒙墓贴金木棺"
+        },
+        {
+          "w": "蓝",
+          "cn": "蓝",
+          "meaning": "费昂斯蓝釉色字（提尔蓝/埃及蓝）",
+          "confidence": "通识·待核对",
+          "source": "古埃及颜料通说（埃及蓝 Egyptian blue）"
+        }
+      ]
+    },
+    "itemTail": {
+      "confidence": "通识·待核对",
+      "source": "HandWiki *Book of the Dead*（shabti 见咒文第6章）；egyptfuntours 陪葬器物条目；World History Encyclopedia *Ancient Egyptian Symbols*（was scepter）；pyramidsland.com 古埃及符号条目（sistrum 与 Hathor）；古埃及化妆器具通说；古埃及梳妆器具通说；古埃及棺椁通说；古埃及神庙节庆圣船通说；古埃及陶器通说；古埃及青铜镜考古通说；吉萨胡夫太阳船博物馆；金字塔陪葬船考古；图坦卡蒙墓出土雪花石膏器皿；图坦卡蒙墓头饰考古；图坦卡蒙墓宽领项链条目；图坦卡蒙墓首饰；图坦卡蒙墓首饰箱；圣甲虫印章戒通说；埃及学通说（Osiris 标志 heka crook + nekhakha flail）；埃及旅游文物部 canopic jars 条目；比亚历山大古物博物馆 Afterlife 馆藏；大英博物馆《亡灵书》纸草卷（Junier 等抄本）；帝王谷石椁考古通说；开罗博物馆图坦卡蒙金面具条目；蓬特没药贸易与神庙焚香通说",
+      "entries": [
+        {
+          "w": "罐",
+          "cn": "罐",
+          "meaning": "卡诺匹斯罐（canopic jar）等容器通名",
+          "confidence": "史实",
+          "source": "埃及旅游文物部 canopic jars 条目；比亚历山大古物博物馆 Afterlife 馆藏"
+        },
+        {
+          "w": "瓶",
+          "cn": "瓶",
+          "meaning": "雪花石膏瓶、油膏瓶通名",
+          "confidence": "通识·待核对",
+          "source": "图坦卡蒙墓出土雪花石膏器皿"
+        },
+        {
+          "w": "壶",
+          "cn": "壶",
+          "meaning": "礼祭壶、水罐通名",
+          "confidence": "通识·待核对",
+          "source": "古埃及陶器通说"
+        },
+        {
+          "w": "匣",
+          "cn": "匣",
+          "meaning": "首饰匣、护符匣通名",
+          "confidence": "通识·待核对",
+          "source": "图坦卡蒙墓首饰箱"
+        },
+        {
+          "w": "盒",
+          "cn": "盒",
+          "meaning": "彩釉盒、化妆盒通名",
+          "confidence": "通识·待核对",
+          "source": "古埃及化妆器具通说"
+        },
+        {
+          "w": "舟",
+          "cn": "舟",
+          "meaning": "太阳船模型/陪葬船（胡夫太阳船，吉萨）",
+          "confidence": "史实",
+          "source": "吉萨胡夫太阳船博物馆；金字塔陪葬船考古"
+        },
+        {
+          "w": "船",
+          "cn": "船",
+          "meaning": "圣船祭器通名（神庙神圣舟）",
+          "confidence": "史实",
+          "source": "古埃及神庙节庆圣船通说"
+        },
+        {
+          "w": "像",
+          "cn": "像",
+          "meaning": "沙比提（shabti/ushebti）陪葬俑通名；神像、墓主雕像",
+          "confidence": "史实",
+          "source": "HandWiki *Book of the Dead*（shabti 见咒文第6章）；egyptfuntours 陪葬器物条目"
+        },
+        {
+          "w": "面具",
+          "cn": "面具",
+          "meaning": "木乃伊面具（图坦卡蒙金面具）",
+          "confidence": "史实",
+          "source": "开罗博物馆图坦卡蒙金面具条目"
+        },
+        {
+          "w": "棺",
+          "cn": "棺",
+          "meaning": "人形棺（anthropoid coffin）通名",
+          "confidence": "史实",
+          "source": "古埃及棺椁通说"
+        },
+        {
+          "w": "椁",
+          "cn": "椁",
+          "meaning": "外层石椁（sarcophagus）通名",
+          "confidence": "史实",
+          "source": "帝王谷石椁考古通说"
+        },
+        {
+          "w": "卷",
+          "cn": "卷",
+          "meaning": "纸草卷（《亡灵书》卷）通名",
+          "confidence": "史实",
+          "source": "大英博物馆《亡灵书》纸草卷（Junier 等抄本）"
+        },
+        {
+          "w": "镜",
+          "cn": "镜",
+          "meaning": "青铜镜通名",
+          "confidence": "通识·待核对",
+          "source": "古埃及青铜镜考古通说"
+        },
+        {
+          "w": "梳",
+          "cn": "梳",
+          "meaning": "象牙/木梳通名",
+          "confidence": "通识·待核对",
+          "source": "古埃及梳妆器具通说"
+        },
+        {
+          "w": "簪",
+          "cn": "簪",
+          "meaning": "发簪、头饰通名",
+          "confidence": "通识·待核对",
+          "source": "图坦卡蒙墓头饰考古"
+        },
+        {
+          "w": "项链",
+          "cn": "项链",
+          "meaning": "宽领项链（wesekh collar）通名",
+          "confidence": "史实",
+          "source": "图坦卡蒙墓宽领项链条目"
+        },
+        {
+          "w": "手镯",
+          "cn": "手镯",
+          "meaning": "金/青金石手镯通名",
+          "confidence": "通识·待核对",
+          "source": "图坦卡蒙墓首饰"
+        },
+        {
+          "w": "戒指",
+          "cn": "戒指",
+          "meaning": "印章戒指（scarab ring）通名",
+          "confidence": "史实",
+          "source": "圣甲虫印章戒通说"
+        },
+        {
+          "w": "杖",
+          "cn": "杖",
+          "meaning": "权杖（was、heka 弯钩权杖）通名",
+          "confidence": "史实",
+          "source": "World History Encyclopedia *Ancient Egyptian Symbols*（was scepter）"
+        },
+        {
+          "w": "连枷",
+          "cn": "连枷",
+          "meaning": "赫卡连枷（nekhakha flail），王权象征，与弯钩权杖成对",
+          "confidence": "史实",
+          "source": "埃及学通说（Osiris 标志 heka crook + nekhakha flail）"
+        },
+        {
+          "w": "香炉",
+          "cn": "香炉",
+          "meaning": "焚香祭器（没药焚香）",
+          "confidence": "史实",
+          "source": "蓬特没药贸易与神庙焚香通说"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "叉铃（sistrum，手摇响板）通名，与哈托尔崇拜相关",
+          "confidence": "史实",
+          "source": "pyramidsland.com 古埃及符号条目（sistrum 与 Hathor）"
+        }
+      ]
+    },
+    "weaponChar": {
+      "confidence": "通识·待核对",
+      "source": "EncycloReader *History: Khopesh*；Hall of Ancient Warriors *Egyptian Khopesh*；Hall of Ancient Warriors *Egyptian Khopesh*（bronze）；Medinet Habu 浮雕；《Bodyguard of Ramesses II》引述；Real History World Wide *Sea People inscriptions*（two spears and round shield）；The Past *Axes*（Gardiner T7 trapezoidal Asiatic blade）；The Past *Hilary Wilson on… Axes*（semi-circular blade）；World History Encyclopedia *Egyptian Empire*（composite bow）；eScholarship *Mace*（Gardiner Sign-list T1/T2/T3）；salimbeti.com Sea Peoples（Sherden horned helmet）；Medinet Habu 浮雕；古埃及兵器通说；图坦卡蒙墓礼兵器；图坦卡蒙陨铁匕首（开罗博物馆，科学检测为陨铁）；宋知事《埃及战车战术概览》；搜狐军事《古埃及人的部队和兵器》（重装兵持矛盾）",
+      "entries": [
+        {
+          "w": "曲",
+          "cn": "曲",
+          "meaning": "弯刀（khopesh ḫpš，镰形剑）冠字，因形似兽腿/曲刃得名",
+          "confidence": "史实",
+          "source": "EncycloReader *History: Khopesh*；Hall of Ancient Warriors *Egyptian Khopesh*"
+        },
+        {
+          "w": "复合",
+          "cn": "复合",
+          "meaning": "复合弓（木+角+筋）冠字，新王国主战远射兵器",
+          "confidence": "史实",
+          "source": "World History Encyclopedia *Egyptian Empire*（composite bow）"
+        },
+        {
+          "w": "飞",
+          "cn": "飞",
+          "meaning": "飞镖/掷矛冠字（早王朝即见）",
+          "confidence": "通识·待核对",
+          "source": "古埃及兵器通说"
+        },
+        {
+          "w": "战",
+          "cn": "战",
+          "meaning": "战车冠字（新王国二轮战马战车）",
+          "confidence": "史实",
+          "source": "宋知事《埃及战车战术概览》"
+        },
+        {
+          "w": "长",
+          "cn": "长",
+          "meaning": "长矛冠字（中王国重装步兵主兵器）",
+          "confidence": "史实",
+          "source": "搜狐军事《古埃及人的部队和兵器》（重装兵持矛盾）"
+        },
+        {
+          "w": "短",
+          "cn": "短",
+          "meaning": "短剑/匕首冠字",
+          "confidence": "通识·待核对",
+          "source": "古埃及兵器通说"
+        },
+        {
+          "w": "铜",
+          "cn": "铜",
+          "meaning": "铜制兵器冠字（khopesh 多为青铜铸造）",
+          "confidence": "史实",
+          "source": "Hall of Ancient Warriors *Egyptian Khopesh*（bronze）"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金饰礼兵器冠字（法老仪式用金刃）",
+          "confidence": "通识·待核对",
+          "source": "图坦卡蒙墓礼兵器"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "角盔冠字；Sherden 沙尔丹佣兵戴带角圆盔",
+          "confidence": "史实",
+          "source": "salimbeti.com Sea Peoples（Sherden horned helmet）；Medinet Habu 浮雕"
+        },
+        {
+          "w": "圆",
+          "cn": "圆",
+          "meaning": "圆盾冠字（Sherden 与法老近卫均用圆盾）",
+          "confidence": "史实",
+          "source": "Medinet Habu 浮雕；《Bodyguard of Ramesses II》引述"
+        },
+        {
+          "w": "月",
+          "cn": "月",
+          "meaning": "月牙斧冠字（中王国半圆形铜斧）",
+          "confidence": "史实",
+          "source": "The Past *Hilary Wilson on… Axes*（semi-circular blade）"
+        },
+        {
+          "w": "长方",
+          "cn": "长方",
+          "meaning": "梯形斧冠字（第二中间期后亚洲式梯形斧刃）",
+          "confidence": "史实",
+          "source": "The Past *Axes*（Gardiner T7 trapezoidal Asiatic blade）"
+        },
+        {
+          "w": "锤",
+          "cn": "锤",
+          "meaning": "头锤冠字；mnw-mace（圆头）与 ḥḏ-mace（梨形）两类",
+          "confidence": "史实",
+          "source": "eScholarship *Mace*（Gardiner Sign-list T1/T2/T3）"
+        },
+        {
+          "w": "双矛",
+          "cn": "双矛",
+          "meaning": "双持矛兵冠字；非利士/Sea Peoples 步兵双持矛盾",
+          "confidence": "通识·待核对",
+          "source": "Real History World Wide *Sea People inscriptions*（two spears and round shield）"
+        },
+        {
+          "w": "黑",
+          "cn": "黑",
+          "meaning": "黑铁/陨铁刃冠字（图坦卡蒙陨铁匕首）",
+          "confidence": "史实",
+          "source": "图坦卡蒙陨铁匕首（开罗博物馆，科学检测为陨铁）"
+        }
+      ]
+    },
+    "weaponTail": {
+      "confidence": "通识·待核对",
+      "source": "EncycloReader *Khopes*；Medinet Habu 浮雕；卡迭石碑铭；The Past *Axes*；World History Encyclopedia *Egyptian Empire*；World History Encyclopedia *Egyptian Empire*（quiver）；eScholarship *Mace*；古埃及兵器通说；古埃及权杖通说；图坦卡蒙陨铁匕首条目；宋知事《埃及战车战术概览》；搜狐军事《古埃及人的部队和兵器》",
+      "entries": [
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "弯刀/剑类尾缀（khopesh 镰形剑）",
+          "confidence": "史实",
+          "source": "EncycloReader *Khopes*"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓类尾缀（复合弓）",
+          "confidence": "史实",
+          "source": "World History Encyclopedia *Egyptian Empire*"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭类尾缀；战车兵配大箭囊",
+          "confidence": "史实",
+          "source": "World History Encyclopedia *Egyptian Empire*（quiver）"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "矛类尾缀",
+          "confidence": "史实",
+          "source": "搜狐军事《古埃及人的部队和兵器》"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "斧类尾缀（月牙斧/梯形斧）",
+          "confidence": "史实",
+          "source": "The Past *Axes*"
+        },
+        {
+          "w": "锤",
+          "cn": "锤",
+          "meaning": "头锤类尾缀（mnw/ḥḏ 两类）",
+          "confidence": "史实",
+          "source": "eScholarship *Mace*"
+        },
+        {
+          "w": "镖",
+          "cn": "镖",
+          "meaning": "飞镖类尾缀",
+          "confidence": "通识·待核对",
+          "source": "古埃及兵器通说"
+        },
+        {
+          "w": "战车",
+          "cn": "战车",
+          "meaning": "战车尾缀（二轮双马战车）",
+          "confidence": "史实",
+          "source": "宋知事《埃及战车战术概览》"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾类尾缀（圆盾/高大长方形盾）",
+          "confidence": "史实",
+          "source": "Medinet Habu 浮雕；卡迭石碑铭"
+        },
+        {
+          "w": "匕首",
+          "cn": "匕首",
+          "meaning": "匕首尾缀（含陨铁匕首）",
+          "confidence": "史实",
+          "source": "图坦卡蒙陨铁匕首条目"
+        },
+        {
+          "w": "杖",
+          "cn": "杖",
+          "meaning": "权杖/兵器杖尾缀（礼仪与实战两用）",
+          "confidence": "通识·待核对",
+          "source": "古埃及权杖通说"
+        }
+      ]
+    },
+    "armorChar": {
+      "confidence": "通识·待核对",
+      "source": "Hellenic Armors *Egyptian Scale Armor*（基于 TT93 壁画复原）；Medinet Habu 浮雕；Sea Peoples 羊毛衬垫通说；Sea Peoples 青铜盔条带通说（Hellenic Armors *Sea People Armor*）；salimbeti.com Sea Peoples（horns + central disk）；古埃及武备通说；图特摩斯三世等战车壁画通说",
+      "entries": [
+        {
+          "w": "鳞",
+          "cn": "鳞",
+          "meaning": "鳞甲冠字；底比斯 Qenamun 墓（TT93，阿蒙霍特普二世管家）壁画所绘鳞甲",
+          "confidence": "史实",
+          "source": "Hellenic Armors *Egyptian Scale Armor*（基于 TT93 壁画复原）"
+        },
+        {
+          "w": "皮",
+          "cn": "皮",
+          "meaning": "皮甲冠字（厚皮革盾与护具）",
+          "confidence": "通识·待核对",
+          "source": "古埃及武备通说"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "角盔冠字（Sherden 带角圆盔，中央圆盘象征太阳神拉）",
+          "confidence": "史实",
+          "source": "salimbeti.com Sea Peoples（horns + central disk）"
+        },
+        {
+          "w": "铜",
+          "cn": "铜",
+          "meaning": "铜片甲冠字",
+          "confidence": "通识·待核对",
+          "source": "Sea Peoples 青铜盔条带通说（Hellenic Armors *Sea People Armor*）"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "圆盾/长盾冠字",
+          "confidence": "史实",
+          "source": "Medinet Habu 浮雕"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金饰礼仪甲冠字（法老及战车贵族礼仪装束）",
+          "confidence": "通识·待核对",
+          "source": "图特摩斯三世等战车壁画通说"
+        },
+        {
+          "w": "布",
+          "cn": "布",
+          "meaning": "亚麻/布面护具冠字（衬垫甲）",
+          "confidence": "通识·待核对",
+          "source": "Sea Peoples 羊毛衬垫通说"
+        }
+      ]
+    },
+    "armorTail": {
+      "confidence": "通识·待核对",
+      "source": "Hellenic Armors *Egyptian Scale Armor*（torso+shoulders+lower limbs）；Hellenic Armors *Scale Armor*；Medinet Habu 浮雕；Sea Peoples 内衬通说；salimbeti.com Sea Peoples；古埃及服饰通说；鳞甲复原通说",
+      "entries": [
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "鳞甲/护体长衣通名",
+          "confidence": "史实",
+          "source": "Hellenic Armors *Egyptian Scale Armor*（torso+shoulders+lower limbs）"
+        },
+        {
+          "w": "胄",
+          "cn": "胄",
+          "meaning": "头盔通名（角盔、圆盔）",
+          "confidence": "史实",
+          "source": "salimbeti.com Sea Peoples"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾牌通名（圆盾、大长盾）",
+          "confidence": "史实",
+          "source": "Medinet Habu 浮雕"
+        },
+        {
+          "w": "片",
+          "cn": "片",
+          "meaning": "甲片通名（鳞甲之鳞）",
+          "confidence": "通识·待核对",
+          "source": "鳞甲复原通说"
+        },
+        {
+          "w": "鳞",
+          "cn": "鳞",
+          "meaning": "鳞甲片通名",
+          "confidence": "史实",
+          "source": "Hellenic Armors *Scale Armor*"
+        },
+        {
+          "w": "袍",
+          "cn": "袍",
+          "meaning": "战裙/围腰布（shendyt）外袍通名",
+          "confidence": "通识·待核对",
+          "source": "古埃及服饰通说"
+        },
+        {
+          "w": "垫",
+          "cn": "垫",
+          "meaning": "衬垫甲通名（羊毛/亚麻衬垫）",
+          "confidence": "通识·待核对",
+          "source": "Sea Peoples 内衬通说"
+        }
+      ]
+    },
+    "charmChar": {
+      "confidence": "通识·待核对",
+      "source": "Serabit el-Khadim 绿松石遗址；World History Encyclopedia *Ancient Egyptian Symbols*（ankh = life）；World History Encyclopedia *Ancient Egyptian Symbols*（djed = stability）；《亡灵书》咒文155；World History Encyclopedia *Ancient Egyptian Symbols*（was = power/authority）；pyramidsland.com 符号条目（scarab = rebirth）；《亡灵书》护符咒文；pyramidsland.com（Eye of Horus = protection & healing）；satyori.com *Book of the Dead Corpus*（spell 155-160: tyet-knot of Isis）；《亡灵书》第30章（心之咒文）通说；图坦卡蒙墓金护符条目；图坦卡蒙墓青金石护符；开罗博物馆费昂斯圣甲虫条目；比亚历山大古物博物馆 Afterlife 馆藏；kingshillbwmat 木乃伊教学条目",
+      "entries": [
+        {
+          "w": "安",
+          "cn": "安",
+          "meaning": "安卡（ankh）护符冠字，象形\"生命\"",
+          "confidence": "史实",
+          "source": "World History Encyclopedia *Ancient Egyptian Symbols*（ankh = life）"
+        },
+        {
+          "w": "杰",
+          "cn": "杰",
+          "meaning": "杰德柱（djed）护符冠字，象形奥西里斯脊骨，\"稳定\"",
+          "confidence": "史实",
+          "source": "World History Encyclopedia *Ancient Egyptian Symbols*（djed = stability）；《亡灵书》咒文155"
+        },
+        {
+          "w": "圣",
+          "cn": "圣",
+          "meaning": "圣甲虫（scarab）护符冠字，再生与太阳推动象征",
+          "confidence": "史实",
+          "source": "pyramidsland.com 符号条目（scarab = rebirth）；《亡灵书》护符咒文"
+        },
+        {
+          "w": "乌",
+          "cn": "乌",
+          "meaning": "乌加特眼（wedjat/荷鲁斯之眼）护符冠字，护愈与完整",
+          "confidence": "史实",
+          "source": "pyramidsland.com（Eye of Horus = protection & healing）"
+        },
+        {
+          "w": "瓦",
+          "cn": "瓦",
+          "meaning": "瓦司权杖（was）护符冠字，权能与权威",
+          "confidence": "史实",
+          "source": "World History Encyclopedia *Ancient Egyptian Symbols*（was = power/authority）"
+        },
+        {
+          "w": "提",
+          "cn": "提",
+          "meaning": "提耶结（tyet，伊西斯之结）护符冠字，红色，与伊西斯相关",
+          "confidence": "史实",
+          "source": "satyori.com *Book of the Dead Corpus*（spell 155-160: tyet-knot of Isis）"
+        },
+        {
+          "w": "心",
+          "cn": "心",
+          "meaning": "圣心护符冠字；《亡灵书》称心为伦理审判中心，心形护符入葬",
+          "confidence": "史实",
+          "source": "《亡灵书》第30章（心之咒文）通说"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金护符冠字（金项圈、金坠）",
+          "confidence": "史实",
+          "source": "图坦卡蒙墓金护符条目"
+        },
+        {
+          "w": "蓝",
+          "cn": "蓝",
+          "meaning": "费昂斯蓝釉护符冠字（圣甲虫多为蓝釉）",
+          "confidence": "通识·待核对",
+          "source": "开罗博物馆费昂斯圣甲虫条目"
+        },
+        {
+          "w": "绿",
+          "cn": "绿",
+          "meaning": "绿松石护符冠字（西奈产地）",
+          "confidence": "史实",
+          "source": "Serabit el-Khadim 绿松石遗址"
+        },
+        {
+          "w": "天",
+          "cn": "天",
+          "meaning": "青金石护符冠字（保护与神性）",
+          "confidence": "通识·待核对",
+          "source": "图坦卡蒙墓青金石护符"
+        },
+        {
+          "w": "荷",
+          "cn": "荷",
+          "meaning": "荷鲁斯四子冠字（卡诺匹斯罐盖首：人/狒狒/胡狼/隼）",
+          "confidence": "史实",
+          "source": "比亚历山大古物博物馆 Afterlife 馆藏；kingshillbwmat 木乃伊教学条目"
+        }
+      ]
+    },
+    "charmTail": {
+      "confidence": "通识·待核对",
+      "source": "HandWiki *Book of the Dead*（shabti spell 6）；exploreeverycountry.com Afterlife 条目；World History Encyclopedia *Symbols*（djed pillar）；pyramidsland.com Eye of Horus；pyramidsland.com scarab 条目；pyramidsland.com（sistrum & Hathor）；satyori.com *Book of the Dead Corpus*（tyet）；古埃及护符考古通说；古埃及护符通说；古埃及首饰通说；图坦卡蒙金面具条目；圣甲虫印章戒通说；埃及旅游文物部 canopic jars 条目；比亚历山大古物博物馆 Afterlife",
+      "entries": [
+        {
+          "w": "符",
+          "cn": "符",
+          "meaning": "护符通名（ankh/djed/wedjat/scarab 等统称）",
+          "confidence": "史实",
+          "source": "古埃及护符考古通说"
+        },
+        {
+          "w": "护符",
+          "cn": "护符",
+          "meaning": "护符双字通名",
+          "confidence": "史实",
+          "source": "古埃及护符通说"
+        },
+        {
+          "w": "虫",
+          "cn": "虫",
+          "meaning": "圣甲虫（蜣螂）护符尾缀",
+          "confidence": "史实",
+          "source": "pyramidsland.com scarab 条目"
+        },
+        {
+          "w": "柱",
+          "cn": "柱",
+          "meaning": "杰德柱尾缀",
+          "confidence": "史实",
+          "source": "World History Encyclopedia *Symbols*（djed pillar）"
+        },
+        {
+          "w": "眼",
+          "cn": "眼",
+          "meaning": "乌加特眼尾缀",
+          "confidence": "史实",
+          "source": "pyramidsland.com Eye of Horus"
+        },
+        {
+          "w": "结",
+          "cn": "结",
+          "meaning": "提耶结（伊西斯结）尾缀",
+          "confidence": "史实",
+          "source": "satyori.com *Book of the Dead Corpus*（tyet）"
+        },
+        {
+          "w": "罐",
+          "cn": "罐",
+          "meaning": "卡诺匹斯罐尾缀（四罐保四脏，由荷鲁斯四子守护）",
+          "confidence": "史实",
+          "source": "埃及旅游文物部 canopic jars 条目；比亚历山大古物博物馆 Afterlife"
+        },
+        {
+          "w": "俑",
+          "cn": "俑",
+          "meaning": "沙比提（shabti/ushebti）陪葬俑尾缀，《亡灵书》第6章咒文令其代主服役",
+          "confidence": "史实",
+          "source": "HandWiki *Book of the Dead*（shabti spell 6）；exploreeverycountry.com Afterlife 条目"
+        },
+        {
+          "w": "面具",
+          "cn": "面具",
+          "meaning": "木乃伊面具/死亡面具尾缀",
+          "confidence": "史实",
+          "source": "图坦卡蒙金面具条目"
+        },
+        {
+          "w": "坠",
+          "cn": "坠",
+          "meaning": "护符坠子尾缀",
+          "confidence": "通识·待核对",
+          "source": "古埃及首饰通说"
+        },
+        {
+          "w": "环",
+          "cn": "环",
+          "meaning": "护符指环/印章戒尾缀（圣甲虫戒面）",
+          "confidence": "通识·待核对",
+          "source": "圣甲虫印章戒通说"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "叉铃（sistrum）尾缀，哈托尔崇拜摇响法器",
+          "confidence": "史实",
+          "source": "pyramidsland.com（sistrum & Hathor）"
+        }
+      ]
+    },
+    "skillChar": {
+      "confidence": "通识·待核对",
+      "source": "Deir el-Medina 工匠村画匠考古；Edwin Smith Papyrus（大英博物馆）通说；HandWiki *Book of the Dead*；《亡灵书》第7章防阿佩普咒；World History Encyclopedia *Egyptian Empire*（archer chariot）；gatesofhistory.com *Mummification Science*；egittolizzando CT 研究（natron desiccation）；《亡灵书》通说（大英博物馆藏纸草）；丹德拉神庙天文穹顶通说；古埃及历法通说（天狼星偕日升）；古埃及开口仪式通说（祭庙与墓壁画）；古埃及数学（莱因德纸草）与土地丈量通说；古埃及木乃伊工艺通说；古埃及浮雕通说；古埃及神庙日祭仪通说；古埃及神谕制度通说；新王国战车兵制度通说；第11章 EG·MG-09；Gardiner *Egyptian Grammar*；莱因德数学纸草（Rhind Papyrus）通说；阿斯旺未完成方尖碑遗址",
+      "entries": [
+        {
+          "w": "象",
+          "cn": "象",
+          "meaning": "象形文字（圣书体）冠字；书吏 sš 职掌",
+          "confidence": "史实",
+          "source": "第11章 EG·MG-09；Gardiner *Egyptian Grammar*"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "祭祀仪礼冠字",
+          "confidence": "史实",
+          "source": "古埃及神庙日祭仪通说"
+        },
+        {
+          "w": "防腐",
+          "cn": "防腐",
+          "meaning": "木乃伊防腐术冠字（natron 泡碱脱水）",
+          "confidence": "史实",
+          "source": "gatesofhistory.com *Mummification Science*；egittolizzando CT 研究（natron desiccation）"
+        },
+        {
+          "w": "木乃伊",
+          "cn": "木乃伊",
+          "meaning": "木乃伊制作术冠字",
+          "confidence": "史实",
+          "source": "古埃及木乃伊工艺通说"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "《亡灵书》咒文冠字（共192章）",
+          "confidence": "史实",
+          "source": "HandWiki *Book of the Dead*；《亡灵书》第7章防阿佩普咒"
+        },
+        {
+          "w": "亡灵",
+          "cn": "亡灵",
+          "meaning": "亡灵书/亡灵审判术冠字",
+          "confidence": "史实",
+          "source": "《亡灵书》通说（大英博物馆藏纸草）"
+        },
+        {
+          "w": "占卜",
+          "cn": "占卜",
+          "meaning": "占卜/神谕冠字（新王国后期阿蒙神谕）",
+          "confidence": "通识·待核对",
+          "source": "古埃及神谕制度通说"
+        },
+        {
+          "w": "历",
+          "cn": "历",
+          "meaning": "历法（阳历365日）冠字",
+          "confidence": "通识·待核对",
+          "source": "古埃及历法通说（天狼星偕日升）"
+        },
+        {
+          "w": "星",
+          "cn": "星",
+          "meaning": "天文观星术冠字（丹德拉星座图）",
+          "confidence": "通识·待核对",
+          "source": "丹德拉神庙天文穹顶通说"
+        },
+        {
+          "w": "数",
+          "cn": "数",
+          "meaning": "数学与水利测量冠字（尼罗河泛滥后土地重测）",
+          "confidence": "通识·待核对",
+          "source": "古埃及数学（莱因德纸草）与土地丈量通说"
+        },
+        {
+          "w": "算",
+          "cn": "算",
+          "meaning": "计算术冠字",
+          "confidence": "通识·待核对",
+          "source": "莱因德数学纸草（Rhind Papyrus）通说"
+        },
+        {
+          "w": "石",
+          "cn": "石",
+          "meaning": "石工/采石工艺冠字（阿斯旺花岗岩采石场）",
+          "confidence": "史实",
+          "source": "阿斯旺未完成方尖碑遗址"
+        },
+        {
+          "w": "雕",
+          "cn": "雕",
+          "meaning": "浮雕/雕刻工艺冠字",
+          "confidence": "史实",
+          "source": "古埃及浮雕通说"
+        },
+        {
+          "w": "绘",
+          "cn": "绘",
+          "meaning": "墓壁画/画匠工艺冠字（Deir el-Medina 画匠）",
+          "confidence": "史实",
+          "source": "Deir el-Medina 工匠村画匠考古"
+        },
+        {
+          "w": "医",
+          "cn": "医",
+          "meaning": "医术冠字（埃德温·史密斯外科纸草）",
+          "confidence": "史实",
+          "source": "Edwin Smith Papyrus（大英博物馆）通说"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "射箭术冠字（战车弓箭手为新王国主战兵种）",
+          "confidence": "史实",
+          "source": "World History Encyclopedia *Egyptian Empire*（archer chariot）"
+        },
+        {
+          "w": "驾",
+          "cn": "驾",
+          "meaning": "御车术冠字（maryannu 战车贵族）",
+          "confidence": "史实",
+          "source": "新王国战车兵制度通说"
+        },
+        {
+          "w": "开",
+          "cn": "开",
+          "meaning": "\"开口仪式\"（Opening of the Mouth）冠字，赋予木乃伊/雕像往生能力",
+          "confidence": "史实",
+          "source": "古埃及开口仪式通说（祭庙与墓壁画）"
+        }
+      ]
+    },
+    "skillTail": {
+      "confidence": "通识·待核对",
+      "source": "Deir el-Medina 工匠考古；Edwin Smith Papyrus 通说；Gardiner *Egyptian Grammar*；HandWiki *Book of the Dead*；Rhind Mathematical Papyrus 通说；《亡灵书》咒术通说；《阿蒙-拉颂歌》纸草通说；古埃及历法通说；古埃及工艺通说；古埃及技术通说；古埃及术法通说；古埃及祭祀通说；古埃及祭舞通说；开口仪式通说；战车弓箭通说；战车贵族 maryannu 通说；第11章 EG·MG-09",
+      "entries": [
+        {
+          "w": "文",
+          "cn": "文",
+          "meaning": "象形文字/书吏术尾缀",
+          "confidence": "史实",
+          "source": "Gardiner *Egyptian Grammar*"
+        },
+        {
+          "w": "术",
+          "cn": "术",
+          "meaning": "技艺/法术通尾缀",
+          "confidence": "通识·待核对",
+          "source": "古埃及术法通说"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "法术/仪式法尾缀",
+          "confidence": "通识·待核对",
+          "source": "《亡灵书》咒术通说"
+        },
+        {
+          "w": "仪",
+          "cn": "仪",
+          "meaning": "仪式尾缀（开口仪式、日祭仪）",
+          "confidence": "史实",
+          "source": "开口仪式通说"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "祭祀尾缀",
+          "confidence": "史实",
+          "source": "古埃及祭祀通说"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "咒文尾缀（《亡灵书》各章咒）",
+          "confidence": "史实",
+          "source": "HandWiki *Book of the Dead*"
+        },
+        {
+          "w": "经",
+          "cn": "经",
+          "meaning": "经典尾缀（《亡灵书》原名\"通往光明之书\"）",
+          "confidence": "史实",
+          "source": "HandWiki *Book of the Dead*"
+        },
+        {
+          "w": "历",
+          "cn": "历",
+          "meaning": "历法尾缀",
+          "confidence": "通识·待核对",
+          "source": "古埃及历法通说"
+        },
+        {
+          "w": "算",
+          "cn": "算",
+          "meaning": "算术尾缀（莱因德纸草）",
+          "confidence": "通识·待核对",
+          "source": "Rhind Mathematical Papyrus 通说"
+        },
+        {
+          "w": "工",
+          "cn": "工",
+          "meaning": "石工/木工工艺尾缀",
+          "confidence": "史实",
+          "source": "Deir el-Medina 工匠考古"
+        },
+        {
+          "w": "艺",
+          "cn": "艺",
+          "meaning": "画艺/雕刻艺尾缀",
+          "confidence": "通识·待核对",
+          "source": "古埃及工艺通说"
+        },
+        {
+          "w": "技",
+          "cn": "技",
+          "meaning": "技艺通尾缀",
+          "confidence": "通识·待核对",
+          "source": "古埃及技术通说"
+        },
+        {
+          "w": "舞",
+          "cn": "舞",
+          "meaning": "祭舞尾缀（哈托尔/拜祭舞）",
+          "confidence": "通识·待核对",
+          "source": "古埃及祭舞通说"
+        },
+        {
+          "w": "歌",
+          "cn": "歌",
+          "meaning": "葬歌/颂歌尾缀（阿蒙-拉颂歌）",
+          "confidence": "通识·待核对",
+          "source": "《阿蒙-拉颂歌》纸草通说"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "射箭术尾缀",
+          "confidence": "史实",
+          "source": "战车弓箭通说"
+        },
+        {
+          "w": "御",
+          "cn": "御",
+          "meaning": "御车术尾缀",
+          "confidence": "史实",
+          "source": "战车贵族 maryannu 通说"
+        },
+        {
+          "w": "书",
+          "cn": "书",
+          "meaning": "书吏术尾缀",
+          "confidence": "史实",
+          "source": "第11章 EG·MG-09"
+        },
+        {
+          "w": "断",
+          "cn": "断",
+          "meaning": "外科断术尾缀（埃德温·史密斯纸草48例外伤处置）",
+          "confidence": "史实",
+          "source": "Edwin Smith Papyrus 通说"
+        }
+      ]
+    },
+    "monsterStem": {
+      "confidence": "通识·待核对",
+      "source": "ancientsociety.com *Book of the Dead Spell 7*；egyptologyhub.com *Demons in Book of the Dead*；egypt-museum.com/ammit；atozmonsters.com/ammit；egyptologyhub.com *Demons in Book of the Dead*（cat in spell 36/17）；egyptologyhub.com（donkey in spell 40）；egyptologyhub.com（pig in spell 36）；pyramidsland.com scarab 条目；《亡灵书》多章镇蛇咒；第11章两女神名（Nebty）；《亡灵书》水下怪鱼咒文通说；中青在线《金寿福：六个关键词》（梦之碑）；古埃及圣牛崇拜通说（Apis 孟菲斯）；古埃及尼罗河流域危险动物通说；古埃及灾害文书通说；古埃及王猎河马壁画通说；古埃及神话通说（Bennu bird，赫利奥波利斯太阳崇拜）；古埃及蝎子女神 Selket 通说；古埃及阿努比斯胡狼形象通说（神名已有，仅取动物象征）；图特摩斯三世等猎狮铭文通说；第11章 EG·MG-05（Ḥr 隼首）；第11章 EG·MG-06（Ḏḥwty 朱鹮首）",
+      "entries": [
+        {
+          "w": "阿佩普",
+          "cn": "阿佩普",
+          "meaning": "Apep/Apophis，混沌巨蛇，每夜吞噬太阳船，《亡灵书》第7、33-35、39章咒文所镇",
+          "confidence": "史实",
+          "source": "ancientsociety.com *Book of the Dead Spell 7*；egyptologyhub.com *Demons in Book of the Dead*"
+        },
+        {
+          "w": "阿米特",
+          "cn": "阿米特",
+          "meaning": "Ammit\"吞食者\"，狮+河马+鳄三合怪物，蹲踞审判厅吞噬不义者之心",
+          "confidence": "史实",
+          "source": "egypt-museum.com/ammit；atozmonsters.com/ammit"
+        },
+        {
+          "w": "贝努",
+          "cn": "贝努",
+          "meaning": "Bennu 苍鹭，重生与太阳鸟象征，或为凤凰原型",
+          "confidence": "通识·待核对",
+          "source": "古埃及神话通说（Bennu bird，赫利奥波利斯太阳崇拜）"
+        },
+        {
+          "w": "斯芬克斯",
+          "cn": "斯芬克斯",
+          "meaning": "Sphinx 狮身人面像/怪兽，吉萨大狮身人面像与图特摩斯四世\"梦之碑\"",
+          "confidence": "史实",
+          "source": "中青在线《金寿福：六个关键词》（梦之碑）"
+        },
+        {
+          "w": "鳄",
+          "cn": "鳄",
+          "meaning": "鳄鱼（Sobek 神性动物，但野生鳄鱼为河危险象征）",
+          "confidence": "史实",
+          "source": "古埃及尼罗河流域危险动物通说"
+        },
+        {
+          "w": "河马",
+          "cn": "河马",
+          "meaning": "河马为危险动物象征（Taweret 保护神取其形，但野外河马列为王猎对象）",
+          "confidence": "史实",
+          "source": "古埃及王猎河马壁画通说"
+        },
+        {
+          "w": "狮",
+          "cn": "狮",
+          "meaning": "狮子为王权与荒漠象征（法老猎狮）",
+          "confidence": "史实",
+          "source": "图特摩斯三世等猎狮铭文通说"
+        },
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "眼镜蛇（瓦吉特女神为下埃及保护者）；野蛇为《亡灵书》所镇对象",
+          "confidence": "史实",
+          "source": "《亡灵书》多章镇蛇咒；第11章两女神名（Nebty）"
+        },
+        {
+          "w": "蝎",
+          "cn": "蝎",
+          "meaning": "蝎子为危险与守护双重象征（塞尔凯特女神）",
+          "confidence": "通识·待核对",
+          "source": "古埃及蝎子女神 Selket 通说"
+        },
+        {
+          "w": "粪",
+          "cn": "粪",
+          "meaning": "蜣螂/圣甲虫（Khepri 推动日轮），神圣昆虫",
+          "confidence": "史实",
+          "source": "pyramidsland.com scarab 条目"
+        },
+        {
+          "w": "朱",
+          "cn": "朱",
+          "meaning": "朱鹮（托特神神性动物），此处只取动物怪/象征，不取神名",
+          "confidence": "史实",
+          "source": "第11章 EG·MG-06（Ḏḥwty 朱鹮首）"
+        },
+        {
+          "w": "隼",
+          "cn": "隼",
+          "meaning": "隼（荷鲁斯神性动物），天空王权象征",
+          "confidence": "史实",
+          "source": "第11章 EG·MG-05（Ḥr 隼首）"
+        },
+        {
+          "w": "胡狼",
+          "cn": "胡狼",
+          "meaning": "胡狼（阿努比斯防腐/墓神动物），墓地守护者形象",
+          "confidence": "通识·待核对",
+          "source": "古埃及阿努比斯胡狼形象通说（神名已有，仅取动物象征）"
+        },
+        {
+          "w": "猫",
+          "cn": "猫",
+          "meaning": "猫为巴斯特女神神圣动物，亦为《亡灵书》第17章太阳猫象征",
+          "confidence": "通识·待核对",
+          "source": "egyptologyhub.com *Demons in Book of the Dead*（cat in spell 36/17）"
+        },
+        {
+          "w": "牛",
+          "cn": "牛",
+          "meaning": "圣牛（哈索尔女神为母牛形；Apis 圣牛）",
+          "confidence": "通识·待核对",
+          "source": "古埃及圣牛崇拜通说（Apis 孟菲斯）"
+        },
+        {
+          "w": "驴",
+          "cn": "驴",
+          "meaning": "驴为混沌/赛特象征动物，《亡灵书》第40章所镇",
+          "confidence": "史实",
+          "source": "egyptologyhub.com（donkey in spell 40）"
+        },
+        {
+          "w": "猪",
+          "cn": "猪",
+          "meaning": "猪为赛特关联动物，《亡灵书》第36章所镇",
+          "confidence": "史实",
+          "source": "egyptologyhub.com（pig in spell 36）"
+        },
+        {
+          "w": "蝗",
+          "cn": "蝗",
+          "meaning": "蝗灾为混沌之象（神庙文书载蝗灾为神谴）",
+          "confidence": "通识·待核对",
+          "source": "古埃及灾害文书通说"
+        },
+        {
+          "w": "鱼",
+          "cn": "鱼",
+          "meaning": "尼罗河鱼（食人怪鱼为《亡灵书》所镇对象之一）",
+          "confidence": "通识·待核对",
+          "source": "《亡灵书》水下怪鱼咒文通说"
+        }
+      ]
+    },
+    "monsterTail": {
+      "confidence": "通识·待核对",
+      "source": "Apis 圣牛通说；Bennu bird 通说；Bennu 通说；Selket 蝎女神通说；ancientsociety.com *Spell 7*；ancientsociety.com *Spell 7*（gigantic serpent）；egypt-museum.com/ammit（hybrid）；egypt-museum.com/ammit（personification of punishment）；pyramidsland.com scarab；《亡灵书》冥界守门者通说；古埃及尼罗鳄通说；古埃及神话通说；吉萨狮身人面像考古通说",
+      "entries": [
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "巨蛇/蛇怪尾缀（阿佩普即混沌巨蛇）",
+          "confidence": "史实",
+          "source": "ancientsociety.com *Spell 7*（gigantic serpent）"
+        },
+        {
+          "w": "兽",
+          "cn": "兽",
+          "meaning": "凶兽尾缀",
+          "confidence": "通识·待核对",
+          "source": "古埃及神话通说"
+        },
+        {
+          "w": "怪",
+          "cn": "怪",
+          "meaning": "精怪尾缀",
+          "confidence": "通识·待核对",
+          "source": "古埃及神话通说"
+        },
+        {
+          "w": "鸟",
+          "cn": "鸟",
+          "meaning": "神鸟尾缀（贝努苍鹭）",
+          "confidence": "通识·待核对",
+          "source": "Bennu bird 通说"
+        },
+        {
+          "w": "虫",
+          "cn": "虫",
+          "meaning": "圣甲虫尾缀",
+          "confidence": "史实",
+          "source": "pyramidsland.com scarab"
+        },
+        {
+          "w": "蝎",
+          "cn": "蝎",
+          "meaning": "蝎怪尾缀",
+          "confidence": "通识·待核对",
+          "source": "Selket 蝎女神通说"
+        },
+        {
+          "w": "鳄",
+          "cn": "鳄",
+          "meaning": "鳄怪尾缀（鳄鱼危险象征）",
+          "confidence": "史实",
+          "source": "古埃及尼罗鳄通说"
+        },
+        {
+          "w": "狮",
+          "cn": "狮",
+          "meaning": "狮怪/狮身尾缀（斯芬克斯）",
+          "confidence": "史实",
+          "source": "吉萨狮身人面像考古通说"
+        },
+        {
+          "w": "牛",
+          "cn": "牛",
+          "meaning": "神牛尾缀（Apis、哈索尔母牛）",
+          "confidence": "通识·待核对",
+          "source": "Apis 圣牛通说"
+        },
+        {
+          "w": "魔",
+          "cn": "魔",
+          "meaning": "恶魔尾缀（阿米特为审判恶魔）",
+          "confidence": "史实",
+          "source": "egypt-museum.com/ammit（personification of punishment）"
+        },
+        {
+          "w": "鬼",
+          "cn": "鬼",
+          "meaning": "亡魂/恶鬼尾缀（《亡灵书》所列冥界守门鬼）",
+          "confidence": "通识·待核对",
+          "source": "《亡灵书》冥界守门者通说"
+        },
+        {
+          "w": "巨蛇",
+          "cn": "巨蛇",
+          "meaning": "巨蛇尾缀（阿佩普专称）",
+          "confidence": "史实",
+          "source": "ancientsociety.com *Spell 7*"
+        },
+        {
+          "w": "神鸟",
+          "cn": "神鸟",
+          "meaning": "神鸟尾缀（贝努）",
+          "confidence": "通识·待核对",
+          "source": "Bennu 通说"
+        },
+        {
+          "w": "象",
+          "cn": "象",
+          "meaning": "混合怪兽尾缀（阿米特狮+河马+鳄）",
+          "confidence": "通识·待核对",
+          "source": "egypt-museum.com/ammit（hybrid）"
+        }
+      ]
+    }
+  },
+  "historical": [
+    {
+      "name": "图特摩斯",
+      "original": "Ḏḥwty-ms",
+      "category": "person",
+      "era": "新王国第18王朝",
+      "meaning": "神名 Ḏḥwty（托特）加 msj（\"所生、哺育\"），意为\"托特所生\"；希腊转写 Thutmose【事实】",
+      "source": "Behind the Name Thutmose",
+      "confidence": "史实"
+    },
+    {
+      "name": "拉美西斯",
+      "original": "Rꜥ-ms-sw",
+      "category": "person",
+      "era": "新王国第19—20王朝",
+      "meaning": "Rꜥ（太阳神拉）加 ms-sw（\"他哺育了他\"），意为\"拉哺育了他/拉所生\"；希腊转写 Ramesses【事实】",
+      "source": "Behind the Name Ramesses",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿蒙霍特普",
+      "original": "Jmn-ḥtp",
+      "category": "person",
+      "era": "新王国第18王朝",
+      "meaning": "Jmn（阿蒙神）加 ḥtp（\"满意、平和\"），意为\"阿蒙是满意的/阿蒙使安宁\"；后埃赫那吞曾改其读音去阿蒙化【事实】",
+      "source": "Behind the Name Amenhotep",
+      "confidence": "史实"
+    },
+    {
+      "name": "哈特谢普苏特",
+      "original": "Ḥꜣt-špswt",
+      "category": "person",
+      "era": "新王国第18王朝",
+      "meaning": "ḥꜣt（\"前端、首要\"）加 špswt（\"高贵女士\"复数），意为\"高贵女士们的首领/最高贵的女性\"；女王【事实】",
+      "source": "intervoyager hieroglyph lesson 6",
+      "confidence": "史实"
+    },
+    {
+      "name": "纳芙蒂蒂",
+      "original": "Nfr.t-jtty",
+      "category": "person",
+      "era": "新王国第18王朝",
+      "meaning": "nfr.t（\"美丽者\"阴性）加 jtty（\"已来临\"），意为\"美丽者已到来\"；词源主流如此，细节有争议【学术推测】",
+      "source": "Behind the Name Nefertiti",
+      "confidence": "史实"
+    },
+    {
+      "name": "埃赫那吞",
+      "original": "ꜣḫn-itn",
+      "category": "person",
+      "era": "新王国第18王朝",
+      "meaning": "ꜣḫ（\"有效用、荣耀之光\"）加 itn（阿吞神），意为\"对阿吞有效用者/阿吞之荣光\"；宗教改革法老【事实】",
+      "source": "bibalex.org Royal Names",
+      "confidence": "史实"
+    },
+    {
+      "name": "图坦卡蒙",
+      "original": "Twt-ꜣnḫ-Jmn",
+      "category": "person",
+      "era": "新王国第18王朝",
+      "meaning": "twt（\"塑像、形象\"）加 ꜣnḫ（\"生命\"）加 Jmn（阿蒙），意为\"阿蒙的活的形象\"；原名图坦卡吞（Tutankhaten）后改【事实】",
+      "source": "ancient-egypt.co.uk Tutankhamun",
+      "confidence": "史实"
+    },
+    {
+      "name": "克利奥帕特拉",
+      "original": "Kleopatra",
+      "category": "person",
+      "era": "托勒密王朝（希腊化）",
+      "meaning": "马其顿希腊名：kleos（\"荣耀\"）加 patēr（\"父亲\"），意为\"父亲的荣耀\"；托勒密王室通用希腊名，非埃及语原生名【事实】",
+      "source": "Behind the Name Cleopatra",
+      "confidence": "史实"
+    },
+    {
+      "name": "普塔霍特普",
+      "original": "Ptḥ-ḥtp",
+      "category": "person",
+      "era": "古王国第5王朝",
+      "meaning": "Ptḥ（孟菲斯主神普塔）加 ḥtp（\"满意\"），意为\"普塔是满意的\"；为《普塔霍特普箴言》作者维齐尔之名【事实】",
+      "source": "古埃及人名通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "胡夫",
+      "original": "Ḫwfw",
+      "category": "person",
+      "era": "古王国第4王朝",
+      "meaning": "全名或为 Khnum-khufwy\"赫努姆神守护我\"的缩写；吉萨大金字塔建造者；希腊人作 Cheops【事实】",
+      "source": "Behind the Name Khufu",
+      "confidence": "史实"
+    },
+    {
+      "name": "凯麦特",
+      "original": "km.t",
+      "category": "country",
+      "era": "古埃及全期",
+      "meaning": "km（\"黑\"）加 t（阴性/土地后缀），指尼罗河泛滥沉积的黑沃土，与荒漠 deshret 相对；埃及人自称国土【事实】",
+      "source": "onomastikon.org/civilizations/egypt",
+      "confidence": "史实"
+    },
+    {
+      "name": "埃及",
+      "original": "Aigyptos",
+      "category": "country",
+      "era": "希腊化以后通行",
+      "meaning": "一般认为源自孟菲斯神庙名 Hwt-ka-Ptah（\"普塔的卡之殿\"）的希腊转写；希腊人先指孟菲斯、后指全国；埃及人不用此名【学术推测，主流说】",
+      "source": "spanish.egyptfortravel.com/kemet-egypt",
+      "confidence": "史实"
+    },
+    {
+      "name": "两土地",
+      "original": "tꜣ-šmꜣw",
+      "category": "country",
+      "era": "约前3100年统一起",
+      "meaning": "上埃及（南，tꜣ-šmꜣw\"莲花/莎草之地\"）与下埃及（北，tꜣ-mḥw\"纸草/蜜蜂之地\"）；统一后国王戴双冠，王衔 nswt-bjtj 即\"上下埃及之王\"【事实】",
+      "source": "ancient-egypt.co.uk cartouche",
+      "confidence": "史实"
+    },
+    {
+      "name": "上下埃及之王",
+      "original": "nswt-bjtj",
+      "category": "country",
+      "era": "早王朝起",
+      "meaning": "王衔公式：nswt（莎草，上埃及）加 bjt（蜜蜂，下埃及），写于王名圈，是国王的正式即位名【事实】",
+      "source": "hyperlinked.wiki Fivefold titulary",
+      "confidence": "史实"
+    },
+    {
+      "name": "托勒密王朝",
+      "original": "托勒密王国",
+      "category": "country",
+      "era": "前305—前30",
+      "meaning": "马其顿希腊将领托勒密一世建立；王室用希腊名（Ptolemaios、Kleopatra），同时保留埃及五名制王衔【事实】",
+      "source": "希腊化埃及史通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "法老",
+      "original": "pr-ꜥꜣ",
+      "category": "country",
+      "era": "新王国起指国王",
+      "meaning": "原义\"大房子/王宫\"（pr\"房屋\"加 ꜥꜣ\"大\"）；古王国时期指王宫，约新王国（前14世纪起）才转指国王本人；中文\"法老\"为希伯来语转写【事实】",
+      "source": "egypt-museum.com/pharaoh ; usu.edu HIST1100",
+      "confidence": "史实"
+    },
+    {
+      "name": "孟菲斯",
+      "original": "Inbu-hedj",
+      "category": "place",
+      "era": "约前3100年—",
+      "meaning": "最早名 Inbu-hedj\"白墙\"（hedj\"白\"，指白色砖砌王宫围墙）；后名 Men-nefer（\"美好的建立\"，源自佩皮一世金字塔名），希腊转写 Memphis【事实】",
+      "source": "everydaygeo.com key cities ; mythopouch Memphis",
+      "confidence": "史实"
+    },
+    {
+      "name": "底比斯",
+      "original": "Waset",
+      "category": "place",
+      "era": "中王国—新王国",
+      "meaning": "埃及语原名 Waset（\"权杖之地\"）；希腊人改称 Thebai/Thebes；新王国首都，阿蒙崇拜中心【事实】",
+      "source": "古埃及地名通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "赫利奥波利斯",
+      "original": "Iunu",
+      "category": "place",
+      "era": "古王国—",
+      "meaning": "埃及语 Iunu（\"柱/柱石之地\"，太阳崇拜中心）；希腊语 Heliopolis 意为\"太阳城\"；今开罗附近马特利亚【事实】",
+      "source": "tripsinegypt.com ancient cities",
+      "confidence": "史实"
+    },
+    {
+      "name": "尼罗河",
+      "original": "Iterw",
+      "category": "place",
+      "era": "古埃及全期",
+      "meaning": "埃及语称河流为 iterw/iteru（\"大河/河\"），为通名而非专名；\"尼罗河\"Nile 来自希腊语 Neilos，词源不确定【事实/词源不确定】",
+      "source": "古埃及地理通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "卢克索",
+      "original": "al-Uqsur",
+      "category": "place",
+      "era": "阿拉伯时代（现代名）",
+      "meaning": "阿拉伯语 al-Uqsur 为 al-qaṣr\"宫殿\"的复数，指古底比斯宫殿遗址；其地埃及古名即 Waset（南段）；此为阿拉伯语层，非古埃及名【事实】",
+      "source": "卢克索地名通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿马尔纳",
+      "original": "Akhetaten",
+      "category": "place",
+      "era": "新王国埃赫那吞时期",
+      "meaning": "ꜣḫt（\"地平线\"）加 itn（阿吞神），意为\"阿吞的地平线\"；埃赫那吞新建都城；现代名阿马尔纳（Amarna）为阿拉伯语附近村名【事实】",
+      "source": "阿马尔纳遗址通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿拜多斯",
+      "original": "Abedju",
+      "category": "place",
+      "era": "古王国—",
+      "meaning": "埃及语 Abedju，奥西里斯崇拜中心，重要王陵圣地；希腊人转写 Abydos【事实】",
+      "source": "古埃及地名通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "赫尔莫波利斯",
+      "original": "Khmunu",
+      "category": "place",
+      "era": "古王国—",
+      "meaning": "埃及语 Khmunu（\"八[神]之城\"，与八元神创世神话相关）；希腊人因崇奉托特（对应希腊神赫尔墨斯）改称 Hermopolis\"赫尔墨斯之城\"【事实】",
+      "source": "古埃及地名通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "亚历山大城",
+      "original": "Alexandria",
+      "category": "place",
+      "era": "前331年建",
+      "meaning": "希腊化建城，以亚历山大大帝命名；希腊语专名，非埃及语原生地名【事实】",
+      "source": "希腊化地理通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "吉萨",
+      "original": "吉萨",
+      "category": "place",
+      "era": "现代地名",
+      "meaning": "吉萨高原大金字塔墓地；其古埃及专名未确考，现代名 Giza 为阿拉伯语层，不属古埃及命名【词源不确定/阿拉伯语层】",
+      "source": "吉萨遗址通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "拉",
+      "original": "Rꜥ",
+      "category": "deity",
+      "era": "古王国起",
+      "meaning": "太阳神；名本义或与\"口/创世言语\"相关，词源有争议；新王国与阿蒙融合为 Amun-Ra【学术推测】",
+      "source": "埃及学通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿蒙",
+      "original": "Jmn",
+      "category": "deity",
+      "era": "中王国—新王国",
+      "meaning": "本义\"那隐藏者\"（jmn\"隐藏\"）；底比斯主神，后与拉融合为阿蒙-拉【事实】",
+      "source": "埃及学通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "奥西里斯",
+      "original": "Wsjr",
+      "category": "deity",
+      "era": "早王朝—",
+      "meaning": "埃及语 Wsjr（或 ꜣsjr），具体词源不确定，一说与\"强大者\"相关；希腊转写 Osiris；亡灵与丰饶之神【学术推测，词源不确定】",
+      "source": "kiwix Osiris",
+      "confidence": "史实"
+    },
+    {
+      "name": "伊西斯",
+      "original": "ꜣst",
+      "category": "deity",
+      "era": "古王国—",
+      "meaning": "埃及语 ꜣst/Ast，原名含义不确定（或与\"王座\"相关）；希腊转写 Isis；母护与魔法女神【学术推测，词源不确定】",
+      "source": "intervoyager hieroglyph lesson 8",
+      "confidence": "史实"
+    },
+    {
+      "name": "荷鲁斯",
+      "original": "Ḥr",
+      "category": "deity",
+      "era": "早王朝—",
+      "meaning": "埃及语 Ḥr，本义\"远方者/高处者/天空者\"；王权守护神，法老即尘世荷鲁斯【事实】",
+      "source": "埃及学通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "托特",
+      "original": "Ḏḥwty",
+      "category": "deity",
+      "era": "早王朝—",
+      "meaning": "埃及语 Ḏḥwty，月神、书写与智慧之神，朱鹮首；希腊转写 Thoth（对应赫尔墨斯）【事实】",
+      "source": "Behind the Name Djehuti/Thoth",
+      "confidence": "史实"
+    },
+    {
+      "name": "法老",
+      "original": "pr-ꜥꜣ",
+      "category": "deity",
+      "era": "新王国起指王",
+      "meaning": "见 EG·PT-07；原\"大房子/王宫\"，后转指国王；为头衔非私名【事实】",
+      "source": "egypt-museum.com/pharaoh",
+      "confidence": "史实"
+    },
+    {
+      "name": "祭司",
+      "original": "ḥm-nṯr",
+      "category": "deity",
+      "era": "古王国—",
+      "meaning": "ḥm（\"仆/化身\"）加 nṯr（\"神\"），意为\"神之仆\"；为祭司职位名，非人名【事实】",
+      "source": "古埃及宗教制度通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "书吏",
+      "original": "sš",
+      "category": "deity",
+      "era": "古王国—",
+      "meaning": "sš\"书写者/抄写\"，为书吏职位名；掌握圣书体读写的阶层【事实】",
+      "source": "古埃及官僚制度通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "维齐尔",
+      "original": "ṯꜣty",
+      "category": "deity",
+      "era": "古王国—",
+      "meaning": "埃及语 ṯꜣty，为最高行政长官（宰相）职位名；\"维齐尔\"一词本身是现代阿拉伯语借词，非古埃及语【事实】",
+      "source": "古埃及官制通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "塞拉皮斯",
+      "original": "Serapis",
+      "category": "deity",
+      "era": "托勒密王朝",
+      "meaning": "托勒密王朝创制的融合神：融合埃及 Osiris-Apis 与希腊 Zeus/Hades，以统合希埃两族；希腊语专名【事实】",
+      "source": "希腊化宗教史通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿蒙军团",
+      "original": "Jmn-rꜥ",
+      "category": "org",
+      "era": "新王国第19王朝",
+      "meaning": "拉美西斯二世卡迭石战役四大军团之一（阿蒙/拉/普塔/赛特）",
+      "source": "卡迭石碑铭；World History Encyclopedia *Egyptian Empire*",
+      "confidence": "史实"
+    },
+    {
+      "name": "德尔·麦地那工匠村",
+      "original": "Set Maat\"真理之地\"",
+      "category": "org",
+      "era": "新王国第18—20王朝",
+      "meaning": "底比斯西岸帝王谷工匠聚落，维齐尔直辖，工头与书吏组自治法庭",
+      "source": "光明日报《麦地纳工匠村》；Deir el-Medina 考古",
+      "confidence": "史实"
+    },
+    {
+      "name": "弯刀",
+      "original": "ḫpš khopesh",
+      "category": "item",
+      "era": "第二中间期—新王国",
+      "meaning": "镰形青铜剑，形似兽腿，新王国法老像与壁画常见",
+      "source": "EncycloReader *Khopes*；Hall of Ancient Warriors",
+      "confidence": "史实"
+    },
+    {
+      "name": "卡诺匹斯罐",
+      "original": "kbn（canopic jars）",
+      "category": "item",
+      "era": "古王国—新王国",
+      "meaning": "四罐分藏肝/肺/胃/肠，罐盖作荷鲁斯四子（伊姆塞提/哈皮/杜阿木特夫/凯布赫努夫）之首",
+      "source": "埃及旅游文物部 canopic jars 条目；比亚历山大古物博物馆 Afterlife",
+      "confidence": "史实"
+    },
+    {
+      "name": "圣甲虫护符",
+      "original": "ḫprr（scarab）",
+      "category": "item",
+      "era": "中王国—新王国",
+      "meaning": "蜣螂象征 Khepri 推日再生，费昂斯/青金石/金制",
+      "source": "pyramidsland.com 符号条目；开罗博物馆藏",
+      "confidence": "史实"
+    },
+    {
+      "name": "亡灵书",
+      "original": "Book of the Dead（原名\"通往光明之书\"）",
+      "category": "skill",
+      "era": "新王国—托勒密",
+      "meaning": "纸草咒文集，共192章，含护符咒、心脏审判、防阿佩普咒",
+      "source": "HandWiki *Book of the Dead*；大英博物馆藏 Junier 等抄本",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿佩普",
+      "original": "ꜥꜣppḥ Apep/Apophis",
+      "category": "monster",
+      "era": "中王国《棺椁文》起",
+      "meaning": "混沌巨蛇，每夜袭击太阳船，《亡灵书》第7、33-35、39章镇之",
+      "source": "ancientsociety.com *Spell 7*；egyptologyhub.com",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿米特",
+      "original": "ꜥmm.t Ammit",
+      "category": "monster",
+      "era": "新王国《亡灵书》",
+      "meaning": "\"吞食者\"，狮+河马+鳄三合，审判厅吞噬不义之心",
+      "source": "egypt-museum.com/ammit",
+      "confidence": "史实"
+    }
+  ],
+  "famous": [],
+  "roleNotes": [
+    "世俗体/希腊化层（前700—后400）：波斯、希腊（托勒密）、罗马统治，希腊语成为行政与宫廷语言，大量希腊名进入王室（托勒密、克利奥帕特拉）。",
+    "阶层差异**：王室五名制为国王专属；贵族人名含神名要素；书吏、祭司名亦常见神名。须区分：pr-ꜥꜣ（法老）、ṯȝty（维齐尔）、ḥm-nṯr（祭司）是头衔/官职，非私名。",
+    "王室与神王体系**：国王＝尘世荷鲁斯（Horus name）、上下埃及之王（nswt-bjtj）、拉之子（sȝ-Rȥ）；五重王衔把国王绑定到具体神祇与\"两土地\"符号。",
+    "官僚称谓**：ṯȝty（维齐尔/宰相，最高行政官）、ḥm-nṯr（祭司，\"神之仆\"）、sš（书吏）、ʿnḫ-ṯ（守卫）等；这些多为职能描述，非私名。",
+    "祭司组织**：大祭司（ḥm-nṯr tpy\"神的第一仆\"）、女歌手（sḫm.t）等按神庙与神祇分层命名。"
+  ],
+  "rolesCovered": false,
+  "rules": {
+    "person": [
+      {
+        "id": "egyptian-person",
+        "template": [
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          }
+        ],
+        "filters": {},
+        "note": "用字重组（不等于资料里的史实名）"
+      }
+    ],
+    "country": [
+      {
+        "id": "egyptian-country",
+        "template": [
+          {
+            "pool": "stateStem"
+          },
+          {
+            "pool": "stateForm"
+          }
+        ],
+        "filters": {},
+        "note": "国号语素 + 政体通名（组合生成，非史实名）"
+      }
+    ],
+    "place": [
+      {
+        "id": "egyptian-place",
+        "template": [
+          {
+            "pool": "placeStem"
+          }
+        ],
+        "filters": {},
+        "note": "地名词素（组合生成）"
+      }
+    ],
+    "deity": [
+      {
+        "id": "egyptian-deity",
+        "template": [
+          {
+            "pool": "deityStem"
+          },
+          {
+            "pool": "deityTail"
+          }
+        ],
+        "filters": {},
+        "note": "神名词素 + 神号通名（组合生成，非史实名）"
+      }
+    ],
+    "org": [
+      {
+        "id": "org-imported",
+        "template": [
+          {
+            "pool": "orgChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "新王国野战军以主神命名（阿蒙/拉/普塔/赛特＋军团），不可把神名冠字与一般职能通名混装成\"阿蒙·真理军团\"式叠加；祭司机构（祭司团/神庙）与军队机构（军团/营/卫队）分层使用；工匠自治组织用\"村/庭\"，王家行政用\"所/库/院\"；外族佣兵卫队（Sherden 沙尔丹）可整体作为固定词形入 orgChar。"
+      }
+    ],
+    "item": [
+      {
+        "id": "item-imported",
+        "template": [
+          {
+            "pool": "itemChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "材料字（金/银/铜/青金石/乌木/纸草/亚麻）与器物通名（罐/瓶/舟/棺/卷/杖）分开；武器细类用 weaponChar＋weaponTail（如\"曲＋剑\"=khopesh、\"复合＋弓\"、\"角＋胄\"）；护具用 armorChar＋armorTail（如\"鳞＋甲\"、\"圆＋盾\"）；圣物护符用 charmChar＋charmTail（如\"安＋卡符\"\"杰＋柱\"\"圣＋甲虫\"\"乌加特＋眼\"）；荷鲁斯四子（人/狒狒/胡狼/隼首）作为卡诺匹斯罐固定词形，不拆。"
+      }
+    ],
+    "skill": [
+      {
+        "id": "skill-imported",
+        "template": [
+          {
+            "pool": "skillChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "古埃及技艺以\"书吏-祭司\"双轨为核心——书吏术（象/书/数/算）与祭司仪式（祭/咒/开/防腐）分层；咒文类直接引《亡灵书》章名风格（\"亡灵书第N章\"为固定词形），不硬造梵咒式音译；医学/工程类（医/断/石/绘）取埃德温·史密斯纸草与采石场考古风格。"
+      }
+    ],
+    "monster": [
+      {
+        "id": "monster-imported",
+        "template": [
+          {
+            "pool": "monsterStem",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "本池只收动物怪/象征怪与混沌怪兽，不重复收已在第11章列过的神名（荷鲁斯/阿努比斯/托特等），只取其动物形态（隼/胡狼/朱鹮）作为 monsterStem；文献成词的混沌怪物（阿佩普 Apep、阿米特 Ammit）本身即完整专名，不再拆尾缀；危险野生动物（鳄/河马/狮/野蛇）以\"属性＋动物名\"方式命名（如\"尼罗鳄\"\"荒野河马\"），神话层（巴斯特猫、阿努比斯胡狼）在含义列注明。"
+      }
+    ]
+  }
+}

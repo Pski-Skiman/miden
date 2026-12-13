@@ -1,0 +1,25 @@
+MIDEN 默认资产包（default）
+
+图形由 assets-src/ 下的 Aseprite 母本按像素美术规范绘制后导出到本目录。
+母本与绘制脚本见 assets-src/，制作流程见 assets-src/README.md。
+许可：PolyForm Noncommercial 1.0.0（随本项目分发，禁止商业用途）。
+
+色调（纸墨灯）：暖纸与墨线承担主体，琥珀作为主强调（约 10% 面积），青黛作次强调；
+红/绿/蓝只用于语义（印章、书签、统计、水），不做装饰。
+主次规则：每个图标 1 个主色族 + 纸白 + 1px 墨线；3–5 级明度、统一左上光、底部 1 级接地暗面。
+
+素材类别：
+- ui/*.png            16x16 界面图标
+- terrain/*.png       16x16 可平铺地形贴图；*_x4 为最近邻四倍放大
+- cover/*.png         32x32 书架封面与装饰小图标
+- background/panorama.png  128x72 兼容背景
+- background/lakeside_day.png、lakeside_night.png  448x112 昼夜湖景
+
+湖上书楼、四款书封、28 枚工作台图标均为原作，使用 Aseprite 1.3.18.6 与 Lua 分层绘制。
+
+音频（assets/audio/*.ogg）
+竖琴、马林巴与大提琴拨弦来自 Versilian Studios Chamber Orchestra 2 Community Edition（CC0 1.0）。
+录音 Sam Gossner / Versilian Studios、Simon Dalzell / Ivy Audio
+编辑 Elan Hickler / Soundemote
+https://github.com/sgossner/VSCO-2-CE/tree/440300901dfe9275fd84e0b7763af1f8443ae62e
+MIDEN 的编配和混音见 scripts/generate_sfx.py，录音清单及许可见 assets-src/audio/vsco/。

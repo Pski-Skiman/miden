@@ -1,0 +1,34 @@
+const assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path'),os=require('node:os'),{spawn}=require('node:child_process');
+const {chromium}=require(process.env.PLAYWRIGHT_PATH || 'playwright');
+const root=path.resolve(__dirname,'..');
+(async()=>{
+ const corpus=JSON.parse(await fs.readFile(path.join(root,'.maintenance/long-book-after.json'),'utf8')),project=corpus.root;
+ assert(path.basename(project).startsWith('miden-long-'));assert(project.startsWith(os.tmpdir()));
+ const temp=await fs.mkdtemp(path.join(os.tmpdir(),'miden-long-host-')),proc=spawn((process.env.PYTHON || 'python'),['-X','utf8',path.join(root,'studio.py'),'--port','0','--data-root',temp],{windowsHide:true});
+ const url=await new Promise((resolve,reject)=>{const t=setTimeout(()=>reject(Error('server timeout')),15000);proc.stdout.on('data',b=>{const m=String(b).match(/http:\/\/127\.0\.0\.1:\d+\//);if(m){clearTimeout(t);resolve(m[0]);}});});
+ const browser=await chromium.launch({headless:true,executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe'}),page=await browser.newPage({viewport:{width:1440,height:960}}),errors=[];page.on('pageerror',e=>errors.push(e.message));const times={};
+ try{
+  const boot=await(await page.request.get(url+'api/bootstrap')).json(),sc={root:project},post=async(route,data)=>{const r=await page.request.post(url+'api/'+route,{data,headers:{'X-Workspace-Token':boot.token}});assert(r.ok(),await r.text());return r.json();};
+  let t=Date.now();await page.goto(url+'?window=project&root='+encodeURIComponent(project));await page.locator('.cm-content').waitFor();times.openWorkspaceMs=Date.now()-t;
+  t=Date.now();await page.evaluate(()=>NovelWorkspace.open('04_正文/第0401章_长章.md'));await page.locator('.cm-content').waitFor();times.longChapterSwitchMs=Date.now()-t;
+  assert((await page.evaluate(()=>NovelWorkspace.current().text.length))>=90000);
+  await page.evaluate(()=>{NovelWorkspace.setAutosave(false);const ed=NovelWorkspace.editor();ed.dispatch({changes:{from:ed.state.doc.length,insert:'长篇恢复验收文本'}});NovelWorkspace.saveSession();});
+  await page.reload();await page.waitForFunction(()=>NovelWorkspace.editor()&&NovelWorkspace.current().text.endsWith('长篇恢复验收文本'));assert(await page.evaluate(()=>NovelWorkspace.current().blocked));
+  t=Date.now();await page.locator('#save').click();await page.waitForFunction(()=>!NovelWorkspace.hasUnsaved());times.longChapterSaveMs=Date.now()-t;
+  const mapdoc=await post('w/new',{...sc,kind:'world_map',title:'合成复杂地图'}),map=JSON.parse(mapdoc.text);
+  map.markers=Array.from({length:120},(_,i)=>({x:i%map.width,y:Math.floor(i/map.width),label:'合成地点'+i}));
+  map.cartography={version:1,radiusKm:null,radiusBasis:'unset',layers:{political:true,rivers:true,labels:true},regions:Array.from({length:60},(_,i)=>{const x=-150+i*5,y=-30+i%10*5;return{id:'region'+i,kind:'region',layer:'political',label:'合成区域'+i,status:'draft',color:'#d9a469',points:[[x,y],[x+3,y],[x+2,y+3]]};}),lines:Array.from({length:80},(_,i)=>({id:'line'+i,kind:'river',layer:'rivers',label:'合成河流'+i,status:'draft',color:'#59c9ff',points:[[-100+i*2,-20],[-98+i*2,-16],[-97+i*2,-10]]}))};
+  await post('w/save',{...sc,path:mapdoc.path,revision:mapdoc.revision,text:JSON.stringify(map)});
+  const mp=await browser.newPage({viewport:{width:1500,height:1000}});mp.on('pageerror',e=>errors.push(e.message));t=Date.now();await mp.goto(url+'map-window.html?'+new URLSearchParams({...sc,path:mapdoc.path}));await mp.waitForFunction(()=>Number(document.querySelector('#mapCanvas')?.dataset.cellCount)>10000);times.complexMapOpenMs=Date.now()-t;
+  times.mapFrameMs=await mp.locator('#mapCanvas').evaluate(e=>Number(e.dataset.frameMs));
+  // Lock controls are in a collapsible dock. Dispatch the same change event while the dock is folded.
+  await mp.locator('[data-map-lock="political"]').evaluate(e=>{e.checked=true;e.dispatchEvent(new Event('change'));});await mp.locator('#mapFeatureSelect').selectOption('region0');await mp.locator('#mapDeleteFeature').evaluate(e=>e.click());await mp.locator('#mapwinSave').click();await mp.waitForFunction(()=>!window.skimanHasUnsaved());
+  const getMap=async()=>JSON.parse((await(await page.request.get(url+'api/w/doc?'+new URLSearchParams({...sc,path:mapdoc.path}))).json()).text);
+  let disk=await getMap();assert(disk.cartography.locks.political);assert(disk.cartography.regions.some(r=>r.id==='region0'));
+  await mp.reload();await mp.waitForFunction(()=>document.querySelector('[data-map-lock="political"]')?.checked);await mp.locator('[data-map-lock="political"]').evaluate(e=>{e.checked=false;e.dispatchEvent(new Event('change'));});await mp.locator('#mapFeatureSelect').selectOption('region0');await mp.locator('#mapDeleteFeature').evaluate(e=>e.click());await mp.locator('#mapwinSave').click();await mp.waitForFunction(()=>!window.skimanHasUnsaved());disk=await getMap();assert(!disk.cartography.regions.some(r=>r.id==='region0'));
+  await page.setViewportSize({width:900,height:640});await page.locator('#toggle-inspector').click();const visible=await page.locator('#undoText').evaluate(e=>{const a=e.getBoundingClientRect(),b=e.closest('.editor-center').getBoundingClientRect();return a.x>=b.x&&a.right<=b.right;});assert(visible);
+  const art=await browser.newPage();const dprChecks=[];
+  for(const dpr of [1,1.25,1.5,2]){const ctx=await browser.newContext({viewport:{width:900,height:640},deviceScaleFactor:dpr}),p=await ctx.newPage();await p.goto(url+'art-preview.html');await p.locator('.icon-spec').last().waitFor();assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));await p.screenshot({path:path.join(root,`app/studio/screenshots/miden-art-dpr-${dpr}.png`)});dprChecks.push(dpr);await ctx.close();}
+  assert.deepEqual(errors,[]);const report={corpus:{chapters:corpus.chapterCount,chineseChars:corpus.chineseChars,resources:corpus.resourceCount},times,checks:['long chapter local draft reload and manual save','map: 10242 cells, 120 markers, 60 regions, 80 lines','locked delete rejected, lock survives reopen, unlock delete succeeds','900px undo visible','browser DPR layout'],dprChecks};await fs.writeFile(path.join(root,'.maintenance/long-book-browser.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));
+ }catch(e){console.log(await page.evaluate(()=>({path:NovelWorkspace.current()?.path,tail:NovelWorkspace.current()?.text.slice(-60),dirty:NovelWorkspace.current()?.dirty,blocked:NovelWorkspace.current()?.blocked,indicator:document.querySelector('#saveIndicator')?.textContent,sessions:Object.keys(localStorage).filter(k=>k.startsWith('miden-session')).map(k=>{const s=JSON.parse(localStorage[k]);return{key:k,active:s.active,docs:s.docs.map(d=>({path:d.path,draft:!!d.draft,tail:d.draft?.text?.slice(-40)}))};})})));throw e;}finally{await browser.close();proc.kill();}
+})().catch(e=>{console.error(e);process.exitCode=1;});

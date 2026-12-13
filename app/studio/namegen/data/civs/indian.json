@@ -1,0 +1,3549 @@
+{
+  "schema": "skiman.namegen.civ/1",
+  "id": "indian",
+  "name": "古印度",
+  "note": "由《第4章 印度：吠陀梵语、孔雀笈多及次大陆历代王朝（IN）》自动转换：中文写法取自该章中文译名；阶层只在资料明确时提供说明，不编造阶层规则。；已合并豆包「补充_indian」的 org/item/skill/monster 资料。；已合并豆包「补充_indian」的 org/item/skill/monster 资料。；已合并豆包「补充_indian」的 org/item/skill/monster 资料。",
+  "chapter": "第4章 印度：吠陀梵语、孔雀笈多及次大陆历代王朝（IN）",
+  "sources": [
+    {
+      "title": "豆包《十三文明历史命名体系资料库》第4章 印度：吠陀梵语、孔雀笈多及次大陆历代王朝（IN）"
+    },
+    {
+      "title": "《梨俱吠陀》（Ṛgveda）"
+    },
+    {
+      "title": "《摩诃婆罗多》《罗摩衍那》"
+    },
+    {
+      "title": "《往世书》（Purāṇa）诸本"
+    },
+    {
+      "title": "《政事论》Arthaśāstra（Kautilya）"
+    },
+    {
+      "title": "《瑜伽经》Yoga Sūtra（Patañjali）"
+    },
+    {
+      "title": "《遮罗迦本集》Caraka Saṃhitā、《妙闻本集》Suśruta Saṃhitā"
+    },
+    {
+      "title": "《舞论》Nāṭya Śāstra（Bharata Muni）"
+    },
+    {
+      "title": "《阿含经》《本生经》Jātaka、《妙法莲华经》（八部众出处）"
+    },
+    {
+      "title": "阿育王碑文、鹿野苑法轮柱头、桑奇大塔、巴尔胡特药叉浮雕"
+    },
+    {
+      "title": "那烂陀寺、超戒寺、欧丹多富梨考古遗址报告"
+    },
+    {
+      "title": "达沙浦罗（Mandsaur）436年丝织工行会碑"
+    },
+    {
+      "title": "泰米尔桑伽姆文学（Kalaripayattu 出处）"
+    },
+    {
+      "title": "Thapar, Romila. *Early India: From the Origins to AD 1300*. University of California Press, 2002."
+    },
+    {
+      "title": "Mayrhofer, Manfred. *Etymologisches Wörterbuch des Altindoarischen*. Winter, 1986-2001."
+    }
+  ],
+  "lexicon": {
+    "givenName": {
+      "confidence": "通识·待核对",
+      "source": "第4章 印度：吠陀梵语、孔雀笈多及次大陆历代王朝（IN） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "萨母陀罗笈多",
+          "cn": "萨母陀罗笈多",
+          "meaning": "samudra（海洋）+gupta（保护）=\"海护\"，喻其疆土如海【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/biography/Samudragupta"
+        },
+        {
+          "w": "曷利沙伐弹那",
+          "cn": "曷利沙伐弹那",
+          "meaning": "harṣa（喜悦/欢喜）+vardhana（增长/提升）=\"喜增\"；\"戒日\"为意译【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/biography/Harsha"
+        },
+        {
+          "w": "补罗稽舍二世",
+          "cn": "补罗稽舍二世",
+          "meaning": "词源不确定；一说来自pulaka（鬈发/颤动）+ishin（持有）=\"有鬈发者\"，属学术推测【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.wisdomlib.org/names/pulakeshin"
+        },
+        {
+          "w": "迦腻色迦",
+          "cn": "迦腻色迦",
+          "meaning": "词源不确定；贵霜王室名可能源自伊朗语/吐火罗语底层，非纯梵语构词【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/biography/Kanishka"
+        }
+      ]
+    },
+    "placeName": {
+      "confidence": "通识·待核对",
+      "source": "第4章 印度：吠陀梵语、孔雀笈多及次大陆历代王朝（IN） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "恒河",
+          "cn": "恒河",
+          "meaning": "词源不确定；或来自词根gam（行走/流逝），属学术推测；吠陀中Ganga最初并非最重要河流（Sindhu更重要），史诗时代后升至圣河首位【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Ganges-River"
+        },
+        {
+          "w": "印度河",
+          "cn": "印度河",
+          "meaning": "梵语本义\"河流/江河\"（泛指河流，后专指此河）；吠陀称Sapta Sindhava（七河之地）【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Indus-River"
+        },
+        {
+          "w": "华氏城",
+          "cn": "华氏城",
+          "meaning": "pāṭali（紫葳/喇叭花树Stereospermum suaveolens）+putra（儿子）=\"华氏子城\"；传统解释为\"pāṭali树之子\"（因该地多此树），巴利语作Pāṭaliputta【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://onomastikon.org/civilizations/pataliputra"
+        },
+        {
+          "w": "塔克西拉",
+          "cn": "塔克西拉",
+          "meaning": "takṣa（斫/凿）+śilā（岩石）=\"凿石之城\"；另说为传说中Bharata之子Taksha所建城，以人名命地名；希腊人作Taxila【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.worldhistory.org/taxila/"
+        },
+        {
+          "w": "曲女城",
+          "cn": "曲女城",
+          "meaning": "kanya（少女）+kubja（驼背）=\"驼背少女之城\"；源自传说：Vasu王百名女变驼背，属民间词源【民间词源】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Kanauj"
+        },
+        {
+          "w": "阿逾陀",
+          "cn": "阿逾陀",
+          "meaning": "a-（不）+yodhya（可征战的/可攻克的）=\"不可攻克之城\"，为Rama王都【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Ayodhya"
+        },
+        {
+          "w": "迦尸",
+          "cn": "迦尸",
+          "meaning": "Kashi意为\"光明/光辉\"；现名Varanasi据说来自Varanā与Asī两河交汇处（Varanasi=Varanā+Asī），属学术推测【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Varanasi"
+        },
+        {
+          "w": "普拉亚格",
+          "cn": "普拉亚格",
+          "meaning": "prayāga意为\"献祭之地/汇合处\"，指恒河-Yamuna-Sarasvati三河汇流处；今名Prayagraj为2018年官方改名【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Allahabad"
+        },
+        {
+          "w": "桑奇",
+          "cn": "桑奇",
+          "meaning": "词源不确定；现代地名，古代佛塔地点在铭文中称Kakanaya或Kakanota【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Sanchi"
+        },
+        {
+          "w": "邬阇衍那",
+          "cn": "邬阇衍那",
+          "meaning": "ud-（向上）+jayin（征服）=\"战胜者之城\"，为旃陀罗笈多二世/超日王都城【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Ujjain"
+        }
+      ]
+    },
+    "stateName": {
+      "confidence": "通识·待核对",
+      "source": "第4章 印度：吠陀梵语、孔雀笈多及次大陆历代王朝（IN） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "摩揭陀",
+          "cn": "摩揭陀",
+          "meaning": "部族名，词源不确定；或与maga（祭司）有关，属学术推测【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Magadha"
+        },
+        {
+          "w": "孔雀王朝",
+          "cn": "孔雀王朝",
+          "meaning": "来自创始氏族Moriya/Maurya；或与mayura（孔雀）有关（佛教传说称其祖先饲养孔雀），但Purana系统另说源自某母名Mura，主流观点认为氏族名先于孔雀联想【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.wisdomlib.org/names/maurya"
+        },
+        {
+          "w": "笈多王朝",
+          "cn": "笈多王朝",
+          "meaning": "氏族名Gupta，意为\"保护者/守护\"（来自词根gup守护），为王室名常用后缀【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/Gupta-dynasty"
+        },
+        {
+          "w": "贵霜",
+          "cn": "贵霜",
+          "meaning": "部族名Kushana，源自中亚吐火罗语/伊朗语，非梵语词；Kanishka等王名亦非梵语构词【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/Kushan-dynasty"
+        },
+        {
+          "w": "伐弹那王朝",
+          "cn": "伐弹那王朝",
+          "meaning": "vardhana意为\"增长者/培育者\"，为王室名后缀（如Harshavardhana）【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/biography/Harsha"
+        },
+        {
+          "w": "遮娄其",
+          "cn": "遮娄其",
+          "meaning": "氏族名，词源不确定；后世婆罗门文献虚构\"自火坛出生\"传说，属民间词源【民间词源】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Chalukya-dynasty"
+        },
+        {
+          "w": "朱罗",
+          "cn": "朱罗",
+          "meaning": "泰米尔地区古老部族名，达罗毗荼语底层，词源不确定；桑伽姆文学已见【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/place/Chola-dynasty"
+        },
+        {
+          "w": "印度",
+          "cn": "印度",
+          "meaning": "Sindhu梵语原义\"河流\"（专指印度河）；波斯人将s/h混淆作Hindu；希腊人转写为Indos；经拉丁语India进入欧洲语言【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/word/India"
+        }
+      ]
+    },
+    "deityName": {
+      "confidence": "通识·待核对",
+      "source": "第4章 印度：吠陀梵语、孔雀笈多及次大陆历代王朝（IN） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "因陀罗",
+          "cn": "因陀罗",
+          "meaning": "吠陀主神，雷神雨神；词源不确定，一说来自indu（小滴/雨滴），一说与印欧语系词根*en-（力量）有关；佛教中称Śakra（释伽罗/能）【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Indra"
+        },
+        {
+          "w": "阿耆尼",
+          "cn": "阿耆尼",
+          "meaning": "本义即\"火\"，来自词根ag（燃烧）；吠陀中为祭祀之火的人格化，地位仅次于因陀罗【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/Agni"
+        },
+        {
+          "w": "伐楼那",
+          "cn": "伐楼那",
+          "meaning": "来自词根vṛ（覆盖/约束）=\"覆盖者/约束者\"，原为主宰宇宙秩序Rta的天神，后转为水神；与希腊Ouranos（乌拉诺斯）、波斯Ahura Mazda有印欧比较神话学上的同源讨论【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://wiki.tahlwyn.zone/content/wikipedia_en_top_maxi_2026-03/Varuna"
+        },
+        {
+          "w": "苏利耶",
+          "cn": "苏利耶",
+          "meaning": "本义\"太阳\"，来自词根svar（发光）；与希腊Helios、拉丁语Sol同属印欧太阳神词族【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/Surya"
+        },
+        {
+          "w": "梵",
+          "cn": "梵",
+          "meaning": "Brahman为中性名词\"宇宙实在/绝对者\"；Brahmā为男性化创世神，来自词根bṛh（增长/伟大）；三位一体中负责创造【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/Brahma-Hindu-god"
+        },
+        {
+          "w": "毗湿奴",
+          "cn": "毗湿奴",
+          "meaning": "词源或来自词根viś（遍及/遍入）=\"遍在者\"；吠陀中地位不高，史诗-往世书时代升至三主神之一【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/Vishnu"
+        },
+        {
+          "w": "湿婆",
+          "cn": "湿婆",
+          "meaning": "本义\"吉祥者/仁慈者\"（为对恐怖神Rudra的避讳式美称）；其更古老的名字Rudra意为\"咆哮者/怒吼者\"【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/Shiva-Hindu-deity"
+        },
+        {
+          "w": "如来",
+          "cn": "如来",
+          "meaning": "佛陀尊号之一；词源有争议：tathā（如是/真理）+gata（去）=\"如是来者\"或āgata（来）=\"如是去者\"，佛教传统二说并列【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/Tathagata"
+        },
+        {
+          "w": "薄伽梵",
+          "cn": "薄伽梵",
+          "meaning": "来自bhaga（福分/好运）+vant（具有）=\"有德者/有福者\"，为对神与成道者的通用尊称【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/Bhagavan"
+        },
+        {
+          "w": "古鲁",
+          "cn": "古鲁",
+          "meaning": "本义\"沉重/厚重者\"，引申为\"可敬的尊师\"；在印度教与佛教中指精神导师【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/guru-Hinduism"
+        }
+      ]
+    },
+    "title": {
+      "confidence": "通识·待核对",
+      "source": "第4章 印度：吠陀梵语、孔雀笈多及次大陆历代王朝（IN） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "瓦尔纳",
+          "cn": "瓦尔纳",
+          "meaning": "来自词根vṛ（覆盖/分类/选择），本义\"类别/颜色/外观\"；梨俱吠陀原人颂（10.90）称四瓦尔纳从原人口/臂/腿/足生出【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://vajiramandravi.com/quest-upsc-notes/varna-system/"
+        },
+        {
+          "w": "婆罗门",
+          "cn": "婆罗门",
+          "meaning": "来自Brahman（祈祷/梵）+ -aṇa（者）=\"掌握祈祷者/祭司\"，四瓦尔纳之首【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/Brahmin"
+        },
+        {
+          "w": "刹帝利",
+          "cn": "刹帝利",
+          "meaning": "来自kṣatra（统治权/权力）+\"者\"=\"握有权柄者\"，武士/王族等级【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/Kshatriya"
+        },
+        {
+          "w": "吠舍",
+          "cn": "吠舍",
+          "meaning": "来自viś（氏族/人民）=\"氏族成员/平民\"，农工商等级【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/Vaishya"
+        },
+        {
+          "w": "首陀罗",
+          "cn": "首陀罗",
+          "meaning": "词源不确定；四瓦尔纳最低级，从事劳役【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/Shudra"
+        },
+        {
+          "w": "罗阇",
+          "cn": "罗阇",
+          "meaning": "来自词根rāj（发光/统治）；与拉丁语rex、梵语rāj同源，属印欧*h₃reǵ-（直线统治）【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/raja-title"
+        },
+        {
+          "w": "僧伽",
+          "cn": "僧伽",
+          "meaning": "本义\"集合/共同体\"，指佛教僧团；亦为古代共和国（如释迦族Republic of Shakya）的政治组织名称【事实】",
+          "confidence": "通识·待核对",
+          "source": "https://www.britannica.com/topic/sangha-Buddhism"
+        }
+      ]
+    },
+    "placeStem": {
+      "confidence": "推测",
+      "source": "第4章 印度：吠陀梵语、孔雀笈多及次大陆历代王朝（IN） 地名译名切分",
+      "entries": [
+        {
+          "w": "印度",
+          "cn": "印度",
+          "meaning": "梵语本义\"河流/江河\"（泛指河流，后专指此河）；吠陀称Sapta Sindhava（七河之地）【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Indus-River"
+        },
+        {
+          "w": "华氏",
+          "cn": "华氏",
+          "meaning": "pāṭali（紫葳/喇叭花树Stereospermum suaveolens）+putra（儿子）=\"华氏子城\"；传统解释为\"pāṭali树之子\"（因该地多此树），巴利语作Pāṭaliputta【事实】",
+          "confidence": "推测",
+          "source": "https://onomastikon.org/civilizations/pataliputra"
+        },
+        {
+          "w": "塔克",
+          "cn": "塔克",
+          "meaning": "takṣa（斫/凿）+śilā（岩石）=\"凿石之城\"；另说为传说中Bharata之子Taksha所建城，以人名命地名；希腊人作Taxila【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.worldhistory.org/taxila/"
+        },
+        {
+          "w": "西拉",
+          "cn": "西拉",
+          "meaning": "takṣa（斫/凿）+śilā（岩石）=\"凿石之城\"；另说为传说中Bharata之子Taksha所建城，以人名命地名；希腊人作Taxila【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.worldhistory.org/taxila/"
+        },
+        {
+          "w": "曲女",
+          "cn": "曲女",
+          "meaning": "kanya（少女）+kubja（驼背）=\"驼背少女之城\"；源自传说：Vasu王百名女变驼背，属民间词源【民间词源】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Kanauj"
+        },
+        {
+          "w": "阿逾",
+          "cn": "阿逾",
+          "meaning": "a-（不）+yodhya（可征战的/可攻克的）=\"不可攻克之城\"，为Rama王都【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Ayodhya"
+        },
+        {
+          "w": "迦尸",
+          "cn": "迦尸",
+          "meaning": "Kashi意为\"光明/光辉\"；现名Varanasi据说来自Varanā与Asī两河交汇处（Varanasi=Varanā+Asī），属学术推测【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Varanasi"
+        },
+        {
+          "w": "普拉",
+          "cn": "普拉",
+          "meaning": "prayāga意为\"献祭之地/汇合处\"，指恒河-Yamuna-Sarasvati三河汇流处；今名Prayagraj为2018年官方改名【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Allahabad"
+        },
+        {
+          "w": "亚格",
+          "cn": "亚格",
+          "meaning": "prayāga意为\"献祭之地/汇合处\"，指恒河-Yamuna-Sarasvati三河汇流处；今名Prayagraj为2018年官方改名【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Allahabad"
+        },
+        {
+          "w": "桑奇",
+          "cn": "桑奇",
+          "meaning": "词源不确定；现代地名，古代佛塔地点在铭文中称Kakanaya或Kakanota【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Sanchi"
+        },
+        {
+          "w": "邬阇",
+          "cn": "邬阇",
+          "meaning": "ud-（向上）+jayin（征服）=\"战胜者之城\"，为旃陀罗笈多二世/超日王都城【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Ujjain"
+        },
+        {
+          "w": "衍那",
+          "cn": "衍那",
+          "meaning": "ud-（向上）+jayin（征服）=\"战胜者之城\"，为旃陀罗笈多二世/超日王都城【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Ujjain"
+        }
+      ]
+    },
+    "stateStem": {
+      "confidence": "推测",
+      "source": "第4章 印度：吠陀梵语、孔雀笈多及次大陆历代王朝（IN） 国号译名切分",
+      "entries": [
+        {
+          "w": "摩揭",
+          "cn": "摩揭",
+          "meaning": "部族名，词源不确定；或与maga（祭司）有关，属学术推测【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Magadha"
+        },
+        {
+          "w": "孔雀",
+          "cn": "孔雀",
+          "meaning": "来自创始氏族Moriya/Maurya；或与mayura（孔雀）有关（佛教传说称其祖先饲养孔雀），但Purana系统另说源自某母名Mura，主流观点认为氏族名先于孔雀联想【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.wisdomlib.org/names/maurya"
+        },
+        {
+          "w": "笈多",
+          "cn": "笈多",
+          "meaning": "氏族名Gupta，意为\"保护者/守护\"（来自词根gup守护），为王室名常用后缀【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Gupta-dynasty"
+        },
+        {
+          "w": "贵霜",
+          "cn": "贵霜",
+          "meaning": "部族名Kushana，源自中亚吐火罗语/伊朗语，非梵语词；Kanishka等王名亦非梵语构词【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Kushan-dynasty"
+        },
+        {
+          "w": "伐弹",
+          "cn": "伐弹",
+          "meaning": "vardhana意为\"增长者/培育者\"，为王室名后缀（如Harshavardhana）【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Harsha"
+        },
+        {
+          "w": "遮娄",
+          "cn": "遮娄",
+          "meaning": "氏族名，词源不确定；后世婆罗门文献虚构\"自火坛出生\"传说，属民间词源【民间词源】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Chalukya-dynasty"
+        },
+        {
+          "w": "朱罗",
+          "cn": "朱罗",
+          "meaning": "泰米尔地区古老部族名，达罗毗荼语底层，词源不确定；桑伽姆文学已见【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/place/Chola-dynasty"
+        },
+        {
+          "w": "印度",
+          "cn": "印度",
+          "meaning": "Sindhu梵语原义\"河流\"（专指印度河）；波斯人将s/h混淆作Hindu；希腊人转写为Indos；经拉丁语India进入欧洲语言【事实】",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/word/India"
+        }
+      ]
+    },
+    "deityStem": {
+      "confidence": "推测",
+      "source": "第4章 印度：吠陀梵语、孔雀笈多及次大陆历代王朝（IN） 神名译名切分",
+      "entries": [
+        {
+          "w": "因陀",
+          "cn": "因陀",
+          "meaning": "吠陀主神，雷神雨神；词源不确定，一说来自indu（小滴/雨滴），一说与印欧语系词根*en-（力量）有关；佛教中称Śakra（释伽罗/能）【学术推测】",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Indra"
+        },
+        {
+          "w": "阿耆",
+          "cn": "阿耆",
+          "meaning": "本义即\"火\"，来自词根ag（燃烧）；吠陀中为祭祀之火的人格化，地位仅次于因陀罗【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Agni"
+        },
+        {
+          "w": "伐楼",
+          "cn": "伐楼",
+          "meaning": "来自词根vṛ（覆盖/约束）=\"覆盖者/约束者\"，原为主宰宇宙秩序Rta的天神，后转为水神；与希腊Ouranos（乌拉诺斯）、波斯Ahura Mazda有印欧比较神话学上的同源讨论【学术推测】",
+          "confidence": "推测",
+          "source": "https://wiki.tahlwyn.zone/content/wikipedia_en_top_maxi_2026-03/Varuna"
+        },
+        {
+          "w": "苏利",
+          "cn": "苏利",
+          "meaning": "本义\"太阳\"，来自词根svar（发光）；与希腊Helios、拉丁语Sol同属印欧太阳神词族【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Surya"
+        },
+        {
+          "w": "毗湿",
+          "cn": "毗湿",
+          "meaning": "词源或来自词根viś（遍及/遍入）=\"遍在者\"；吠陀中地位不高，史诗-往世书时代升至三主神之一【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Vishnu"
+        },
+        {
+          "w": "湿婆",
+          "cn": "湿婆",
+          "meaning": "本义\"吉祥者/仁慈者\"（为对恐怖神Rudra的避讳式美称）；其更古老的名字Rudra意为\"咆哮者/怒吼者\"【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Shiva-Hindu-deity"
+        },
+        {
+          "w": "如来",
+          "cn": "如来",
+          "meaning": "佛陀尊号之一；词源有争议：tathā（如是/真理）+gata（去）=\"如是来者\"或āgata（来）=\"如是去者\"，佛教传统二说并列【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Tathagata"
+        },
+        {
+          "w": "薄伽",
+          "cn": "薄伽",
+          "meaning": "来自bhaga（福分/好运）+vant（具有）=\"有德者/有福者\"，为对神与成道者的通用尊称【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Bhagavan"
+        },
+        {
+          "w": "古鲁",
+          "cn": "古鲁",
+          "meaning": "本义\"沉重/厚重者\"，引申为\"可敬的尊师\"；在印度教与佛教中指精神导师【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/guru-Hinduism"
+        }
+      ]
+    },
+    "nameChar": {
+      "confidence": "推测",
+      "source": "第4章 印度：吠陀梵语、孔雀笈多及次大陆历代王朝（IN） 译名用字重组",
+      "entries": [
+        {
+          "w": "萨",
+          "cn": "萨",
+          "meaning": "samudra（海洋）+gupta（保护）=\"海护\"，喻其疆土如海【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Samudragupta"
+        },
+        {
+          "w": "母",
+          "cn": "母",
+          "meaning": "samudra（海洋）+gupta（保护）=\"海护\"，喻其疆土如海【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Samudragupta"
+        },
+        {
+          "w": "陀",
+          "cn": "陀",
+          "meaning": "samudra（海洋）+gupta（保护）=\"海护\"，喻其疆土如海【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Samudragupta"
+        },
+        {
+          "w": "罗",
+          "cn": "罗",
+          "meaning": "samudra（海洋）+gupta（保护）=\"海护\"，喻其疆土如海【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Samudragupta"
+        },
+        {
+          "w": "笈",
+          "cn": "笈",
+          "meaning": "samudra（海洋）+gupta（保护）=\"海护\"，喻其疆土如海【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Samudragupta"
+        },
+        {
+          "w": "多",
+          "cn": "多",
+          "meaning": "samudra（海洋）+gupta（保护）=\"海护\"，喻其疆土如海【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Samudragupta"
+        },
+        {
+          "w": "曷",
+          "cn": "曷",
+          "meaning": "harṣa（喜悦/欢喜）+vardhana（增长/提升）=\"喜增\"；\"戒日\"为意译【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Harsha"
+        },
+        {
+          "w": "利",
+          "cn": "利",
+          "meaning": "harṣa（喜悦/欢喜）+vardhana（增长/提升）=\"喜增\"；\"戒日\"为意译【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Harsha"
+        },
+        {
+          "w": "沙",
+          "cn": "沙",
+          "meaning": "harṣa（喜悦/欢喜）+vardhana（增长/提升）=\"喜增\"；\"戒日\"为意译【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Harsha"
+        },
+        {
+          "w": "伐",
+          "cn": "伐",
+          "meaning": "harṣa（喜悦/欢喜）+vardhana（增长/提升）=\"喜增\"；\"戒日\"为意译【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Harsha"
+        },
+        {
+          "w": "弹",
+          "cn": "弹",
+          "meaning": "harṣa（喜悦/欢喜）+vardhana（增长/提升）=\"喜增\"；\"戒日\"为意译【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Harsha"
+        },
+        {
+          "w": "那",
+          "cn": "那",
+          "meaning": "harṣa（喜悦/欢喜）+vardhana（增长/提升）=\"喜增\"；\"戒日\"为意译【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Harsha"
+        },
+        {
+          "w": "补",
+          "cn": "补",
+          "meaning": "词源不确定；一说来自pulaka（鬈发/颤动）+ishin（持有）=\"有鬈发者\"，属学术推测【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.wisdomlib.org/names/pulakeshin"
+        },
+        {
+          "w": "稽",
+          "cn": "稽",
+          "meaning": "词源不确定；一说来自pulaka（鬈发/颤动）+ishin（持有）=\"有鬈发者\"，属学术推测【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.wisdomlib.org/names/pulakeshin"
+        },
+        {
+          "w": "舍",
+          "cn": "舍",
+          "meaning": "词源不确定；一说来自pulaka（鬈发/颤动）+ishin（持有）=\"有鬈发者\"，属学术推测【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.wisdomlib.org/names/pulakeshin"
+        },
+        {
+          "w": "二",
+          "cn": "二",
+          "meaning": "词源不确定；一说来自pulaka（鬈发/颤动）+ishin（持有）=\"有鬈发者\"，属学术推测【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.wisdomlib.org/names/pulakeshin"
+        },
+        {
+          "w": "世",
+          "cn": "世",
+          "meaning": "词源不确定；一说来自pulaka（鬈发/颤动）+ishin（持有）=\"有鬈发者\"，属学术推测【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.wisdomlib.org/names/pulakeshin"
+        },
+        {
+          "w": "迦",
+          "cn": "迦",
+          "meaning": "词源不确定；贵霜王室名可能源自伊朗语/吐火罗语底层，非纯梵语构词【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Kanishka"
+        },
+        {
+          "w": "腻",
+          "cn": "腻",
+          "meaning": "词源不确定；贵霜王室名可能源自伊朗语/吐火罗语底层，非纯梵语构词【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Kanishka"
+        },
+        {
+          "w": "色",
+          "cn": "色",
+          "meaning": "词源不确定；贵霜王室名可能源自伊朗语/吐火罗语底层，非纯梵语构词【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/biography/Kanishka"
+        }
+      ]
+    },
+    "orgChar": {
+      "confidence": "推测",
+      "source": "第4章 印度：吠陀梵语、孔雀笈多及次大陆历代王朝（IN） 译名用字重组",
+      "entries": [
+        {
+          "w": "瓦",
+          "cn": "瓦",
+          "meaning": "来自词根vṛ（覆盖/分类/选择），本义\"类别/颜色/外观\"；梨俱吠陀原人颂（10.90）称四瓦尔纳从原人口/臂/腿/足生出【事实】",
+          "confidence": "推测",
+          "source": "https://vajiramandravi.com/quest-upsc-notes/varna-system/"
+        },
+        {
+          "w": "尔",
+          "cn": "尔",
+          "meaning": "来自词根vṛ（覆盖/分类/选择），本义\"类别/颜色/外观\"；梨俱吠陀原人颂（10.90）称四瓦尔纳从原人口/臂/腿/足生出【事实】",
+          "confidence": "推测",
+          "source": "https://vajiramandravi.com/quest-upsc-notes/varna-system/"
+        },
+        {
+          "w": "纳",
+          "cn": "纳",
+          "meaning": "来自词根vṛ（覆盖/分类/选择），本义\"类别/颜色/外观\"；梨俱吠陀原人颂（10.90）称四瓦尔纳从原人口/臂/腿/足生出【事实】",
+          "confidence": "推测",
+          "source": "https://vajiramandravi.com/quest-upsc-notes/varna-system/"
+        },
+        {
+          "w": "婆",
+          "cn": "婆",
+          "meaning": "来自Brahman（祈祷/梵）+ -aṇa（者）=\"掌握祈祷者/祭司\"，四瓦尔纳之首【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Brahmin"
+        },
+        {
+          "w": "罗",
+          "cn": "罗",
+          "meaning": "来自Brahman（祈祷/梵）+ -aṇa（者）=\"掌握祈祷者/祭司\"，四瓦尔纳之首【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Brahmin"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "来自Brahman（祈祷/梵）+ -aṇa（者）=\"掌握祈祷者/祭司\"，四瓦尔纳之首【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Brahmin"
+        },
+        {
+          "w": "刹",
+          "cn": "刹",
+          "meaning": "来自kṣatra（统治权/权力）+\"者\"=\"握有权柄者\"，武士/王族等级【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Kshatriya"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "来自kṣatra（统治权/权力）+\"者\"=\"握有权柄者\"，武士/王族等级【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Kshatriya"
+        },
+        {
+          "w": "利",
+          "cn": "利",
+          "meaning": "来自kṣatra（统治权/权力）+\"者\"=\"握有权柄者\"，武士/王族等级【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Kshatriya"
+        },
+        {
+          "w": "吠",
+          "cn": "吠",
+          "meaning": "来自viś（氏族/人民）=\"氏族成员/平民\"，农工商等级【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Vaishya"
+        },
+        {
+          "w": "舍",
+          "cn": "舍",
+          "meaning": "来自viś（氏族/人民）=\"氏族成员/平民\"，农工商等级【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Vaishya"
+        },
+        {
+          "w": "首",
+          "cn": "首",
+          "meaning": "词源不确定；四瓦尔纳最低级，从事劳役【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Shudra"
+        },
+        {
+          "w": "陀",
+          "cn": "陀",
+          "meaning": "词源不确定；四瓦尔纳最低级，从事劳役【学术推测】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/Shudra"
+        },
+        {
+          "w": "阇",
+          "cn": "阇",
+          "meaning": "来自词根rāj（发光/统治）；与拉丁语rex、梵语rāj同源，属印欧*h₃reǵ-（直线统治）【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/raja-title"
+        },
+        {
+          "w": "僧",
+          "cn": "僧",
+          "meaning": "本义\"集合/共同体\"，指佛教僧团；亦为古代共和国（如释迦族Republic of Shakya）的政治组织名称【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/sangha-Buddhism"
+        },
+        {
+          "w": "伽",
+          "cn": "伽",
+          "meaning": "本义\"集合/共同体\"，指佛教僧团；亦为古代共和国（如释迦族Republic of Shakya）的政治组织名称【事实】",
+          "confidence": "推测",
+          "source": "https://www.britannica.com/topic/sangha-Buddhism"
+        },
+        {
+          "w": "那烂",
+          "cn": "那烂",
+          "meaning": "那烂陀大精舍冠字（梵语\"无断/无施厌\"）",
+          "confidence": "史实",
+          "source": "那烂陀寺考古遗址；《大唐西域记》卷九"
+        },
+        {
+          "w": "超戒",
+          "cn": "超戒",
+          "meaning": "超戒寺（吠始罗）冠字，波罗王朝所建密教学府",
+          "confidence": "史实",
+          "source": "超戒寺遗址（今 Bihar Antichak）；藏文史料"
+        },
+        {
+          "w": "欧丹",
+          "cn": "欧丹",
+          "meaning": "欧丹多富梨（\"飞行\"大精舍）冠字",
+          "confidence": "史实",
+          "source": "比哈尔 Budhgaya 附近考古遗址；藏文《青史》"
+        },
+        {
+          "w": "祇",
+          "cn": "祇",
+          "meaning": "祇树给孤独园冠字（jetavana，祗多太子林）",
+          "confidence": "史实",
+          "source": "《杂阿含经》《大唐西域记》卷六"
+        },
+        {
+          "w": "鹿野",
+          "cn": "鹿野",
+          "meaning": "鹿野苑（释尊初转法轮处）冠字",
+          "confidence": "史实",
+          "source": "鹿野苑考古遗址；阿育王石柱"
+        },
+        {
+          "w": "婆罗",
+          "cn": "婆罗",
+          "meaning": "婆罗门学派/祭司团体冠字",
+          "confidence": "史实",
+          "source": "《政事论》及梵书（Brāhmaṇa）传统"
+        },
+        {
+          "w": "沙门",
+          "cn": "沙门",
+          "meaning": "沙门出家修道团（佛教、耆那教共用）冠字",
+          "confidence": "史实",
+          "source": "《阿含经》；阿育王石柱诏书"
+        },
+        {
+          "w": "耆那",
+          "cn": "耆那",
+          "meaning": "耆那教团（\"胜者\"之教）冠字",
+          "confidence": "史实",
+          "source": "耆那教根本经典（《阿agam经》）"
+        },
+        {
+          "w": "佛",
+          "cn": "佛",
+          "meaning": "佛教僧团冠字",
+          "confidence": "史实",
+          "source": "《根本说一切有部毗奈耶》"
+        },
+        {
+          "w": "象",
+          "cn": "象",
+          "meaning": "象军（象兵军团）冠字",
+          "confidence": "史实",
+          "source": "《政事论》军制章（hasti 象军）"
+        },
+        {
+          "w": "车",
+          "cn": "车",
+          "meaning": "车兵军团冠字",
+          "confidence": "史实",
+          "source": "《政事论》军制章（ratha 车军）"
+        },
+        {
+          "w": "马",
+          "cn": "马",
+          "meaning": "骑兵军团冠字",
+          "confidence": "史实",
+          "source": "《政事论》军制章（aśva 马军）"
+        },
+        {
+          "w": "步",
+          "cn": "步",
+          "meaning": "步兵军团冠字",
+          "confidence": "史实",
+          "source": "《政事论》军制章（patti 步兵）"
+        },
+        {
+          "w": "大",
+          "cn": "大",
+          "meaning": "大僧团/大会馆（mahā- 前缀）冠字",
+          "confidence": "史实",
+          "source": "铭文中 mahāśreṇī（大行会）、mahāvihāra"
+        },
+        {
+          "w": "商",
+          "cn": "商",
+          "meaning": "商队/商旅行会冠字",
+          "confidence": "史实",
+          "source": "Basarh 出土铭 sārthavāha-nigama"
+        },
+        {
+          "w": "织",
+          "cn": "织",
+          "meaning": "丝织工行会冠字（达沙浦罗丝织工）",
+          "confidence": "史实",
+          "source": "达沙浦罗（今 Mandsaur）碑，公元436年"
+        },
+        {
+          "w": "数论",
+          "cn": "数论",
+          "meaning": "数论学派（六见之一）冠字",
+          "confidence": "史实",
+          "source": "《数论颂》（Īśvarakṛṣṇa）"
+        },
+        {
+          "w": "正理",
+          "cn": "正理",
+          "meaning": "正理逻辑学派冠字",
+          "confidence": "史实",
+          "source": "《正理经》（Gautama）"
+        },
+        {
+          "w": "胜论",
+          "cn": "胜论",
+          "meaning": "胜论学派（句义论）冠字",
+          "confidence": "史实",
+          "source": "《胜论经》（Kaṇāda）"
+        },
+        {
+          "w": "弥曼差",
+          "cn": "弥曼差",
+          "meaning": "弥曼差祭祀学派冠字",
+          "confidence": "史实",
+          "source": "《弥曼差经》（Jaimini）"
+        },
+        {
+          "w": "吠檀多",
+          "cn": "吠檀多",
+          "meaning": "吠檀多（奥义书）学派冠字",
+          "confidence": "史实",
+          "source": "《梵经》（Bādarāyaṇa）"
+        },
+        {
+          "w": "圣",
+          "cn": "圣",
+          "meaning": "圣僧团/圣教团（ārya-）冠字",
+          "confidence": "史实",
+          "source": "佛典 āryasaṃgha（圣僧团）"
+        }
+      ]
+    },
+    "orgTail": {
+      "confidence": "推测",
+      "source": "中文组织通名（常见译法）",
+      "entries": [
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "堂",
+          "cn": "堂",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "僧伽",
+          "cn": "僧伽",
+          "meaning": "佛教/耆那教僧团通名（\"集合\"）",
+          "confidence": "史实",
+          "source": "《大事》（Mahāvastu）；Britannica: sangha"
+        },
+        {
+          "w": "精舍",
+          "cn": "精舍",
+          "meaning": "寺院精舍通名",
+          "confidence": "史实",
+          "source": "桑奇、那烂陀 vihāra 铭文"
+        },
+        {
+          "w": "伽蓝",
+          "cn": "伽蓝",
+          "meaning": "僧院（僧园）通名",
+          "confidence": "史实",
+          "source": "《洛阳伽蓝记》译源；佛典 saṅghārāma"
+        },
+        {
+          "w": "寺",
+          "cn": "寺",
+          "meaning": "寺院通名（汉译通用）",
+          "confidence": "史实",
+          "source": "那烂陀寺、超戒寺遗址"
+        },
+        {
+          "w": "园",
+          "cn": "园",
+          "meaning": "园林精舍通名（如祇园）",
+          "confidence": "史实",
+          "source": "jetavana anāthapiṇḍadasyārāma"
+        },
+        {
+          "w": "林",
+          "cn": "林",
+          "meaning": "道场林通名（如祇林、竹林）",
+          "confidence": "史实",
+          "source": "《阿含经》venuvana（竹林精舍）"
+        },
+        {
+          "w": "道院",
+          "cn": "道院",
+          "meaning": "印度教修道院/教团道场通名",
+          "confidence": "通识·待核对",
+          "source": "中古印度教 matha 制度（商羯罗以后文献）"
+        },
+        {
+          "w": "阿湿摩",
+          "cn": "阿湿摩",
+          "meaning": "修道林/师承学堂通名（古鲁居处）",
+          "confidence": "史实",
+          "source": "《歌者奥义书》guru-āśrama 传统"
+        },
+        {
+          "w": "行会",
+          "cn": "行会",
+          "meaning": "同行业者行会通名",
+          "confidence": "史实",
+          "source": "那西克碑、达沙浦罗碑；NCERT 早期印度商工行会"
+        },
+        {
+          "w": "行",
+          "cn": "行",
+          "meaning": "行会省称",
+          "confidence": "史实",
+          "source": "铭文 śreṇī、mahāśreṇī"
+        },
+        {
+          "w": "商队",
+          "cn": "商队",
+          "meaning": "远商商队通名",
+          "confidence": "史实",
+          "source": "Basarh/Vaishālī 铭文 sārthavāha"
+        },
+        {
+          "w": "军",
+          "cn": "军",
+          "meaning": "军队通名",
+          "confidence": "史实",
+          "source": "《政事论》bala；孔雀王朝 senā"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "部众/氏族军通名",
+          "confidence": "史实",
+          "source": "佛典 gaṇa（释迦族部）"
+        },
+        {
+          "w": "众",
+          "cn": "众",
+          "meaning": "部众通名",
+          "confidence": "史实",
+          "source": "《本生经》gaṇa"
+        },
+        {
+          "w": "学派",
+          "cn": "学派",
+          "meaning": "六派哲学学派通名（\"见\"）",
+          "confidence": "史实",
+          "source": "印度哲学六见 ṣaḍdarśana"
+        },
+        {
+          "w": "宗",
+          "cn": "系",
+          "meaning": "师承宗派通名",
+          "confidence": "通识·待核对",
+          "source": "中古 ācāra（行规传承）文献"
+        },
+        {
+          "w": "部派",
+          "cn": "部派",
+          "meaning": "佛教僧团部派通名（如上座部）",
+          "confidence": "史实",
+          "source": "《异部宗轮论》（部派分裂）"
+        },
+        {
+          "w": "共和国",
+          "cn": "共和国",
+          "meaning": "城邦共和国（如离车、释迦族）通名",
+          "confidence": "史实",
+          "source": "《政事论》；佛典 Vajji 联盟"
+        },
+        {
+          "w": "同盟",
+          "cn": "同盟",
+          "meaning": "部族同盟通名（瓦吉八族联盟）",
+          "confidence": "史实",
+          "source": "《长部》Mahāparinibbāna-sutta 跋耆同盟"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "团体通名",
+          "confidence": "通识·待核对",
+          "source": "佛典 varga（部团体）"
+        },
+        {
+          "w": "众会",
+          "cn": "众会",
+          "meaning": "王廷/僧团集会通名",
+          "confidence": "史实",
+          "source": "《政事论》pariṣad（大臣会议）"
+        }
+      ]
+    },
+    "deityTail": {
+      "confidence": "推测",
+      "source": "中文神号通名（常见译法）",
+      "entries": [
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "尊",
+          "cn": "尊",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "大神",
+          "cn": "大神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        }
+      ]
+    },
+    "stateForm": {
+      "confidence": "通识·待核对",
+      "source": "本章政体表",
+      "entries": [
+        {
+          "w": "王朝",
+          "cn": "王朝",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        }
+      ]
+    },
+    "itemChar": {
+      "confidence": "通识·待核对",
+      "source": "《往世书》cintāmaṇi（如愿宝珠）；《政事论》danta（象牙税）；《政事论》tāmra（铜）；《本生经》candana；桑奇雕刻；《本生经》maṇi（摩尼宝珠）；《梨俱吠陀》padma；孔雀印章；《梨俱吠陀》suvarṇa；阿育王金制品；《梨俱吠陀》vajra（因陀罗雷杵）；佛典 aguru（沉香）；佛典 nīla（青）；佛典 sphaṭika（水晶）；佛典 vaidūrya；《一切经音义》；佛典 śveta（白）；古典梵诗 bimba（频婆果）；孔雀时代银币 rūpyarūpa；孔雀王宫 cāmara（拂尘）；梵书 ayas（金属，后专铁）；梵文 lohita（红）；艺术史 indranīla（青玉）；阿育王碑；佛典 śaṅkha",
+      "entries": [
+        {
+          "w": "苏伐那",
+          "cn": "苏伐那",
+          "meaning": "金/金色材料字（\"苏伐那王国\"国名同源）",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》suvarṇa；阿育王金制品"
+        },
+        {
+          "w": "噜波",
+          "cn": "噜波",
+          "meaning": "银材料字（婆罗米钱币 rupiya 源）",
+          "confidence": "史实",
+          "source": "孔雀时代银币 rūpyarūpa"
+        },
+        {
+          "w": "怛罗",
+          "cn": "怛罗",
+          "meaning": "铜材料字",
+          "confidence": "史实",
+          "source": "《政事论》tāmra（铜）"
+        },
+        {
+          "w": "闍提",
+          "cn": "闍提",
+          "meaning": "铁/金属材料字",
+          "confidence": "史实",
+          "source": "梵书 ayas（金属，后专铁）"
+        },
+        {
+          "w": "梵",
+          "cn": "梵",
+          "meaning": "金刚/钻材料字（原义\"雷电/坚刚\"）",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》vajra（因陀罗雷杵）"
+        },
+        {
+          "w": "摩尼",
+          "cn": "摩尼",
+          "meaning": "宝珠/宝石材料字",
+          "confidence": "史实",
+          "source": "《本生经》maṇi（摩尼宝珠）"
+        },
+        {
+          "w": "吠琉璃",
+          "cn": "吠琉璃",
+          "meaning": "青琉璃/璧琉璃材料字",
+          "confidence": "史实",
+          "source": "佛典 vaidūrya；《一切经音义》"
+        },
+        {
+          "w": "窣波",
+          "cn": "窣波",
+          "meaning": "水晶/玻璃材料字",
+          "confidence": "通识·待核对",
+          "source": "佛典 sphaṭika（水晶）"
+        },
+        {
+          "w": "因陀",
+          "cn": "因陀",
+          "meaning": "帝释/天冠材料饰字",
+          "confidence": "通识·待核对",
+          "source": "艺术史 indranīla（青玉）"
+        },
+        {
+          "w": "旃檀",
+          "cn": "旃檀",
+          "meaning": "檀香木材料字",
+          "confidence": "史实",
+          "source": "《本生经》candana；桑奇雕刻"
+        },
+        {
+          "w": "阿庚",
+          "cn": "阿庚",
+          "meaning": "沉香/伽南材料字",
+          "confidence": "史实",
+          "source": "佛典 aguru（沉香）"
+        },
+        {
+          "w": "达檀",
+          "cn": "达檀",
+          "meaning": "象牙材料字（象钩用材）",
+          "confidence": "史实",
+          "source": "《政事论》danta（象牙税）"
+        },
+        {
+          "w": "莲",
+          "cn": "莲",
+          "meaning": "莲花饰字",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》padma；孔雀印章"
+        },
+        {
+          "w": "螺",
+          "cn": "螺",
+          "meaning": "白螺材料字",
+          "confidence": "史实",
+          "source": "阿育王碑；佛典 śaṅkha"
+        },
+        {
+          "w": "青",
+          "cn": "青",
+          "meaning": "青/蓝材料字",
+          "confidence": "史实",
+          "source": "佛典 nīla（青）"
+        },
+        {
+          "w": "红",
+          "cn": "红",
+          "meaning": "红材料字",
+          "confidence": "史实",
+          "source": "梵文 lohita（红）"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "白材料字（白螺、白莲）",
+          "confidence": "史实",
+          "source": "佛典 śveta（白）"
+        },
+        {
+          "w": "牛尾",
+          "cn": "牛尾",
+          "meaning": "牦牛尾拂材料字",
+          "confidence": "史实",
+          "source": "孔雀王宫 cāmara（拂尘）"
+        },
+        {
+          "w": "频婆",
+          "cn": "频婆",
+          "meaning": "频婆果红色字（口唇喻）",
+          "confidence": "通识·待核对",
+          "source": "古典梵诗 bimba（频婆果）"
+        },
+        {
+          "w": "如意",
+          "cn": "如意",
+          "meaning": "如意宝珠材料字（神话层）",
+          "confidence": "史实",
+          "source": "《往世书》cintāmaṇi（如愿宝珠）"
+        }
+      ]
+    },
+    "itemTail": {
+      "confidence": "史实",
+      "source": "《四分律》pātra（应量器）；《摩诃婆罗多》怖军 gadā 杖；《摩诃婆罗多》迦尔纳 kavaca；《政事论》aṅkuśa（象驭钩）；桑奇雕刻；《政事论》carma（皮盾）；《政事论》dhanurvidyā；《摩诃婆罗多》；《政事论》dhvaāja（军旗）；《政事论》śakti（矛）；《政事论》；《梨俱吠陀》；《政事论》；阿育王货币刻 khaḍga；《根本说一切有部毗奈耶》khakkhara；《梨俱吠陀》cakra；阿育王法轮；《梨俱吠陀》vajra；佛典金刚杵；佛塔 ghantā 供养；印度教-佛教念珠 mālā 传统；湿婆 ḍamaru 像；《舞论》；湿婆像 triśūla；往世书；王宫 cāmara 仪仗；苦行僧像 kamaṇḍalu；《政事论》；阿育王像 chatr（伞）；阿育王法鼓；《摩诃婆罗多》角鸣；鹿野苑阿育王法轮柱头",
+      "entries": [
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓器通名",
+          "confidence": "史实",
+          "source": "《政事论》dhanurvidyā；《摩诃婆罗多》"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭矢通名",
+          "confidence": "史实",
+          "source": "《政事论》；《梨俱吠陀》"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑/短刀通名",
+          "confidence": "史实",
+          "source": "《政事论》；阿育王货币刻 khaḍga"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "矛/投枪通名",
+          "confidence": "史实",
+          "source": "《政事论》śakti（矛）"
+        },
+        {
+          "w": "杵",
+          "cn": "杵",
+          "meaning": "棍棒/铁杵通名",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》怖军 gadā 杖"
+        },
+        {
+          "w": "轮",
+          "cn": "轮",
+          "meaning": "飞盘/法轮通名",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》cakra；阿育王法轮"
+        },
+        {
+          "w": "钩",
+          "cn": "钩",
+          "meaning": "象钩通名",
+          "confidence": "史实",
+          "source": "《政事论》aṅkuśa（象驭钩）；桑奇雕刻"
+        },
+        {
+          "w": "叉",
+          "cn": "叉",
+          "meaning": "三叉戟通名",
+          "confidence": "史实",
+          "source": "湿婆像 triśūla；往世书"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾牌通名",
+          "confidence": "史实",
+          "source": "《政事论》carma（皮盾）"
+        },
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "铠甲通名",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》迦尔纳 kavaca"
+        },
+        {
+          "w": "念珠",
+          "cn": "念珠",
+          "meaning": "念珠/数珠通名",
+          "confidence": "史实",
+          "source": "印度教-佛教念珠 mālā 传统"
+        },
+        {
+          "w": "法螺",
+          "cn": "法螺",
+          "meaning": "法螺通名",
+          "confidence": "史实",
+          "source": "阿育王法鼓；《摩诃婆罗多》角鸣"
+        },
+        {
+          "w": "法轮",
+          "cn": "法轮",
+          "meaning": "法轮通名",
+          "confidence": "史实",
+          "source": "鹿野苑阿育王法轮柱头"
+        },
+        {
+          "w": "金刚杵",
+          "cn": "金刚杵",
+          "meaning": "金刚杵通名（神话层，原为因陀罗永雷杵）",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》vajra；佛典金刚杵"
+        },
+        {
+          "w": "钵",
+          "cn": "钵",
+          "meaning": "乞食钵通名",
+          "confidence": "史实",
+          "source": "《四分律》pātra（应量器）"
+        },
+        {
+          "w": "锡杖",
+          "cn": "锡杖",
+          "meaning": "锡杖通名（比丘法器）",
+          "confidence": "史实",
+          "source": "《根本说一切有部毗奈耶》khakkhara"
+        },
+        {
+          "w": "净瓶",
+          "cn": "净瓶",
+          "meaning": "苦行僧水罐通名",
+          "confidence": "史实",
+          "source": "苦行僧像 kamaṇḍalu；《政事论》"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "法铃通名",
+          "confidence": "史实",
+          "source": "佛塔 ghantā 供养"
+        },
+        {
+          "w": "鼓",
+          "cn": "鼓",
+          "meaning": "手鼓通名（湿婆小鼓）",
+          "confidence": "史实",
+          "source": "湿婆 ḍamaru 像；《舞论》"
+        },
+        {
+          "w": "拂",
+          "cn": "拂",
+          "meaning": "拂尘/宝拂通名",
+          "confidence": "史实",
+          "source": "王宫 cāmara 仪仗"
+        },
+        {
+          "w": "伞盖",
+          "cn": "伞盖",
+          "meaning": "伞盖（王/佛仪）通名",
+          "confidence": "史实",
+          "source": "阿育王像 chatr（伞）"
+        },
+        {
+          "w": "幢",
+          "cn": "幢",
+          "meaning": "宝幢/军旗通名",
+          "confidence": "史实",
+          "source": "《政事论》dhvaāja（军旗）"
+        }
+      ]
+    },
+    "weaponChar": {
+      "confidence": "通识·待核对",
+      "source": "《往世书》viṣṇu 所持 Nandaka；《往世书》vāyavastra；《摩诃婆罗多》gadā-yuddha 杖斗篇；《摩诃婆罗多》nārāyaṇāstra；《摩诃婆罗多》《往世书》；《摩诃婆罗多》遊闲篇；《摩诃婆罗多》阿周那篇；《摩诃婆罗多》黑天 gadā；《政事论》aṅkuśa；《政事论》bhindipāla 兵器名；《政事论》tomara 兵器名；《政事论》；往世书 pāśa；《梨俱吠陀》因陀罗 vajra；《罗摩衍那》agnibāṇa；《罗摩衍那》《摩诃婆罗多》；《罗摩衍那》罗摩持 Śārṅga；《罗摩衍那》罗波那所持；《罗摩衍那》；往世书 pināka；古典梵文战役描写 āditya 复合；古典梵诗 candra- 复合兵器名；湿婆像 triśūla",
+      "entries": [
+        {
+          "w": "甘狄拔",
+          "cn": "甘狄拔",
+          "meaning": "阿周那神弓冠字（神话层）",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》阿周那篇"
+        },
+        {
+          "w": "苏达罗",
+          "cn": "苏达罗",
+          "meaning": "毗湿奴妙见神轮冠字（神话层）",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》《往世书》"
+        },
+        {
+          "w": "宾陀",
+          "cn": "宾陀",
+          "meaning": "湿婆神弓冠字（神话层）",
+          "confidence": "史实",
+          "source": "《罗摩衍那》；往世书 pināka"
+        },
+        {
+          "w": "僧诃",
+          "cn": "僧诃",
+          "meaning": "毗湿奴/罗摩神弓冠字（神话层）",
+          "confidence": "史实",
+          "source": "《罗摩衍那》罗摩持 Śārṅga"
+        },
+        {
+          "w": "难陀迦",
+          "cn": "难陀迦",
+          "meaning": "毗湿奴神剑冠字（神话层）",
+          "confidence": "史实",
+          "source": "《往世书》viṣṇu 所持 Nandaka"
+        },
+        {
+          "w": "俱摩陀",
+          "cn": "俱摩陀",
+          "meaning": "黑天铁杵冠字（神话层）",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》黑天 gadā"
+        },
+        {
+          "w": "兽主",
+          "cn": "兽主",
+          "meaning": "湿婆授阿周那之兽主法宝冠字（神话层）",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》遊闲篇"
+        },
+        {
+          "w": "梵",
+          "cn": "梵",
+          "meaning": "梵天法宝 Brahmāstra 冠字（神话层）",
+          "confidence": "史实",
+          "source": "《罗摩衍那》《摩诃婆罗多》"
+        },
+        {
+          "w": "因陀",
+          "cn": "因陀",
+          "meaning": "因陀罗雷法宝冠字（神话层）",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》因陀罗 vajra"
+        },
+        {
+          "w": "阿耆尼",
+          "cn": "阿耆尼",
+          "meaning": "阿耆尼火法宝冠字（神话层）",
+          "confidence": "史实",
+          "source": "《罗摩衍那》agnibāṇa"
+        },
+        {
+          "w": "伐楼那",
+          "cn": "伐楼那",
+          "meaning": "伐楼那水法宝/套索冠字（神话层）",
+          "confidence": "史实",
+          "source": "《政事论》；往世书 pāśa"
+        },
+        {
+          "w": "伐由",
+          "cn": "伐由",
+          "meaning": "伐由风法宝冠字（神话层）",
+          "confidence": "史实",
+          "source": "《往世书》vāyavastra"
+        },
+        {
+          "w": "那罗延",
+          "cn": "那罗延",
+          "meaning": "那罗延法宝冠字（神话层）",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》nārāyaṇāstra"
+        },
+        {
+          "w": "三叉",
+          "cn": "三叉",
+          "meaning": "湿婆三叉戟冠字（神话层）",
+          "confidence": "史实",
+          "source": "湿婆像 triśūla"
+        },
+        {
+          "w": "象钩",
+          "cn": "象钩",
+          "meaning": "驭象钩兵器冠字",
+          "confidence": "史实",
+          "source": "《政事论》aṅkuśa"
+        },
+        {
+          "w": "铁杖",
+          "cn": "铁杖",
+          "meaning": "铁棒（怖军杖）冠字",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》gadā-yuddha 杖斗篇"
+        },
+        {
+          "w": "梵首",
+          "cn": "梵首",
+          "meaning": "梵首法宝冠字（神话层）",
+          "confidence": "史实",
+          "source": "《罗摩衍那》罗波那所持"
+        },
+        {
+          "w": "月",
+          "cn": "月",
+          "meaning": "月箭冠字（喻光如月光）",
+          "confidence": "通识·待核对",
+          "source": "古典梵诗 candra- 复合兵器名"
+        },
+        {
+          "w": "日",
+          "cn": "日",
+          "meaning": "日箭冠字（喻焰如日）",
+          "confidence": "通识·待核对",
+          "source": "古典梵文战役描写 āditya 复合"
+        },
+        {
+          "w": "投枪",
+          "cn": "投枪",
+          "meaning": "投枪/标枪冠字",
+          "confidence": "通识·待核对",
+          "source": "《政事论》tomara 兵器名"
+        },
+        {
+          "w": "弹弓",
+          "cn": "弹弓",
+          "meaning": "重投索/弹弓冠字",
+          "confidence": "通识·待核对",
+          "source": "《政事论》bhindipāla 兵器名"
+        }
+      ]
+    },
+    "weaponTail": {
+      "confidence": "通识·待核对",
+      "source": "《往世书》sudarśana-cakra；《往世书》varuṇa-pāśa；《摩诃婆罗多》bāṇa；《摩诃婆罗多》gadā；《政事论》aṅkuśa；《政事论》carma；《政事论》dhanurvidyā；《政事论》tomara；《政事论》śakti；《政事论》śastra（利刃器）；《梨俱吠陀》asi；《梨俱吠陀》śara；《罗摩衍那》astrahāra 授法篇；湿婆像 triśūla；阿育王货币 khaḍga",
+      "entries": [
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓类尾缀",
+          "confidence": "史实",
+          "source": "《政事论》dhanurvidyā"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭类尾缀",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》bāṇa"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑类尾缀",
+          "confidence": "史实",
+          "source": "阿育王货币 khaḍga"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "矛类尾缀",
+          "confidence": "史实",
+          "source": "《政事论》śakti"
+        },
+        {
+          "w": "枪",
+          "cn": "枪",
+          "meaning": "投枪尾缀",
+          "confidence": "通识·待核对",
+          "source": "《政事论》tomara"
+        },
+        {
+          "w": "杵",
+          "cn": "杵",
+          "meaning": "铁棒尾缀",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》gadā"
+        },
+        {
+          "w": "轮",
+          "cn": "轮",
+          "meaning": "飞盘尾缀",
+          "confidence": "史实",
+          "source": "《往世书》sudarśana-cakra"
+        },
+        {
+          "w": "叉",
+          "cn": "叉",
+          "meaning": "三叉戟尾缀",
+          "confidence": "史实",
+          "source": "湿婆像 triśūla"
+        },
+        {
+          "w": "钩",
+          "cn": "钩",
+          "meaning": "象钩尾缀",
+          "confidence": "史实",
+          "source": "《政事论》aṅkuśa"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾尾缀",
+          "confidence": "史实",
+          "source": "《政事论》carma"
+        },
+        {
+          "w": "索",
+          "cn": "索",
+          "meaning": "套索尾缀（伐楼那/教法）",
+          "confidence": "史实",
+          "source": "《往世书》varuṇa-pāśa"
+        },
+        {
+          "w": "法宝",
+          "cn": "法宝",
+          "meaning": "天神法宝尾缀（颂咒而发）",
+          "confidence": "史实",
+          "source": "《罗摩衍那》astrahāra 授法篇"
+        },
+        {
+          "w": "兵刃",
+          "cn": "兵刃",
+          "meaning": "常规兵刃尾缀（对神咒法宝 astra）",
+          "confidence": "史实",
+          "source": "《政事论》śastra（利刃器）"
+        },
+        {
+          "w": "箭支",
+          "cn": "箭支",
+          "meaning": "箭矢尾缀",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》śara"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "短刀尾缀（asi 原义\"祭刀\"）",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》asi"
+        }
+      ]
+    },
+    "armorChar": {
+      "confidence": "通识·待核对",
+      "source": "《摩诃婆罗多》迦尔纳自乳生 kavaca；《政事论》charma（革盾/革甲）；南印度战象披犀革记载；南印度王朝 -varman 后缀；本义甲；古印度革甲用牛皮；史诗 aṅgada 臂饰；史诗 hema-kavaca（金甲）；史诗 jaṅghā 护胫；史诗 loha-kavaca；史诗 rūpya 饰甲；史诗 vakṣa-sthala 护胸；史诗 śiras-tra 首铠；贵霜-笈多遗址甲片；丝绸之路链甲；迦尔纳 kavaca 神话",
+      "entries": [
+        {
+          "w": "迦",
+          "cn": "迦",
+          "meaning": "铠甲冠字（\"裹身者\"）",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》迦尔纳自乳生 kavaca"
+        },
+        {
+          "w": "跋摩",
+          "cn": "跋摩",
+          "meaning": "甲胄冠字（亦作王名后缀）",
+          "confidence": "史实",
+          "source": "南印度王朝 -varman 后缀；本义甲"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金甲冠字",
+          "confidence": "通识·待核对",
+          "source": "史诗 hema-kavaca（金甲）"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "银甲冠字",
+          "confidence": "通识·待核对",
+          "source": "史诗 rūpya 饰甲"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁甲冠字",
+          "confidence": "通识·待核对",
+          "source": "史诗 loha-kavaca"
+        },
+        {
+          "w": "皮",
+          "cn": "皮",
+          "meaning": "皮甲冠字",
+          "confidence": "史实",
+          "source": "《政事论》charma（革盾/革甲）"
+        },
+        {
+          "w": "牛",
+          "cn": "牛",
+          "meaning": "牛革甲冠字",
+          "confidence": "通识·待核对",
+          "source": "古印度革甲用牛皮"
+        },
+        {
+          "w": "犀",
+          "cn": "犀",
+          "meaning": "犀革甲冠字（南印度）",
+          "confidence": "通识·待核对",
+          "source": "南印度战象披犀革记载"
+        },
+        {
+          "w": "锁",
+          "cn": "链条",
+          "meaning": "锁子连环甲冠字（丝路传入层）",
+          "confidence": "通识·待核对",
+          "source": "贵霜-笈多遗址甲片；丝绸之路链甲"
+        },
+        {
+          "w": "首",
+          "cn": "首",
+          "meaning": "首铠/头盔冠字",
+          "confidence": "通识·待核对",
+          "source": "史诗 śiras-tra 首铠"
+        },
+        {
+          "w": "胸",
+          "cn": "胸",
+          "meaning": "胸甲冠字",
+          "confidence": "通识·待核对",
+          "source": "史诗 vakṣa-sthala 护胸"
+        },
+        {
+          "w": "臂",
+          "cn": "臂",
+          "meaning": "臂甲/臂环冠字",
+          "confidence": "通识·待核对",
+          "source": "史诗 aṅgada 臂饰"
+        },
+        {
+          "w": "胫",
+          "cn": "胫",
+          "meaning": "胫甲冠字",
+          "confidence": "通识·待核对",
+          "source": "史诗 jaṅghā 护胫"
+        },
+        {
+          "w": "金钢",
+          "cn": "金",
+          "meaning": "金刚不坏甲冠字（神话层）",
+          "confidence": "史实",
+          "source": "迦尔纳 kavaca 神话"
+        }
+      ]
+    },
+    "armorTail": {
+      "confidence": "通识·待核对",
+      "source": "-varman 本义甲；《摩诃婆罗多》kavaca；《政事论》carma；《政事论》charma；史诗 aṅgada；史诗护胫；史诗护胸描写；笈多时期币像头盔；笈多雕刻甲片作鳞式",
+      "entries": [
+        {
+          "w": "铠",
+          "cn": "铠",
+          "meaning": "铠甲通名",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》kavaca"
+        },
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "甲胄通名",
+          "confidence": "史实",
+          "source": "-varman 本义甲"
+        },
+        {
+          "w": "盔",
+          "cn": "盔",
+          "meaning": "头盔通名",
+          "confidence": "通识·待核对",
+          "source": "笈多时期币像头盔"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾牌通名",
+          "confidence": "史实",
+          "source": "《政事论》carma"
+        },
+        {
+          "w": "胸甲",
+          "cn": "胸甲",
+          "meaning": "胸甲通名",
+          "confidence": "通识·待核对",
+          "source": "史诗护胸描写"
+        },
+        {
+          "w": "臂甲",
+          "cn": "臂甲",
+          "meaning": "臂甲通名",
+          "confidence": "通识·待核对",
+          "source": "史诗 aṅgada"
+        },
+        {
+          "w": "胫甲",
+          "cn": "胫甲",
+          "meaning": "胫甲通名",
+          "confidence": "通识·待核对",
+          "source": "史诗护胫"
+        },
+        {
+          "w": "革",
+          "cn": "革",
+          "meaning": "革甲通名",
+          "confidence": "史实",
+          "source": "《政事论》charma"
+        },
+        {
+          "w": "鳞",
+          "cn": "鳞",
+          "meaning": "鳞甲通名（证据薄，存疑）",
+          "confidence": "通识·待核对",
+          "source": "笈多雕刻甲片作鳞式"
+        }
+      ]
+    },
+    "charmChar": {
+      "confidence": "通识·待核对",
+      "source": "《往世书》cintāmaṇi；《政事论》dhvaāja；《梨俱吠陀》vajra；密教法器；佛典；佛典 aguru；佛典 candana；佛典 cintāmaṇi；佛典 deva- 复合；佛典 dharma- 复合法器；佛典 dīpa（燃灯）；佛典 jaya-dhvaāja；佛典 nīla（青）；佛典 ratna- 复合；佛典 śveta-śaṅkha；佛典七宝 vaidūrya；佛教莲花座；密教 rakta 法器；王宫仪仗 cāmara；阿育王伞盖仪；阿育王金供养",
+      "entries": [
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "法器冠字",
+          "confidence": "史实",
+          "source": "佛典 dharma- 复合法器"
+        },
+        {
+          "w": "佛",
+          "cn": "佛",
+          "meaning": "佛教法器冠字",
+          "confidence": "史实",
+          "source": "佛典"
+        },
+        {
+          "w": "金刚",
+          "cn": "金刚",
+          "meaning": "金刚法器冠字（坚刚不坏义）",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》vajra；密教法器"
+        },
+        {
+          "w": "摩尼",
+          "cn": "摩尼",
+          "meaning": "宝珠法器冠字",
+          "confidence": "史实",
+          "source": "佛典 cintāmaṇi"
+        },
+        {
+          "w": "吠琉璃",
+          "cn": "吠琉璃",
+          "meaning": "琉璃法器冠字",
+          "confidence": "史实",
+          "source": "佛典七宝 vaidūrya"
+        },
+        {
+          "w": "莲",
+          "cn": "莲",
+          "meaning": "莲花法器冠字",
+          "confidence": "史实",
+          "source": "佛教莲花座"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "白法螺/白莲冠字",
+          "confidence": "史实",
+          "source": "佛典 śveta-śaṅkha"
+        },
+        {
+          "w": "青",
+          "cn": "青",
+          "meaning": "青护法/青珠冠字",
+          "confidence": "史实",
+          "source": "佛典 nīla（青）"
+        },
+        {
+          "w": "红",
+          "cn": "红",
+          "meaning": "红珠/红花冠字",
+          "confidence": "通识·待核对",
+          "source": "密教 rakta 法器"
+        },
+        {
+          "w": "旃檀",
+          "cn": "旃檀",
+          "meaning": "檀香法器冠字",
+          "confidence": "史实",
+          "source": "佛典 candana"
+        },
+        {
+          "w": "阿庚",
+          "cn": "阿庚",
+          "meaning": "沉香法器冠字",
+          "confidence": "史实",
+          "source": "佛典 aguru"
+        },
+        {
+          "w": "牛尾",
+          "cn": "牛尾",
+          "meaning": "宝拂冠字",
+          "confidence": "史实",
+          "source": "王宫仪仗 cāmara"
+        },
+        {
+          "w": "宝",
+          "cn": "宝",
+          "meaning": "宝盖/宝幢冠字",
+          "confidence": "史实",
+          "source": "佛典 ratna- 复合"
+        },
+        {
+          "w": "天",
+          "cn": "天",
+          "meaning": "天冠/天宝冠字",
+          "confidence": "史实",
+          "source": "佛典 deva- 复合"
+        },
+        {
+          "w": "胜",
+          "cn": "胜",
+          "meaning": "胜利幢冠字",
+          "confidence": "史实",
+          "source": "佛典 jaya-dhvaāja"
+        },
+        {
+          "w": "如意",
+          "cn": "如意",
+          "meaning": "如意宝珠冠字（神话层）",
+          "confidence": "史实",
+          "source": "《往世书》cintāmaṇi"
+        },
+        {
+          "w": "伞",
+          "cn": "伞",
+          "meaning": "宝伞冠字",
+          "confidence": "史实",
+          "source": "阿育王伞盖仪"
+        },
+        {
+          "w": "幢",
+          "cn": "幢",
+          "meaning": "宝幢冠字",
+          "confidence": "史实",
+          "source": "《政事论》dhvaāja"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金法器冠字",
+          "confidence": "史实",
+          "source": "阿育王金供养"
+        },
+        {
+          "w": "灯",
+          "cn": "灯",
+          "meaning": "灯明法器冠字",
+          "confidence": "史实",
+          "source": "佛典 dīpa（燃灯）"
+        }
+      ]
+    },
+    "charmTail": {
+      "confidence": "通识·待核对",
+      "source": "《政事论》dhvaāja；《梨俱吠陀》vajra；《舞论》；密教 mudrā；伐楼那/密教 pāśa；佛典 dhūpa（涂香/烧香）；佛典 dīpa；佛典 maṇi；佛塔 ghantā；佛教莲花座 pīṭha；印度教 kalaśa（满瓶）；印度教-佛教 mālā 传统；密教 aṅkuśa 持物；律藏 khakkhara；律藏 pātra；湿婆 ḍamaru；王宫仪仗；苦行僧像；阿育王仪；阿育王；《摩诃婆罗多》；鹿野苑法轮柱头",
+      "entries": [
+        {
+          "w": "念珠",
+          "cn": "念珠",
+          "meaning": "数珠尾缀",
+          "confidence": "史实",
+          "source": "印度教-佛教 mālā 传统"
+        },
+        {
+          "w": "法螺",
+          "cn": "法螺",
+          "meaning": "法螺尾缀",
+          "confidence": "史实",
+          "source": "阿育王；《摩诃婆罗多》"
+        },
+        {
+          "w": "法轮",
+          "cn": "法轮",
+          "meaning": "法轮尾缀",
+          "confidence": "史实",
+          "source": "鹿野苑法轮柱头"
+        },
+        {
+          "w": "金刚杵",
+          "cn": "金刚杵",
+          "meaning": "金刚杵尾缀",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》vajra"
+        },
+        {
+          "w": "钵",
+          "cn": "钵",
+          "meaning": "乞食钵尾缀",
+          "confidence": "史实",
+          "source": "律藏 pātra"
+        },
+        {
+          "w": "锡杖",
+          "cn": "锡杖",
+          "meaning": "锡杖尾缀",
+          "confidence": "史实",
+          "source": "律藏 khakkhara"
+        },
+        {
+          "w": "净瓶",
+          "cn": "净瓶",
+          "meaning": "水罐尾缀",
+          "confidence": "史实",
+          "source": "苦行僧像"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "法铃尾缀",
+          "confidence": "史实",
+          "source": "佛塔 ghantā"
+        },
+        {
+          "w": "鼓",
+          "cn": "鼓",
+          "meaning": "手鼓尾缀",
+          "confidence": "史实",
+          "source": "湿婆 ḍamaru"
+        },
+        {
+          "w": "拂",
+          "cn": "拂",
+          "meaning": "宝拂尾缀",
+          "confidence": "史实",
+          "source": "王宫仪仗"
+        },
+        {
+          "w": "伞盖",
+          "cn": "伞盖",
+          "meaning": "伞盖尾缀",
+          "confidence": "史实",
+          "source": "阿育王仪"
+        },
+        {
+          "w": "宝幢",
+          "cn": "宝幢",
+          "meaning": "宝幢尾缀",
+          "confidence": "史实",
+          "source": "《政事论》dhvaāja"
+        },
+        {
+          "w": "手印",
+          "cn": "手印",
+          "meaning": "手印（仪轨身印）尾缀",
+          "confidence": "史实",
+          "source": "《舞论》；密教 mudrā"
+        },
+        {
+          "w": "宝珠",
+          "cn": "宝珠",
+          "meaning": "宝珠尾缀",
+          "confidence": "史实",
+          "source": "佛典 maṇi"
+        },
+        {
+          "w": "香炉",
+          "cn": "香炉",
+          "meaning": "香炉尾缀",
+          "confidence": "通识·待核对",
+          "source": "佛典 dhūpa（涂香/烧香）"
+        },
+        {
+          "w": "灯",
+          "cn": "灯",
+          "meaning": "灯明尾缀",
+          "confidence": "史实",
+          "source": "佛典 dīpa"
+        },
+        {
+          "w": "座",
+          "cn": "座",
+          "meaning": "法座/莲座尾缀",
+          "confidence": "史实",
+          "source": "佛教莲花座 pīṭha"
+        },
+        {
+          "w": "索",
+          "cn": "索",
+          "meaning": "金刚索尾缀",
+          "confidence": "史实",
+          "source": "伐楼那/密教 pāśa"
+        },
+        {
+          "w": "钩",
+          "cn": "钩",
+          "meaning": "教法钩尾缀",
+          "confidence": "通识·待核对",
+          "source": "密教 aṅkuśa 持物"
+        },
+        {
+          "w": "瓶",
+          "cn": "瓶",
+          "meaning": "宝瓶/吉祥瓶尾缀",
+          "confidence": "史实",
+          "source": "印度教 kalaśa（满瓶）"
+        }
+      ]
+    },
+    "skillChar": {
+      "confidence": "史实",
+      "source": "《大智度论》dhāraṇī；《妙闻本集》Suśruta（外科）；《政事论》dhanurveda；《梨俱吠陀》mantra；《梨俱吠陀》tapas；奥义书；《梨俱吠陀》yajña；《瑜伽经》2.29 八支；《瑜伽经》dhyāna；佛；《瑜伽经》dhāraṇā；《瑜伽经》niyama；《瑜伽经》pratyāhāra；《瑜伽经》samādhi；《瑜伽经》siddhi（神通成就）；《瑜伽经》yama；《瑜伽经》āsana；《瑜伽经》（Patañjali）；《舞论》Nāṭya-śāstra；《舞论》saṃgīta；《诗庄严论》Kāvya-śāstra；《遮罗迦本集》Caraka；《阿含经》smṛti；佛典 vidyā（明）；梵书 Śrauta-sūtra homa；泰米尔桑伽姆文学；喀拉拉武术；诸 Śāstra（政事论、舞论）",
+      "entries": [
+        {
+          "w": "禅",
+          "cn": "禅",
+          "meaning": "禅那/静虑冠字",
+          "confidence": "史实",
+          "source": "《瑜伽经》dhyāna；佛"
+        },
+        {
+          "w": "瑜",
+          "cn": "瑜",
+          "meaning": "瑜伽冠字",
+          "confidence": "史实",
+          "source": "《瑜伽经》（Patañjali）"
+        },
+        {
+          "w": "调息",
+          "cn": "调息",
+          "meaning": "调息法冠字",
+          "confidence": "史实",
+          "source": "《瑜伽经》2.29 八支"
+        },
+        {
+          "w": "坐",
+          "cn": "坐",
+          "meaning": "坐法/体位冠字",
+          "confidence": "史实",
+          "source": "《瑜伽经》āsana"
+        },
+        {
+          "w": "执",
+          "cn": "执",
+          "meaning": "执持/凝神冠字",
+          "confidence": "史实",
+          "source": "《瑜伽经》dhāraṇā"
+        },
+        {
+          "w": "等",
+          "cn": "等",
+          "meaning": "等持/三摩地冠字",
+          "confidence": "史实",
+          "source": "《瑜伽经》samādhi"
+        },
+        {
+          "w": "摄",
+          "cn": "摄",
+          "meaning": "摄根/返根冠字",
+          "confidence": "史实",
+          "source": "《瑜伽经》pratyāhāra"
+        },
+        {
+          "w": "禁",
+          "cn": "禁",
+          "meaning": "禁制（外律）冠字",
+          "confidence": "史实",
+          "source": "《瑜伽经》yama"
+        },
+        {
+          "w": "劝",
+          "cn": "劝",
+          "meaning": "劝制（内律）冠字",
+          "confidence": "史实",
+          "source": "《瑜伽经》niyama"
+        },
+        {
+          "w": "苦行",
+          "cn": "苦行",
+          "meaning": "苦行/热修冠字",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》tapas；奥义书"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "吠陀祭祀冠字",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》yajña"
+        },
+        {
+          "w": "火祭",
+          "cn": "火祭",
+          "meaning": "火供冠字",
+          "confidence": "史实",
+          "source": "梵书 Śrauta-sūtra homa"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "真言/咒语冠字",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》mantra"
+        },
+        {
+          "w": "陀罗尼",
+          "cn": "陀罗尼",
+          "meaning": "总持咒冠字",
+          "confidence": "史实",
+          "source": "《大智度论》dhāraṇī"
+        },
+        {
+          "w": "射",
+          "cn": "射",
+          "meaning": "射术冠字",
+          "confidence": "史实",
+          "source": "《政事论》dhanurveda"
+        },
+        {
+          "w": "医",
+          "cn": "医",
+          "meaning": "寿命医方冠字",
+          "confidence": "史实",
+          "source": "《遮罗迦本集》Caraka"
+        },
+        {
+          "w": "针",
+          "cn": "针",
+          "meaning": "外科学/针拨冠字",
+          "confidence": "史实",
+          "source": "《妙闻本集》Suśruta（外科）"
+        },
+        {
+          "w": "拳",
+          "cn": "拳",
+          "meaning": "南印搏技冠字",
+          "confidence": "史实",
+          "source": "泰米尔桑伽姆文学；喀拉拉武术"
+        },
+        {
+          "w": "舞",
+          "cn": "舞",
+          "meaning": "戏剧/舞蹈冠字",
+          "confidence": "史实",
+          "source": "《舞论》Nāṭya-śāstra"
+        },
+        {
+          "w": "乐",
+          "cn": "乐",
+          "meaning": "乐律冠字",
+          "confidence": "史实",
+          "source": "《舞论》saṃgīta"
+        },
+        {
+          "w": "论",
+          "cn": "论",
+          "meaning": "论/学冠字",
+          "confidence": "史实",
+          "source": "诸 Śāstra（政事论、舞论）"
+        },
+        {
+          "w": "明",
+          "cn": "明",
+          "meaning": "明/学问冠字",
+          "confidence": "史实",
+          "source": "佛典 vidyā（明）"
+        },
+        {
+          "w": "通",
+          "cn": "通",
+          "meaning": "神通/成就冠字",
+          "confidence": "史实",
+          "source": "《瑜伽经》siddhi（神通成就）"
+        },
+        {
+          "w": "念",
+          "cn": "念",
+          "meaning": "念住/追忆冠字",
+          "confidence": "史实",
+          "source": "《阿含经》smṛti"
+        },
+        {
+          "w": "诗",
+          "cn": "诗",
+          "meaning": "诗学冠字",
+          "confidence": "史实",
+          "source": "《诗庄严论》Kāvya-śāstra"
+        }
+      ]
+    },
+    "skillTail": {
+      "confidence": "通识·待核对",
+      "source": "vidyā（明术）；《政事论》dhanurveda；《梨俱吠陀》；《梨俱吠陀》mantra；《瑜伽经》；《瑜伽经》Sūtra；《瑜伽经》prāṇāyāma；《瑜伽经》siddhi；《瑜伽经》āsana；《舞论》；《遮罗迦本集》；佛 dhyāna；佛 dhyāna-samādhi；佛典；佛典 vidyā；印度 kalā（技艺）；印度教 pūjā；密教 mantra；梵书 homa；泰米尔 payattu（搏）；诸 Śāstra",
+      "entries": [
+        {
+          "w": "瑜伽",
+          "cn": "瑜伽",
+          "meaning": "瑜伽尾缀",
+          "confidence": "史实",
+          "source": "《瑜伽经》"
+        },
+        {
+          "w": "定",
+          "cn": "定",
+          "meaning": "禅定尾缀",
+          "confidence": "史实",
+          "source": "佛 dhyāna-samādhi"
+        },
+        {
+          "w": "那",
+          "cn": "那",
+          "meaning": "禅那尾缀",
+          "confidence": "史实",
+          "source": "佛 dhyāna"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "法门尾缀",
+          "confidence": "史实",
+          "source": "佛典"
+        },
+        {
+          "w": "论",
+          "cn": "论",
+          "meaning": "论尾缀",
+          "confidence": "史实",
+          "source": "诸 Śāstra"
+        },
+        {
+          "w": "经",
+          "cn": "经",
+          "meaning": "经典尾缀",
+          "confidence": "史实",
+          "source": "《瑜伽经》Sūtra"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "咒语尾缀",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》mantra"
+        },
+        {
+          "w": "真言",
+          "cn": "真言",
+          "meaning": "真言尾缀",
+          "confidence": "史实",
+          "source": "密教 mantra"
+        },
+        {
+          "w": "祭祀",
+          "cn": "祭祀",
+          "meaning": "祭祀尾缀",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》"
+        },
+        {
+          "w": "火供",
+          "cn": "火供",
+          "meaning": "火供尾缀",
+          "confidence": "史实",
+          "source": "梵书 homa"
+        },
+        {
+          "w": "射术",
+          "cn": "射术",
+          "meaning": "射术尾缀",
+          "confidence": "史实",
+          "source": "《政事论》dhanurveda"
+        },
+        {
+          "w": "医方",
+          "cn": "医方",
+          "meaning": "医方尾缀",
+          "confidence": "史实",
+          "source": "《遮罗迦本集》"
+        },
+        {
+          "w": "术",
+          "cn": "术",
+          "meaning": "术尾缀",
+          "confidence": "史实",
+          "source": "vidyā（明术）"
+        },
+        {
+          "w": "艺",
+          "cn": "艺",
+          "meaning": "百艺尾缀",
+          "confidence": "史实",
+          "source": "印度 kalā（技艺）"
+        },
+        {
+          "w": "学",
+          "cn": "学",
+          "meaning": "学尾缀",
+          "confidence": "史实",
+          "source": "佛典 vidyā"
+        },
+        {
+          "w": "舞",
+          "cn": "舞",
+          "meaning": "舞蹈尾缀",
+          "confidence": "史实",
+          "source": "《舞论》"
+        },
+        {
+          "w": "曲",
+          "cn": "曲",
+          "meaning": "乐曲尾缀",
+          "confidence": "史实",
+          "source": "《舞论》"
+        },
+        {
+          "w": "搏",
+          "cn": "搏",
+          "meaning": "搏击尾缀（南印）",
+          "confidence": "通识·待核对",
+          "source": "泰米尔 payattu（搏）"
+        },
+        {
+          "w": "坐",
+          "cn": "坐",
+          "meaning": "坐法尾缀",
+          "confidence": "史实",
+          "source": "《瑜伽经》āsana"
+        },
+        {
+          "w": "息",
+          "cn": "息",
+          "meaning": "调息尾缀",
+          "confidence": "史实",
+          "source": "《瑜伽经》prāṇāyāma"
+        },
+        {
+          "w": "通",
+          "cn": "通",
+          "meaning": "神通尾缀",
+          "confidence": "史实",
+          "source": "《瑜伽经》siddhi"
+        },
+        {
+          "w": "成就",
+          "cn": "成就",
+          "meaning": "成就尾缀",
+          "confidence": "史实",
+          "source": "《瑜伽经》"
+        },
+        {
+          "w": "仪",
+          "cn": "仪",
+          "meaning": "供养仪轨尾缀",
+          "confidence": "通识·待核对",
+          "source": "印度教 pūjā"
+        },
+        {
+          "w": "礼",
+          "cn": "礼",
+          "meaning": "礼拜尾缀",
+          "confidence": "通识·待核对",
+          "source": "印度教 pūjā"
+        }
+      ]
+    },
+    "monsterStem": {
+      "confidence": "通识·待核对",
+      "source": "《僵伽史诗》Vetāla 故事；《往世书》Kāliya 龙；《往世书》bhūta（湿迦部属鬼）；《往世书》daitya（底提之子）；《往世书》dānava；《往世书》kiṃnara；佛典八部众；《往世书》nāginī；《摩诃婆罗多》《本生经》；佛典八部众；《摩诃婆罗多》；佛典八部众；《政事论》；佛典 paiśāca；《本生经》僧伽罗传说；《本生经》；桑奇药叉浮雕；佛典八部众；《梨俱吠陀》ahi（蛇）；《梨俱吠陀》apsaras；《往世书》；《梨俱吠陀》asura；佛典八部众；《梨俱吠陀》deva；佛典八部众；《梨俱吠陀》gandharva；佛典八部众；《梨俱吠陀》sarpa；《梨俱吠陀》suparṇa；《梨俱吠陀》因陀罗斩 Vṛtra；《罗摩衍那》罗波那；《本生经》；《阿含经》preta；《饿鬼事经》；佛典 Kumbhāṇḍa 八部眷属；佛典八部众；佛典龙众；同 Garuḍa；桑奇、巴尔胡特 Yakṣī 浮雕",
+      "entries": [
+        {
+          "w": "那迦",
+          "cn": "那迦",
+          "meaning": "龙蛇族语素（神话层，住地下龙宫）",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》《本生经》；佛典八部众"
+        },
+        {
+          "w": "娜吉",
+          "cn": "娜吉",
+          "meaning": "雌龙/龙女语素（神话层）",
+          "confidence": "史实",
+          "source": "《往世书》nāginī"
+        },
+        {
+          "w": "迦楼罗",
+          "cn": "迦楼罗",
+          "meaning": "金翅鸟语素（神话层，食龙）",
+          "confidence": "史实",
+          "source": "《摩诃婆罗多》；佛典八部众"
+        },
+        {
+          "w": "罗刹",
+          "cn": "罗刹",
+          "meaning": "食人恶鬼语素（神话层）",
+          "confidence": "史实",
+          "source": "《罗摩衍那》罗波那；《本生经》"
+        },
+        {
+          "w": "罗刹女",
+          "cn": "罗刹女",
+          "meaning": "女罗刹语素（神话层）",
+          "confidence": "史实",
+          "source": "《本生经》僧伽罗传说"
+        },
+        {
+          "w": "阿修罗",
+          "cn": "阿修罗",
+          "meaning": "非天/敌神语素（神话层，与帝释争战）",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》asura；佛典八部众"
+        },
+        {
+          "w": "夜叉",
+          "cn": "夜叉",
+          "meaning": "地祇/药叉语素（神话层，财神部属）",
+          "confidence": "史实",
+          "source": "《本生经》；桑奇药叉浮雕；佛典八部众"
+        },
+        {
+          "w": "夜叉女",
+          "cn": "夜叉女",
+          "meaning": "女药叉语素（神话层）",
+          "confidence": "史实",
+          "source": "桑奇、巴尔胡特 Yakṣī 浮雕"
+        },
+        {
+          "w": "乾闼婆",
+          "cn": "乾闼婆",
+          "meaning": "香音神/天乐师语素（神话层）",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》gandharva；佛典八部众"
+        },
+        {
+          "w": "紧那罗",
+          "cn": "紧那罗",
+          "meaning": "疑神/半人马歌手语素（神话层）",
+          "confidence": "史实",
+          "source": "《往世书》kiṃnara；佛典八部众"
+        },
+        {
+          "w": "摩睺罗伽",
+          "cn": "摩睺罗伽",
+          "meaning": "大蟒神语素（神话层，腹行）",
+          "confidence": "史实",
+          "source": "佛典八部众"
+        },
+        {
+          "w": "阿婆娑罗",
+          "cn": "阿婆娑罗",
+          "meaning": "天女/飞天语素（神话层）",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》apsaras；《往世书》"
+        },
+        {
+          "w": "提婆",
+          "cn": "提婆",
+          "meaning": "天/天界语素（神话层）",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》deva；佛典八部众"
+        },
+        {
+          "w": "底提耶",
+          "cn": "底提耶",
+          "meaning": "阿修罗子族语素（神话层）",
+          "confidence": "史实",
+          "source": "《往世书》daitya（底提之子）"
+        },
+        {
+          "w": "檀那婆",
+          "cn": "檀那婆",
+          "meaning": "阿修罗龙种语素（神话层）",
+          "confidence": "史实",
+          "source": "《往世书》dānava"
+        },
+        {
+          "w": "毗舍遮",
+          "cn": "毗舍遮",
+          "meaning": "食尸鬼/啖人精语素（神话层）",
+          "confidence": "史实",
+          "source": "《政事论》；佛典 paiśāca"
+        },
+        {
+          "w": "饿鬼",
+          "cn": "饿鬼",
+          "meaning": "焰口饿鬼语素（神话层）",
+          "confidence": "史实",
+          "source": "《阿含经》preta；《饿鬼事经》"
+        },
+        {
+          "w": "部多",
+          "cn": "部多",
+          "meaning": "鬼魅/住墓神灵语素（神话层）",
+          "confidence": "史实",
+          "source": "《往世书》bhūta（湿迦部属鬼）"
+        },
+        {
+          "w": "吠陀罗",
+          "cn": "吠陀罗",
+          "meaning": "踞尸尸魔语素（神话层）",
+          "confidence": "史实",
+          "source": "《僵伽史诗》Vetāla 故事"
+        },
+        {
+          "w": "弗栗多",
+          "cn": "弗栗多",
+          "meaning": "封水旱龙魔语素（吠陀层，因陀罗所杀）",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》因陀罗斩 Vṛtra"
+        },
+        {
+          "w": "阿希",
+          "cn": "阿希",
+          "meaning": "蛇/云龙语素（吠陀层，Ahi Vṛtra）",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》ahi（蛇）"
+        },
+        {
+          "w": "鸠槃茶",
+          "cn": "鸠槃茶",
+          "meaning": "瓮形精/阴囊鬼语素（神话层）",
+          "confidence": "史实",
+          "source": "佛典 Kumbhāṇḍa 八部眷属"
+        },
+        {
+          "w": "金翅",
+          "cn": "金翅",
+          "meaning": "金翅鸟别称语素（神话层）",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》suparṇa"
+        },
+        {
+          "w": "迦楼陀",
+          "cn": "迦楼陀",
+          "meaning": "金翅鸟异译语素（神话层）",
+          "confidence": "史实",
+          "source": "同 Garuḍa"
+        },
+        {
+          "w": "黑蛇",
+          "cn": "黑蛇",
+          "meaning": "黑蛇语素（如黑天后 Kāliya 龙）",
+          "confidence": "通识·待核对",
+          "source": "《往世书》Kāliya 龙"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "汉译\"龙\"语素（即那迦）",
+          "confidence": "史实",
+          "source": "佛典龙众"
+        },
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "蛇属语素",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》sarpa"
+        }
+      ]
+    },
+    "monsterTail": {
+      "confidence": "通识·待核对",
+      "source": "《往世书》；《往世书》bhūta；《往世书》gaṇa；《往世书》nāga；《梨俱吠陀》；《梨俱吠陀》deva；《梨俱吠陀》sarpa；《罗摩衍那》；《阿含经》māra；佛典；佛典 preta；佛典八部众；佛典龙众；桑奇药叉；梵文 pakṣin（有翼者）；梵语阴性 -ī",
+      "entries": [
+        {
+          "w": "那迦",
+          "cn": "那迦",
+          "meaning": "龙蛇属尾缀",
+          "confidence": "史实",
+          "source": "《往世书》nāga"
+        },
+        {
+          "w": "迦楼罗",
+          "cn": "迦楼罗",
+          "meaning": "金翅鸟属尾缀",
+          "confidence": "史实",
+          "source": "《往世书》"
+        },
+        {
+          "w": "罗刹",
+          "cn": "罗刹",
+          "meaning": "恶鬼属尾缀",
+          "confidence": "史实",
+          "source": "《罗摩衍那》"
+        },
+        {
+          "w": "阿修罗",
+          "cn": "阿修罗",
+          "meaning": "非天属尾缀",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》"
+        },
+        {
+          "w": "夜叉",
+          "cn": "夜叉",
+          "meaning": "地祇属尾缀",
+          "confidence": "史实",
+          "source": "桑奇药叉"
+        },
+        {
+          "w": "乾闼婆",
+          "cn": "乾闼婆",
+          "meaning": "天乐师属尾缀",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》"
+        },
+        {
+          "w": "紧那罗",
+          "cn": "紧那罗",
+          "meaning": "疑神属尾缀",
+          "confidence": "史实",
+          "source": "《往世书》"
+        },
+        {
+          "w": "摩睺罗伽",
+          "cn": "摩睺罗伽",
+          "meaning": "大蟒属尾缀",
+          "confidence": "史实",
+          "source": "佛典八部众"
+        },
+        {
+          "w": "天",
+          "cn": "天",
+          "meaning": "天属尾缀",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》deva"
+        },
+        {
+          "w": "女",
+          "cn": "女",
+          "meaning": "阴性属尾缀（那吉/夜叉女/罗刹女）",
+          "confidence": "史实",
+          "source": "梵语阴性 -ī"
+        },
+        {
+          "w": "鬼",
+          "cn": "鬼",
+          "meaning": "鬼属尾缀",
+          "confidence": "史实",
+          "source": "佛典 preta"
+        },
+        {
+          "w": "魔",
+          "cn": "魔",
+          "meaning": "魔属尾缀（死主/妨道者）",
+          "confidence": "史实",
+          "source": "《阿含经》māra"
+        },
+        {
+          "w": "部多",
+          "cn": "部多",
+          "meaning": "鬼属尾缀",
+          "confidence": "史实",
+          "source": "《往世书》bhūta"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "龙属尾缀",
+          "confidence": "史实",
+          "source": "佛典龙众"
+        },
+        {
+          "w": "鸟",
+          "cn": "鸟",
+          "meaning": "鸟属尾缀",
+          "confidence": "通识·待核对",
+          "source": "梵文 pakṣin（有翼者）"
+        },
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "蛇属尾缀",
+          "confidence": "史实",
+          "source": "《梨俱吠陀》sarpa"
+        },
+        {
+          "w": "部众",
+          "cn": "部众",
+          "meaning": "鬼部众尾缀（如湿婆部属 gaṇa）",
+          "confidence": "通识·待核对",
+          "source": "《往世书》gaṇa"
+        },
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神灵属尾缀",
+          "confidence": "史实",
+          "source": "佛典"
+        }
+      ]
+    }
+  },
+  "historical": [
+    {
+      "name": "阿育王",
+      "original": "अशोक",
+      "category": "person",
+      "era": "孔雀王朝，前304-前232年",
+      "meaning": "a-（否定前缀\"无\"）+śoka（忧愁/哀伤）=\"无忧\"【事实】",
+      "source": "https://www.britannica.com/biography/Ashoka",
+      "confidence": "史实"
+    },
+    {
+      "name": "萨母陀罗笈多",
+      "original": "समुद्रगुप्त",
+      "category": "person",
+      "era": "笈多王朝，约335-375年在位",
+      "meaning": "samudra（海洋）+gupta（保护）=\"海护\"，喻其疆土如海【事实】",
+      "source": "https://www.britannica.com/biography/Samudragupta",
+      "confidence": "史实"
+    },
+    {
+      "name": "曷利沙伐弹那",
+      "original": "हर्षवर्धन",
+      "category": "person",
+      "era": "伐弹那王朝，约606-647年在位",
+      "meaning": "harṣa（喜悦/欢喜）+vardhana（增长/提升）=\"喜增\"；\"戒日\"为意译【事实】",
+      "source": "https://www.britannica.com/biography/Harsha",
+      "confidence": "史实"
+    },
+    {
+      "name": "补罗稽舍二世",
+      "original": "पुलकेशिन्",
+      "category": "person",
+      "era": "遮娄其王朝，约610-642年在位",
+      "meaning": "词源不确定；一说来自pulaka（鬈发/颤动）+ishin（持有）=\"有鬈发者\"，属学术推测【学术推测】",
+      "source": "https://www.wisdomlib.org/names/pulakeshin",
+      "confidence": "史实"
+    },
+    {
+      "name": "迦腻色迦",
+      "original": "कनिष्क",
+      "category": "person",
+      "era": "贵霜帝国，约127-150年在位",
+      "meaning": "词源不确定；贵霜王室名可能源自伊朗语/吐火罗语底层，非纯梵语构词【学术推测】",
+      "source": "https://www.britannica.com/biography/Kanishka",
+      "confidence": "史实"
+    },
+    {
+      "name": "摩揭陀",
+      "original": "मगध",
+      "category": "country",
+      "era": "公元前6世纪-前4世纪王国，后为孔雀/笈多核心",
+      "meaning": "部族名，词源不确定；或与maga（祭司）有关，属学术推测【学术推测】",
+      "source": "https://www.britannica.com/place/Magadha",
+      "confidence": "史实"
+    },
+    {
+      "name": "孔雀王朝",
+      "original": "मौर्य",
+      "category": "country",
+      "era": "前322-前187年",
+      "meaning": "来自创始氏族Moriya/Maurya；或与mayura（孔雀）有关（佛教传说称其祖先饲养孔雀），但Purana系统另说源自某母名Mura，主流观点认为氏族名先于孔雀联想【学术推测】",
+      "source": "https://www.wisdomlib.org/names/maurya",
+      "confidence": "史实"
+    },
+    {
+      "name": "笈多王朝",
+      "original": "गुप्त",
+      "category": "country",
+      "era": "约320-550年",
+      "meaning": "氏族名Gupta，意为\"保护者/守护\"（来自词根gup守护），为王室名常用后缀【事实】",
+      "source": "https://www.britannica.com/topic/Gupta-dynasty",
+      "confidence": "史实"
+    },
+    {
+      "name": "贵霜",
+      "original": "कुषाण",
+      "category": "country",
+      "era": "约30-375年",
+      "meaning": "部族名Kushana，源自中亚吐火罗语/伊朗语，非梵语词；Kanishka等王名亦非梵语构词【学术推测】",
+      "source": "https://www.britannica.com/topic/Kushan-dynasty",
+      "confidence": "史实"
+    },
+    {
+      "name": "伐弹那王朝",
+      "original": "वर्धन",
+      "category": "country",
+      "era": "约6世纪-647年",
+      "meaning": "vardhana意为\"增长者/培育者\"，为王室名后缀（如Harshavardhana）【事实】",
+      "source": "https://www.britannica.com/biography/Harsha",
+      "confidence": "史实"
+    },
+    {
+      "name": "遮娄其",
+      "original": "चालुक्य",
+      "category": "country",
+      "era": "543-753年（早期），973-1189年（后期）",
+      "meaning": "氏族名，词源不确定；后世婆罗门文献虚构\"自火坛出生\"传说，属民间词源【民间词源】",
+      "source": "https://www.britannica.com/place/Chalukya-dynasty",
+      "confidence": "史实"
+    },
+    {
+      "name": "朱罗",
+      "original": "चोल",
+      "category": "country",
+      "era": "约前3世纪-1279年",
+      "meaning": "泰米尔地区古老部族名，达罗毗荼语底层，词源不确定；桑伽姆文学已见【学术推测】",
+      "source": "https://www.britannica.com/place/Chola-dynasty",
+      "confidence": "史实"
+    },
+    {
+      "name": "印度",
+      "original": "सिन्धु→Ἰνδία→India",
+      "category": "country",
+      "era": "波斯阿契美尼德王朝（前6世纪）始称Hindush；希腊Herodotus（前5世纪）称Indos/Indikē",
+      "meaning": "Sindhu梵语原义\"河流\"（专指印度河）；波斯人将s/h混淆作Hindu；希腊人转写为Indos；经拉丁语India进入欧洲语言【事实】",
+      "source": "https://www.etymonline.com/word/India",
+      "confidence": "史实"
+    },
+    {
+      "name": "恒河",
+      "original": "गङ्गा",
+      "category": "place",
+      "era": "吠陀时代至今",
+      "meaning": "词源不确定；或来自词根gam（行走/流逝），属学术推测；吠陀中Ganga最初并非最重要河流（Sindhu更重要），史诗时代后升至圣河首位【学术推测】",
+      "source": "https://www.britannica.com/place/Ganges-River",
+      "confidence": "史实"
+    },
+    {
+      "name": "印度河",
+      "original": "सिन्धु",
+      "category": "place",
+      "era": "吠陀时代至今",
+      "meaning": "梵语本义\"河流/江河\"（泛指河流，后专指此河）；吠陀称Sapta Sindhava（七河之地）【事实】",
+      "source": "https://www.britannica.com/place/Indus-River",
+      "confidence": "史实"
+    },
+    {
+      "name": "华氏城",
+      "original": "पाटलिपुत्र",
+      "category": "place",
+      "era": "约前490年-公元5世纪",
+      "meaning": "pāṭali（紫葳/喇叭花树Stereospermum suaveolens）+putra（儿子）=\"华氏子城\"；传统解释为\"pāṭali树之子\"（因该地多此树），巴利语作Pāṭaliputta【事实】",
+      "source": "https://onomastikon.org/civilizations/pataliputra",
+      "confidence": "史实"
+    },
+    {
+      "name": "塔克西拉",
+      "original": "तक्षशिला",
+      "category": "place",
+      "era": "前6世纪-公元5世纪",
+      "meaning": "takṣa（斫/凿）+śilā（岩石）=\"凿石之城\"；另说为传说中Bharata之子Taksha所建城，以人名命地名；希腊人作Taxila【学术推测】",
+      "source": "https://www.worldhistory.org/taxila/",
+      "confidence": "史实"
+    },
+    {
+      "name": "曲女城",
+      "original": "कन्यकुब्ज",
+      "category": "place",
+      "era": "6-11世纪曲女城帝国都城",
+      "meaning": "kanya（少女）+kubja（驼背）=\"驼背少女之城\"；源自传说：Vasu王百名女变驼背，属民间词源【民间词源】",
+      "source": "https://www.britannica.com/place/Kanauj",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿逾陀",
+      "original": "अयोध्या",
+      "category": "place",
+      "era": "史诗时代至今",
+      "meaning": "a-（不）+yodhya（可征战的/可攻克的）=\"不可攻克之城\"，为Rama王都【事实】",
+      "source": "https://www.britannica.com/place/Ayodhya",
+      "confidence": "史实"
+    },
+    {
+      "name": "迦尸",
+      "original": "काशी",
+      "category": "place",
+      "era": "吠陀时代至今",
+      "meaning": "Kashi意为\"光明/光辉\"；现名Varanasi据说来自Varanā与Asī两河交汇处（Varanasi=Varanā+Asī），属学术推测【学术推测】",
+      "source": "https://www.britannica.com/place/Varanasi",
+      "confidence": "史实"
+    },
+    {
+      "name": "普拉亚格",
+      "original": "प्रयाग",
+      "category": "place",
+      "era": "古代至今",
+      "meaning": "prayāga意为\"献祭之地/汇合处\"，指恒河-Yamuna-Sarasvati三河汇流处；今名Prayagraj为2018年官方改名【事实】",
+      "source": "https://www.britannica.com/place/Allahabad",
+      "confidence": "史实"
+    },
+    {
+      "name": "桑奇",
+      "original": "सांची",
+      "category": "place",
+      "era": "前3世纪阿育王时期",
+      "meaning": "词源不确定；现代地名，古代佛塔地点在铭文中称Kakanaya或Kakanota【学术推测】",
+      "source": "https://www.britannica.com/place/Sanchi",
+      "confidence": "史实"
+    },
+    {
+      "name": "邬阇衍那",
+      "original": "उज्जयिनी",
+      "category": "place",
+      "era": "前6世纪-公元14世纪",
+      "meaning": "ud-（向上）+jayin（征服）=\"战胜者之城\"，为旃陀罗笈多二世/超日王都城【事实】",
+      "source": "https://www.britannica.com/place/Ujjain",
+      "confidence": "史实"
+    },
+    {
+      "name": "因陀罗",
+      "original": "इन्द्र",
+      "category": "deity",
+      "era": "吠陀教（前1500年）→印度教→佛教护法",
+      "meaning": "吠陀主神，雷神雨神；词源不确定，一说来自indu（小滴/雨滴），一说与印欧语系词根*en-（力量）有关；佛教中称Śakra（释伽罗/能）【学术推测】",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Indra",
+      "confidence": "史实"
+    },
+    {
+      "name": "阿耆尼",
+      "original": "अग्नि",
+      "category": "deity",
+      "era": "吠陀教→印度教",
+      "meaning": "本义即\"火\"，来自词根ag（燃烧）；吠陀中为祭祀之火的人格化，地位仅次于因陀罗【事实】",
+      "source": "https://www.britannica.com/topic/Agni",
+      "confidence": "史实"
+    },
+    {
+      "name": "伐楼那",
+      "original": "वरुण",
+      "category": "deity",
+      "era": "吠陀教→印度教",
+      "meaning": "来自词根vṛ（覆盖/约束）=\"覆盖者/约束者\"，原为主宰宇宙秩序Rta的天神，后转为水神；与希腊Ouranos（乌拉诺斯）、波斯Ahura Mazda有印欧比较神话学上的同源讨论【学术推测】",
+      "source": "https://wiki.tahlwyn.zone/content/wikipedia_en_top_maxi_2026-03/Varuna",
+      "confidence": "史实"
+    },
+    {
+      "name": "苏利耶",
+      "original": "सूर्य",
+      "category": "deity",
+      "era": "吠陀教→印度教",
+      "meaning": "本义\"太阳\"，来自词根svar（发光）；与希腊Helios、拉丁语Sol同属印欧太阳神词族【事实】",
+      "source": "https://www.britannica.com/topic/Surya",
+      "confidence": "史实"
+    },
+    {
+      "name": "梵",
+      "original": "ब्रह्मन्",
+      "category": "deity",
+      "era": "奥义书（前800年）后→往世书印度教",
+      "meaning": "Brahman为中性名词\"宇宙实在/绝对者\"；Brahmā为男性化创世神，来自词根bṛh（增长/伟大）；三位一体中负责创造【学术推测】",
+      "source": "https://www.britannica.com/topic/Brahma-Hindu-god",
+      "confidence": "史实"
+    },
+    {
+      "name": "毗湿奴",
+      "original": "विष्णु",
+      "category": "deity",
+      "era": "吠陀中小神→往世书保护神",
+      "meaning": "词源或来自词根viś（遍及/遍入）=\"遍在者\"；吠陀中地位不高，史诗-往世书时代升至三主神之一【学术推测】",
+      "source": "https://www.britannica.com/topic/Vishnu",
+      "confidence": "史实"
+    },
+    {
+      "name": "湿婆",
+      "original": "शिव",
+      "category": "deity",
+      "era": "河流时代→吠陀→印度教三主神",
+      "meaning": "本义\"吉祥者/仁慈者\"（为对恐怖神Rudra的避讳式美称）；其更古老的名字Rudra意为\"咆哮者/怒吼者\"【事实】",
+      "source": "https://www.britannica.com/topic/Shiva-Hindu-deity",
+      "confidence": "史实"
+    },
+    {
+      "name": "如来",
+      "original": "तथागत",
+      "category": "deity",
+      "era": "佛教（前6世纪起）",
+      "meaning": "佛陀尊号之一；词源有争议：tathā（如是/真理）+gata（去）=\"如是来者\"或āgata（来）=\"如是去者\"，佛教传统二说并列【学术推测】",
+      "source": "https://www.britannica.com/topic/Tathagata",
+      "confidence": "史实"
+    },
+    {
+      "name": "薄伽梵",
+      "original": "भगवन्",
+      "category": "deity",
+      "era": "印度教/佛教/耆那教通用",
+      "meaning": "来自bhaga（福分/好运）+vant（具有）=\"有德者/有福者\"，为对神与成道者的通用尊称【事实】",
+      "source": "https://www.britannica.com/topic/Bhagavan",
+      "confidence": "史实"
+    },
+    {
+      "name": "古鲁",
+      "original": "गुरु",
+      "category": "deity",
+      "era": "吠陀时代至今",
+      "meaning": "本义\"沉重/厚重者\"，引申为\"可敬的尊师\"；在印度教与佛教中指精神导师【事实】",
+      "source": "https://www.britannica.com/topic/guru-Hinduism",
+      "confidence": "史实"
+    },
+    {
+      "name": "瓦尔纳",
+      "original": "वर्ण",
+      "category": "org",
+      "era": "吠陀时代（约前1500年）起",
+      "meaning": "来自词根vṛ（覆盖/分类/选择），本义\"类别/颜色/外观\"；梨俱吠陀原人颂（10.90）称四瓦尔纳从原人口/臂/腿/足生出【事实】",
+      "source": "https://vajiramandravi.com/quest-upsc-notes/varna-system/",
+      "confidence": "史实"
+    },
+    {
+      "name": "婆罗门",
+      "original": "ब्राह्मण",
+      "category": "org",
+      "era": "吠陀时代至今",
+      "meaning": "来自Brahman（祈祷/梵）+ -aṇa（者）=\"掌握祈祷者/祭司\"，四瓦尔纳之首【事实】",
+      "source": "https://www.britannica.com/topic/Brahmin",
+      "confidence": "史实"
+    },
+    {
+      "name": "刹帝利",
+      "original": "क्षत्रिय",
+      "category": "org",
+      "era": "吠陀时代至今",
+      "meaning": "来自kṣatra（统治权/权力）+\"者\"=\"握有权柄者\"，武士/王族等级【事实】",
+      "source": "https://www.britannica.com/topic/Kshatriya",
+      "confidence": "史实"
+    },
+    {
+      "name": "吠舍",
+      "original": "वैश्य",
+      "category": "org",
+      "era": "吠陀时代至今",
+      "meaning": "来自viś（氏族/人民）=\"氏族成员/平民\"，农工商等级【事实】",
+      "source": "https://www.britannica.com/topic/Vaishya",
+      "confidence": "史实"
+    },
+    {
+      "name": "首陀罗",
+      "original": "शूद्र",
+      "category": "org",
+      "era": "吠陀时代至今",
+      "meaning": "词源不确定；四瓦尔纳最低级，从事劳役【学术推测】",
+      "source": "https://www.britannica.com/topic/Shudra",
+      "confidence": "史实"
+    },
+    {
+      "name": "罗阇",
+      "original": "राजन्",
+      "category": "org",
+      "era": "吠陀时代至今",
+      "meaning": "来自词根rāj（发光/统治）；与拉丁语rex、梵语rāj同源，属印欧*h₃reǵ-（直线统治）【事实】",
+      "source": "https://www.britannica.com/topic/raja-title",
+      "confidence": "史实"
+    },
+    {
+      "name": "僧伽",
+      "original": "संघ",
+      "category": "org",
+      "era": "佛教前6世纪起",
+      "meaning": "本义\"集合/共同体\"，指佛教僧团；亦为古代共和国（如释迦族Republic of Shakya）的政治组织名称【事实】",
+      "source": "https://www.britannica.com/topic/sangha-Buddhism",
+      "confidence": "史实"
+    },
+    {
+      "name": "那烂陀寺",
+      "original": "Nālandā Mahāvihāra",
+      "category": "org",
+      "era": "5世纪—12世纪",
+      "meaning": "摩揭陀大精舍，佛教最高学府",
+      "source": "那烂陀考古遗址；《大唐西域记》",
+      "confidence": "史实"
+    },
+    {
+      "name": "超戒寺",
+      "original": "Vikramaśīla",
+      "category": "org",
+      "era": "8世纪—1203年",
+      "meaning": "波罗王朝所建密教学府",
+      "source": "比哈尔 Antichak 遗址；藏文史料",
+      "confidence": "史实"
+    },
+    {
+      "name": "达沙浦罗丝织工行会",
+      "original": "Daśapura-paṭa-śreṇī",
+      "category": "org",
+      "era": "公元436年",
+      "meaning": "丝织工匠行会合资建日神神庙",
+      "source": "达沙浦罗（今 Mandsaur）碑",
+      "confidence": "史实"
+    },
+    {
+      "name": "甘狄拔神弓",
+      "original": "Gāṇḍīva",
+      "category": "item",
+      "era": "史诗层",
+      "meaning": "阿周那所持天弓（神话层）",
+      "source": "《摩诃婆罗多》",
+      "confidence": "史实"
+    },
+    {
+      "name": "妙见神轮",
+      "original": "Sudarśana-cakra",
+      "category": "item",
+      "era": "神话层",
+      "meaning": "毗湿奴/黑天所持飞盘（神话层）",
+      "source": "《摩诃婆罗多》《往世书》",
+      "confidence": "史实"
+    },
+    {
+      "name": "瑜伽八支",
+      "original": "Aṣṭāṅgayoga",
+      "category": "skill",
+      "era": "约前2世纪",
+      "meaning": "Patañjali《瑜伽经》所列八支修行",
+      "source": "《瑜伽经》2.29",
+      "confidence": "史实"
+    },
+    {
+      "name": "卡拉里帕亚特",
+      "original": "Kalaripayattu",
+      "category": "skill",
+      "era": "桑伽姆时期（前3—3世纪）起",
+      "meaning": "喀拉拉南印搏技，泰米尔语\"武场搏击\"",
+      "source": "泰米尔桑伽姆文学；喀拉拉旅游局",
+      "confidence": "史实"
+    },
+    {
+      "name": "那迦",
+      "original": "Nāga",
+      "category": "monster",
+      "era": "神话层",
+      "meaning": "地下龙宫蛇龙族，八部众之首",
+      "source": "《摩诃婆罗多》《本生经》",
+      "confidence": "史实"
+    }
+  ],
+  "famous": [],
+  "roleNotes": [
+    "人名结构**：历史上印度人名以\"个人名（多为梵语复合词）+氏族/家族名+尊号/称号\"为基本框架。吠陀时代贵族名常为双词复合（如Divodasa\"向天献祭者\"）。王室名字典型构词为\"名词/形容词+gupta（保护）/varman（甲胄）/deva（神）/chandra（月亮）/vardhana（增长）\"。",
+    "阶层差异**：婆罗门名常含deva、sharman（归依/护佑）、svāmin（主）；刹帝利王名常含-varman、-gupta、-rāja、-pāla（保护者）；吠舍名多含datta（赠与，如Devadatta\"天授\"）；祭司家族世袭Gotra（世系名，如Gautama、Kashyapa）。",
+    "种姓（Varna/Jati）**：Varna为四大等级（婆罗门、刹帝利、吠舍、首陀罗），Jati为数千个世袭职业/血缘小群体。Varna词根本身来自vṛ（覆盖/分类），并非\"肤色\"本义——早期\"颜色\"联想是后世解读【事实】。",
+    "王室与官职**：Raja（王）、Maharaja（大王）、Rajan（吠陀部落首领）、Senapati（大将军）、Mahamattra（大臣）。",
+    "3. 种姓/职业身份前缀（祭司/武士/商人各有命名倾向）。"
+  ],
+  "rolesCovered": false,
+  "rules": {
+    "person": [
+      {
+        "id": "indian-person",
+        "template": [
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          }
+        ],
+        "filters": {},
+        "note": "用字重组（不等于资料里的史实名）"
+      }
+    ],
+    "country": [
+      {
+        "id": "indian-country",
+        "template": [
+          {
+            "pool": "stateStem"
+          },
+          {
+            "pool": "stateForm"
+          }
+        ],
+        "filters": {},
+        "note": "国号语素 + 政体通名（组合生成，非史实名）"
+      }
+    ],
+    "place": [
+      {
+        "id": "indian-place",
+        "template": [
+          {
+            "pool": "placeStem"
+          }
+        ],
+        "filters": {},
+        "note": "地名词素（组合生成）"
+      }
+    ],
+    "deity": [
+      {
+        "id": "indian-deity",
+        "template": [
+          {
+            "pool": "deityStem"
+          },
+          {
+            "pool": "deityTail"
+          }
+        ],
+        "filters": {},
+        "note": "神名词素 + 神号通名（组合生成，非史实名）"
+      }
+    ],
+    "org": [
+      {
+        "id": "org-imported",
+        "template": [
+          {
+            "pool": "orgChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "梵语复合构词高度发达，组织名多为\"限定词＋通名\"的 tatpuruṣa 复合（如 mahā-śreṇī 大行会）；佛教僧团通名（僧伽/精舍/伽蓝/寺/园/林）与印度教-耆那教道场通名（道院/阿湿摩）分层使用，不混用；军制通名（军/部/众）按四军阵（象/车/马/步）冠字取；行会通名（行会/商队/行）多用于商工团体，不与僧团通名混用；六派哲学（数论/正理/胜论/弥曼差/吠檀多/瑜伽）为固定学派名，整体作 orgChar。"
+      }
+    ],
+    "item": [
+      {
+        "id": "item-imported",
+        "template": [
+          {
+            "pool": "itemChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "材料名（suvarna 金、maṇi 宝、candana 檀）只作冠字，器物通名收在 itemTail；武器细类用 weaponChar＋weaponTail（如\"甘狄拔＋弓\"\"苏达罗＋轮\"\"三叉＋叉\"），护具用 armorChar＋armorTail（如\"迦＋铠\"\"金＋甲\"），法器用 charmChar＋charmTail（如\"法＋轮\"\"金刚＋杵\"\"如意＋珠\"）；天神法宝（astra，如梵法宝/兽主法宝）为\"颂咒而发\"的神话层武器，与常规兵刃（śastra）分层，不可混入实战兵器；那迦/因陀罗雷杵（vajra）等为神话层物件，含义列须注明\"神话层\"。"
+      }
+    ],
+    "skill": [
+      {
+        "id": "skill-imported",
+        "template": [
+          {
+            "pool": "skillChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "瑜伽八支（禁制/劝制/坐法/调息/摄根/执持/静虑/等持）为固定体系，可整体引用；祭祀火供（yajña/homa）与咒语真言（mantra/dhāraṇī）为婆罗门-佛教仪式层，与武技（射术 dhanurveda、南印搏击 kalaripayattu）分层；医方（āyurveda/外科学 śalya）为独立学艺层；招式/功法名不冠人名（如不造\"×氏瑜伽\"）；经典名（《瑜伽经》《舞论》《政事论》）为固定词形，整体引用。"
+      }
+    ],
+    "monster": [
+      {
+        "id": "monster-imported",
+        "template": [
+          {
+            "pool": "monsterStem",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "本池全部为神话层生物（八部众及吠陀-往世书精怪），含义列须标\"神话层\"；天/龙/夜叉/乾闼婆/阿修罗/迦楼罗/紧那罗/摩睺罗伽为佛教护法八部众，须成套区分，不可混作野兽；阴性以 -ī 尾（那吉/夜叉女/罗刹女）；吠陀层云龙（Vṛtra/Ahi）与往世书层龙蛇（Nāga）分层；文献成词的族名（罗刹/阿修罗/紧那罗）本身即完整词形，不再硬拆尾缀；不把现代怪兽/龙与印度那迦混用。"
+      }
+    ]
+  }
+}

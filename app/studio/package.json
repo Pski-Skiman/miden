@@ -1,0 +1,23 @@
+{
+  "name": "miden-local-editor",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "node build-editor.cjs"
+  },
+  "dependencies": {
+    "@codemirror/autocomplete": "6.20.4",
+    "@codemirror/lint": "6.9.7",
+    "@maxgraph/core": "0.25.1",
+    "codemirror": "6.0.2",
+    "dompurify": "3.4.17",
+    "mdast-util-from-markdown": "2.0.3",
+    "mdast-util-gfm": "3.1.0",
+    "mermaid": "12.2.0",
+    "micromark-extension-gfm": "3.0.0",
+    "micromark-util-decode-string": "2.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

@@ -1,0 +1,16 @@
+.sync-dialog{width:min(900px,94vw);max-width:94vw;max-height:90dvh;overflow:auto}
+.sync-dialog h2{margin-top:0}.sync-dialog label{display:block;margin:12px 0 5px}
+.sync-dialog input,.sync-dialog select,.sync-dialog textarea{max-width:100%;box-sizing:border-box}
+.sync-dialog textarea{display:block;width:100%;height:90px;font-size:13px}
+.sync-dialog .sync-layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;align-items:start}
+.sync-qr{display:block;width:250px;height:250px;max-width:100%;background:white;border:8px solid white;box-sizing:border-box;image-rendering:pixelated}
+.sync-status{padding:10px 12px;border:1px solid var(--line);background:var(--accent-bg);line-height:1.8;white-space:pre-wrap}
+.sync-devices{margin-top:14px}.sync-devices>div{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+.sync-diff{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0}
+.sync-diff pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:300px;overflow:auto;background:var(--paper);padding:10px;border:1px solid var(--line);font:13px/1.8 var(--ui-font)}
+.sync-file{padding:8px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere;font-size:13px}
+.sync-conflict{border:1px solid var(--line);padding:12px;margin:10px 0}
+.sync-conflict select{width:100%;padding:10px}.sync-conflict summary{cursor:pointer;overflow-wrap:anywhere}
+.sync-summary{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.sync-summary span{padding:8px 12px;background:var(--raised);border:1px solid var(--line)}
+#syncTopButton{white-space:nowrap}
+@media(max-width:700px){.sync-dialog{width:calc(100vw - 16px);max-width:calc(100vw - 16px)}.sync-dialog .sync-layout,.sync-diff{grid-template-columns:1fr}.sync-dialog button{min-height:42px}.sync-qr{margin:auto}.sync-dialog input,.sync-dialog select{width:100%;font-size:16px}}

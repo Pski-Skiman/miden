@@ -1,0 +1,1000 @@
+{
+  "format": "skiman.tree",
+  "version": 1,
+  "meta": {
+    "id": "e6da7c1ef96143a48612936514259207",
+    "resourceType": "tech_tree",
+    "标题": "市政树模板",
+    "状态": "草稿",
+    "模板适用": "tech_tree",
+    "模板分类": "世界与设定"
+  },
+  "tree": {
+    "kind": "tech",
+    "lanes": [
+      {
+        "id": "ERA_ANCIENT",
+        "name": "远古时代"
+      },
+      {
+        "id": "ERA_CLASSICAL",
+        "name": "古典时期"
+      },
+      {
+        "id": "ERA_MEDIEVAL",
+        "name": "中世纪"
+      },
+      {
+        "id": "ERA_RENAISSANCE",
+        "name": "文艺复兴时期"
+      },
+      {
+        "id": "ERA_INDUSTRIAL",
+        "name": "工业时代"
+      },
+      {
+        "id": "ERA_MODERN",
+        "name": "现代"
+      },
+      {
+        "id": "ERA_ATOMIC",
+        "name": "原子能时代"
+      },
+      {
+        "id": "ERA_INFORMATION",
+        "name": "信息时代"
+      },
+      {
+        "id": "ERA_FUTURE",
+        "name": "ERA_FUTURE"
+      }
+    ],
+    "rows": [
+      {
+        "id": "civic",
+        "name": "市政"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "CIVIC_CODE_OF_LAWS",
+        "name": "法典",
+        "lane": "ERA_ANCIENT",
+        "row": "civic",
+        "col": 0,
+        "cost": "20",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_CRAFTSMANSHIP",
+        "name": "技艺",
+        "lane": "ERA_ANCIENT",
+        "row": "civic",
+        "col": -2,
+        "cost": "40",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_FOREIGN_TRADE",
+        "name": "对外贸易",
+        "lane": "ERA_ANCIENT",
+        "row": "civic",
+        "col": 2,
+        "cost": "40",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_MILITARY_TRADITION",
+        "name": "军事传统",
+        "lane": "ERA_ANCIENT",
+        "row": "civic",
+        "col": -3,
+        "cost": "50",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_STATE_WORKFORCE",
+        "name": "国家劳动力",
+        "lane": "ERA_ANCIENT",
+        "row": "civic",
+        "col": 0,
+        "cost": "70",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_EARLY_EMPIRE",
+        "name": "帝国初期",
+        "lane": "ERA_ANCIENT",
+        "row": "civic",
+        "col": 1,
+        "cost": "70",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_MYSTICISM",
+        "name": "神秘主义",
+        "lane": "ERA_ANCIENT",
+        "row": "civic",
+        "col": 3,
+        "cost": "50",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_GAMES_RECREATION",
+        "name": "游戏和娱乐",
+        "lane": "ERA_CLASSICAL",
+        "row": "civic",
+        "col": -2,
+        "cost": "110",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_POLITICAL_PHILOSOPHY",
+        "name": "政治哲学",
+        "lane": "ERA_CLASSICAL",
+        "row": "civic",
+        "col": 0,
+        "cost": "110",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_DRAMA_POETRY",
+        "name": "戏剧和诗歌",
+        "lane": "ERA_CLASSICAL",
+        "row": "civic",
+        "col": 2,
+        "cost": "110",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_MILITARY_TRAINING",
+        "name": "军事训练",
+        "lane": "ERA_CLASSICAL",
+        "row": "civic",
+        "col": -3,
+        "cost": "120",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_DEFENSIVE_TACTICS",
+        "name": "防御战术",
+        "lane": "ERA_CLASSICAL",
+        "row": "civic",
+        "col": -1,
+        "cost": "175",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_RECORDED_HISTORY",
+        "name": "历史记录",
+        "lane": "ERA_CLASSICAL",
+        "row": "civic",
+        "col": 1,
+        "cost": "175",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_THEOLOGY",
+        "name": "神学",
+        "lane": "ERA_CLASSICAL",
+        "row": "civic",
+        "col": 3,
+        "cost": "120",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_NAVAL_TRADITION",
+        "name": "海军传统",
+        "lane": "ERA_MEDIEVAL",
+        "row": "civic",
+        "col": -2,
+        "cost": "200",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_FEUDALISM",
+        "name": "封建主义",
+        "lane": "ERA_MEDIEVAL",
+        "row": "civic",
+        "col": -1,
+        "cost": "275",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_CIVIL_SERVICE",
+        "name": "行政部门",
+        "lane": "ERA_MEDIEVAL",
+        "row": "civic",
+        "col": 1,
+        "cost": "275",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_MERCENARIES",
+        "name": "雇佣兵",
+        "lane": "ERA_MEDIEVAL",
+        "row": "civic",
+        "col": -3,
+        "cost": "290",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_MEDIEVAL_FAIRES",
+        "name": "中世纪集市",
+        "lane": "ERA_MEDIEVAL",
+        "row": "civic",
+        "col": -1,
+        "cost": "385",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_GUILDS",
+        "name": "公会",
+        "lane": "ERA_MEDIEVAL",
+        "row": "civic",
+        "col": 1,
+        "cost": "385",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_DIVINE_RIGHT",
+        "name": "王权神授",
+        "lane": "ERA_MEDIEVAL",
+        "row": "civic",
+        "col": 3,
+        "cost": "290",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_EXPLORATION",
+        "name": "探索",
+        "lane": "ERA_RENAISSANCE",
+        "row": "civic",
+        "col": -3,
+        "cost": "400",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_HUMANISM",
+        "name": "人文主义",
+        "lane": "ERA_RENAISSANCE",
+        "row": "civic",
+        "col": -1,
+        "cost": "540",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_DIPLOMATIC_SERVICE",
+        "name": "外交部门",
+        "lane": "ERA_RENAISSANCE",
+        "row": "civic",
+        "col": 1,
+        "cost": "540",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_REFORMED_CHURCH",
+        "name": "归正会",
+        "lane": "ERA_RENAISSANCE",
+        "row": "civic",
+        "col": 3,
+        "cost": "400",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_MERCANTILISM",
+        "name": "重商主义",
+        "lane": "ERA_RENAISSANCE",
+        "row": "civic",
+        "col": -1,
+        "cost": "655",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_THE_ENLIGHTENMENT",
+        "name": "启蒙运动",
+        "lane": "ERA_RENAISSANCE",
+        "row": "civic",
+        "col": 1,
+        "cost": "655",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_COLONIALISM",
+        "name": "殖民主义",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "civic",
+        "col": -3,
+        "cost": "725",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_CIVIL_ENGINEERING",
+        "name": "土木工程",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "civic",
+        "col": -1,
+        "cost": "920",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_NATIONALISM",
+        "name": "民族主义",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "civic",
+        "col": 0,
+        "cost": "920",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_OPERA_BALLET",
+        "name": "歌剧和芭蕾",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "civic",
+        "col": 2,
+        "cost": "725",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_NATURAL_HISTORY",
+        "name": "自然历史",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "civic",
+        "col": -3,
+        "cost": "870",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_SCORCHED_EARTH",
+        "name": "焦土策略",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "civic",
+        "col": 2,
+        "cost": "1060",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_URBANIZATION",
+        "name": "城市化",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "civic",
+        "col": -1,
+        "cost": "1060",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_CONSERVATION",
+        "name": "保护地球",
+        "lane": "ERA_MODERN",
+        "row": "civic",
+        "col": -3,
+        "cost": "1255",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_CAPITALISM",
+        "name": "资本主义",
+        "lane": "ERA_MODERN",
+        "row": "civic",
+        "col": -2,
+        "cost": "1560",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_NUCLEAR_PROGRAM",
+        "name": "核计划",
+        "lane": "ERA_MODERN",
+        "row": "civic",
+        "col": -2,
+        "cost": "1715",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_MASS_MEDIA",
+        "name": "大众媒体",
+        "lane": "ERA_MODERN",
+        "row": "civic",
+        "col": -1,
+        "cost": "1410",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_MOBILIZATION",
+        "name": "动员",
+        "lane": "ERA_MODERN",
+        "row": "civic",
+        "col": 1,
+        "cost": "1410",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_IDEOLOGY",
+        "name": "意识形态",
+        "lane": "ERA_MODERN",
+        "row": "civic",
+        "col": -1,
+        "cost": "660",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_SUFFRAGE",
+        "name": "选举权",
+        "lane": "ERA_MODERN",
+        "row": "civic",
+        "col": 0,
+        "cost": "1715",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_TOTALITARIANISM",
+        "name": "极权主义",
+        "lane": "ERA_MODERN",
+        "row": "civic",
+        "col": 2,
+        "cost": "1715",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_CLASS_STRUGGLE",
+        "name": "阶级斗争",
+        "lane": "ERA_MODERN",
+        "row": "civic",
+        "col": 3,
+        "cost": "1715",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_COLD_WAR",
+        "name": "冷战",
+        "lane": "ERA_ATOMIC",
+        "row": "civic",
+        "col": -1,
+        "cost": "2185",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_PROFESSIONAL_SPORTS",
+        "name": "职业体育",
+        "lane": "ERA_ATOMIC",
+        "row": "civic",
+        "col": 2,
+        "cost": "2185",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_CULTURAL_HERITAGE",
+        "name": "文化遗产",
+        "lane": "ERA_ATOMIC",
+        "row": "civic",
+        "col": -3,
+        "cost": "1955",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_RAPID_DEPLOYMENT",
+        "name": "紧急部署",
+        "lane": "ERA_ATOMIC",
+        "row": "civic",
+        "col": -1,
+        "cost": "2415",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_SPACE_RACE",
+        "name": "太空竞赛",
+        "lane": "ERA_ATOMIC",
+        "row": "civic",
+        "col": 1,
+        "cost": "2415",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_GLOBALIZATION",
+        "name": "全球化",
+        "lane": "ERA_INFORMATION",
+        "row": "civic",
+        "col": 0,
+        "cost": "2880",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_SOCIAL_MEDIA",
+        "name": "社交媒体",
+        "lane": "ERA_INFORMATION",
+        "row": "civic",
+        "col": 2,
+        "cost": "2880",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_FUTURE_CIVIC",
+        "name": "未来市政",
+        "lane": "ERA_INFORMATION",
+        "row": "civic",
+        "col": 1,
+        "cost": "3200",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_ENVIRONMENTALISM",
+        "name": "环境保护主义",
+        "lane": "ERA_INFORMATION",
+        "row": "civic",
+        "col": -2,
+        "cost": "2880",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_CORPORATE_LIBERTARIANISM",
+        "name": "政治冒险",
+        "lane": "ERA_INFORMATION",
+        "row": "civic",
+        "col": 0,
+        "cost": "3000",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_DIGITAL_DEMOCRACY",
+        "name": "分散式主权",
+        "lane": "ERA_INFORMATION",
+        "row": "civic",
+        "col": 1,
+        "cost": "3000",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_SYNTHETIC_TECHNOCRACY",
+        "name": "最优化命令",
+        "lane": "ERA_INFORMATION",
+        "row": "civic",
+        "col": 2,
+        "cost": "3000",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_NEAR_FUTURE_GOVERNANCE",
+        "name": "近未来治理",
+        "lane": "ERA_INFORMATION",
+        "row": "civic",
+        "col": -1,
+        "cost": "3100",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_GLOBAL_WARMING_MITIGATION",
+        "name": "全球变暖减缓学",
+        "lane": "ERA_FUTURE",
+        "row": "civic",
+        "col": -2,
+        "cost": "3200",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_SMART_POWER_DOCTRINE",
+        "name": "巧实力主义",
+        "lane": "ERA_FUTURE",
+        "row": "civic",
+        "col": -1,
+        "cost": "3200",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_INFORMATION_WARFARE",
+        "name": "信息战",
+        "lane": "ERA_FUTURE",
+        "row": "civic",
+        "col": 0,
+        "cost": "3200",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_EXODUS_IMPERATIVE",
+        "name": "必要性远征",
+        "lane": "ERA_FUTURE",
+        "row": "civic",
+        "col": 1,
+        "cost": "3200",
+        "status": "草稿"
+      },
+      {
+        "id": "CIVIC_CULTURAL_HEGEMONY",
+        "name": "文化霸权",
+        "lane": "ERA_FUTURE",
+        "row": "civic",
+        "col": 2,
+        "cost": "3200",
+        "status": "草稿"
+      }
+    ],
+    "edges": [
+      {
+        "id": "ebfce9f85fc",
+        "from": "CIVIC_CODE_OF_LAWS",
+        "to": "CIVIC_CRAFTSMANSHIP",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e78a39b1520",
+        "from": "CIVIC_CODE_OF_LAWS",
+        "to": "CIVIC_FOREIGN_TRADE",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e64d9b10db7",
+        "from": "CIVIC_CRAFTSMANSHIP",
+        "to": "CIVIC_MILITARY_TRADITION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ea7fdec575d",
+        "from": "CIVIC_CRAFTSMANSHIP",
+        "to": "CIVIC_STATE_WORKFORCE",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "eb9e04278b8",
+        "from": "CIVIC_FOREIGN_TRADE",
+        "to": "CIVIC_EARLY_EMPIRE",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e26c340b27c",
+        "from": "CIVIC_FOREIGN_TRADE",
+        "to": "CIVIC_MYSTICISM",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e93695d98bf",
+        "from": "CIVIC_STATE_WORKFORCE",
+        "to": "CIVIC_GAMES_RECREATION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "efa8c4a7393",
+        "from": "CIVIC_EARLY_EMPIRE",
+        "to": "CIVIC_POLITICAL_PHILOSOPHY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e1c24e2305c",
+        "from": "CIVIC_EARLY_EMPIRE",
+        "to": "CIVIC_DRAMA_POETRY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e2938508da3",
+        "from": "CIVIC_GAMES_RECREATION",
+        "to": "CIVIC_MILITARY_TRAINING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e1eaa8592e5",
+        "from": "CIVIC_POLITICAL_PHILOSOPHY",
+        "to": "CIVIC_DEFENSIVE_TACTICS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "eb5e8b082a3",
+        "from": "CIVIC_DRAMA_POETRY",
+        "to": "CIVIC_RECORDED_HISTORY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e469a8d8cea",
+        "from": "CIVIC_MYSTICISM",
+        "to": "CIVIC_THEOLOGY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e16645f622b",
+        "from": "CIVIC_DEFENSIVE_TACTICS",
+        "to": "CIVIC_NAVAL_TRADITION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e0b7b3bdc72",
+        "from": "CIVIC_DEFENSIVE_TACTICS",
+        "to": "CIVIC_FEUDALISM",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e7c004d9b5b",
+        "from": "CIVIC_RECORDED_HISTORY",
+        "to": "CIVIC_CIVIL_SERVICE",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e63413f69f6",
+        "from": "CIVIC_FEUDALISM",
+        "to": "CIVIC_MERCENARIES",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ec868737c4b",
+        "from": "CIVIC_FEUDALISM",
+        "to": "CIVIC_MEDIEVAL_FAIRES",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e778530efc2",
+        "from": "CIVIC_CIVIL_SERVICE",
+        "to": "CIVIC_GUILDS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ee9a92cde5b",
+        "from": "CIVIC_THEOLOGY",
+        "to": "CIVIC_DIVINE_RIGHT",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "eb26e1172aa",
+        "from": "CIVIC_MEDIEVAL_FAIRES",
+        "to": "CIVIC_EXPLORATION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e260b61ff37",
+        "from": "CIVIC_GUILDS",
+        "to": "CIVIC_HUMANISM",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e96390e2b55",
+        "from": "CIVIC_GUILDS",
+        "to": "CIVIC_DIPLOMATIC_SERVICE",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e86516e16b9",
+        "from": "CIVIC_DIVINE_RIGHT",
+        "to": "CIVIC_REFORMED_CHURCH",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e40ab5f76a5",
+        "from": "CIVIC_HUMANISM",
+        "to": "CIVIC_MERCANTILISM",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "eab5dbd40b6",
+        "from": "CIVIC_DIPLOMATIC_SERVICE",
+        "to": "CIVIC_THE_ENLIGHTENMENT",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e7923aca994",
+        "from": "CIVIC_MERCANTILISM",
+        "to": "CIVIC_COLONIALISM",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e91431846e0",
+        "from": "CIVIC_MERCANTILISM",
+        "to": "CIVIC_CIVIL_ENGINEERING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e635fd99d7c",
+        "from": "CIVIC_THE_ENLIGHTENMENT",
+        "to": "CIVIC_NATIONALISM",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e1d4e614e72",
+        "from": "CIVIC_THE_ENLIGHTENMENT",
+        "to": "CIVIC_OPERA_BALLET",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e1bee0ae26b",
+        "from": "CIVIC_COLONIALISM",
+        "to": "CIVIC_NATURAL_HISTORY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e83383b3e7d",
+        "from": "CIVIC_NATIONALISM",
+        "to": "CIVIC_SCORCHED_EARTH",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e549136632c",
+        "from": "CIVIC_NATIONALISM",
+        "to": "CIVIC_URBANIZATION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ea0656bab74",
+        "from": "CIVIC_NATURAL_HISTORY",
+        "to": "CIVIC_CONSERVATION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e8e85d8bbb6",
+        "from": "CIVIC_MASS_MEDIA",
+        "to": "CIVIC_CAPITALISM",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e605eb71e8a",
+        "from": "CIVIC_IDEOLOGY",
+        "to": "CIVIC_NUCLEAR_PROGRAM",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e2c93c94261",
+        "from": "CIVIC_URBANIZATION",
+        "to": "CIVIC_MASS_MEDIA",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e41cad91852",
+        "from": "CIVIC_SCORCHED_EARTH",
+        "to": "CIVIC_MOBILIZATION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e4fdc97cb16",
+        "from": "CIVIC_MOBILIZATION",
+        "to": "CIVIC_IDEOLOGY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e1d7c06280f",
+        "from": "CIVIC_IDEOLOGY",
+        "to": "CIVIC_SUFFRAGE",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e8825ae4e5b",
+        "from": "CIVIC_IDEOLOGY",
+        "to": "CIVIC_TOTALITARIANISM",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e45474574d3",
+        "from": "CIVIC_IDEOLOGY",
+        "to": "CIVIC_CLASS_STRUGGLE",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e5158782f3e",
+        "from": "CIVIC_IDEOLOGY",
+        "to": "CIVIC_COLD_WAR",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e00eb5fe2ec",
+        "from": "CIVIC_IDEOLOGY",
+        "to": "CIVIC_PROFESSIONAL_SPORTS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "eb2663d63bd",
+        "from": "CIVIC_CONSERVATION",
+        "to": "CIVIC_CULTURAL_HERITAGE",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e5c4ef64d71",
+        "from": "CIVIC_COLD_WAR",
+        "to": "CIVIC_RAPID_DEPLOYMENT",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e6dfb7f5c26",
+        "from": "CIVIC_COLD_WAR",
+        "to": "CIVIC_SPACE_RACE",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e87c6af5b91",
+        "from": "CIVIC_SPACE_RACE",
+        "to": "CIVIC_GLOBALIZATION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "efa083ffbd6",
+        "from": "CIVIC_PROFESSIONAL_SPORTS",
+        "to": "CIVIC_SOCIAL_MEDIA",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ea011d95172",
+        "from": "CIVIC_SOCIAL_MEDIA",
+        "to": "CIVIC_FUTURE_CIVIC",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e3129e486d3",
+        "from": "CIVIC_RAPID_DEPLOYMENT",
+        "to": "CIVIC_ENVIRONMENTALISM",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e8c1f483d09",
+        "from": "CIVIC_SOCIAL_MEDIA",
+        "to": "CIVIC_CORPORATE_LIBERTARIANISM",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e73e489f2bf",
+        "from": "CIVIC_SOCIAL_MEDIA",
+        "to": "CIVIC_DIGITAL_DEMOCRACY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e8313ad1dad",
+        "from": "CIVIC_SOCIAL_MEDIA",
+        "to": "CIVIC_SYNTHETIC_TECHNOCRACY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "effd29bb790",
+        "from": "CIVIC_GLOBALIZATION",
+        "to": "CIVIC_NEAR_FUTURE_GOVERNANCE",
+        "kind": "requires",
+        "label": ""
+      }
+    ],
+    "view": {
+      "zoom": 0.8
+    }
+  }
+}

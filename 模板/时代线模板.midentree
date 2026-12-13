@@ -1,0 +1,203 @@
+{
+  "format": "skiman.tree",
+  "version": 1,
+  "meta": {
+    "id": "7c2180a450554afb8ac5cc473422019c",
+    "resourceType": "progress_tree",
+    "标题": "时代线模板",
+    "状态": "草稿",
+    "模板适用": "progress_tree",
+    "模板分类": "规划"
+  },
+  "tree": {
+    "kind": "timeline",
+    "lanes": [
+      {
+        "id": "ERA_ANCIENT",
+        "name": "远古时代"
+      },
+      {
+        "id": "ERA_CLASSICAL",
+        "name": "古典时期"
+      },
+      {
+        "id": "ERA_MEDIEVAL",
+        "name": "中世纪"
+      },
+      {
+        "id": "ERA_RENAISSANCE",
+        "name": "文艺复兴时期"
+      },
+      {
+        "id": "ERA_INDUSTRIAL",
+        "name": "工业时代"
+      },
+      {
+        "id": "ERA_MODERN",
+        "name": "现代"
+      },
+      {
+        "id": "ERA_ATOMIC",
+        "name": "原子能时代"
+      },
+      {
+        "id": "ERA_INFORMATION",
+        "name": "信息时代"
+      },
+      {
+        "id": "ERA_FUTURE",
+        "name": "ERA_FUTURE"
+      }
+    ],
+    "rows": [
+      {
+        "id": "main",
+        "name": "主线"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "era-ancient",
+        "name": "远古时代",
+        "lane": "ERA_ANCIENT",
+        "row": "main",
+        "col": 0,
+        "status": "草稿",
+        "note": ""
+      },
+      {
+        "id": "era-classical",
+        "name": "古典时期",
+        "lane": "ERA_CLASSICAL",
+        "row": "main",
+        "col": 0,
+        "status": "草稿",
+        "note": ""
+      },
+      {
+        "id": "era-medieval",
+        "name": "中世纪",
+        "lane": "ERA_MEDIEVAL",
+        "row": "main",
+        "col": 0,
+        "status": "草稿",
+        "note": ""
+      },
+      {
+        "id": "era-renaissance",
+        "name": "文艺复兴时期",
+        "lane": "ERA_RENAISSANCE",
+        "row": "main",
+        "col": 0,
+        "status": "草稿",
+        "note": ""
+      },
+      {
+        "id": "era-industrial",
+        "name": "工业时代",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "main",
+        "col": 0,
+        "status": "草稿",
+        "note": ""
+      },
+      {
+        "id": "era-modern",
+        "name": "现代",
+        "lane": "ERA_MODERN",
+        "row": "main",
+        "col": 0,
+        "status": "草稿",
+        "note": ""
+      },
+      {
+        "id": "era-atomic",
+        "name": "原子能时代",
+        "lane": "ERA_ATOMIC",
+        "row": "main",
+        "col": 0,
+        "status": "草稿",
+        "note": ""
+      },
+      {
+        "id": "era-information",
+        "name": "信息时代",
+        "lane": "ERA_INFORMATION",
+        "row": "main",
+        "col": 0,
+        "status": "草稿",
+        "note": ""
+      },
+      {
+        "id": "era-future",
+        "name": "ERA_FUTURE",
+        "lane": "ERA_FUTURE",
+        "row": "main",
+        "col": 0,
+        "status": "草稿",
+        "note": ""
+      }
+    ],
+    "edges": [
+      {
+        "id": "e7174ca821e",
+        "from": "era-ancient",
+        "to": "era-classical",
+        "kind": "leads",
+        "label": ""
+      },
+      {
+        "id": "edfae8e14f0",
+        "from": "era-classical",
+        "to": "era-medieval",
+        "kind": "leads",
+        "label": ""
+      },
+      {
+        "id": "e2d311d735f",
+        "from": "era-medieval",
+        "to": "era-renaissance",
+        "kind": "leads",
+        "label": ""
+      },
+      {
+        "id": "e7b142f077c",
+        "from": "era-renaissance",
+        "to": "era-industrial",
+        "kind": "leads",
+        "label": ""
+      },
+      {
+        "id": "edd1a3cffb3",
+        "from": "era-industrial",
+        "to": "era-modern",
+        "kind": "leads",
+        "label": ""
+      },
+      {
+        "id": "e31da4741b0",
+        "from": "era-modern",
+        "to": "era-atomic",
+        "kind": "leads",
+        "label": ""
+      },
+      {
+        "id": "eb8cddb91f3",
+        "from": "era-atomic",
+        "to": "era-information",
+        "kind": "leads",
+        "label": ""
+      },
+      {
+        "id": "e07a7f7d472",
+        "from": "era-information",
+        "to": "era-future",
+        "kind": "leads",
+        "label": ""
+      }
+    ],
+    "view": {
+      "zoom": 1
+    }
+  }
+}

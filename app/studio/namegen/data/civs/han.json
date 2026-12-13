@@ -1,0 +1,4077 @@
+{
+  "schema": "skiman.namegen.civ/1",
+  "id": "han",
+  "name": "华夏",
+  "note": "由《第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN）》自动转换：中文写法取自该章中文译名；阶层只在资料明确时提供说明，不编造阶层规则。；已合并豆包「补充_han」的 org/item/skill/monster 资料。；已合并豆包「补充_han」的 org/item/skill/monster 资料。；已合并豆包「补充_han」的 org/item/skill/monster 资料。",
+  "chapter": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN）",
+  "sources": [
+    {
+      "title": "豆包《十三文明历史命名体系资料库》第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN）"
+    },
+    {
+      "title": "《山海经》（袁珂校注本）"
+    },
+    {
+      "title": "《左传》《国语》"
+    },
+    {
+      "title": "《周礼·考工记》《礼记》"
+    },
+    {
+      "title": "《史记》《汉书》《后汉书》《三国志》《旧唐书》《新唐书》《宋史》《明史》《清史稿》"
+    },
+    {
+      "title": "《越绝书》《吴越春秋》"
+    },
+    {
+      "title": "《抱朴子》（王明校释本）"
+    },
+    {
+      "title": "《搜神记》《酉阳杂俎》《洛阳伽蓝记》《高僧传》《续高僧传》《景德传灯录》《宋高僧传》"
+    },
+    {
+      "title": "《唐六典》《武备志》《纪效新书》"
+    },
+    {
+      "title": "《天工开物》《格古要论》《本草纲目》"
+    },
+    {
+      "title": "《说文解字》《释名》"
+    },
+    {
+      "title": "湖北省博物馆、山东省博物馆等馆藏条目"
+    }
+  ],
+  "lexicon": {
+    "familyName": {
+      "confidence": "通识·待核对",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "孔",
+          "cn": "孔",
+          "meaning": "",
+          "confidence": "通识·待核对",
+          "source": "《史记·孔子世家》；https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "项",
+          "cn": "项",
+          "meaning": "",
+          "confidence": "通识·待核对",
+          "source": "《史记·项羽本纪》；https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "李",
+          "cn": "李",
+          "meaning": "",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "岳",
+          "cn": "岳",
+          "meaning": "",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "郑",
+          "cn": "郑",
+          "meaning": "",
+          "confidence": "通识·待核对",
+          "source": "《明史·郑和传》；https://zh.wikipedia.org/wiki/郑和"
+        }
+      ]
+    },
+    "givenName": {
+      "confidence": "通识·待核对",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "子",
+          "cn": "子",
+          "meaning": "名丘，字仲尼；\"仲\"表排行第二；传统谓\"祷于尼丘山而生\"（民间传说成分，非已证词源）",
+          "confidence": "通识·待核对",
+          "source": "《史记·孔子世家》；https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "羽",
+          "cn": "羽",
+          "meaning": "名籍，字羽（一言字），以字行世",
+          "confidence": "通识·待核对",
+          "source": "《史记·项羽本纪》；https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "名白，字太白（两言字），名字相配",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "飞",
+          "cn": "飞",
+          "meaning": "名飞，字鹏举，\"飞\"与\"鹏\"意义相配",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "和",
+          "cn": "和",
+          "meaning": "原姓马，小名三宝；永乐二年（1404）明成祖御书\"郑\"字赐姓；受戒法名\"福吉祥\"",
+          "confidence": "通识·待核对",
+          "source": "《明史·郑和传》；https://zh.wikipedia.org/wiki/郑和"
+        }
+      ]
+    },
+    "placeName": {
+      "confidence": "通识·待核对",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "长安",
+          "cn": "长安",
+          "meaning": "汉高祖因地处\"长安乡\"命名长安城；民间通行释义\"长治久安\"（传统释义）；王莽时一度改称\"常安\"",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/长安"
+        },
+        {
+          "w": "洛阳",
+          "cn": "洛阳",
+          "meaning": "位于洛水之北，\"水之北谓之阳\"，故名洛阳；旧称洛邑、雒阳、成周；武则天于684年改称\"神都\"",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/洛阳"
+        },
+        {
+          "w": "咸阳",
+          "cn": "咸阳",
+          "meaning": "两说：《三辅黄图》\"在九嵕山南、渭水北，山水俱阳，故名咸阳\"（咸＝皆）；另说商鞅置\"咸亭\"\"阳里\"两名合一",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/咸阳"
+        },
+        {
+          "w": "敦煌",
+          "cn": "敦煌",
+          "meaning": "传统释义\"敦，大也；煌，盛也\"（河西四郡之一）；旧作\"炖煌\"；深层语源或为当地民族语言音译，词源不确定",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/敦煌"
+        },
+        {
+          "w": "祁连山",
+          "cn": "祁连山",
+          "meaning": "颜师古注\"匈奴呼天为祁连\"；但《汉书·匈奴传上》记\"匈奴谓天为撑犁\"；今学者指出\"祁连\"不见于蒙古语、突厥语，语音语义近上古汉语\"天\"（\\*qʰl'iːn），或为北方民族借用的汉语地名（学术推测）",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/祁连山"
+        },
+        {
+          "w": "黄河",
+          "cn": "黄河",
+          "meaning": "先秦\"河\"专指黄河；\"黄河\"一词最早见于东汉班固《汉书·地理志》（学者李鄂荣考证）；\"黄\"言水色浑浊；藏语称上源为\"玛曲\"（孔雀河）",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/黄河"
+        },
+        {
+          "w": "泰山",
+          "cn": "泰山",
+          "meaning": "\"泰、太、大\"同源分化，泰山即\"大山\"；五岳之宗，秦汉封禅之地",
+          "confidence": "通识·待核对",
+          "source": "《史记·封禅书》"
+        },
+        {
+          "w": "邯郸",
+          "cn": "邯郸",
+          "meaning": "传统释义：邯山至此而尽，\"单\"有尽义，加邑旁成\"邯郸\"（汉晋注家说）；深层词源不确定",
+          "confidence": "通识·待核对",
+          "source": "《汉书·地理志》注（张晏说）"
+        },
+        {
+          "w": "楼兰",
+          "cn": "楼兰",
+          "meaning": "西域国名音译，中亚古语词源不明，词源不确定",
+          "confidence": "通识·待核对",
+          "source": "《史记·大宛列传》《汉书·西域传》"
+        },
+        {
+          "w": "长江",
+          "cn": "长江",
+          "meaning": "先秦\"江\"专指长江（\"川/水\"为通称），后世加\"长\"称长江",
+          "confidence": "通识·待核对",
+          "source": "《尚书·禹贡》；https://zh.wikipedia.org/wiki/黄河"
+        }
+      ]
+    },
+    "stateName": {
+      "confidence": "通识·待核对",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "夏朝",
+          "cn": "夏朝",
+          "meaning": "国号来源众说（部族名/封地名），词源不确定",
+          "confidence": "通识·待核对",
+          "source": "《史记·夏本纪》"
+        },
+        {
+          "w": "商朝",
+          "cn": "商朝",
+          "meaning": "\"商\"原为地名/部族名（商丘一带）；\"殷\"因盘庚迁殷而作为后期称呼，商殷并称",
+          "confidence": "通识·待核对",
+          "source": "《史记·殷本纪》"
+        },
+        {
+          "w": "周朝",
+          "cn": "周朝",
+          "meaning": "先周部落居于\"周原\"（今陕西岐山一带）而得名",
+          "confidence": "通识·待核对",
+          "source": "《史记·周本纪》"
+        },
+        {
+          "w": "汉朝",
+          "cn": "汉朝",
+          "meaning": "项羽封刘邦为\"汉王\"（都南郑），刘邦立国即以汉为国号",
+          "confidence": "通识·待核对",
+          "source": "《史记·项羽本纪》《高祖本纪》"
+        },
+        {
+          "w": "唐朝",
+          "cn": "唐朝",
+          "meaning": "李渊承袭祖父李虎\"唐国公\"爵号，以唐为国号",
+          "confidence": "通识·待核对",
+          "source": "《旧唐书·高祖纪》"
+        },
+        {
+          "w": "宋朝",
+          "cn": "宋朝",
+          "meaning": "赵匡胤曾任归德军节度使于宋州（今河南商丘），以\"宋\"为国号",
+          "confidence": "通识·待核对",
+          "source": "《宋史·太祖纪》"
+        },
+        {
+          "w": "元朝",
+          "cn": "元朝",
+          "meaning": "至元八年（1271）忽必烈采纳刘秉忠建议，取《周易》\"大哉乾元\"定汉文国号\"大元\"，蒙古语国号为\"大元大蒙古国\"",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/元朝"
+        },
+        {
+          "w": "明朝",
+          "cn": "明朝",
+          "meaning": "出典有三说：明教\"明王\"说（吴晗，影响最大）；白莲教《大阿弥陀经》\"光明\"说（杨讷）；《周易·乾卦》\"大明终始\"说（杜洪涛）。《明实录》《明史》未详记，属学术推测并列",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/明朝"
+        },
+        {
+          "w": "清朝",
+          "cn": "清朝",
+          "meaning": "皇太极于1636年改\"后金\"为\"大清\"，改国号原因无史料明载；诸说：金之谐音＋满人尚青、五德\"水克火\"说；《管子》\"镜大清者视乎大明\"说（大清即天）；蒙古借词Daičin\"战士\"说（有学者反驳，争议）",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/清朝"
+        },
+        {
+          "w": "匈奴",
+          "cn": "匈奴",
+          "meaning": "部族兼政权名；词源有争议（与西迁\"匈人Huns\"关系尚无定论），词源不确定",
+          "confidence": "通识·待核对",
+          "source": "《史记·匈奴列传》"
+        }
+      ]
+    },
+    "deityName": {
+      "confidence": "通识·待核对",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "太一",
+          "cn": "太一",
+          "meaning": "《楚辞·九歌》首章\"东皇太一\"；汉武帝祠太一于甘泉，为汉代最高天神之一",
+          "confidence": "通识·待核对",
+          "source": "《楚辞·九歌》；《史记·封禅书》"
+        },
+        {
+          "w": "河伯",
+          "cn": "河伯",
+          "meaning": "黄河水神；\"河\"为黄河专名，\"伯\"为尊称（首领义）",
+          "confidence": "通识·待核对",
+          "source": "《楚辞·九歌·河伯》；《史记·滑稽列传》"
+        }
+      ]
+    },
+    "title": {
+      "confidence": "通识·待核对",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "昊天上帝",
+          "cn": "昊天上帝",
+          "meaning": "天子所祭至上神，又称天帝、皇天上帝；信仰源自苍天与北极星（北辰帝星）崇拜；\"上天广大，称昊天\"",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/昊天上帝"
+        },
+        {
+          "w": "黄帝",
+          "cn": "黄帝",
+          "meaning": "五帝之首，号轩辕（传统说因轩辕丘得名，词源不确定）；《史记》载\"有土德之瑞，故号黄帝\"（土色黄）",
+          "confidence": "通识·待核对",
+          "source": "《史记·五帝本纪》"
+        },
+        {
+          "w": "西王母",
+          "cn": "西王母",
+          "meaning": "《山海经》记其\"其状如人，豹尾虎齿而善啸\"，居昆仑；后世演变为女仙之首",
+          "confidence": "通识·待核对",
+          "source": "《山海经·西山经》"
+        },
+        {
+          "w": "后土",
+          "cn": "后土",
+          "meaning": "地祇、大地之神；\"后\"为主宰者之称；《礼记·祭法》载\"共工氏之子曰后土，能平九州，故祀以为社\"",
+          "confidence": "通识·待核对",
+          "source": "《礼记·祭法》"
+        },
+        {
+          "w": "玉皇大帝",
+          "cn": "玉皇大帝",
+          "meaning": "儒教\"帝/天帝\"信仰在道教神话中演化为玉皇上帝，宋真宗、徽宗加封尊号；民间视为至尊天神",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/昊天上帝"
+        }
+      ]
+    },
+    "placeTail": {
+      "confidence": "通识·待核对",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 构词语素表（通名）",
+      "entries": [
+        {
+          "w": "阳",
+          "cn": "阳",
+          "meaning": "地名语素",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/洛阳；《元和郡县志》"
+        },
+        {
+          "w": "阴",
+          "cn": "阴",
+          "meaning": "地名语素",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/洛阳；《元和郡县志》"
+        },
+        {
+          "w": "州",
+          "cn": "州",
+          "meaning": "行政通名",
+          "confidence": "通识·待核对",
+          "source": "《汉书·地理志》"
+        },
+        {
+          "w": "郡",
+          "cn": "郡",
+          "meaning": "行政通名",
+          "confidence": "通识·待核对",
+          "source": "《汉书·地理志》"
+        },
+        {
+          "w": "县",
+          "cn": "县",
+          "meaning": "行政通名",
+          "confidence": "通识·待核对",
+          "source": "《汉书·地理志》"
+        },
+        {
+          "w": "府",
+          "cn": "府",
+          "meaning": "行政通名",
+          "confidence": "通识·待核对",
+          "source": "《汉书·地理志》"
+        },
+        {
+          "w": "道",
+          "cn": "道",
+          "meaning": "行政通名",
+          "confidence": "通识·待核对",
+          "source": "《汉书·地理志》"
+        },
+        {
+          "w": "路",
+          "cn": "路",
+          "meaning": "行政通名",
+          "confidence": "通识·待核对",
+          "source": "《汉书·地理志》"
+        },
+        {
+          "w": "省",
+          "cn": "省",
+          "meaning": "行政通名",
+          "confidence": "通识·待核对",
+          "source": "《汉书·地理志》"
+        }
+      ]
+    },
+    "stateChar": {
+      "confidence": "通识·待核对",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 构词语素表（国号/称号字）",
+      "entries": [
+        {
+          "w": "阳",
+          "cn": "阳",
+          "meaning": "地名语素",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/洛阳；《元和郡县志》"
+        },
+        {
+          "w": "阴",
+          "cn": "阴",
+          "meaning": "地名语素",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/洛阳；《元和郡县志》"
+        },
+        {
+          "w": "伯",
+          "cn": "伯",
+          "meaning": "人名字素",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "仲",
+          "cn": "仲",
+          "meaning": "人名字素",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "叔",
+          "cn": "叔",
+          "meaning": "人名字素",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "季",
+          "cn": "季",
+          "meaning": "人名字素",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "武",
+          "cn": "武",
+          "meaning": "称号用字",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/谥号"
+        },
+        {
+          "w": "成",
+          "cn": "成",
+          "meaning": "称号用字",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/谥号"
+        },
+        {
+          "w": "康",
+          "cn": "康",
+          "meaning": "称号用字",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/谥号"
+        },
+        {
+          "w": "昭",
+          "cn": "昭",
+          "meaning": "称号用字",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/谥号"
+        },
+        {
+          "w": "穆",
+          "cn": "穆",
+          "meaning": "称号用字",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/谥号"
+        },
+        {
+          "w": "灵",
+          "cn": "灵",
+          "meaning": "称号用字",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/谥号"
+        }
+      ]
+    },
+    "personBit": {
+      "confidence": "通识·待核对",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 构词语素表（人名字素）",
+      "entries": [
+        {
+          "w": "伯",
+          "cn": "伯",
+          "meaning": "人名字素",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "仲",
+          "cn": "仲",
+          "meaning": "人名字素",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "叔",
+          "cn": "叔",
+          "meaning": "人名字素",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "季",
+          "cn": "季",
+          "meaning": "人名字素",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "武",
+          "cn": "武",
+          "meaning": "称号用字",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/谥号"
+        },
+        {
+          "w": "成",
+          "cn": "成",
+          "meaning": "称号用字",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/谥号"
+        },
+        {
+          "w": "康",
+          "cn": "康",
+          "meaning": "称号用字",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/谥号"
+        },
+        {
+          "w": "昭",
+          "cn": "昭",
+          "meaning": "称号用字",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/谥号"
+        },
+        {
+          "w": "穆",
+          "cn": "穆",
+          "meaning": "称号用字",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/谥号"
+        },
+        {
+          "w": "灵",
+          "cn": "灵",
+          "meaning": "称号用字",
+          "confidence": "通识·待核对",
+          "source": "https://zh.wikipedia.org/wiki/谥号"
+        }
+      ]
+    },
+    "placeStem": {
+      "confidence": "推测",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 地名译名切分",
+      "entries": [
+        {
+          "w": "长安",
+          "cn": "长安",
+          "meaning": "汉高祖因地处\"长安乡\"命名长安城；民间通行释义\"长治久安\"（传统释义）；王莽时一度改称\"常安\"",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/长安"
+        },
+        {
+          "w": "洛阳",
+          "cn": "洛阳",
+          "meaning": "位于洛水之北，\"水之北谓之阳\"，故名洛阳；旧称洛邑、雒阳、成周；武则天于684年改称\"神都\"",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/洛阳"
+        },
+        {
+          "w": "咸阳",
+          "cn": "咸阳",
+          "meaning": "两说：《三辅黄图》\"在九嵕山南、渭水北，山水俱阳，故名咸阳\"（咸＝皆）；另说商鞅置\"咸亭\"\"阳里\"两名合一",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/咸阳"
+        },
+        {
+          "w": "敦煌",
+          "cn": "敦煌",
+          "meaning": "传统释义\"敦，大也；煌，盛也\"（河西四郡之一）；旧作\"炖煌\"；深层语源或为当地民族语言音译，词源不确定",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/敦煌"
+        },
+        {
+          "w": "祁连",
+          "cn": "祁连",
+          "meaning": "颜师古注\"匈奴呼天为祁连\"；但《汉书·匈奴传上》记\"匈奴谓天为撑犁\"；今学者指出\"祁连\"不见于蒙古语、突厥语，语音语义近上古汉语\"天\"（\\*qʰl'iːn），或为北方民族借用的汉语地名（学术推测）",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/祁连山"
+        },
+        {
+          "w": "邯郸",
+          "cn": "邯郸",
+          "meaning": "传统释义：邯山至此而尽，\"单\"有尽义，加邑旁成\"邯郸\"（汉晋注家说）；深层词源不确定",
+          "confidence": "推测",
+          "source": "《汉书·地理志》注（张晏说）"
+        },
+        {
+          "w": "楼兰",
+          "cn": "楼兰",
+          "meaning": "西域国名音译，中亚古语词源不明，词源不确定",
+          "confidence": "推测",
+          "source": "《史记·大宛列传》《汉书·西域传》"
+        },
+        {
+          "w": "长江",
+          "cn": "长江",
+          "meaning": "先秦\"江\"专指长江（\"川/水\"为通称），后世加\"长\"称长江",
+          "confidence": "推测",
+          "source": "《尚书·禹贡》；https://zh.wikipedia.org/wiki/黄河"
+        }
+      ]
+    },
+    "stateStem": {
+      "confidence": "推测",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 国号译名切分",
+      "entries": [
+        {
+          "w": "匈奴",
+          "cn": "匈奴",
+          "meaning": "部族兼政权名；词源有争议（与西迁\"匈人Huns\"关系尚无定论），词源不确定",
+          "confidence": "推测",
+          "source": "《史记·匈奴列传》"
+        }
+      ]
+    },
+    "deityStem": {
+      "confidence": "推测",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 神名译名切分",
+      "entries": [
+        {
+          "w": "太一",
+          "cn": "太一",
+          "meaning": "《楚辞·九歌》首章\"东皇太一\"；汉武帝祠太一于甘泉，为汉代最高天神之一",
+          "confidence": "推测",
+          "source": "《楚辞·九歌》；《史记·封禅书》"
+        },
+        {
+          "w": "河伯",
+          "cn": "河伯",
+          "meaning": "黄河水神；\"河\"为黄河专名，\"伯\"为尊称（首领义）",
+          "confidence": "推测",
+          "source": "《楚辞·九歌·河伯》；《史记·滑稽列传》"
+        }
+      ]
+    },
+    "nameChar": {
+      "confidence": "推测",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 译名用字重组",
+      "entries": [
+        {
+          "w": "子",
+          "cn": "子",
+          "meaning": "名丘，字仲尼；\"仲\"表排行第二；传统谓\"祷于尼丘山而生\"（民间传说成分，非已证词源）",
+          "confidence": "推测",
+          "source": "《史记·孔子世家》；https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "羽",
+          "cn": "羽",
+          "meaning": "名籍，字羽（一言字），以字行世",
+          "confidence": "推测",
+          "source": "《史记·项羽本纪》；https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "名白，字太白（两言字），名字相配",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "飞",
+          "cn": "飞",
+          "meaning": "名飞，字鹏举，\"飞\"与\"鹏\"意义相配",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/表字"
+        },
+        {
+          "w": "和",
+          "cn": "和",
+          "meaning": "原姓马，小名三宝；永乐二年（1404）明成祖御书\"郑\"字赐姓；受戒法名\"福吉祥\"",
+          "confidence": "推测",
+          "source": "《明史·郑和传》；https://zh.wikipedia.org/wiki/郑和"
+        }
+      ]
+    },
+    "orgChar": {
+      "confidence": "推测",
+      "source": "第1章 中国：华夏文明、秦汉及后续中国古代王朝（CN） 译名用字重组",
+      "entries": [
+        {
+          "w": "昊",
+          "cn": "昊",
+          "meaning": "天子所祭至上神，又称天帝、皇天上帝；信仰源自苍天与北极星（北辰帝星）崇拜；\"上天广大，称昊天\"",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/昊天上帝"
+        },
+        {
+          "w": "天",
+          "cn": "天",
+          "meaning": "天子所祭至上神，又称天帝、皇天上帝；信仰源自苍天与北极星（北辰帝星）崇拜；\"上天广大，称昊天\"",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/昊天上帝"
+        },
+        {
+          "w": "上",
+          "cn": "上",
+          "meaning": "天子所祭至上神，又称天帝、皇天上帝；信仰源自苍天与北极星（北辰帝星）崇拜；\"上天广大，称昊天\"",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/昊天上帝"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "天子所祭至上神，又称天帝、皇天上帝；信仰源自苍天与北极星（北辰帝星）崇拜；\"上天广大，称昊天\"",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/昊天上帝"
+        },
+        {
+          "w": "黄",
+          "cn": "黄",
+          "meaning": "五帝之首，号轩辕（传统说因轩辕丘得名，词源不确定）；《史记》载\"有土德之瑞，故号黄帝\"（土色黄）",
+          "confidence": "推测",
+          "source": "《史记·五帝本纪》"
+        },
+        {
+          "w": "西",
+          "cn": "西",
+          "meaning": "《山海经》记其\"其状如人，豹尾虎齿而善啸\"，居昆仑；后世演变为女仙之首",
+          "confidence": "推测",
+          "source": "《山海经·西山经》"
+        },
+        {
+          "w": "王",
+          "cn": "王",
+          "meaning": "《山海经》记其\"其状如人，豹尾虎齿而善啸\"，居昆仑；后世演变为女仙之首",
+          "confidence": "推测",
+          "source": "《山海经·西山经》"
+        },
+        {
+          "w": "母",
+          "cn": "母",
+          "meaning": "《山海经》记其\"其状如人，豹尾虎齿而善啸\"，居昆仑；后世演变为女仙之首",
+          "confidence": "推测",
+          "source": "《山海经·西山经》"
+        },
+        {
+          "w": "后",
+          "cn": "后",
+          "meaning": "地祇、大地之神；\"后\"为主宰者之称；《礼记·祭法》载\"共工氏之子曰后土，能平九州，故祀以为社\"",
+          "confidence": "推测",
+          "source": "《礼记·祭法》"
+        },
+        {
+          "w": "土",
+          "cn": "土",
+          "meaning": "地祇、大地之神；\"后\"为主宰者之称；《礼记·祭法》载\"共工氏之子曰后土，能平九州，故祀以为社\"",
+          "confidence": "推测",
+          "source": "《礼记·祭法》"
+        },
+        {
+          "w": "玉",
+          "cn": "玉",
+          "meaning": "儒教\"帝/天帝\"信仰在道教神话中演化为玉皇上帝，宋真宗、徽宗加封尊号；民间视为至尊天神",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/昊天上帝"
+        },
+        {
+          "w": "皇",
+          "cn": "皇",
+          "meaning": "儒教\"帝/天帝\"信仰在道教神话中演化为玉皇上帝，宋真宗、徽宗加封尊号；民间视为至尊天神",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/昊天上帝"
+        },
+        {
+          "w": "大",
+          "cn": "大",
+          "meaning": "儒教\"帝/天帝\"信仰在道教神话中演化为玉皇上帝，宋真宗、徽宗加封尊号；民间视为至尊天神",
+          "confidence": "推测",
+          "source": "https://zh.wikipedia.org/wiki/昊天上帝"
+        },
+        {
+          "w": "天",
+          "cn": "天",
+          "meaning": "天师道、天罡一类以\"天\"冠名的组织用字",
+          "confidence": "史实",
+          "source": "《三国志·魏书·张鲁传》（天师道）"
+        },
+        {
+          "w": "太",
+          "cn": "太",
+          "meaning": "太平道等以\"太\"冠名的组织用字",
+          "confidence": "史实",
+          "source": "《后汉书·襄楷传》（《太平清领书》）"
+        },
+        {
+          "w": "玄",
+          "cn": "玄",
+          "meaning": "玄门、玄教一类冠名用字",
+          "confidence": "通识·待核对",
+          "source": "《说文解字》\"玄，幽远也\"；元代\"玄教\"别称见相关道教史条目"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "白莲教等冠名用字",
+          "confidence": "史实",
+          "source": "《佛祖统纪》（南宋茅子元创白莲教）"
+        },
+        {
+          "w": "明",
+          "cn": "明",
+          "meaning": "明教冠名用字（摩尼教入华之俗称）",
+          "confidence": "通识·待核对",
+          "source": "陈垣《摩尼教入中国考》"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "龙虎山、龙潭一类道教与帮会冠字",
+          "confidence": "史实",
+          "source": "《汉天师世家》（龙虎山张天师）"
+        },
+        {
+          "w": "武",
+          "cn": "武",
+          "meaning": "武当山道教与武术组织冠字",
+          "confidence": "通识·待核对",
+          "source": "《明史·张三丰传》"
+        },
+        {
+          "w": "全",
+          "cn": "全",
+          "meaning": "全真教冠名用字",
+          "confidence": "史实",
+          "source": "《元史·释老传》"
+        },
+        {
+          "w": "真",
+          "cn": "真",
+          "meaning": "真大道教冠名用字",
+          "confidence": "史实",
+          "source": "《元史·释老传》"
+        },
+        {
+          "w": "净",
+          "cn": "净",
+          "meaning": "净土宗等佛教宗派冠名用字",
+          "confidence": "通识·待核对",
+          "source": "《续高僧传》相关宗派条目"
+        },
+        {
+          "w": "禅",
+          "cn": "禅",
+          "meaning": "禅宗冠名用字",
+          "confidence": "史实",
+          "source": "《景德传灯录》"
+        },
+        {
+          "w": "律",
+          "cn": "律",
+          "meaning": "律宗冠名用字",
+          "confidence": "史实",
+          "source": "《宋高僧传·道宣传》"
+        },
+        {
+          "w": "密",
+          "cn": "密",
+          "meaning": "密宗冠名用字",
+          "confidence": "史实",
+          "source": "《宋高僧传·善无畏传》"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "法相宗、法华宗一类冠名用字",
+          "confidence": "史实",
+          "source": "窥基《成唯识论述记》"
+        },
+        {
+          "w": "华",
+          "cn": "华",
+          "meaning": "华严宗冠名用字",
+          "confidence": "史实",
+          "source": "法藏《华严五教章》"
+        },
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神策军、神武军等禁军冠字",
+          "confidence": "史实",
+          "source": "《旧唐书·职官志》（神策军）"
+        },
+        {
+          "w": "羽",
+          "cn": "羽",
+          "meaning": "羽林军冠字",
+          "confidence": "史实",
+          "source": "《汉书·百官公卿表》（羽林）"
+        },
+        {
+          "w": "虎",
+          "cn": "虎",
+          "meaning": "虎贲、虎卫等武职组织冠字",
+          "confidence": "史实",
+          "source": "《周礼·夏官》（虎贲氏）"
+        },
+        {
+          "w": "骁",
+          "cn": "骁",
+          "meaning": "骁骑、骁果等骑兵组织冠字",
+          "confidence": "史实",
+          "source": "《隋书·炀帝纪》（骁果）"
+        },
+        {
+          "w": "锦",
+          "cn": "锦",
+          "meaning": "锦衣卫冠字",
+          "confidence": "史实",
+          "source": "《明史·职官志》（锦衣卫）"
+        },
+        {
+          "w": "镖",
+          "cn": "镖",
+          "meaning": "镖局、镖行冠字",
+          "confidence": "通识·待核对",
+          "source": "清代镖行记载（《清稗类钞》相关条目）"
+        },
+        {
+          "w": "洪",
+          "cn": "洪",
+          "meaning": "天地会内部自称\"洪门\"冠字",
+          "confidence": "通识·待核对",
+          "source": "天地会文献《海底》"
+        },
+        {
+          "w": "漕",
+          "cn": "漕",
+          "meaning": "漕帮、漕运组织冠字",
+          "confidence": "通识·待核对",
+          "source": "清代漕运水手帮会记载"
+        },
+        {
+          "w": "书",
+          "cn": "书",
+          "meaning": "书院、书社冠字",
+          "confidence": "史实",
+          "source": "朱熹《白鹿洞书院揭示》"
+        }
+      ]
+    },
+    "orgTail": {
+      "confidence": "推测",
+      "source": "中文组织通名（常见译法）",
+      "entries": [
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "堂",
+          "cn": "堂",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "寺",
+          "cn": "寺",
+          "meaning": "佛教寺院通名",
+          "confidence": "史实",
+          "source": "《洛阳伽蓝记》（白马寺）"
+        },
+        {
+          "w": "观",
+          "cn": "观",
+          "meaning": "道教宫观通名",
+          "confidence": "史实",
+          "source": "《唐六典·祠部》（道观）"
+        },
+        {
+          "w": "宫",
+          "cn": "宫",
+          "meaning": "道教宫观、皇家建筑通名",
+          "confidence": "史实",
+          "source": "《唐六典·祠部》（太清宫）"
+        },
+        {
+          "w": "庙",
+          "cn": "庙",
+          "meaning": "祠庙通名",
+          "confidence": "史实",
+          "source": "《礼记·祭法》"
+        },
+        {
+          "w": "祠",
+          "cn": "祠",
+          "meaning": "祠堂、纪念性祠庙通名",
+          "confidence": "史实",
+          "source": "《汉书·文帝纪》（祠官）"
+        },
+        {
+          "w": "坛",
+          "cn": "坛",
+          "meaning": "祭祀坛场通名",
+          "confidence": "史实",
+          "source": "《周礼·地官》（社坛）"
+        },
+        {
+          "w": "庵",
+          "cn": "庵",
+          "meaning": "佛教尼庵、小寺通名",
+          "confidence": "通识·待核对",
+          "source": "《洛阳伽蓝记》相关条目（\"庵\"作寺舍义）"
+        },
+        {
+          "w": "堂",
+          "cn": "堂",
+          "meaning": "佛堂、讲堂、会堂通名",
+          "confidence": "史实",
+          "source": "《洛阳伽蓝记》（讲堂）"
+        },
+        {
+          "w": "阁",
+          "cn": "阁",
+          "meaning": "楼阁、藏书阁、佛阁通名",
+          "confidence": "史实",
+          "source": "《洛阳伽蓝记》（藏经阁类条目）"
+        },
+        {
+          "w": "楼",
+          "cn": "楼",
+          "meaning": "鼓楼、钟楼、城楼通名",
+          "confidence": "史实",
+          "source": "《营造法式》相关条目"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "书院、道院、官署院通名",
+          "confidence": "史实",
+          "source": "朱熹《白鹿洞书院揭示》（书院）"
+        },
+        {
+          "w": "府",
+          "cn": "府",
+          "meaning": "王府、幕府、官署通名",
+          "confidence": "史实",
+          "source": "《唐六典》（诸王府）"
+        },
+        {
+          "w": "司",
+          "cn": "司",
+          "meaning": "官署通名",
+          "confidence": "史实",
+          "source": "《唐六典》（各司）"
+        },
+        {
+          "w": "局",
+          "cn": "局",
+          "meaning": "官局、镖局、善局通名",
+          "confidence": "通识·待核对",
+          "source": "《唐六典》（官局）；镖局见《清稗类钞》"
+        },
+        {
+          "w": "坊",
+          "cn": "坊",
+          "meaning": "坊市、作坊、功坊通名",
+          "confidence": "史实",
+          "source": "《长安志》（西市诸行坊）"
+        },
+        {
+          "w": "行",
+          "cn": "行",
+          "meaning": "唐代商业行会通名",
+          "confidence": "史实",
+          "source": "《长安志》（西市行）"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "团练、义团通名",
+          "confidence": "史实",
+          "source": "《宋史·兵志》（乡兵团）"
+        },
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "结社集会通名",
+          "confidence": "史实",
+          "source": "《后汉书·党锢列传》（会社义）"
+        },
+        {
+          "w": "帮",
+          "cn": "帮",
+          "meaning": "帮会通名",
+          "confidence": "通识·待核对",
+          "source": "清代漕帮记载（《清稗类钞》相关条目）"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "门派通名（武术门派多见于明清文献与近世武术）",
+          "confidence": "通识·待核对",
+          "source": "明清武术流派记载（如少林拳谱类文献）"
+        },
+        {
+          "w": "派",
+          "cn": "派",
+          "meaning": "宗派、门派通名",
+          "confidence": "史实",
+          "source": "《景德传灯录》（禅门宗派）"
+        },
+        {
+          "w": "宗",
+          "cn": "宗",
+          "meaning": "佛教宗派通名",
+          "confidence": "史实",
+          "source": "《景德传灯录》"
+        },
+        {
+          "w": "教",
+          "cn": "教",
+          "meaning": "宗教结社通名",
+          "confidence": "史实",
+          "source": "《佛祖统纪》（白莲教）"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "会盟、同盟通名",
+          "confidence": "史实",
+          "source": "《左传·隐公元年》（会盟）"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "结社、诗社通名",
+          "confidence": "史实",
+          "source": "《晋书》（白莲社）；《东京梦华录》相关条目"
+        },
+        {
+          "w": "军",
+          "cn": "军",
+          "meaning": "禁军、府军通名",
+          "confidence": "史实",
+          "source": "《新唐书·兵志》（神策军）"
+        },
+        {
+          "w": "营",
+          "cn": "营",
+          "meaning": "军营、营伍通名",
+          "confidence": "史实",
+          "source": "《唐六典》（诸军府营）"
+        },
+        {
+          "w": "卫",
+          "cn": "卫",
+          "meaning": "卫所、禁卫通名",
+          "confidence": "史实",
+          "source": "《明史·兵志》（卫所）"
+        },
+        {
+          "w": "所",
+          "cn": "所",
+          "meaning": "卫所、千户所通名",
+          "confidence": "史实",
+          "source": "《明史·兵志》（卫所）"
+        },
+        {
+          "w": "堡",
+          "cn": "堡",
+          "meaning": "堡寨、坞堡通名",
+          "confidence": "史实",
+          "source": "《晋书·祖逖传》（坞堡）"
+        },
+        {
+          "w": "寨",
+          "cn": "寨",
+          "meaning": "营寨、山寨通名",
+          "confidence": "史实",
+          "source": "《宋史·兵志》（寨）"
+        },
+        {
+          "w": "帐",
+          "cn": "帐",
+          "meaning": "帐营、帐幕组织通名",
+          "confidence": "史实",
+          "source": "《史记·项羽本纪》（帐中）"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "部曲、部落通名",
+          "confidence": "史实",
+          "source": "《后汉书·百官志》（部曲）"
+        },
+        {
+          "w": "家",
+          "cn": "家",
+          "meaning": "世家、家族通名",
+          "confidence": "史实",
+          "source": "《史记·孔子世家》（世家）"
+        },
+        {
+          "w": "馆",
+          "cn": "馆",
+          "meaning": "馆阁、驿馆、会馆通名",
+          "confidence": "史实",
+          "source": "《东京梦华录》（会馆类条目）"
+        },
+        {
+          "w": "庄",
+          "cn": "庄",
+          "meaning": "田庄、庄园通名",
+          "confidence": "史实",
+          "source": "《宋史·食货志》（庄田）"
+        }
+      ]
+    },
+    "deityTail": {
+      "confidence": "推测",
+      "source": "中文神号通名（常见译法）",
+      "entries": [
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "尊",
+          "cn": "尊",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "大神",
+          "cn": "大神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        }
+      ]
+    },
+    "stateForm": {
+      "confidence": "通识·待核对",
+      "source": "本章政体表",
+      "entries": [
+        {
+          "w": "朝",
+          "cn": "朝",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        }
+      ]
+    },
+    "itemChar": {
+      "confidence": "通识·待核对",
+      "source": "《史记·平准书》（银锡）；《史记·货殖列传》（冶铁）；《后汉书·梁冀传》（明珠）；《周礼·地官》（象牙之工）；《周礼·考工记》（陶人为甗）；《周礼·考工记》（骨角之工）；《唐六典》（织染署绫锦）；《唐六典》（绢）；《天工开物·五金》（钢）；《天工开物·五金》（陨石铁）；《山海经·西山经》（玉石）；《本草纲目·木部》（檀香）；《本草纲目·木部》（沉香）；《本草纲目》（珊瑚）；《格古要论》（水晶）；《格古要论》（玛瑙）；《格古要论》（瓷器）；《格古要论》（镔铁）；《汉书·地理志》（琉璃）；《考工记·弓人》（取六材）；《考工记》（丝）；《考工记》（函人为甲）；《考工记》（庐人、弓人）；《考工记》（漆）；《考工记》（轮人为轮）；《考工记》（金有六齐）；《考工记》（铜锡合金）；《说文解字》\"锦，襄邑织文\"；《说文解字》玉部；《周礼·春官》（玉府）；武侠小说通用名材（如《神雕侠侣》\"玄铁重剑\"，仅作风格参照）",
+      "entries": [
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金属、金器材料字",
+          "confidence": "史实",
+          "source": "《考工记》（金有六齐）"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "银器材料字",
+          "confidence": "史实",
+          "source": "《史记·平准书》（银锡）"
+        },
+        {
+          "w": "铜",
+          "cn": "铜",
+          "meaning": "青铜、铜器材料字",
+          "confidence": "史实",
+          "source": "《考工记》（铜锡合金）"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁器材料字",
+          "confidence": "史实",
+          "source": "《史记·货殖列传》（冶铁）"
+        },
+        {
+          "w": "钢",
+          "cn": "钢",
+          "meaning": "精钢材料字",
+          "confidence": "通识·待核对",
+          "source": "《天工开物·五金》（钢）"
+        },
+        {
+          "w": "镔",
+          "cn": "镔",
+          "meaning": "镔铁（精炼铁）材料字",
+          "confidence": "通识·待核对",
+          "source": "《格古要论》（镔铁）"
+        },
+        {
+          "w": "陨",
+          "cn": "陨",
+          "meaning": "陨铁材料字",
+          "confidence": "史实",
+          "source": "《天工开物·五金》（陨石铁）"
+        },
+        {
+          "w": "玉",
+          "cn": "玉",
+          "meaning": "玉器材料字",
+          "confidence": "史实",
+          "source": "《说文解字》玉部；《周礼·春官》（玉府）"
+        },
+        {
+          "w": "石",
+          "cn": "石",
+          "meaning": "石器、宝石材料字",
+          "confidence": "史实",
+          "source": "《山海经·西山经》（玉石）"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "木器材料字",
+          "confidence": "史实",
+          "source": "《考工记》（轮人为轮）"
+        },
+        {
+          "w": "竹",
+          "cn": "竹",
+          "meaning": "竹器材料字",
+          "confidence": "史实",
+          "source": "《考工记》（庐人、弓人）"
+        },
+        {
+          "w": "骨",
+          "cn": "骨",
+          "meaning": "骨器材料字",
+          "confidence": "史实",
+          "source": "《周礼·考工记》（骨角之工）"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "角弓等角制材料字",
+          "confidence": "史实",
+          "source": "《考工记·弓人》（取六材）"
+        },
+        {
+          "w": "牙",
+          "cn": "牙",
+          "meaning": "象牙材料字",
+          "confidence": "史实",
+          "source": "《周礼·地官》（象牙之工）"
+        },
+        {
+          "w": "皮",
+          "cn": "皮",
+          "meaning": "皮甲、皮具材料字",
+          "confidence": "史实",
+          "source": "《考工记》（函人为甲）"
+        },
+        {
+          "w": "丝",
+          "cn": "丝",
+          "meaning": "丝织材料字",
+          "confidence": "史实",
+          "source": "《考工记》（丝）"
+        },
+        {
+          "w": "锦",
+          "cn": "锦",
+          "meaning": "织锦材料字",
+          "confidence": "史实",
+          "source": "《说文解字》\"锦，襄邑织文\""
+        },
+        {
+          "w": "绫",
+          "cn": "绫",
+          "meaning": "绫罗材料字",
+          "confidence": "史实",
+          "source": "《唐六典》（织染署绫锦）"
+        },
+        {
+          "w": "绢",
+          "cn": "绢",
+          "meaning": "绢帛材料字",
+          "confidence": "史实",
+          "source": "《唐六典》（绢）"
+        },
+        {
+          "w": "陶",
+          "cn": "陶",
+          "meaning": "陶器材料字",
+          "confidence": "史实",
+          "source": "《周礼·考工记》（陶人为甗）"
+        },
+        {
+          "w": "瓷",
+          "cn": "瓷",
+          "meaning": "瓷器材料字",
+          "confidence": "史实",
+          "source": "《格古要论》（瓷器）"
+        },
+        {
+          "w": "琉璃",
+          "cn": "琉璃",
+          "meaning": "琉璃材料字",
+          "confidence": "史实",
+          "source": "《汉书·地理志》（琉璃）"
+        },
+        {
+          "w": "漆",
+          "cn": "漆",
+          "meaning": "漆器材料字",
+          "confidence": "史实",
+          "source": "《考工记》（漆）"
+        },
+        {
+          "w": "檀",
+          "cn": "檀",
+          "meaning": "檀香木材料字",
+          "confidence": "史实",
+          "source": "《本草纲目·木部》（檀香）"
+        },
+        {
+          "w": "沉",
+          "cn": "沉",
+          "meaning": "沉香材料字",
+          "confidence": "史实",
+          "source": "《本草纲目·木部》（沉香）"
+        },
+        {
+          "w": "珊瑚",
+          "cn": "珊瑚",
+          "meaning": "珊瑚材料字",
+          "confidence": "史实",
+          "source": "《本草纲目》（珊瑚）"
+        },
+        {
+          "w": "玛瑙",
+          "cn": "玛瑙",
+          "meaning": "玛瑙材料字",
+          "confidence": "史实",
+          "source": "《格古要论》（玛瑙）"
+        },
+        {
+          "w": "水晶",
+          "cn": "水晶",
+          "meaning": "水晶材料字",
+          "confidence": "史实",
+          "source": "《格古要论》（水晶）"
+        },
+        {
+          "w": "明珠",
+          "cn": "明珠",
+          "meaning": "宝珠类材料字",
+          "confidence": "史实",
+          "source": "《后汉书·梁冀传》（明珠）"
+        },
+        {
+          "w": "玄铁",
+          "cn": "玄铁",
+          "meaning": "玄铁（架空武侠常用名材，非史实金属）",
+          "confidence": "架空词素",
+          "source": "武侠小说通用名材（如《神雕侠侣》\"玄铁重剑\"，仅作风格参照）"
+        }
+      ]
+    },
+    "itemTail": {
+      "confidence": "通识·待核对",
+      "source": "《古镜记》（隋唐镜异志）；《史记·刺客列传》（匣）；《史记·封禅书》（九鼎）；《史记·封禅书》（刻玉印）；《史记·魏公子列传》（朱亥袖四十斤铁椎）；《周礼·夏官》（金铃）；《尉缭子》（鞭）；《尚书·顾命》（钺）；《战国策》（强弩）；《抱朴子·登涉》（符）；《抱朴子·金丹》（丹炉）；《武备志》（叉）；《汉书·陈汤传》（钩）；《洛阳伽蓝记》（宝瓶类条目）；《洛阳伽蓝记》（幡）；《考工记·弓人》；《考工记·矢人》；《考工记》（函人为甲）；《考工记》（戈）；《考工记》（郑人铸剑）；《考工记》（酋矛）；《说文解字》\"刀，兵也\"；《说文解字》\"盾，瞂也\"；《说文解字》（佩）；《说文解字》（戟）；《说文解字》（斧）；《释名·释兵》；《魏书》（宝珠）；唐宋兵书与武备文献（锏）；明清武术文献（棍）",
+      "entries": [
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑器通名",
+          "confidence": "史实",
+          "source": "《考工记》（郑人铸剑）"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "刀器通名",
+          "confidence": "史实",
+          "source": "《说文解字》\"刀，兵也\""
+        },
+        {
+          "w": "枪",
+          "cn": "枪",
+          "meaning": "长枪通名",
+          "confidence": "史实",
+          "source": "《释名·释兵》"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "长矛通名",
+          "confidence": "史实",
+          "source": "《考工记》（酋矛）"
+        },
+        {
+          "w": "戟",
+          "cn": "戟",
+          "meaning": "戟器通名",
+          "confidence": "史实",
+          "source": "《说文解字》（戟）"
+        },
+        {
+          "w": "戈",
+          "cn": "戈",
+          "meaning": "戈器通名",
+          "confidence": "史实",
+          "source": "《考工记》（戈）"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "斧器通名",
+          "confidence": "史实",
+          "source": "《说文解字》（斧）"
+        },
+        {
+          "w": "钺",
+          "cn": "钺",
+          "meaning": "钺器通名",
+          "confidence": "史实",
+          "source": "《尚书·顾命》（钺）"
+        },
+        {
+          "w": "锤",
+          "cn": "锤",
+          "meaning": "锤器通名",
+          "confidence": "史实",
+          "source": "《史记·魏公子列传》（朱亥袖四十斤铁椎）"
+        },
+        {
+          "w": "鞭",
+          "cn": "鞭",
+          "meaning": "鞭器通名",
+          "confidence": "史实",
+          "source": "《尉缭子》（鞭）"
+        },
+        {
+          "w": "锏",
+          "cn": "锏",
+          "meaning": "锏器通名",
+          "confidence": "通识·待核对",
+          "source": "唐宋兵书与武备文献（锏）"
+        },
+        {
+          "w": "钩",
+          "cn": "钩",
+          "meaning": "钩器通名",
+          "confidence": "史实",
+          "source": "《汉书·陈汤传》（钩）"
+        },
+        {
+          "w": "叉",
+          "cn": "叉",
+          "meaning": "叉器通名",
+          "confidence": "通识·待核对",
+          "source": "《武备志》（叉）"
+        },
+        {
+          "w": "棍",
+          "cn": "棍",
+          "meaning": "棍棒通名",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（棍）"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓器通名",
+          "confidence": "史实",
+          "source": "《考工记·弓人》"
+        },
+        {
+          "w": "弩",
+          "cn": "弩",
+          "meaning": "弩器通名",
+          "confidence": "史实",
+          "source": "《战国策》（强弩）"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭矢通名",
+          "confidence": "史实",
+          "source": "《考工记·矢人》"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾牌通名",
+          "confidence": "史实",
+          "source": "《说文解字》\"盾，瞂也\""
+        },
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "铠甲通名",
+          "confidence": "史实",
+          "source": "《考工记》（函人为甲）"
+        },
+        {
+          "w": "镜",
+          "cn": "镜",
+          "meaning": "铜镜、法宝镜通名",
+          "confidence": "史实",
+          "source": "《古镜记》（隋唐镜异志）"
+        },
+        {
+          "w": "符",
+          "cn": "符",
+          "meaning": "符箓、符节通名",
+          "confidence": "史实",
+          "source": "《抱朴子·登涉》（符）"
+        },
+        {
+          "w": "印",
+          "cn": "印",
+          "meaning": "法印、印章通名",
+          "confidence": "史实",
+          "source": "《史记·封禅书》（刻玉印）"
+        },
+        {
+          "w": "幡",
+          "cn": "幡",
+          "meaning": "法幡、旌幡通名",
+          "confidence": "史实",
+          "source": "《洛阳伽蓝记》（幡）"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "法铃通名",
+          "confidence": "史实",
+          "source": "《周礼·夏官》（金铃）"
+        },
+        {
+          "w": "鼎",
+          "cn": "鼎",
+          "meaning": "鼎器通名",
+          "confidence": "史实",
+          "source": "《史记·封禅书》（九鼎）"
+        },
+        {
+          "w": "炉",
+          "cn": "炉",
+          "meaning": "香炉、丹炉通名",
+          "confidence": "史实",
+          "source": "《抱朴子·金丹》（丹炉）"
+        },
+        {
+          "w": "瓶",
+          "cn": "瓶",
+          "meaning": "宝瓶、净瓶通名",
+          "confidence": "史实",
+          "source": "《洛阳伽蓝记》（宝瓶类条目）"
+        },
+        {
+          "w": "珠",
+          "cn": "珠",
+          "meaning": "宝珠、念珠通名",
+          "confidence": "史实",
+          "source": "《魏书》（宝珠）"
+        },
+        {
+          "w": "佩",
+          "cn": "佩",
+          "meaning": "玉佩通名",
+          "confidence": "史实",
+          "source": "《说文解字》（佩）"
+        },
+        {
+          "w": "匣",
+          "cn": "匣",
+          "meaning": "宝匣、剑匣通名",
+          "confidence": "史实",
+          "source": "《史记·刺客列传》（匣）"
+        }
+      ]
+    },
+    "weaponChar": {
+      "confidence": "通识·待核对",
+      "source": "《三国演义》关羽青龙偃月刀，仅作风格参照；《三国演义》刘备雌雄双股剑，仅作风格参照；《三国演义》吕布方天画戟，仅作风格参照；《三国演义》张飞丈八蛇矛，仅作风格参照；《吴越春秋·阖闾内传》（干将莫邪）；《唐六典·武库令》（横刀）；《唐六典·武库令》（陌刀）；《抱朴子·登涉》（七星剑相关条目）；《抱朴子·登涉》（桃符桃杖）；《武备志》（狼牙棒）；《水浒传》等宋元通俗文学（朴刀）；《汉书·朱云传》（斩马剑）；《越绝书·记宝剑》；《越绝书·记宝剑》（龙渊）；明清武备文献（雁翎刀）；明清武术文献（柳叶刀）；汉代墓葬出土环首刀（山东省博物馆条目）；湖北省博物馆\"吴王夫差矛\"条目；湖北省博物馆\"越王勾践剑\"条目",
+      "entries": [
+        {
+          "w": "干",
+          "cn": "干",
+          "meaning": "干将剑名冠字",
+          "confidence": "史实",
+          "source": "《吴越春秋·阖闾内传》（干将莫邪）"
+        },
+        {
+          "w": "莫",
+          "cn": "莫",
+          "meaning": "莫邪剑名冠字",
+          "confidence": "史实",
+          "source": "《吴越春秋·阖闾内传》（干将莫邪）"
+        },
+        {
+          "w": "越王",
+          "cn": "越王",
+          "meaning": "越王剑冠字",
+          "confidence": "史实",
+          "source": "湖北省博物馆\"越王勾践剑\"条目"
+        },
+        {
+          "w": "吴王",
+          "cn": "吴王",
+          "meaning": "吴王剑、矛冠字",
+          "confidence": "史实",
+          "source": "湖北省博物馆\"吴王夫差矛\"条目"
+        },
+        {
+          "w": "龙渊",
+          "cn": "龙渊",
+          "meaning": "龙泉剑原名（唐避讳改龙泉）",
+          "confidence": "史实",
+          "source": "《越绝书·记宝剑》（龙渊）"
+        },
+        {
+          "w": "太阿",
+          "cn": "太阿",
+          "meaning": "欧冶子所铸名剑",
+          "confidence": "史实",
+          "source": "《越绝书·记宝剑》"
+        },
+        {
+          "w": "湛卢",
+          "cn": "湛卢",
+          "meaning": "欧冶子所铸名剑",
+          "confidence": "史实",
+          "source": "《越绝书·记宝剑》"
+        },
+        {
+          "w": "鱼肠",
+          "cn": "鱼肠",
+          "meaning": "欧冶子所铸名剑",
+          "confidence": "史实",
+          "source": "《越绝书·记宝剑》"
+        },
+        {
+          "w": "巨阙",
+          "cn": "巨阙",
+          "meaning": "欧冶子所铸名剑",
+          "confidence": "史实",
+          "source": "《越绝书·记宝剑》"
+        },
+        {
+          "w": "纯钧",
+          "cn": "纯钧",
+          "meaning": "欧冶子所铸名剑",
+          "confidence": "史实",
+          "source": "《越绝书·记宝剑》"
+        },
+        {
+          "w": "七星",
+          "cn": "七星",
+          "meaning": "七星剑冠字（道教法剑）",
+          "confidence": "通识·待核对",
+          "source": "《抱朴子·登涉》（七星剑相关条目）"
+        },
+        {
+          "w": "桃木",
+          "cn": "桃木",
+          "meaning": "桃木剑冠字（道教法剑）",
+          "confidence": "通识·待核对",
+          "source": "《抱朴子·登涉》（桃符桃杖）"
+        },
+        {
+          "w": "环首",
+          "cn": "环首",
+          "meaning": "汉代环首刀冠字",
+          "confidence": "史实",
+          "source": "汉代墓葬出土环首刀（山东省博物馆条目）"
+        },
+        {
+          "w": "陌",
+          "cn": "陌",
+          "meaning": "唐代陌刀冠字",
+          "confidence": "史实",
+          "source": "《唐六典·武库令》（陌刀）"
+        },
+        {
+          "w": "横",
+          "cn": "横",
+          "meaning": "唐代横刀冠字",
+          "confidence": "史实",
+          "source": "《唐六典·武库令》（横刀）"
+        },
+        {
+          "w": "斩马",
+          "cn": "斩马",
+          "meaning": "斩马剑冠字",
+          "confidence": "史实",
+          "source": "《汉书·朱云传》（斩马剑）"
+        },
+        {
+          "w": "朴",
+          "cn": "朴",
+          "meaning": "朴刀冠字",
+          "confidence": "通识·待核对",
+          "source": "《水浒传》等宋元通俗文学（朴刀）"
+        },
+        {
+          "w": "雁翎",
+          "cn": "雁翎",
+          "meaning": "雁翎刀冠字",
+          "confidence": "通识·待核对",
+          "source": "明清武备文献（雁翎刀）"
+        },
+        {
+          "w": "柳叶",
+          "cn": "柳叶",
+          "meaning": "柳叶刀冠字",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（柳叶刀）"
+        },
+        {
+          "w": "狼牙",
+          "cn": "狼牙",
+          "meaning": "狼牙棒冠字",
+          "confidence": "通识·待核对",
+          "source": "《武备志》（狼牙棒）"
+        },
+        {
+          "w": "方天",
+          "cn": "方天",
+          "meaning": "方天画戟冠字",
+          "confidence": "架空词素",
+          "source": "《三国演义》吕布方天画戟，仅作风格参照"
+        },
+        {
+          "w": "丈八",
+          "cn": "丈八",
+          "meaning": "丈八蛇矛冠字",
+          "confidence": "架空词素",
+          "source": "《三国演义》张飞丈八蛇矛，仅作风格参照"
+        },
+        {
+          "w": "青龙",
+          "cn": "青龙",
+          "meaning": "青龙偃月刀冠字",
+          "confidence": "架空词素",
+          "source": "《三国演义》关羽青龙偃月刀，仅作风格参照"
+        },
+        {
+          "w": "雌雄",
+          "cn": "雌雄",
+          "meaning": "雌雄双股剑冠字",
+          "confidence": "架空词素",
+          "source": "《三国演义》刘备雌雄双股剑，仅作风格参照"
+        }
+      ]
+    },
+    "weaponTail": {
+      "confidence": "通识·待核对",
+      "source": "《史记·魏公子列传》（铁椎）；《周礼·考工记》（殳）；《尉缭子》（鞭）；《尚书·顾命》（钺）；《战国策》（强弩）；《武备志》（叉）；《武备志》（棒）；《汉书·陈汤传》（钩）；《考工记·弓人》；《考工记·矢人》；《考工记》（剑）；《考工记》（戈）；《考工记》（酋矛）；《说文解字》\"刀，兵也\"；《说文解字》\"盾，瞂也\"；《说文解字》（戟）；《说文解字》（斧）；《释名·释兵》（枪）；唐宋武备文献（锏）；明清武术文献（棍）",
+      "entries": [
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑类武器尾缀",
+          "confidence": "史实",
+          "source": "《考工记》（剑）"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "刀类武器尾缀",
+          "confidence": "史实",
+          "source": "《说文解字》\"刀，兵也\""
+        },
+        {
+          "w": "枪",
+          "cn": "枪",
+          "meaning": "枪类武器尾缀",
+          "confidence": "史实",
+          "source": "《释名·释兵》（枪）"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "矛类武器尾缀",
+          "confidence": "史实",
+          "source": "《考工记》（酋矛）"
+        },
+        {
+          "w": "戟",
+          "cn": "戟",
+          "meaning": "戟类武器尾缀",
+          "confidence": "史实",
+          "source": "《说文解字》（戟）"
+        },
+        {
+          "w": "戈",
+          "cn": "戈",
+          "meaning": "戈类武器尾缀",
+          "confidence": "史实",
+          "source": "《考工记》（戈）"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "斧类武器尾缀",
+          "confidence": "史实",
+          "source": "《说文解字》（斧）"
+        },
+        {
+          "w": "钺",
+          "cn": "钺",
+          "meaning": "钺类武器尾缀",
+          "confidence": "史实",
+          "source": "《尚书·顾命》（钺）"
+        },
+        {
+          "w": "锤",
+          "cn": "锤",
+          "meaning": "锤类武器尾缀",
+          "confidence": "史实",
+          "source": "《史记·魏公子列传》（铁椎）"
+        },
+        {
+          "w": "鞭",
+          "cn": "鞭",
+          "meaning": "鞭类武器尾缀",
+          "confidence": "史实",
+          "source": "《尉缭子》（鞭）"
+        },
+        {
+          "w": "锏",
+          "cn": "锏",
+          "meaning": "锏类武器尾缀",
+          "confidence": "通识·待核对",
+          "source": "唐宋武备文献（锏）"
+        },
+        {
+          "w": "钩",
+          "cn": "钩",
+          "meaning": "钩类武器尾缀",
+          "confidence": "史实",
+          "source": "《汉书·陈汤传》（钩）"
+        },
+        {
+          "w": "叉",
+          "cn": "叉",
+          "meaning": "叉类武器尾缀",
+          "confidence": "通识·待核对",
+          "source": "《武备志》（叉）"
+        },
+        {
+          "w": "棍",
+          "cn": "棍",
+          "meaning": "棍类武器尾缀",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（棍）"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓类武器尾缀",
+          "confidence": "史实",
+          "source": "《考工记·弓人》"
+        },
+        {
+          "w": "弩",
+          "cn": "弩",
+          "meaning": "弩类武器尾缀",
+          "confidence": "史实",
+          "source": "《战国策》（强弩）"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭类武器尾缀",
+          "confidence": "史实",
+          "source": "《考工记·矢人》"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾类武器尾缀",
+          "confidence": "史实",
+          "source": "《说文解字》\"盾，瞂也\""
+        },
+        {
+          "w": "棒",
+          "cn": "棒",
+          "meaning": "棒类武器尾缀",
+          "confidence": "通识·待核对",
+          "source": "《武备志》（棒）"
+        },
+        {
+          "w": "殳",
+          "cn": "殳",
+          "meaning": "殳类长兵尾缀",
+          "confidence": "史实",
+          "source": "《周礼·考工记》（殳）"
+        }
+      ]
+    },
+    "armorChar": {
+      "confidence": "通识·待核对",
+      "source": "《三国志》（乌铠相关条目）；《周礼·考工记》（函人为甲，犀甲七属）；《唐六典·武库令》（甲之制十三，明光铠其一）；《唐六典》及唐代文献（锁子甲）；《唐六典》甲制条目（鱼鳞甲）；《宋书·礼志》及南北朝记载（具装铠）；《宋史·兵志》（步人甲）；《宋史·兵志》（纸甲）；《宋史》及宋人笔记（铁浮屠）；《旧唐书·太宗本纪》（玄甲）；《明史·兵志》（棉甲）；《武备志》（竹甲）；《清史稿·兵志》（布面铁甲）；《考工记》（函人为甲）；《说文解字》\"兜鍪，首铠也\"；《隋书·礼仪志》（金甲）；南方藤甲记载（《岭外代答》相关条目）；唐宋武备文献（山文甲）；明清武备文献（柳叶甲）；明清武备文献（连环甲）",
+      "entries": [
+        {
+          "w": "明光",
+          "cn": "明光",
+          "meaning": "明光铠冠字（胸前护镜反光得名）",
+          "confidence": "史实",
+          "source": "《唐六典·武库令》（甲之制十三，明光铠其一）"
+        },
+        {
+          "w": "鱼鳞",
+          "cn": "鱼鳞",
+          "meaning": "鱼鳞甲冠字",
+          "confidence": "通识·待核对",
+          "source": "《唐六典》甲制条目（鱼鳞甲）"
+        },
+        {
+          "w": "锁子",
+          "cn": "锁子",
+          "meaning": "锁子甲冠字",
+          "confidence": "通识·待核对",
+          "source": "《唐六典》及唐代文献（锁子甲）"
+        },
+        {
+          "w": "山文",
+          "cn": "山文",
+          "meaning": "山文甲冠字",
+          "confidence": "通识·待核对",
+          "source": "唐宋武备文献（山文甲）"
+        },
+        {
+          "w": "札",
+          "cn": "札",
+          "meaning": "札甲冠字（编缀甲片）",
+          "confidence": "史实",
+          "source": "《周礼·考工记》（函人为甲，犀甲七属）"
+        },
+        {
+          "w": "皮",
+          "cn": "皮",
+          "meaning": "皮甲冠字",
+          "confidence": "史实",
+          "source": "《考工记》（函人为甲）"
+        },
+        {
+          "w": "纸",
+          "cn": "纸",
+          "meaning": "纸甲冠字（宋代以纸制甲）",
+          "confidence": "史实",
+          "source": "《宋史·兵志》（纸甲）"
+        },
+        {
+          "w": "藤",
+          "cn": "藤",
+          "meaning": "藤甲冠字（藤制甲）",
+          "confidence": "通识·待核对",
+          "source": "南方藤甲记载（《岭外代答》相关条目）"
+        },
+        {
+          "w": "竹",
+          "cn": "竹",
+          "meaning": "竹甲冠字",
+          "confidence": "通识·待核对",
+          "source": "《武备志》（竹甲）"
+        },
+        {
+          "w": "玄",
+          "cn": "玄",
+          "meaning": "玄甲冠字（黑色铁甲，唐太宗玄甲军）",
+          "confidence": "史实",
+          "source": "《旧唐书·太宗本纪》（玄甲）"
+        },
+        {
+          "w": "步人",
+          "cn": "步人",
+          "meaning": "步人甲冠字（宋代重甲）",
+          "confidence": "史实",
+          "source": "《宋史·兵志》（步人甲）"
+        },
+        {
+          "w": "铁浮屠",
+          "cn": "铁浮屠",
+          "meaning": "金军重甲骑兵名",
+          "confidence": "通识·待核对",
+          "source": "《宋史》及宋人笔记（铁浮屠）"
+        },
+        {
+          "w": "马",
+          "cn": "马",
+          "meaning": "马铠、具装冠字（马匹披甲）",
+          "confidence": "史实",
+          "source": "《宋书·礼志》及南北朝记载（具装铠）"
+        },
+        {
+          "w": "兜",
+          "cn": "兜",
+          "meaning": "兜鍪冠字（头盔）",
+          "confidence": "史实",
+          "source": "《说文解字》\"兜鍪，首铠也\""
+        },
+        {
+          "w": "连",
+          "cn": "连",
+          "meaning": "连环甲冠字",
+          "confidence": "通识·待核对",
+          "source": "明清武备文献（连环甲）"
+        },
+        {
+          "w": "棉",
+          "cn": "棉",
+          "meaning": "棉甲冠字（明清以棉制甲）",
+          "confidence": "史实",
+          "source": "《明史·兵志》（棉甲）"
+        },
+        {
+          "w": "布面",
+          "cn": "布面",
+          "meaning": "布面甲冠字（清代）",
+          "confidence": "史实",
+          "source": "《清史稿·兵志》（布面铁甲）"
+        },
+        {
+          "w": "柳叶",
+          "cn": "柳叶",
+          "meaning": "柳叶甲冠字（甲片形制）",
+          "confidence": "通识·待核对",
+          "source": "明清武备文献（柳叶甲）"
+        },
+        {
+          "w": "乌",
+          "cn": "乌",
+          "meaning": "乌铠冠字（黑铁甲）",
+          "confidence": "通识·待核对",
+          "source": "《三国志》（乌铠相关条目）"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金甲冠字（金色甲饰）",
+          "confidence": "通识·待核对",
+          "source": "《隋书·礼仪志》（金甲）"
+        }
+      ]
+    },
+    "armorTail": {
+      "confidence": "通识·待核对",
+      "source": "《唐六典》甲制条目；《唐六典》（袍制）；《宋史·兵志》（绵衣）；《尚书·牧誓》（称尔戈，比尔干）；《左传·僖公二十二年》（胄）；《左传·襄公十年》（蒙橹）；《武备志》（战裙）；《武备志》（护心镜）；《武备志》（甲片）；《武备志》（盔）；《武备志》（胫甲）；《武备志》（臂甲）；《武备志》（臂缚）；《考工记》（函人为甲）；《说文解字》\"兜鍪，首铠也\"；《说文解字》\"盾，瞂也\"；《说文解字》\"铠，甲也\"；《释名·释衣服》（裲裆）；明清武备文献（环锁甲）",
+      "entries": [
+        {
+          "w": "铠",
+          "cn": "铠",
+          "meaning": "铠甲通名",
+          "confidence": "史实",
+          "source": "《说文解字》\"铠，甲也\""
+        },
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "甲胄通名",
+          "confidence": "史实",
+          "source": "《考工记》（函人为甲）"
+        },
+        {
+          "w": "胄",
+          "cn": "胄",
+          "meaning": "头盔通名",
+          "confidence": "史实",
+          "source": "《左传·僖公二十二年》（胄）"
+        },
+        {
+          "w": "盔",
+          "cn": "盔",
+          "meaning": "头盔通名（后起）",
+          "confidence": "史实",
+          "source": "《武备志》（盔）"
+        },
+        {
+          "w": "鍪",
+          "cn": "鍪",
+          "meaning": "兜鍪通名",
+          "confidence": "史实",
+          "source": "《说文解字》\"兜鍪，首铠也\""
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾牌通名",
+          "confidence": "史实",
+          "source": "《说文解字》\"盾，瞂也\""
+        },
+        {
+          "w": "干",
+          "cn": "干",
+          "meaning": "盾（干盾）通名",
+          "confidence": "史实",
+          "source": "《尚书·牧誓》（称尔戈，比尔干）"
+        },
+        {
+          "w": "橹",
+          "cn": "橹",
+          "meaning": "大盾通名",
+          "confidence": "史实",
+          "source": "《左传·襄公十年》（蒙橹）"
+        },
+        {
+          "w": "裆",
+          "cn": "裆",
+          "meaning": "裲裆甲通名（胸背两当）",
+          "confidence": "通识·待核对",
+          "source": "《释名·释衣服》（裲裆）"
+        },
+        {
+          "w": "镜",
+          "cn": "镜",
+          "meaning": "护心镜通名",
+          "confidence": "通识·待核对",
+          "source": "《武备志》（护心镜）"
+        },
+        {
+          "w": "缚",
+          "cn": "缚",
+          "meaning": "臂缚等缚甲通名",
+          "confidence": "通识·待核对",
+          "source": "《武备志》（臂缚）"
+        },
+        {
+          "w": "裙",
+          "cn": "裙",
+          "meaning": "战裙通名",
+          "confidence": "通识·待核对",
+          "source": "《武备志》（战裙）"
+        },
+        {
+          "w": "袍",
+          "cn": "袍",
+          "meaning": "战袍通名",
+          "confidence": "史实",
+          "source": "《唐六典》（袍制）"
+        },
+        {
+          "w": "衣",
+          "cn": "衣",
+          "meaning": "甲衣、绵衣通名",
+          "confidence": "史实",
+          "source": "《宋史·兵志》（绵衣）"
+        },
+        {
+          "w": "片",
+          "cn": "片",
+          "meaning": "甲片通名",
+          "confidence": "通识·待核对",
+          "source": "《武备志》（甲片）"
+        },
+        {
+          "w": "札",
+          "cn": "札",
+          "meaning": "札片通名（编甲之片）",
+          "confidence": "史实",
+          "source": "《考工记》（函人为甲）"
+        },
+        {
+          "w": "鳞",
+          "cn": "鳞",
+          "meaning": "鳞片通名（鳞甲）",
+          "confidence": "通识·待核对",
+          "source": "《唐六典》甲制条目"
+        },
+        {
+          "w": "环",
+          "cn": "环",
+          "meaning": "环锁、连环通名",
+          "confidence": "通识·待核对",
+          "source": "明清武备文献（环锁甲）"
+        },
+        {
+          "w": "臂",
+          "cn": "臂",
+          "meaning": "臂甲通名",
+          "confidence": "通识·待核对",
+          "source": "《武备志》（臂甲）"
+        },
+        {
+          "w": "胫",
+          "cn": "胫",
+          "meaning": "胫甲通名",
+          "confidence": "通识·待核对",
+          "source": "《武备志》（胫甲）"
+        }
+      ]
+    },
+    "charmChar": {
+      "confidence": "通识·待核对",
+      "source": "《云笈七签》相关条目；《后汉书·梁冀传》（明珠）；《周礼·春官》（圭璧）；《周礼·春官》（玉府）；《周礼·考工记》（磬人为磬）；《大唐西域记》及佛典（金刚杵）；《庄子·天地》（玄珠）；《抱朴子·登涉》；《抱朴子·登涉》（桃符）；《抱朴子·金丹》；《抱朴子·金丹》（金液）；《抱朴子》（法印类条目）；《抱朴子》（灵药类条目）；《抱朴子》（神丹类条目）；《汉书·百官公卿表》（印绶）；《洛阳伽蓝记》（宝幡类条目）；《洛阳伽蓝记》（香炉类条目）；《高僧传》（钵）；佛典（《法华经》锡杖）；佛教典籍（念珠）；道教丹经（《云笈七签》紫金丹条目）；隋唐小说《古镜记》（王度）",
+      "entries": [
+        {
+          "w": "符",
+          "cn": "符",
+          "meaning": "符箓冠字（道教法符）",
+          "confidence": "史实",
+          "source": "《抱朴子·登涉》"
+        },
+        {
+          "w": "桃",
+          "cn": "桃",
+          "meaning": "桃符、桃木剑冠字",
+          "confidence": "史实",
+          "source": "《抱朴子·登涉》（桃符）"
+        },
+        {
+          "w": "照妖",
+          "cn": "照妖",
+          "meaning": "照妖镜冠字",
+          "confidence": "史实",
+          "source": "隋唐小说《古镜记》（王度）"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "法印、法剑、法器冠字",
+          "confidence": "史实",
+          "source": "《抱朴子》（法印类条目）"
+        },
+        {
+          "w": "丹",
+          "cn": "丹",
+          "meaning": "金丹冠字",
+          "confidence": "史实",
+          "source": "《抱朴子·金丹》"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金丹、金液冠字",
+          "confidence": "史实",
+          "source": "《抱朴子·金丹》（金液）"
+        },
+        {
+          "w": "灵",
+          "cn": "灵",
+          "meaning": "灵符、灵药冠字",
+          "confidence": "史实",
+          "source": "《抱朴子》（灵药类条目）"
+        },
+        {
+          "w": "宝",
+          "cn": "宝",
+          "meaning": "宝镜、宝珠、宝幡冠字",
+          "confidence": "史实",
+          "source": "《洛阳伽蓝记》（宝幡类条目）"
+        },
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神符、神丹冠字",
+          "confidence": "史实",
+          "source": "《抱朴子》（神丹类条目）"
+        },
+        {
+          "w": "紫",
+          "cn": "紫",
+          "meaning": "紫金丹、紫符冠字",
+          "confidence": "通识·待核对",
+          "source": "道教丹经（《云笈七签》紫金丹条目）"
+        },
+        {
+          "w": "玄",
+          "cn": "玄",
+          "meaning": "玄珠、玄符冠字",
+          "confidence": "通识·待核对",
+          "source": "《庄子·天地》（玄珠）"
+        },
+        {
+          "w": "明",
+          "cn": "明",
+          "meaning": "明珠、明镜冠字",
+          "confidence": "史实",
+          "source": "《后汉书·梁冀传》（明珠）"
+        },
+        {
+          "w": "玉",
+          "cn": "玉",
+          "meaning": "玉简、玉印、玉佩冠字",
+          "confidence": "史实",
+          "source": "《周礼·春官》（玉府）"
+        },
+        {
+          "w": "金钢",
+          "cn": "金钢",
+          "meaning": "金刚杵冠字（佛教法器）",
+          "confidence": "史实",
+          "source": "《大唐西域记》及佛典（金刚杵）"
+        },
+        {
+          "w": "锡",
+          "cn": "锡",
+          "meaning": "锡杖冠字（佛教法器）",
+          "confidence": "史实",
+          "source": "佛典（《法华经》锡杖）"
+        },
+        {
+          "w": "钵",
+          "cn": "钵",
+          "meaning": "钵盂冠字（佛教法器）",
+          "confidence": "史实",
+          "source": "《高僧传》（钵）"
+        },
+        {
+          "w": "念",
+          "cn": "念",
+          "meaning": "念珠冠字",
+          "confidence": "通识·待核对",
+          "source": "佛教典籍（念珠）"
+        },
+        {
+          "w": "拂",
+          "cn": "拂",
+          "meaning": "拂尘冠字（道教法器）",
+          "confidence": "通识·待核对",
+          "source": "《云笈七签》相关条目"
+        },
+        {
+          "w": "香",
+          "cn": "香",
+          "meaning": "香炉、香篆冠字",
+          "confidence": "史实",
+          "source": "《洛阳伽蓝记》（香炉类条目）"
+        },
+        {
+          "w": "磬",
+          "cn": "磬",
+          "meaning": "磬冠字（礼乐法器）",
+          "confidence": "史实",
+          "source": "《周礼·考工记》（磬人为磬）"
+        },
+        {
+          "w": "圭",
+          "cn": "圭",
+          "meaning": "圭璧冠字（礼器）",
+          "confidence": "史实",
+          "source": "《周礼·春官》（圭璧）"
+        },
+        {
+          "w": "绶",
+          "cn": "绶",
+          "meaning": "印绶冠字",
+          "confidence": "史实",
+          "source": "《汉书·百官公卿表》（印绶）"
+        }
+      ]
+    },
+    "charmTail": {
+      "confidence": "通识·待核对",
+      "source": "《古镜记》；《史记·刺客列传》（匣）；《史记·封禅书》（九鼎）；《周礼·夏官》（金铃）；《抱朴子·登涉》；《抱朴子·金丹》（丹炉）；《抱朴子》法剑类条目；《抱朴子》（法印类条目）；《洛阳伽蓝记》（宝瓶类条目）；《洛阳伽蓝记》（幡）；《洛阳伽蓝记》（幢）；《西游记》捆仙绳类（民间传说层）；《西游记》紫金红葫芦（民间传说层）；《西游记》芭蕉扇（民间传说层）；《西游记》金箍圈类（民间传说层）；《说文解字》（佩）；《酉阳杂俎》相关条目；佛典（念珠）；《魏书》（宝珠）；佛典（金刚杵）；明清小说法宝（民间传说层）",
+      "entries": [
+        {
+          "w": "符",
+          "cn": "符",
+          "meaning": "法符尾缀",
+          "confidence": "史实",
+          "source": "《抱朴子·登涉》"
+        },
+        {
+          "w": "印",
+          "cn": "印",
+          "meaning": "法印尾缀",
+          "confidence": "史实",
+          "source": "《抱朴子》（法印类条目）"
+        },
+        {
+          "w": "镜",
+          "cn": "镜",
+          "meaning": "宝镜尾缀",
+          "confidence": "史实",
+          "source": "《古镜记》"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "法剑尾缀",
+          "confidence": "通识·待核对",
+          "source": "《抱朴子》法剑类条目"
+        },
+        {
+          "w": "珠",
+          "cn": "珠",
+          "meaning": "宝珠、念珠尾缀",
+          "confidence": "史实",
+          "source": "佛典（念珠）；《魏书》（宝珠）"
+        },
+        {
+          "w": "幡",
+          "cn": "幡",
+          "meaning": "法幡尾缀",
+          "confidence": "史实",
+          "source": "《洛阳伽蓝记》（幡）"
+        },
+        {
+          "w": "幢",
+          "cn": "幢",
+          "meaning": "经幢尾缀（佛教）",
+          "confidence": "史实",
+          "source": "《洛阳伽蓝记》（幢）"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "法铃尾缀",
+          "confidence": "史实",
+          "source": "《周礼·夏官》（金铃）"
+        },
+        {
+          "w": "杵",
+          "cn": "杵",
+          "meaning": "金刚杵尾缀（佛教）",
+          "confidence": "史实",
+          "source": "佛典（金刚杵）"
+        },
+        {
+          "w": "炉",
+          "cn": "炉",
+          "meaning": "丹炉、香炉尾缀",
+          "confidence": "史实",
+          "source": "《抱朴子·金丹》（丹炉）"
+        },
+        {
+          "w": "鼎",
+          "cn": "鼎",
+          "meaning": "丹鼎尾缀",
+          "confidence": "史实",
+          "source": "《史记·封禅书》（九鼎）"
+        },
+        {
+          "w": "瓶",
+          "cn": "瓶",
+          "meaning": "净瓶、宝瓶尾缀",
+          "confidence": "史实",
+          "source": "《洛阳伽蓝记》（宝瓶类条目）"
+        },
+        {
+          "w": "匣",
+          "cn": "匣",
+          "meaning": "宝匣尾缀",
+          "confidence": "史实",
+          "source": "《史记·刺客列传》（匣）"
+        },
+        {
+          "w": "盒",
+          "cn": "盒",
+          "meaning": "宝盒尾缀",
+          "confidence": "通识·待核对",
+          "source": "《酉阳杂俎》相关条目"
+        },
+        {
+          "w": "扇",
+          "cn": "扇",
+          "meaning": "宝扇尾缀",
+          "confidence": "通识·待核对",
+          "source": "《西游记》芭蕉扇（民间传说层）"
+        },
+        {
+          "w": "葫芦",
+          "cn": "葫芦",
+          "meaning": "宝葫芦尾缀",
+          "confidence": "架空词素",
+          "source": "《西游记》紫金红葫芦（民间传说层）"
+        },
+        {
+          "w": "环",
+          "cn": "环",
+          "meaning": "法环尾缀",
+          "confidence": "通识·待核对",
+          "source": "《西游记》金箍圈类（民间传说层）"
+        },
+        {
+          "w": "链",
+          "cn": "链",
+          "meaning": "法链尾缀",
+          "confidence": "通识·待核对",
+          "source": "明清小说法宝（民间传说层）"
+        },
+        {
+          "w": "索",
+          "cn": "索",
+          "meaning": "缚妖索类尾缀",
+          "confidence": "架空词素",
+          "source": "《西游记》捆仙绳类（民间传说层）"
+        },
+        {
+          "w": "佩",
+          "cn": "佩",
+          "meaning": "玉佩尾缀",
+          "confidence": "史实",
+          "source": "《说文解字》（佩）"
+        }
+      ]
+    },
+    "skillChar": {
+      "confidence": "通识·待核对",
+      "source": "《云笈七签》（吐纳）；《云笈七签》（存思法）；《史记·留侯世家》（张良辟谷）；《后汉书·刘焉传》（符水治病）；《后汉书·方术列传·华佗传》；《周礼·地官·保氏》（六艺之御）；《周礼·地官·保氏》（养国子以道，乃教之六艺）；《大智度论》（陀罗尼）；《太极拳谱》（明末清初，陈王廷）；《宋高僧传·不空传》（密咒）；《庄子·刻意》（熊经鸟申，导引之士）；《抱朴子·仙药》；《抱朴子·登涉》（咒）；《抱朴子·登涉》（禹步法）；《抱朴子·释滞》（胎息）；《易筋经》（明末清初刊本，托名）；《道法会元》（五雷法）；《道法会元》（罡步）；《陀罗尼集经》（结印）；《隋书·经籍志》（醮仪）；《高僧传》（禅法）；北京八卦掌史料；山东螳螂拳史料；山西形意拳史料；广东洪拳史料；战国《行气玉佩铭》；明清导引养生文献（八段锦）；明清武术文献（少林拳）；黄宗羲《王征南墓志铭》（内家拳）",
+      "entries": [
+        {
+          "w": "六",
+          "cn": "六",
+          "meaning": "六艺冠字（礼乐射御书数）",
+          "confidence": "史实",
+          "source": "《周礼·地官·保氏》（养国子以道，乃教之六艺）"
+        },
+        {
+          "w": "五",
+          "cn": "五",
+          "meaning": "五禽戏冠字（华佗导引术）",
+          "confidence": "史实",
+          "source": "《后汉书·方术列传·华佗传》"
+        },
+        {
+          "w": "八",
+          "cn": "八",
+          "meaning": "八段锦冠字（托名宋人的导引术）",
+          "confidence": "通识·待核对",
+          "source": "明清导引养生文献（八段锦）"
+        },
+        {
+          "w": "易",
+          "cn": "易",
+          "meaning": "易筋经冠字（托名达摩，明代始见）",
+          "confidence": "通识·待核对",
+          "source": "《易筋经》（明末清初刊本，托名）"
+        },
+        {
+          "w": "内",
+          "cn": "内",
+          "meaning": "内家拳冠字（内家拳法）",
+          "confidence": "史实",
+          "source": "黄宗羲《王征南墓志铭》（内家拳）"
+        },
+        {
+          "w": "太",
+          "cn": "太",
+          "meaning": "太极拳冠字",
+          "confidence": "通识·待核对",
+          "source": "《太极拳谱》（明末清初，陈王廷）"
+        },
+        {
+          "w": "少",
+          "cn": "少",
+          "meaning": "少林拳冠字",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（少林拳）"
+        },
+        {
+          "w": "洪",
+          "cn": "洪",
+          "meaning": "洪拳冠字（清代拳派）",
+          "confidence": "通识·待核对",
+          "source": "广东洪拳史料"
+        },
+        {
+          "w": "螳螂",
+          "cn": "螳螂",
+          "meaning": "螳螂拳冠字（清代拳派）",
+          "confidence": "通识·待核对",
+          "source": "山东螳螂拳史料"
+        },
+        {
+          "w": "形意",
+          "cn": "形意",
+          "meaning": "形意拳冠字（清代拳派）",
+          "confidence": "通识·待核对",
+          "source": "山西形意拳史料"
+        },
+        {
+          "w": "八卦",
+          "cn": "八卦",
+          "meaning": "八卦掌冠字（清代拳派）",
+          "confidence": "通识·待核对",
+          "source": "北京八卦掌史料"
+        },
+        {
+          "w": "导",
+          "cn": "导",
+          "meaning": "导引术冠字",
+          "confidence": "史实",
+          "source": "《庄子·刻意》（熊经鸟申，导引之士）"
+        },
+        {
+          "w": "行",
+          "cn": "行",
+          "meaning": "行气术冠字",
+          "confidence": "史实",
+          "source": "战国《行气玉佩铭》"
+        },
+        {
+          "w": "辟",
+          "cn": "辟",
+          "meaning": "辟谷术冠字（不食五谷）",
+          "confidence": "史实",
+          "source": "《史记·留侯世家》（张良辟谷）"
+        },
+        {
+          "w": "存",
+          "cn": "存",
+          "meaning": "存想修炼法冠字",
+          "confidence": "史实",
+          "source": "《云笈七签》（存思法）"
+        },
+        {
+          "w": "胎",
+          "cn": "胎",
+          "meaning": "胎息术冠字",
+          "confidence": "通识·待核对",
+          "source": "《抱朴子·释滞》（胎息）"
+        },
+        {
+          "w": "吐",
+          "cn": "吐",
+          "meaning": "吐纳法冠字",
+          "confidence": "通识·待核对",
+          "source": "《云笈七签》（吐纳）"
+        },
+        {
+          "w": "服",
+          "cn": "服",
+          "meaning": "服饵术冠字（服药养生）",
+          "confidence": "史实",
+          "source": "《抱朴子·仙药》"
+        },
+        {
+          "w": "禹",
+          "cn": "禹",
+          "meaning": "禹步冠字（道教步法）",
+          "confidence": "史实",
+          "source": "《抱朴子·登涉》（禹步法）"
+        },
+        {
+          "w": "罡",
+          "cn": "罡",
+          "meaning": "步罡踏斗冠字（道教行法步法）",
+          "confidence": "通识·待核对",
+          "source": "《道法会元》（罡步）"
+        },
+        {
+          "w": "雷",
+          "cn": "雷",
+          "meaning": "五雷法冠字（道教雷法）",
+          "confidence": "通识·待核对",
+          "source": "《道法会元》（五雷法）"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "咒术冠字（道教咒语）",
+          "confidence": "史实",
+          "source": "《抱朴子·登涉》（咒）"
+        },
+        {
+          "w": "符",
+          "cn": "符",
+          "meaning": "符水、符法冠字",
+          "confidence": "史实",
+          "source": "《后汉书·刘焉传》（符水治病）"
+        },
+        {
+          "w": "醮",
+          "cn": "醮",
+          "meaning": "醮仪冠字（道教祭仪）",
+          "confidence": "史实",
+          "source": "《隋书·经籍志》（醮仪）"
+        },
+        {
+          "w": "禅",
+          "cn": "禅",
+          "meaning": "禅定冠字（佛教修行）",
+          "confidence": "史实",
+          "source": "《高僧传》（禅法）"
+        },
+        {
+          "w": "密",
+          "cn": "密",
+          "meaning": "密咒冠字（密教咒法）",
+          "confidence": "史实",
+          "source": "《宋高僧传·不空传》（密咒）"
+        },
+        {
+          "w": "陀",
+          "cn": "陀",
+          "meaning": "陀罗尼冠字（佛咒总持）",
+          "confidence": "史实",
+          "source": "《大智度论》（陀罗尼）"
+        },
+        {
+          "w": "结",
+          "cn": "结",
+          "meaning": "结印冠字（手印）",
+          "confidence": "史实",
+          "source": "《陀罗尼集经》（结印）"
+        },
+        {
+          "w": "五禽",
+          "cn": "五禽",
+          "meaning": "五禽戏组合冠字",
+          "confidence": "史实",
+          "source": "《后汉书·方术列传·华佗传》"
+        },
+        {
+          "w": "御",
+          "cn": "御",
+          "meaning": "御术冠字（驾车）",
+          "confidence": "史实",
+          "source": "《周礼·地官·保氏》（六艺之御）"
+        }
+      ]
+    },
+    "skillTail": {
+      "confidence": "通识·待核对",
+      "source": "《后汉书·方术列传·华佗传》；《后汉书·方术列传》；《周礼·地官·保氏》（六艺之乐）；《周礼·地官·保氏》（六艺之书）；《周礼·地官·保氏》（六艺之射）；《周礼·地官·保氏》（六艺之御）；《周礼·地官·保氏》（六艺之数）；《周礼·地官·保氏》（六艺之礼）；《孙子兵法》（阵）；《三国志·诸葛亮传》（八阵图）；《抱朴子·登涉》；《抱朴子·登涉》（咒）；《抱朴子·登涉》（禹步）；《抱朴子》（口诀类条目）；《抱朴子》（术法类条目）；《易筋经》；《礼记·祭法》；《纪效新书》（枪法）；《纪效新书》（棍法）；《隋书·经籍志》（醮仪）；《高僧传》（禅定）；明清武术文献（刀法）；明清武术文献（剑法）；明清武术文献（功法）；明清武术文献（拳谱）；明清武术文献（拳）；明清武术文献（指法）；明清武术文献（掌法）；明清武术文献（腿法）；明清武术文献（钩法）；明清武术文献（鞭法）",
+      "entries": [
+        {
+          "w": "剑法",
+          "cn": "剑法",
+          "meaning": "剑术尾缀",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（剑法）"
+        },
+        {
+          "w": "刀法",
+          "cn": "刀法",
+          "meaning": "刀术尾缀",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（刀法）"
+        },
+        {
+          "w": "枪法",
+          "cn": "枪法",
+          "meaning": "枪术尾缀",
+          "confidence": "通识·待核对",
+          "source": "《纪效新书》（枪法）"
+        },
+        {
+          "w": "棍法",
+          "cn": "棍法",
+          "meaning": "棍术尾缀",
+          "confidence": "通识·待核对",
+          "source": "《纪效新书》（棍法）"
+        },
+        {
+          "w": "拳",
+          "cn": "拳",
+          "meaning": "拳术尾缀",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（拳）"
+        },
+        {
+          "w": "掌",
+          "cn": "掌",
+          "meaning": "掌法尾缀",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（掌法）"
+        },
+        {
+          "w": "指",
+          "cn": "指",
+          "meaning": "指法尾缀",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（指法）"
+        },
+        {
+          "w": "腿",
+          "cn": "腿",
+          "meaning": "腿法尾缀",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（腿法）"
+        },
+        {
+          "w": "钩",
+          "cn": "钩",
+          "meaning": "钩法尾缀",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（钩法）"
+        },
+        {
+          "w": "鞭",
+          "cn": "鞭",
+          "meaning": "鞭法尾缀",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（鞭法）"
+        },
+        {
+          "w": "射",
+          "cn": "射",
+          "meaning": "射艺尾缀",
+          "confidence": "史实",
+          "source": "《周礼·地官·保氏》（六艺之射）"
+        },
+        {
+          "w": "御",
+          "cn": "御",
+          "meaning": "御术尾缀",
+          "confidence": "史实",
+          "source": "《周礼·地官·保氏》（六艺之御）"
+        },
+        {
+          "w": "礼",
+          "cn": "礼",
+          "meaning": "礼乐尾缀",
+          "confidence": "史实",
+          "source": "《周礼·地官·保氏》（六艺之礼）"
+        },
+        {
+          "w": "乐",
+          "cn": "乐",
+          "meaning": "乐艺尾缀",
+          "confidence": "史实",
+          "source": "《周礼·地官·保氏》（六艺之乐）"
+        },
+        {
+          "w": "书",
+          "cn": "书",
+          "meaning": "书艺尾缀",
+          "confidence": "史实",
+          "source": "《周礼·地官·保氏》（六艺之书）"
+        },
+        {
+          "w": "数",
+          "cn": "数",
+          "meaning": "数艺尾缀",
+          "confidence": "史实",
+          "source": "《周礼·地官·保氏》（六艺之数）"
+        },
+        {
+          "w": "戏",
+          "cn": "戏",
+          "meaning": "五禽戏尾缀",
+          "confidence": "史实",
+          "source": "《后汉书·方术列传·华佗传》"
+        },
+        {
+          "w": "术",
+          "cn": "术",
+          "meaning": "方术、法术尾缀",
+          "confidence": "史实",
+          "source": "《后汉书·方术列传》"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "术法尾缀",
+          "confidence": "史实",
+          "source": "《抱朴子》（术法类条目）"
+        },
+        {
+          "w": "诀",
+          "cn": "诀",
+          "meaning": "法诀尾缀",
+          "confidence": "史实",
+          "source": "《抱朴子》（口诀类条目）"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "咒语尾缀",
+          "confidence": "史实",
+          "source": "《抱朴子·登涉》（咒）"
+        },
+        {
+          "w": "咒语",
+          "cn": "咒语",
+          "meaning": "咒语双字尾缀",
+          "confidence": "史实",
+          "source": "《抱朴子·登涉》"
+        },
+        {
+          "w": "仪",
+          "cn": "仪",
+          "meaning": "仪式尾缀",
+          "confidence": "史实",
+          "source": "《隋书·经籍志》（醮仪）"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "祭仪尾缀",
+          "confidence": "史实",
+          "source": "《礼记·祭法》"
+        },
+        {
+          "w": "功",
+          "cn": "功",
+          "meaning": "功法尾缀",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（功法）"
+        },
+        {
+          "w": "经",
+          "cn": "经",
+          "meaning": "功法经典尾缀",
+          "confidence": "史实",
+          "source": "《易筋经》"
+        },
+        {
+          "w": "谱",
+          "cn": "谱",
+          "meaning": "拳谱、剑谱尾缀",
+          "confidence": "通识·待核对",
+          "source": "明清武术文献（拳谱）"
+        },
+        {
+          "w": "阵",
+          "cn": "阵",
+          "meaning": "阵法尾缀",
+          "confidence": "史实",
+          "source": "《孙子兵法》（阵）；《三国志·诸葛亮传》（八阵图）"
+        },
+        {
+          "w": "步",
+          "cn": "步",
+          "meaning": "禹步、罡步尾缀",
+          "confidence": "史实",
+          "source": "《抱朴子·登涉》（禹步）"
+        },
+        {
+          "w": "定",
+          "cn": "定",
+          "meaning": "禅定尾缀",
+          "confidence": "史实",
+          "source": "《高僧传》（禅定）"
+        }
+      ]
+    },
+    "monsterStem": {
+      "confidence": "史实",
+      "source": "《山海经·北山经》（精卫）；《山海经·南山经》（九尾狐）；《山海经·南山经》（凤凰）；《山海经·南山经》（蛊雕）；《山海经·大荒东经》（夔）；《山海经·大荒东经》（应龙）；《山海经·大荒北经》（旱魃）；《山海经·大荒北经》（烛龙）；《山海经·海内南经》（窫窳）；《山海经·海外北经》（相柳）；《山海经·海外南经》（凿齿）；《山海经·海外西经》（刑天）；《山海经·西山经》（天狗）；《山海经·西山经》（帝江）；《山海经·西山经》（毕方）；《山海经·西山经》（浑沌）；《山海经·西山经》（狰）；《山海经·西山经》（穷奇）；《山海经·西山经》（肥遗）；《山海经》及《云笈七签》（白泽图）；《山海经》多条（烛龙、应龙）；《山海经》（猰貐）；《山海经》（蛟）；《左传·哀公十四年》（获麟）；《左传·宣公三年》（魑魅魍魉）；《左传·文公十八年》（梼杌）；《左传·文公十八年》（饕餮）；《异物志》（獬豸）；《抱朴子·登涉》（山精）；《淮南子·本经训》（九婴）；《说文解字》\"虬，龙子有角者\"（虬龙）；《说文解字》（螭）；《酉阳杂俎》（姑获鸟）；佛典（《法华经》夜叉）；佛典（罗刹）",
+      "entries": [
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "龙族语素",
+          "confidence": "史实",
+          "source": "《山海经》多条（烛龙、应龙）"
+        },
+        {
+          "w": "凤",
+          "cn": "凤",
+          "meaning": "凤凰语素",
+          "confidence": "史实",
+          "source": "《山海经·南山经》（凤凰）"
+        },
+        {
+          "w": "麒麟",
+          "cn": "麒麟",
+          "meaning": "仁兽语素",
+          "confidence": "史实",
+          "source": "《左传·哀公十四年》（获麟）"
+        },
+        {
+          "w": "夔",
+          "cn": "夔",
+          "meaning": "独足兽语素",
+          "confidence": "史实",
+          "source": "《山海经·大荒东经》（夔）"
+        },
+        {
+          "w": "蛟",
+          "cn": "蛟",
+          "meaning": "蛟龙语素",
+          "confidence": "史实",
+          "source": "《山海经》（蛟）"
+        },
+        {
+          "w": "虬",
+          "cn": "虬",
+          "meaning": "无角龙语素",
+          "confidence": "史实",
+          "source": "《说文解字》\"虬，龙子有角者\"（虬龙）"
+        },
+        {
+          "w": "螭",
+          "cn": "螭",
+          "meaning": "无角龙、螭吻语素",
+          "confidence": "史实",
+          "source": "《说文解字》（螭）"
+        },
+        {
+          "w": "应",
+          "cn": "应",
+          "meaning": "应龙语素（有翼之龙）",
+          "confidence": "史实",
+          "source": "《山海经·大荒东经》（应龙）"
+        },
+        {
+          "w": "烛",
+          "cn": "烛",
+          "meaning": "烛龙语素（人面蛇身）",
+          "confidence": "史实",
+          "source": "《山海经·大荒北经》（烛龙）"
+        },
+        {
+          "w": "饕餮",
+          "cn": "饕餮",
+          "meaning": "贪食凶兽语素",
+          "confidence": "史实",
+          "source": "《左传·文公十八年》（饕餮）"
+        },
+        {
+          "w": "穷奇",
+          "cn": "穷奇",
+          "meaning": "四凶之一",
+          "confidence": "史实",
+          "source": "《山海经·西山经》（穷奇）"
+        },
+        {
+          "w": "梼杌",
+          "cn": "梼杌",
+          "meaning": "四凶之一",
+          "confidence": "史实",
+          "source": "《左传·文公十八年》（梼杌）"
+        },
+        {
+          "w": "混沌",
+          "cn": "混沌",
+          "meaning": "四凶之一（又作浑沌）",
+          "confidence": "史实",
+          "source": "《山海经·西山经》（浑沌）"
+        },
+        {
+          "w": "九尾",
+          "cn": "九尾",
+          "meaning": "九尾狐语素",
+          "confidence": "史实",
+          "source": "《山海经·南山经》（九尾狐）"
+        },
+        {
+          "w": "白泽",
+          "cn": "白泽",
+          "meaning": "通万物之兽",
+          "confidence": "史实",
+          "source": "《山海经》及《云笈七签》（白泽图）"
+        },
+        {
+          "w": "獬豸",
+          "cn": "獬豸",
+          "meaning": "辨曲直之兽",
+          "confidence": "史实",
+          "source": "《异物志》（獬豸）"
+        },
+        {
+          "w": "毕方",
+          "cn": "毕方",
+          "meaning": "火鸟语素",
+          "confidence": "史实",
+          "source": "《山海经·西山经》（毕方）"
+        },
+        {
+          "w": "九婴",
+          "cn": "九婴",
+          "meaning": "水火之怪",
+          "confidence": "史实",
+          "source": "《淮南子·本经训》（九婴）"
+        },
+        {
+          "w": "相柳",
+          "cn": "相柳",
+          "meaning": "九首蛇身之怪",
+          "confidence": "史实",
+          "source": "《山海经·海外北经》（相柳）"
+        },
+        {
+          "w": "猰貐",
+          "cn": "猰貐",
+          "meaning": "食人凶兽",
+          "confidence": "史实",
+          "source": "《山海经》（猰貐）"
+        },
+        {
+          "w": "凿齿",
+          "cn": "凿齿",
+          "meaning": "齿如凿之怪",
+          "confidence": "史实",
+          "source": "《山海经·海外南经》（凿齿）"
+        },
+        {
+          "w": "窫窳",
+          "cn": "窫窳",
+          "meaning": "人面牛身之怪",
+          "confidence": "史实",
+          "source": "《山海经·海内南经》（窫窳）"
+        },
+        {
+          "w": "蛊雕",
+          "cn": "蛊雕",
+          "meaning": "食人之鸟兽",
+          "confidence": "史实",
+          "source": "《山海经·南山经》（蛊雕）"
+        },
+        {
+          "w": "肥遗",
+          "cn": "肥遗",
+          "meaning": "旱兆之蛇",
+          "confidence": "史实",
+          "source": "《山海经·西山经》（肥遗）"
+        },
+        {
+          "w": "天狗",
+          "cn": "天狗",
+          "meaning": "食月之兽（又指星名）",
+          "confidence": "史实",
+          "source": "《山海经·西山经》（天狗）"
+        },
+        {
+          "w": "狰",
+          "cn": "狰",
+          "meaning": "五尾一角之兽",
+          "confidence": "史实",
+          "source": "《山海经·西山经》（狰）"
+        },
+        {
+          "w": "帝江",
+          "cn": "帝江",
+          "meaning": "无面神兽（浑敦）",
+          "confidence": "史实",
+          "source": "《山海经·西山经》（帝江）"
+        },
+        {
+          "w": "精卫",
+          "cn": "精卫",
+          "meaning": "填海之鸟",
+          "confidence": "史实",
+          "source": "《山海经·北山经》（精卫）"
+        },
+        {
+          "w": "刑天",
+          "cn": "刑天",
+          "meaning": "断首战神",
+          "confidence": "史实",
+          "source": "《山海经·海外西经》（刑天）"
+        },
+        {
+          "w": "旱魃",
+          "cn": "旱魃",
+          "meaning": "致旱之鬼",
+          "confidence": "史实",
+          "source": "《山海经·大荒北经》（旱魃）"
+        },
+        {
+          "w": "山魈",
+          "cn": "山魈",
+          "meaning": "山中独足怪",
+          "confidence": "史实",
+          "source": "《抱朴子·登涉》（山精）"
+        },
+        {
+          "w": "夜叉",
+          "cn": "夜叉",
+          "meaning": "佛典恶鬼（音译）",
+          "confidence": "史实",
+          "source": "佛典（《法华经》夜叉）"
+        },
+        {
+          "w": "罗刹",
+          "cn": "罗刹",
+          "meaning": "佛典恶鬼（音译）",
+          "confidence": "史实",
+          "source": "佛典（罗刹）"
+        },
+        {
+          "w": "姑获",
+          "cn": "姑获",
+          "meaning": "姑获鸟（九头鸟类）",
+          "confidence": "史实",
+          "source": "《酉阳杂俎》（姑获鸟）"
+        },
+        {
+          "w": "魑魅",
+          "cn": "魑魅",
+          "meaning": "山林精怪语素",
+          "confidence": "史实",
+          "source": "《左传·宣公三年》（魑魅魍魉）"
+        },
+        {
+          "w": "魍魉",
+          "cn": "魍魉",
+          "meaning": "水泽精怪语素",
+          "confidence": "史实",
+          "source": "《左传·宣公三年》（魑魅魍魉）"
+        }
+      ]
+    },
+    "monsterTail": {
+      "confidence": "通识·待核对",
+      "source": "《周礼·天官》（蜃）；《山海经》及《搜神记》；《山海经》多条；《山海经》（巴蛇）；《山海经》（烛龙、应龙）；《山海经》（精卫鸟）；《山海经》（虫）；《左传·宣公三年》（魑魅魍魉）；《庄子·逍遥游》（鲲）；《庄子·逍遥游》（鹏）；《搜神记》（妖）；《搜神记》（狐精）；《搜神记》（精）；《搜神记》（鬼）；《礼记·礼运》（四灵）；《述异记》相关条目（犼）；佛典（魔罗音译\"魔\"）；民间志怪（《聊斋志异》尸变）；民间术数与志怪（煞）",
+      "entries": [
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "龙属尾缀",
+          "confidence": "史实",
+          "source": "《山海经》（烛龙、应龙）"
+        },
+        {
+          "w": "兽",
+          "cn": "兽",
+          "meaning": "凶兽尾缀",
+          "confidence": "史实",
+          "source": "《山海经》多条"
+        },
+        {
+          "w": "妖",
+          "cn": "妖",
+          "meaning": "妖精尾缀",
+          "confidence": "史实",
+          "source": "《搜神记》（妖）"
+        },
+        {
+          "w": "鬼",
+          "cn": "鬼",
+          "meaning": "鬼怪尾缀",
+          "confidence": "史实",
+          "source": "《搜神记》（鬼）"
+        },
+        {
+          "w": "怪",
+          "cn": "怪",
+          "meaning": "精怪尾缀",
+          "confidence": "史实",
+          "source": "《山海经》及《搜神记》"
+        },
+        {
+          "w": "精",
+          "cn": "精",
+          "meaning": "精怪尾缀（狐精、树精）",
+          "confidence": "史实",
+          "source": "《搜神记》（精）"
+        },
+        {
+          "w": "灵",
+          "cn": "灵",
+          "meaning": "灵物尾缀",
+          "confidence": "史实",
+          "source": "《礼记·礼运》（四灵）"
+        },
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神兽尾缀",
+          "confidence": "史实",
+          "source": "《山海经》多条"
+        },
+        {
+          "w": "魔",
+          "cn": "魔",
+          "meaning": "魔怪尾缀（佛教传入后的译词）",
+          "confidence": "史实",
+          "source": "佛典（魔罗音译\"魔\"）"
+        },
+        {
+          "w": "魍",
+          "cn": "魍",
+          "meaning": "魍魉尾缀",
+          "confidence": "史实",
+          "source": "《左传·宣公三年》（魑魅魍魉）"
+        },
+        {
+          "w": "魉",
+          "cn": "魉",
+          "meaning": "魍魉尾缀",
+          "confidence": "史实",
+          "source": "《左传·宣公三年》（魑魅魍魉）"
+        },
+        {
+          "w": "魑",
+          "cn": "魑",
+          "meaning": "魑魅尾缀",
+          "confidence": "史实",
+          "source": "《左传·宣公三年》（魑魅魍魉）"
+        },
+        {
+          "w": "魅",
+          "cn": "魅",
+          "meaning": "魅怪尾缀",
+          "confidence": "史实",
+          "source": "《左传·宣公三年》（魑魅魍魉）"
+        },
+        {
+          "w": "尸",
+          "cn": "尸",
+          "meaning": "尸怪尾缀",
+          "confidence": "通识·待核对",
+          "source": "民间志怪（《聊斋志异》尸变）"
+        },
+        {
+          "w": "煞",
+          "cn": "煞",
+          "meaning": "凶煞尾缀",
+          "confidence": "通识·待核对",
+          "source": "民间术数与志怪（煞）"
+        },
+        {
+          "w": "狐",
+          "cn": "狐",
+          "meaning": "狐属尾缀",
+          "confidence": "史实",
+          "source": "《搜神记》（狐精）"
+        },
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "蛇属尾缀",
+          "confidence": "史实",
+          "source": "《山海经》（巴蛇）"
+        },
+        {
+          "w": "鸟",
+          "cn": "鸟",
+          "meaning": "鸟属尾缀",
+          "confidence": "史实",
+          "source": "《山海经》（精卫鸟）"
+        },
+        {
+          "w": "虫",
+          "cn": "虫",
+          "meaning": "虫属尾缀",
+          "confidence": "史实",
+          "source": "《山海经》（虫）"
+        },
+        {
+          "w": "犼",
+          "cn": "犼",
+          "meaning": "犼兽尾缀（明清志怪之兽）",
+          "confidence": "通识·待核对",
+          "source": "《述异记》相关条目（犼）"
+        },
+        {
+          "w": "鹏",
+          "cn": "鹏",
+          "meaning": "大鹏尾缀",
+          "confidence": "史实",
+          "source": "《庄子·逍遥游》（鹏）"
+        },
+        {
+          "w": "鲲",
+          "cn": "鲲",
+          "meaning": "鲲鱼尾缀",
+          "confidence": "史实",
+          "source": "《庄子·逍遥游》（鲲）"
+        },
+        {
+          "w": "龟",
+          "cn": "龟",
+          "meaning": "龟属尾缀",
+          "confidence": "史实",
+          "source": "《礼记·礼运》（四灵）"
+        },
+        {
+          "w": "蜃",
+          "cn": "蜃",
+          "meaning": "蜃龙、蜃气尾缀",
+          "confidence": "史实",
+          "source": "《周礼·天官》（蜃）"
+        }
+      ]
+    }
+  },
+  "historical": [
+    {
+      "name": "孔子",
+      "original": "孔丘，字仲尼",
+      "category": "person",
+      "era": "春秋",
+      "meaning": "名丘，字仲尼；\"仲\"表排行第二；传统谓\"祷于尼丘山而生\"（民间传说成分，非已证词源）",
+      "source": "《史记·孔子世家》；https://zh.wikipedia.org/wiki/表字",
+      "confidence": "史实"
+    },
+    {
+      "name": "项羽",
+      "original": "项籍，字羽",
+      "category": "person",
+      "era": "秦末",
+      "meaning": "名籍，字羽（一言字），以字行世",
+      "source": "《史记·项羽本纪》；https://zh.wikipedia.org/wiki/表字",
+      "confidence": "史实"
+    },
+    {
+      "name": "则天顺圣皇后",
+      "original": "武曌",
+      "category": "person",
+      "era": "唐",
+      "meaning": "原名不详；入宫赐号\"武媚\"；\"曌\"为则天文字中\"照\"的写法，取\"日月当空\"意；谥\"则天顺圣皇后\"，尊号\"则天大圣皇帝\"",
+      "source": "《旧唐书·则天皇后纪》；https://zh.wikipedia.org/wiki/武则天",
+      "confidence": "史实"
+    },
+    {
+      "name": "李白",
+      "original": "李白，字太白",
+      "category": "person",
+      "era": "唐",
+      "meaning": "名白，字太白（两言字），名字相配",
+      "source": "https://zh.wikipedia.org/wiki/表字",
+      "confidence": "史实"
+    },
+    {
+      "name": "岳飞",
+      "original": "岳飞，字鹏举",
+      "category": "person",
+      "era": "南宋",
+      "meaning": "名飞，字鹏举，\"飞\"与\"鹏\"意义相配",
+      "source": "https://zh.wikipedia.org/wiki/表字",
+      "confidence": "史实"
+    },
+    {
+      "name": "郑和",
+      "original": "郑和",
+      "category": "person",
+      "era": "明",
+      "meaning": "原姓马，小名三宝；永乐二年（1404）明成祖御书\"郑\"字赐姓；受戒法名\"福吉祥\"",
+      "source": "《明史·郑和传》；https://zh.wikipedia.org/wiki/郑和",
+      "confidence": "史实"
+    },
+    {
+      "name": "夏朝",
+      "original": "夏",
+      "category": "country",
+      "era": "约前2070—前1600",
+      "meaning": "国号来源众说（部族名/封地名），词源不确定",
+      "source": "《史记·夏本纪》",
+      "confidence": "史实"
+    },
+    {
+      "name": "商朝",
+      "original": "商",
+      "category": "country",
+      "era": "约前1600—前1046",
+      "meaning": "\"商\"原为地名/部族名（商丘一带）；\"殷\"因盘庚迁殷而作为后期称呼，商殷并称",
+      "source": "《史记·殷本纪》",
+      "confidence": "史实"
+    },
+    {
+      "name": "周朝",
+      "original": "周",
+      "category": "country",
+      "era": "约前1046—前256",
+      "meaning": "先周部落居于\"周原\"（今陕西岐山一带）而得名",
+      "source": "《史记·周本纪》",
+      "confidence": "史实"
+    },
+    {
+      "name": "汉朝",
+      "original": "汉",
+      "category": "country",
+      "era": "前202—220",
+      "meaning": "项羽封刘邦为\"汉王\"（都南郑），刘邦立国即以汉为国号",
+      "source": "《史记·项羽本纪》《高祖本纪》",
+      "confidence": "史实"
+    },
+    {
+      "name": "唐朝",
+      "original": "唐",
+      "category": "country",
+      "era": "618—907",
+      "meaning": "李渊承袭祖父李虎\"唐国公\"爵号，以唐为国号",
+      "source": "《旧唐书·高祖纪》",
+      "confidence": "史实"
+    },
+    {
+      "name": "宋朝",
+      "original": "宋",
+      "category": "country",
+      "era": "960—1279",
+      "meaning": "赵匡胤曾任归德军节度使于宋州（今河南商丘），以\"宋\"为国号",
+      "source": "《宋史·太祖纪》",
+      "confidence": "史实"
+    },
+    {
+      "name": "元朝",
+      "original": "大元",
+      "category": "country",
+      "era": "1271—1368",
+      "meaning": "至元八年（1271）忽必烈采纳刘秉忠建议，取《周易》\"大哉乾元\"定汉文国号\"大元\"，蒙古语国号为\"大元大蒙古国\"",
+      "source": "https://zh.wikipedia.org/wiki/元朝",
+      "confidence": "史实"
+    },
+    {
+      "name": "明朝",
+      "original": "大明",
+      "category": "country",
+      "era": "1368—1644",
+      "meaning": "出典有三说：明教\"明王\"说（吴晗，影响最大）；白莲教《大阿弥陀经》\"光明\"说（杨讷）；《周易·乾卦》\"大明终始\"说（杜洪涛）。《明实录》《明史》未详记，属学术推测并列",
+      "source": "https://zh.wikipedia.org/wiki/明朝",
+      "confidence": "史实"
+    },
+    {
+      "name": "清朝",
+      "original": "大清",
+      "category": "country",
+      "era": "1636—1912",
+      "meaning": "皇太极于1636年改\"后金\"为\"大清\"，改国号原因无史料明载；诸说：金之谐音＋满人尚青、五德\"水克火\"说；《管子》\"镜大清者视乎大明\"说（大清即天）；蒙古借词Daičin\"战士\"说（有学者反驳，争议）",
+      "source": "https://zh.wikipedia.org/wiki/清朝",
+      "confidence": "史实"
+    },
+    {
+      "name": "匈奴",
+      "original": "匈奴",
+      "category": "country",
+      "era": "战国—汉",
+      "meaning": "部族兼政权名；词源有争议（与西迁\"匈人Huns\"关系尚无定论），词源不确定",
+      "source": "《史记·匈奴列传》",
+      "confidence": "史实"
+    },
+    {
+      "name": "长安",
+      "original": "长安",
+      "category": "place",
+      "era": "西汉始",
+      "meaning": "汉高祖因地处\"长安乡\"命名长安城；民间通行释义\"长治久安\"（传统释义）；王莽时一度改称\"常安\"",
+      "source": "https://zh.wikipedia.org/wiki/长安",
+      "confidence": "史实"
+    },
+    {
+      "name": "洛阳",
+      "original": "洛阳",
+      "category": "place",
+      "era": "先秦—后世",
+      "meaning": "位于洛水之北，\"水之北谓之阳\"，故名洛阳；旧称洛邑、雒阳、成周；武则天于684年改称\"神都\"",
+      "source": "https://zh.wikipedia.org/wiki/洛阳",
+      "confidence": "史实"
+    },
+    {
+      "name": "咸阳",
+      "original": "咸阳",
+      "category": "place",
+      "era": "秦",
+      "meaning": "两说：《三辅黄图》\"在九嵕山南、渭水北，山水俱阳，故名咸阳\"（咸＝皆）；另说商鞅置\"咸亭\"\"阳里\"两名合一",
+      "source": "https://zh.wikipedia.org/wiki/咸阳",
+      "confidence": "史实"
+    },
+    {
+      "name": "敦煌",
+      "original": "敦煌",
+      "category": "place",
+      "era": "汉",
+      "meaning": "传统释义\"敦，大也；煌，盛也\"（河西四郡之一）；旧作\"炖煌\"；深层语源或为当地民族语言音译，词源不确定",
+      "source": "https://zh.wikipedia.org/wiki/敦煌",
+      "confidence": "史实"
+    },
+    {
+      "name": "祁连山",
+      "original": "祁连山",
+      "category": "place",
+      "era": "汉",
+      "meaning": "颜师古注\"匈奴呼天为祁连\"；但《汉书·匈奴传上》记\"匈奴谓天为撑犁\"；今学者指出\"祁连\"不见于蒙古语、突厥语，语音语义近上古汉语\"天\"（\\*qʰl'iːn），或为北方民族借用的汉语地名（学术推测）",
+      "source": "https://zh.wikipedia.org/wiki/祁连山",
+      "confidence": "史实"
+    },
+    {
+      "name": "黄河",
+      "original": "河",
+      "category": "place",
+      "era": "先秦—汉",
+      "meaning": "先秦\"河\"专指黄河；\"黄河\"一词最早见于东汉班固《汉书·地理志》（学者李鄂荣考证）；\"黄\"言水色浑浊；藏语称上源为\"玛曲\"（孔雀河）",
+      "source": "https://zh.wikipedia.org/wiki/黄河",
+      "confidence": "史实"
+    },
+    {
+      "name": "泰山",
+      "original": "泰山",
+      "category": "place",
+      "era": "先秦",
+      "meaning": "\"泰、太、大\"同源分化，泰山即\"大山\"；五岳之宗，秦汉封禅之地",
+      "source": "《史记·封禅书》",
+      "confidence": "史实"
+    },
+    {
+      "name": "邯郸",
+      "original": "邯郸",
+      "category": "place",
+      "era": "战国—汉",
+      "meaning": "传统释义：邯山至此而尽，\"单\"有尽义，加邑旁成\"邯郸\"（汉晋注家说）；深层词源不确定",
+      "source": "《汉书·地理志》注（张晏说）",
+      "confidence": "史实"
+    },
+    {
+      "name": "楼兰",
+      "original": "楼兰",
+      "category": "place",
+      "era": "汉",
+      "meaning": "西域国名音译，中亚古语词源不明，词源不确定",
+      "source": "《史记·大宛列传》《汉书·西域传》",
+      "confidence": "史实"
+    },
+    {
+      "name": "长江",
+      "original": "江",
+      "category": "place",
+      "era": "先秦",
+      "meaning": "先秦\"江\"专指长江（\"川/水\"为通称），后世加\"长\"称长江",
+      "source": "《尚书·禹贡》；https://zh.wikipedia.org/wiki/黄河",
+      "confidence": "史实"
+    },
+    {
+      "name": "昊天上帝",
+      "original": "上帝／昊天上帝",
+      "category": "deity",
+      "era": "商周",
+      "meaning": "天子所祭至上神，又称天帝、皇天上帝；信仰源自苍天与北极星（北辰帝星）崇拜；\"上天广大，称昊天\"",
+      "source": "https://zh.wikipedia.org/wiki/昊天上帝",
+      "confidence": "史实"
+    },
+    {
+      "name": "黄帝",
+      "original": "黄帝",
+      "category": "deity",
+      "era": "先秦传说—后世",
+      "meaning": "五帝之首，号轩辕（传统说因轩辕丘得名，词源不确定）；《史记》载\"有土德之瑞，故号黄帝\"（土色黄）",
+      "source": "《史记·五帝本纪》",
+      "confidence": "史实"
+    },
+    {
+      "name": "西王母",
+      "original": "西王母",
+      "category": "deity",
+      "era": "先秦",
+      "meaning": "《山海经》记其\"其状如人，豹尾虎齿而善啸\"，居昆仑；后世演变为女仙之首",
+      "source": "《山海经·西山经》",
+      "confidence": "史实"
+    },
+    {
+      "name": "太一",
+      "original": "太一",
+      "category": "deity",
+      "era": "战国楚—汉",
+      "meaning": "《楚辞·九歌》首章\"东皇太一\"；汉武帝祠太一于甘泉，为汉代最高天神之一",
+      "source": "《楚辞·九歌》；《史记·封禅书》",
+      "confidence": "史实"
+    },
+    {
+      "name": "后土",
+      "original": "后土",
+      "category": "deity",
+      "era": "先秦",
+      "meaning": "地祇、大地之神；\"后\"为主宰者之称；《礼记·祭法》载\"共工氏之子曰后土，能平九州，故祀以为社\"",
+      "source": "《礼记·祭法》",
+      "confidence": "史实"
+    },
+    {
+      "name": "河伯",
+      "original": "河伯",
+      "category": "deity",
+      "era": "先秦",
+      "meaning": "黄河水神；\"河\"为黄河专名，\"伯\"为尊称（首领义）",
+      "source": "《楚辞·九歌·河伯》；《史记·滑稽列传》",
+      "confidence": "史实"
+    },
+    {
+      "name": "玉皇大帝",
+      "original": "玉皇大帝",
+      "category": "deity",
+      "era": "宋以后",
+      "meaning": "儒教\"帝/天帝\"信仰在道教神话中演化为玉皇上帝，宋真宗、徽宗加封尊号；民间视为至尊天神",
+      "source": "https://zh.wikipedia.org/wiki/昊天上帝",
+      "confidence": "史实"
+    },
+    {
+      "name": "白马寺",
+      "original": "白马寺",
+      "category": "org",
+      "era": "东汉",
+      "meaning": "洛阳佛教首寺，传因白马驮经得名（传说层）",
+      "source": "《洛阳伽蓝记》",
+      "confidence": "史实"
+    },
+    {
+      "name": "白莲教",
+      "original": "白莲教",
+      "category": "org",
+      "era": "南宋",
+      "meaning": "民间宗教结社，茅子元创教",
+      "source": "《佛祖统纪》",
+      "confidence": "史实"
+    },
+    {
+      "name": "神策军",
+      "original": "神策军",
+      "category": "org",
+      "era": "唐",
+      "meaning": "禁军之一，后掌禁卫",
+      "source": "《旧唐书·职官志》",
+      "confidence": "史实"
+    },
+    {
+      "name": "越王勾践剑",
+      "original": "越王勾践剑",
+      "category": "item",
+      "era": "春秋",
+      "meaning": "越王佩剑，出土青铜剑",
+      "source": "湖北省博物馆条目",
+      "confidence": "史实"
+    },
+    {
+      "name": "明光铠",
+      "original": "明光铠",
+      "category": "item",
+      "era": "南北朝—唐",
+      "meaning": "铁甲名，因胸背护镜反光得名",
+      "source": "《唐六典·武库令》",
+      "confidence": "史实"
+    },
+    {
+      "name": "五禽戏",
+      "original": "五禽戏",
+      "category": "skill",
+      "era": "东汉",
+      "meaning": "华佗编导引术（虎鹿熊猿鸟）",
+      "source": "《后汉书·方术列传·华佗传》",
+      "confidence": "史实"
+    },
+    {
+      "name": "六艺",
+      "original": "六艺",
+      "category": "skill",
+      "era": "周",
+      "meaning": "礼乐射御书数六种技艺",
+      "source": "《周礼·地官·保氏》",
+      "confidence": "史实"
+    },
+    {
+      "name": "饕餮",
+      "original": "饕餮",
+      "category": "monster",
+      "era": "先秦",
+      "meaning": "贪食凶兽，又为青铜器纹样",
+      "source": "《左传·文公十八年》",
+      "confidence": "史实"
+    },
+    {
+      "name": "独孤九剑",
+      "original": "—",
+      "category": "skill",
+      "era": "架空",
+      "meaning": "金庸小说武功，仅作风格参照",
+      "source": "小说《笑傲江湖》",
+      "confidence": "史实"
+    }
+  ],
+  "famous": [],
+  "roleNotes": [
+    "阶层差异**：帝王有庙号、谥号、尊号、年号四层称号体系；贵族有氏、有谥；平民先秦多无氏，汉代以后姓氏普及。称谓并非名字的部分：天子、皇帝、亲王、公侯伯子男等是爵位或身份，谥号是身后评定，尊号是生前加奉，年号是纪年。",
+    "王室与宗室**：周代五等爵（公、侯、伯、子、男）；汉代封爵简化为主侯两等；皇族称亲王、郡王。"
+  ],
+  "rolesCovered": false,
+  "rules": {
+    "person": [
+      {
+        "id": "han-person",
+        "template": [
+          {
+            "pool": "familyName"
+          },
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          }
+        ],
+        "filters": {},
+        "note": "姓 + 两字名（用字取自本章中文译名，组合生成）"
+      }
+    ],
+    "country": [
+      {
+        "id": "han-country",
+        "template": [
+          {
+            "pool": "stateChar"
+          },
+          {
+            "pool": "stateForm"
+          }
+        ],
+        "filters": {},
+        "note": "国号用字 + 政体通名（组合生成，非史实名）"
+      }
+    ],
+    "place": [
+      {
+        "id": "han-place",
+        "template": [
+          {
+            "pool": "placeStem"
+          },
+          {
+            "pool": "placeTail"
+          }
+        ],
+        "filters": {},
+        "note": "地名词素 + 通名（组合生成，非史实名）"
+      }
+    ],
+    "deity": [
+      {
+        "id": "han-deity",
+        "template": [
+          {
+            "pool": "deityStem"
+          },
+          {
+            "pool": "deityTail"
+          }
+        ],
+        "filters": {},
+        "note": "神名词素 + 神号通名（组合生成，非史实名）"
+      }
+    ],
+    "org": [
+      {
+        "id": "org-imported",
+        "template": [
+          {
+            "pool": "orgChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "通名不可再叠加同类通名（如\"××门派\"须改为\"××门\"或\"××派\"二选一）；军制组织通名（军/营/卫/所/团）与宗派通名（寺/观/宗/派/门/教）分层使用，不混用；帮会（帮/会）与宗教结社（教/社）语感不同，按设定势力性质选用。"
+      }
+    ],
+    "item": [
+      {
+        "id": "item-imported",
+        "template": [
+          {
+            "pool": "itemChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "材料名与器物名分开（材料字如金/铁/玉/檀只作冠字，通名如剑/炉/珠收在itemTail）；武器细类用 weaponChar＋weaponTail（如\"环首＋刀\"\"陌＋刀\"），护具用 armorChar＋armorTail（如\"明光＋铠\"\"兜＋鍪\"），法宝用 charmChar＋charmTail（如\"照妖＋镜\"\"桃＋木＋剑\"）；名剑名刀多为\"铸者/产地/典故＋器名\"（如\"越王＋剑\"\"龙渊\"），可直接整体入weaponChar或作为固定词形。"
+      }
+    ],
+    "skill": [
+      {
+        "id": "skill-imported",
+        "template": [
+          {
+            "pool": "skillChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "招式名不带人名（如\"×氏剑法\"不用，改为\"××剑法\"）；武技尾缀（剑法/刀法/拳/掌）与术法尾缀（咒/诀/法/仪/祭）分层使用；经典功法名（如\"易筋经\"\"八段锦\"）为固定词形，可整体引用。"
+      }
+    ],
+    "monster": [
+      {
+        "id": "monster-imported",
+        "template": [
+          {
+            "pool": "monsterStem",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "东方妖兽与西方怪物用不同通名池——本池（龙/兽/妖/鬼/精/魔/魍魉等）仅用于东方体系；文献成词的妖兽名（饕餮/穷奇/梼杌/混沌）本身即完整词形，不再拆尾缀；不把现代怪兽/科幻名混入。"
+      }
+    ]
+  }
+}

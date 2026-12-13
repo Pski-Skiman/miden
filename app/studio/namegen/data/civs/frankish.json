@@ -1,0 +1,3571 @@
+{
+  "schema": "skiman.namegen.civ/1",
+  "id": "frankish",
+  "name": "法兰克",
+  "note": "由《第6章 法国（FR）》自动转换：中文写法取自该章中文译名；阶层只在资料明确时提供说明，不编造阶层规则。；已合并豆包「补充_frankish」的 org/item/skill/monster 资料。；已合并豆包「补充_frankish」的 org/item/skill/monster 资料。；已合并豆包「补充_frankish」的 org/item/skill/monster 资料。",
+  "chapter": "第6章 法国（FR）",
+  "sources": [
+    {
+      "title": "豆包《十三文明历史命名体系资料库》第6章 法国（FR）"
+    },
+    {
+      "title": "Einhard, Vita Karoli Magni（《查理大帝传》，何藩译商务本）"
+    },
+    {
+      "title": "Gregory of Tours, Historia Francorum（《法兰克人史》，克罗德·卡莱校注本）"
+    },
+    {
+      "title": "Chronicles of Fredegar（弗雷德加编年史）"
+    },
+    {
+      "title": "Lex Salica（《萨利克法典》，antrustiones 条）"
+    },
+    {
+      "title": "塔西佗《日耳曼尼亚志》（framea 条）"
+    },
+    {
+      "title": "圣德尼修道院官方档案：Basilique Cathédrale Saint-Denis（saint-denis-basilique.fr）"
+    },
+    {
+      "title": "Palais du Tau, Reims 官方档案（兰斯加冕礼器）"
+    },
+    {
+      "title": "Louvre 馆藏 Joyeuse 剑档案；法国王冠珠宝档案"
+    },
+    {
+      "title": "Metropolitan Museum of Art, \"Arms and Armor in Medieval Europe\"（metmuseum.org）"
+    },
+    {
+      "title": "Kunsthistorisches Museum Wien, Nasalhelm 条目"
+    },
+    {
+      "title": "Bestiary.ca 中世纪动物寓言集数据库"
+    },
+    {
+      "title": "York Bestiary（St John's College Library, Oxford）"
+    },
+    {
+      "title": "Bartholomaeus Anglicus, Liber de proprietatibus rerum（13世纪）"
+    },
+    {
+      "title": "Gervase of Tilbury, Otia Imperialia（12-13世纪）"
+    },
+    {
+      "title": "《罗兰之歌》（La Chanson de Roland，牛津本）"
+    },
+    {
+      "title": "玛丽·德·法兰西《Bisclavret》（12世纪狼人叙事诗）"
+    },
+    {
+      "title": "World History Encyclopedia: \"Knights Templar\"、\"Medieval Tournament\"、\"Jousting\""
+    },
+    {
+      "title": "Limoges 珐琅 châsse 档案（pop.culture.gouv.fr；limousin-medieval.com）"
+    },
+    {
+      "title": "Johannes Liechtenauer 剑谱（Ms. 3227a，约1400年；德国剑术传统，仅作风格参照）"
+    },
+    {
+      "title": "Clavicula Salomonis（《所罗门之钥》，14-15世纪意大利抄本，魔法书传统，标推测/后期层）"
+    }
+  ],
+  "lexicon": {
+    "givenName": {
+      "confidence": "通识·待核对",
+      "source": "第6章 法国（FR） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "克洛维",
+          "cn": "克洛维",
+          "meaning": "复合名：*hludaz（著名、响亮）+ *wiganan（战斗），意为著名的战士；后演变为法语 Louis（路易，共18位法国国王用此名）",
+          "confidence": "通识·待核对",
+          "source": "https://handwiki.org/wiki/History:Clovis_I"
+        },
+        {
+          "w": "查理",
+          "cn": "查理",
+          "meaning": "源自日耳曼语 *karlaz（自由人、普通男子），与英语 churl、德语 Kerl 同源；Charlemagne 为古法语 Charles le Magne（查理大帝）",
+          "confidence": "通识·待核对",
+          "source": "http://donahuefamilytree.homestead.com/Charlemagne.html"
+        },
+        {
+          "w": "克洛泰尔",
+          "cn": "克洛泰尔",
+          "meaning": "复合名：*hludaz（著名）+ *harjaz（军队），意为著名的军队领袖；墨洛温诸王多名",
+          "confidence": "通识·待核对",
+          "source": "https://handwiki.org/wiki/History:Clovis_I"
+        },
+        {
+          "w": "提乌德里克",
+          "cn": "提乌德里克",
+          "meaning": "复合名：*theudo（人民）+ *riks（统治者），意为人民的统治者；后演变为法语 Thierry",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/search?q=Theuderic"
+        },
+        {
+          "w": "希尔德贝尔特",
+          "cn": "希尔德贝尔特",
+          "meaning": "复合名：*hiltj-（战斗）+ *berhtaz（明亮），意为战斗中声名显赫的",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/search?q=Childebert"
+        },
+        {
+          "w": "贝特兰",
+          "cn": "贝特兰",
+          "meaning": "复合名：*berhtaz（明亮）+ *hraman（乌鸦），主流解释为显赫的乌鸦；具体第二要素词源有争议",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/search?q=Bertram"
+        },
+        {
+          "w": "奥德加",
+          "cn": "奥德加",
+          "meaning": "复合名：aud（财富、命运）+ gar（长矛），意为以财富为矛或持财富者",
+          "confidence": "通识·待核对",
+          "source": "Behind the Name, Germanic Submitted Names"
+        },
+        {
+          "w": "克洛蒂尔德",
+          "cn": "克洛蒂尔德",
+          "meaning": "女性复合名：*hludaz（著名）+ *hildiz（战斗），意为著名的女战士；克洛维之妻，后被尊为圣徒",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/search?q=Clotilda"
+        },
+        {
+          "w": "巴尔蒂尔德",
+          "cn": "巴尔蒂尔德",
+          "meaning": "女性复合名：*baltiz（坚强）+ *hildiz（战斗），意为坚强的女战士；盎格鲁-撒克逊出身的法兰克王后",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/search?q=Balthild"
+        },
+        {
+          "w": "路易",
+          "cn": "路易",
+          "meaning": "Ludovicus 即 *Hlodowig 的拉丁化形式；Pius/le Pieux（虔诚者）为绰号尊号，非本名要素；加洛林诸王多以绰号加本名区分",
+          "confidence": "通识·待核对",
+          "source": "https://handwiki.org/wiki/History:Clovis_I"
+        }
+      ]
+    },
+    "placeName": {
+      "confidence": "通识·待核对",
+      "source": "第6章 法国（FR） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "巴黎",
+          "cn": "巴黎",
+          "meaning": "Paris 得名于高卢部族 Parisii；部族名词源不确定，传统说源自凯尔特语 par-（船），与该部族渔猎交通有关；Lutetia 本义沼泽地",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/es/word/Paris"
+        },
+        {
+          "w": "里昂",
+          "cn": "里昂",
+          "meaning": "由凯尔特神名 Lug（或 *lugus 光）+ dunon（山丘堡垒）构成，意为 Lug 神之丘或光明显耀之丘；后音节缩减为 Lyon",
+          "confidence": "通识·待核对",
+          "source": "http://ling.cass.cn/keyan/xueshuchengguo/cgtj/201905/t20190506_4874644.html"
+        },
+        {
+          "w": "塞纳河",
+          "cn": "塞纳河",
+          "meaning": "高卢河神名，本义不确定；一说 *seik-ow-an-a 意为缓缓流出者或滴淌者；阴性形式反映高卢语河流多为阴性，与拉丁语阳性河流名不同",
+          "confidence": "通识·待核对",
+          "source": "https://hal.science/hal-03275671v1/file/N.%20Beck%20-%20M%C3%A9langes%20P.Y.%20Lambert.pdf"
+        },
+        {
+          "w": "琉提西亚",
+          "cn": "琉提西亚",
+          "meaning": "可能源自凯尔特语 luco-（沼泽、湿地），意为沼泽中的居留地；与该城位于塞纳河沙洲的地理环境吻合",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/es/word/Paris"
+        },
+        {
+          "w": "马赛",
+          "cn": "马赛",
+          "meaning": "源自希腊人殖民城市 Massalia，为弗凯亚希腊人所建；名称为希腊语，具体含义不确定",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Marseille"
+        },
+        {
+          "w": "波尔多",
+          "cn": "波尔多",
+          "meaning": "前罗马时期高卢聚落名，词源不确定；可能与凯尔特语 *bord-（隘口、通道）有关；罗马化为 Burdigala",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Bordeaux"
+        }
+      ]
+    },
+    "stateName": {
+      "confidence": "通识·待核对",
+      "source": "第6章 法国（FR） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "高卢",
+          "cn": "高卢",
+          "meaning": "罗马人对阿尔卑斯山以北凯尔特地区的统称；高卢语自称 *Gala 一词的词源不确定，可能与密林或勇敢者有关",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Gaul"
+        },
+        {
+          "w": "法兰克王国",
+          "cn": "法兰克王国",
+          "meaning": "由 Francus（法兰克人）+ -ia（土地）构成，意为法兰克人的王国；原指整个法兰克帝国，后专指西法兰克",
+          "confidence": "通识·待核对",
+          "source": "https://en.wivipedia.org/wiki/France"
+        },
+        {
+          "w": "西法兰克王国",
+          "cn": "西法兰克王国",
+          "meaning": "Francia（法兰克）+ Occidentalis（西方的），即西法兰克；为法兰西王国的直接前身",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Name_of_France"
+        },
+        {
+          "w": "法兰西王国",
+          "cn": "法兰西王国",
+          "meaning": "由 Francia 演化而来；987年于格·卡佩当选国王后，法兰西逐渐专指巴黎盆地为核心的西法兰克残余",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Name_of_France"
+        },
+        {
+          "w": "法兰克帝国",
+          "cn": "法兰克帝国",
+          "meaning": "imperium（帝国、统辖权）+ Francorum（法兰克人的）；查理曼加冕为罗马人的皇帝后使用",
+          "confidence": "通识·待核对",
+          "source": "https://en.wivipedia.org/wiki/France"
+        },
+        {
+          "w": "法兰克人",
+          "cn": "法兰克人",
+          "meaning": "与英语 frank（自由的、直率的）同源；中古拉丁语 francus 兼有法兰克人与自由人二义；族名本身词源有争议（一说与长矛 *frankon 有关）",
+          "confidence": "通识·待核对",
+          "source": "https://www.etymonline.com/search?q=France"
+        }
+      ]
+    },
+    "deityName": {
+      "confidence": "通识·待核对",
+      "source": "第6章 法国（FR） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "卢格",
+          "cn": "卢格",
+          "meaning": "光明技艺之神；罗马人等同于 Mercury",
+          "confidence": "通识·待核对",
+          "source": "https://www.worldhistory.org/article/1715/the-ancient-celtic-pantheon/"
+        },
+        {
+          "w": "塔拉尼斯",
+          "cn": "塔拉尼斯",
+          "meaning": "雷神；凯尔特语 *torano- 雷",
+          "confidence": "通识·待核对",
+          "source": "https://handwiki.org/wiki/Religion:Taranis"
+        },
+        {
+          "w": "塞尔努诺斯",
+          "cn": "塞尔努诺斯",
+          "meaning": "karnon 角 + -on 指大后缀",
+          "confidence": "通识·待核对",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Kernunnos"
+        },
+        {
+          "w": "埃塞斯",
+          "cn": "埃塞斯",
+          "meaning": "仅见 Lucan 记载；词源不确定",
+          "confidence": "通识·待核对",
+          "source": "https://www.worldhistory.org/article/1715/the-ancient-celtic-pantheon/"
+        },
+        {
+          "w": "塞夸纳",
+          "cn": "塞夸纳",
+          "meaning": "塞纳河源头女神",
+          "confidence": "通识·待核对",
+          "source": "https://www.nationalgeographic.com/history/article/sequana-goddess-seine-river-paris"
+        },
+        {
+          "w": "圣但尼",
+          "cn": "圣但尼",
+          "meaning": "Sanctus + Dionysius",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Saint-Denis"
+        }
+      ]
+    },
+    "title": {
+      "confidence": "通识·待核对",
+      "source": "第6章 法国（FR） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "国王",
+          "cn": "国王",
+          "meaning": "拉丁语 rex",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/King"
+        },
+        {
+          "w": "公爵",
+          "cn": "公爵",
+          "meaning": "dux 领导者",
+          "confidence": "通识·待核对",
+          "source": "https://kototyph.home.blog/2018/07/30/french-nobility/"
+        },
+        {
+          "w": "伯爵",
+          "cn": "伯爵",
+          "meaning": "comes 同伴",
+          "confidence": "通识·待核对",
+          "source": "https://dictionnaire-academie.fr/article/A9C3336"
+        },
+        {
+          "w": "子爵",
+          "cn": "子爵",
+          "meaning": "vice+comes",
+          "confidence": "通识·待核对",
+          "source": "https://fedoroff.net/publ/history/istoriya/skhemy_feodalnoj_ierarkhii/90-1-0-713"
+        },
+        {
+          "w": "男爵",
+          "cn": "男爵",
+          "meaning": "baro 武士",
+          "confidence": "通识·待核对",
+          "source": "https://kototyph.home.blog/2018/07/30/french-nobility/"
+        },
+        {
+          "w": "骑士",
+          "cn": "骑士",
+          "meaning": "caballus 马",
+          "confidence": "通识·待核对",
+          "source": "https://www.archeologie-et-histoire-morestel.fr/les-titres-de-noblesse-en-france/"
+        },
+        {
+          "w": "领主",
+          "cn": "领主",
+          "meaning": "senior 长者",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Seigneur"
+        }
+      ]
+    },
+    "placeStem": {
+      "confidence": "推测",
+      "source": "第6章 法国（FR） 地名译名切分",
+      "entries": [
+        {
+          "w": "巴黎",
+          "cn": "巴黎",
+          "meaning": "Paris 得名于高卢部族 Parisii；部族名词源不确定，传统说源自凯尔特语 par-（船），与该部族渔猎交通有关；Lutetia 本义沼泽地",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/es/word/Paris"
+        },
+        {
+          "w": "里昂",
+          "cn": "里昂",
+          "meaning": "由凯尔特神名 Lug（或 *lugus 光）+ dunon（山丘堡垒）构成，意为 Lug 神之丘或光明显耀之丘；后音节缩减为 Lyon",
+          "confidence": "推测",
+          "source": "http://ling.cass.cn/keyan/xueshuchengguo/cgtj/201905/t20190506_4874644.html"
+        },
+        {
+          "w": "塞纳",
+          "cn": "塞纳",
+          "meaning": "高卢河神名，本义不确定；一说 *seik-ow-an-a 意为缓缓流出者或滴淌者；阴性形式反映高卢语河流多为阴性，与拉丁语阳性河流名不同",
+          "confidence": "推测",
+          "source": "https://hal.science/hal-03275671v1/file/N.%20Beck%20-%20M%C3%A9langes%20P.Y.%20Lambert.pdf"
+        },
+        {
+          "w": "琉提",
+          "cn": "琉提",
+          "meaning": "可能源自凯尔特语 luco-（沼泽、湿地），意为沼泽中的居留地；与该城位于塞纳河沙洲的地理环境吻合",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/es/word/Paris"
+        },
+        {
+          "w": "西亚",
+          "cn": "西亚",
+          "meaning": "可能源自凯尔特语 luco-（沼泽、湿地），意为沼泽中的居留地；与该城位于塞纳河沙洲的地理环境吻合",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/es/word/Paris"
+        },
+        {
+          "w": "马赛",
+          "cn": "马赛",
+          "meaning": "源自希腊人殖民城市 Massalia，为弗凯亚希腊人所建；名称为希腊语，具体含义不确定",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Marseille"
+        },
+        {
+          "w": "波尔",
+          "cn": "波尔",
+          "meaning": "前罗马时期高卢聚落名，词源不确定；可能与凯尔特语 *bord-（隘口、通道）有关；罗马化为 Burdigala",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Bordeaux"
+        }
+      ]
+    },
+    "stateStem": {
+      "confidence": "推测",
+      "source": "第6章 法国（FR） 国号译名切分",
+      "entries": [
+        {
+          "w": "高卢",
+          "cn": "高卢",
+          "meaning": "罗马人对阿尔卑斯山以北凯尔特地区的统称；高卢语自称 *Gala 一词的词源不确定，可能与密林或勇敢者有关",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Gaul"
+        },
+        {
+          "w": "法兰",
+          "cn": "法兰",
+          "meaning": "由 Francus（法兰克人）+ -ia（土地）构成，意为法兰克人的王国；原指整个法兰克帝国，后专指西法兰克",
+          "confidence": "推测",
+          "source": "https://en.wivipedia.org/wiki/France"
+        },
+        {
+          "w": "西法",
+          "cn": "西法",
+          "meaning": "Francia（法兰克）+ Occidentalis（西方的），即西法兰克；为法兰西王国的直接前身",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Name_of_France"
+        },
+        {
+          "w": "兰克",
+          "cn": "兰克",
+          "meaning": "Francia（法兰克）+ Occidentalis（西方的），即西法兰克；为法兰西王国的直接前身",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Name_of_France"
+        },
+        {
+          "w": "克人",
+          "cn": "克人",
+          "meaning": "与英语 frank（自由的、直率的）同源；中古拉丁语 francus 兼有法兰克人与自由人二义；族名本身词源有争议（一说与长矛 *frankon 有关）",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/search?q=France"
+        }
+      ]
+    },
+    "deityStem": {
+      "confidence": "推测",
+      "source": "第6章 法国（FR） 神名译名切分",
+      "entries": [
+        {
+          "w": "卢格",
+          "cn": "卢格",
+          "meaning": "光明技艺之神；罗马人等同于 Mercury",
+          "confidence": "推测",
+          "source": "https://www.worldhistory.org/article/1715/the-ancient-celtic-pantheon/"
+        },
+        {
+          "w": "塔拉",
+          "cn": "塔拉",
+          "meaning": "雷神；凯尔特语 *torano- 雷",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/Religion:Taranis"
+        },
+        {
+          "w": "尼斯",
+          "cn": "尼斯",
+          "meaning": "雷神；凯尔特语 *torano- 雷",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/Religion:Taranis"
+        },
+        {
+          "w": "塞尔",
+          "cn": "塞尔",
+          "meaning": "karnon 角 + -on 指大后缀",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Kernunnos"
+        },
+        {
+          "w": "努诺",
+          "cn": "努诺",
+          "meaning": "karnon 角 + -on 指大后缀",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Kernunnos"
+        },
+        {
+          "w": "诺斯",
+          "cn": "诺斯",
+          "meaning": "karnon 角 + -on 指大后缀",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Kernunnos"
+        },
+        {
+          "w": "埃塞",
+          "cn": "埃塞",
+          "meaning": "仅见 Lucan 记载；词源不确定",
+          "confidence": "推测",
+          "source": "https://www.worldhistory.org/article/1715/the-ancient-celtic-pantheon/"
+        },
+        {
+          "w": "塞夸",
+          "cn": "塞夸",
+          "meaning": "塞纳河源头女神",
+          "confidence": "推测",
+          "source": "https://www.nationalgeographic.com/history/article/sequana-goddess-seine-river-paris"
+        },
+        {
+          "w": "圣但",
+          "cn": "圣但",
+          "meaning": "Sanctus + Dionysius",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Saint-Denis"
+        }
+      ]
+    },
+    "nameChar": {
+      "confidence": "推测",
+      "source": "第6章 法国（FR） 译名用字重组",
+      "entries": [
+        {
+          "w": "克",
+          "cn": "克",
+          "meaning": "复合名：*hludaz（著名、响亮）+ *wiganan（战斗），意为著名的战士；后演变为法语 Louis（路易，共18位法国国王用此名）",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/History:Clovis_I"
+        },
+        {
+          "w": "洛",
+          "cn": "洛",
+          "meaning": "复合名：*hludaz（著名、响亮）+ *wiganan（战斗），意为著名的战士；后演变为法语 Louis（路易，共18位法国国王用此名）",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/History:Clovis_I"
+        },
+        {
+          "w": "维",
+          "cn": "维",
+          "meaning": "复合名：*hludaz（著名、响亮）+ *wiganan（战斗），意为著名的战士；后演变为法语 Louis（路易，共18位法国国王用此名）",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/History:Clovis_I"
+        },
+        {
+          "w": "查",
+          "cn": "查",
+          "meaning": "源自日耳曼语 *karlaz（自由人、普通男子），与英语 churl、德语 Kerl 同源；Charlemagne 为古法语 Charles le Magne（查理大帝）",
+          "confidence": "推测",
+          "source": "http://donahuefamilytree.homestead.com/Charlemagne.html"
+        },
+        {
+          "w": "理",
+          "cn": "理",
+          "meaning": "源自日耳曼语 *karlaz（自由人、普通男子），与英语 churl、德语 Kerl 同源；Charlemagne 为古法语 Charles le Magne（查理大帝）",
+          "confidence": "推测",
+          "source": "http://donahuefamilytree.homestead.com/Charlemagne.html"
+        },
+        {
+          "w": "泰",
+          "cn": "泰",
+          "meaning": "复合名：*hludaz（著名）+ *harjaz（军队），意为著名的军队领袖；墨洛温诸王多名",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/History:Clovis_I"
+        },
+        {
+          "w": "尔",
+          "cn": "尔",
+          "meaning": "复合名：*hludaz（著名）+ *harjaz（军队），意为著名的军队领袖；墨洛温诸王多名",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/History:Clovis_I"
+        },
+        {
+          "w": "提",
+          "cn": "提",
+          "meaning": "复合名：*theudo（人民）+ *riks（统治者），意为人民的统治者；后演变为法语 Thierry",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/search?q=Theuderic"
+        },
+        {
+          "w": "乌",
+          "cn": "乌",
+          "meaning": "复合名：*theudo（人民）+ *riks（统治者），意为人民的统治者；后演变为法语 Thierry",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/search?q=Theuderic"
+        },
+        {
+          "w": "德",
+          "cn": "德",
+          "meaning": "复合名：*theudo（人民）+ *riks（统治者），意为人民的统治者；后演变为法语 Thierry",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/search?q=Theuderic"
+        },
+        {
+          "w": "里",
+          "cn": "里",
+          "meaning": "复合名：*theudo（人民）+ *riks（统治者），意为人民的统治者；后演变为法语 Thierry",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/search?q=Theuderic"
+        },
+        {
+          "w": "希",
+          "cn": "希",
+          "meaning": "复合名：*hiltj-（战斗）+ *berhtaz（明亮），意为战斗中声名显赫的",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/search?q=Childebert"
+        },
+        {
+          "w": "贝",
+          "cn": "贝",
+          "meaning": "复合名：*hiltj-（战斗）+ *berhtaz（明亮），意为战斗中声名显赫的",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/search?q=Childebert"
+        },
+        {
+          "w": "特",
+          "cn": "特",
+          "meaning": "复合名：*hiltj-（战斗）+ *berhtaz（明亮），意为战斗中声名显赫的",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/search?q=Childebert"
+        },
+        {
+          "w": "兰",
+          "cn": "兰",
+          "meaning": "复合名：*berhtaz（明亮）+ *hraman（乌鸦），主流解释为显赫的乌鸦；具体第二要素词源有争议",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/search?q=Bertram"
+        },
+        {
+          "w": "奥",
+          "cn": "奥",
+          "meaning": "复合名：aud（财富、命运）+ gar（长矛），意为以财富为矛或持财富者",
+          "confidence": "推测",
+          "source": "Behind the Name, Germanic Submitted Names"
+        },
+        {
+          "w": "加",
+          "cn": "加",
+          "meaning": "复合名：aud（财富、命运）+ gar（长矛），意为以财富为矛或持财富者",
+          "confidence": "推测",
+          "source": "Behind the Name, Germanic Submitted Names"
+        },
+        {
+          "w": "蒂",
+          "cn": "蒂",
+          "meaning": "女性复合名：*hludaz（著名）+ *hildiz（战斗），意为著名的女战士；克洛维之妻，后被尊为圣徒",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/search?q=Clotilda"
+        },
+        {
+          "w": "巴",
+          "cn": "巴",
+          "meaning": "女性复合名：*baltiz（坚强）+ *hildiz（战斗），意为坚强的女战士；盎格鲁-撒克逊出身的法兰克王后",
+          "confidence": "推测",
+          "source": "https://www.etymonline.com/search?q=Balthild"
+        },
+        {
+          "w": "路",
+          "cn": "路",
+          "meaning": "Ludovicus 即 *Hlodowig 的拉丁化形式；Pius/le Pieux（虔诚者）为绰号尊号，非本名要素；加洛林诸王多以绰号加本名区分",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/History:Clovis_I"
+        },
+        {
+          "w": "易",
+          "cn": "易",
+          "meaning": "Ludovicus 即 *Hlodowig 的拉丁化形式；Pius/le Pieux（虔诚者）为绰号尊号，非本名要素；加洛林诸王多以绰号加本名区分",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/History:Clovis_I"
+        }
+      ]
+    },
+    "orgChar": {
+      "confidence": "推测",
+      "source": "第6章 法国（FR） 译名用字重组",
+      "entries": [
+        {
+          "w": "国",
+          "cn": "国",
+          "meaning": "拉丁语 rex",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/King"
+        },
+        {
+          "w": "王",
+          "cn": "王",
+          "meaning": "拉丁语 rex",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/King"
+        },
+        {
+          "w": "公",
+          "cn": "公",
+          "meaning": "dux 领导者",
+          "confidence": "推测",
+          "source": "https://kototyph.home.blog/2018/07/30/french-nobility/"
+        },
+        {
+          "w": "爵",
+          "cn": "爵",
+          "meaning": "dux 领导者",
+          "confidence": "推测",
+          "source": "https://kototyph.home.blog/2018/07/30/french-nobility/"
+        },
+        {
+          "w": "伯",
+          "cn": "伯",
+          "meaning": "comes 同伴",
+          "confidence": "推测",
+          "source": "https://dictionnaire-academie.fr/article/A9C3336"
+        },
+        {
+          "w": "子",
+          "cn": "子",
+          "meaning": "vice+comes",
+          "confidence": "推测",
+          "source": "https://fedoroff.net/publ/history/istoriya/skhemy_feodalnoj_ierarkhii/90-1-0-713"
+        },
+        {
+          "w": "男",
+          "cn": "男",
+          "meaning": "baro 武士",
+          "confidence": "推测",
+          "source": "https://kototyph.home.blog/2018/07/30/french-nobility/"
+        },
+        {
+          "w": "骑",
+          "cn": "骑",
+          "meaning": "caballus 马",
+          "confidence": "推测",
+          "source": "https://www.archeologie-et-histoire-morestel.fr/les-titres-de-noblesse-en-france/"
+        },
+        {
+          "w": "士",
+          "cn": "士",
+          "meaning": "caballus 马",
+          "confidence": "推测",
+          "source": "https://www.archeologie-et-histoire-morestel.fr/les-titres-de-noblesse-en-france/"
+        },
+        {
+          "w": "领",
+          "cn": "领",
+          "meaning": "senior 长者",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Seigneur"
+        },
+        {
+          "w": "主",
+          "cn": "主",
+          "meaning": "senior 长者",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Seigneur"
+        },
+        {
+          "w": "宫",
+          "cn": "宫",
+          "meaning": "宫相（maior domus，墨洛温王廷总管，后为实权首相）冠字",
+          "confidence": "史实",
+          "source": "《剑桥插图中世纪史》墨洛温朝条目；Einhard《查理大帝传》"
+        },
+        {
+          "w": "廷",
+          "cn": "廷",
+          "meaning": "王廷、宫廷（aula/ curia）冠字",
+          "confidence": "史实",
+          "source": "Einhard《查理大帝传》（卡尔宫廷）"
+        },
+        {
+          "w": "王",
+          "cn": "王",
+          "meaning": "王室、王家机构冠字",
+          "confidence": "史实",
+          "source": "Gregory of Tours《法兰克人史》"
+        },
+        {
+          "w": "圣",
+          "cn": "圣",
+          "meaning": "圣徒冠名修道院/教堂冠字（Sanctus-，如 Saint-Denis）",
+          "confidence": "史实",
+          "source": "圣德尼修道院官方档案（Basilique Saint-Denis）"
+        },
+        {
+          "w": "圣殿",
+          "cn": "圣殿",
+          "meaning": "所罗门圣殿，圣殿骑士团（Templars）冠名",
+          "confidence": "史实",
+          "source": "1139年教皇诏书 Omne Datum Optimum；World History Encyclopedia \"Knights Templar\""
+        },
+        {
+          "w": "医护",
+          "cn": "医护",
+          "meaning": "医护骑士团（Hospitallers，圣约翰医院骑士）冠名",
+          "confidence": "史实",
+          "source": "耶路撒冷圣约翰医院骑士团史；World History Encyclopedia 军事骑士团条目"
+        },
+        {
+          "w": "本笃",
+          "cn": "本笃",
+          "meaning": "本笃会（Benedictines）冠名",
+          "confidence": "通识·待核对",
+          "source": "圣本笃《会规》（Regula Sancti Benedicti，6世纪）"
+        },
+        {
+          "w": "克吕尼",
+          "cn": "克吕尼",
+          "meaning": "克吕尼修会（Cluniac reform）冠名",
+          "confidence": "史实",
+          "source": "克吕尼修道院910年勃艮第创立档案"
+        },
+        {
+          "w": "熙笃",
+          "cn": "熙笃",
+          "meaning": "熙笃会（Cistercians）冠名",
+          "confidence": "通识·待核对",
+          "source": "熙笃修道院1098年创立档案"
+        },
+        {
+          "w": "多明我",
+          "cn": "多明我",
+          "meaning": "多明我修会（Dominicans，布道兄弟会）冠字",
+          "confidence": "通识·待核对",
+          "source": "1216年教皇洪诺留三世认可诏"
+        },
+        {
+          "w": "方济各",
+          "cn": "方济各",
+          "meaning": "方济各修会（Franciscans，小兄弟会）冠字",
+          "confidence": "通识·待核对",
+          "source": "圣方济各1223年会规诏"
+        },
+        {
+          "w": "伯爵",
+          "cn": "伯爵",
+          "meaning": "comes（拉）/ graf（日耳曼），地方军政长官冠字",
+          "confidence": "史实",
+          "source": "Gregory of Tours《法兰克人史》（comes 条目）"
+        },
+        {
+          "w": "公爵",
+          "cn": "公爵",
+          "meaning": "dux，部族/边区军事首领冠字",
+          "confidence": "史实",
+          "source": "墨洛温时期史乘（dux 条）"
+        },
+        {
+          "w": "侯爵",
+          "cn": "侯爵",
+          "meaning": "marchio（边区伯爵），卡佩早期边防长官冠字",
+          "confidence": "通识·待核对",
+          "source": "卡佩朝边区（mark）制度史"
+        },
+        {
+          "w": "骑士",
+          "cn": "骑士",
+          "meaning": "miles/chevalier，骑士阶层与骑士组织冠字",
+          "confidence": "史实",
+          "source": "11世纪法国骑士制度文献"
+        },
+        {
+          "w": "亲兵",
+          "cn": "亲兵",
+          "meaning": "trustis / antrustiones，国王宣誓扈从（人身赔金三倍）",
+          "confidence": "史实",
+          "source": "《萨利克法典》（Lex Salica）antrustiones 条；Oxford Academic \"Germanic Successor States\""
+        },
+        {
+          "w": "扈从",
+          "cn": "扈从",
+          "meaning": "leudes，国王宣誓追随者（老兵扈从）",
+          "confidence": "史实",
+          "source": "Frankish people 条（leudes 条目）"
+        },
+        {
+          "w": "行会",
+          "cn": "行会",
+          "meaning": "guild / gilda，手工业与商人同业公会",
+          "confidence": "通识·待核对",
+          "source": "11-12世纪法国城市公社档案"
+        },
+        {
+          "w": "公社",
+          "cn": "公社",
+          "meaning": "commune，11世纪法国城市自治团体",
+          "confidence": "通识·待核对",
+          "source": "拉昂、勒芒等公社史（1070s-1120s）"
+        },
+        {
+          "w": "采邑",
+          "cn": "采邑",
+          "meaning": "beneficium / feodum，封君封臣土地封授",
+          "confidence": "史实",
+          "source": "8世纪查理·马特采邑改革史"
+        },
+        {
+          "w": "庄园",
+          "cn": "庄园",
+          "meaning": "villa / manor，法兰克大地产经营单位",
+          "confidence": "史实",
+          "source": "法兰克时期 villa 档案（Gregory of Tours 多涉）"
+        },
+        {
+          "w": "主教",
+          "cn": "主教",
+          "meaning": "episcopus，教区教会长官冠字",
+          "confidence": "史实",
+          "source": "Gregory of Tours《法兰克人史》"
+        },
+        {
+          "w": "总主教",
+          "cn": "总主教",
+          "meaning": "archiepiscopus / primas，教省首领冠字",
+          "confidence": "史实",
+          "source": "高卢教会会议档案（如奥尔良会议）"
+        },
+        {
+          "w": "兄弟会",
+          "cn": "兄弟会",
+          "meaning": "confraternitas，平信徒宗教联谊组织",
+          "confidence": "通识·待核对",
+          "source": "12-13世纪法国教区档案"
+        },
+        {
+          "w": "御前",
+          "cn": "御前",
+          "meaning": "aula regia，国王御前会议冠字",
+          "confidence": "通识·待核对",
+          "source": "加洛林时期宫廷会议档案"
+        }
+      ]
+    },
+    "orgTail": {
+      "confidence": "推测",
+      "source": "中文组织通名（常见译法）",
+      "entries": [
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "堂",
+          "cn": "堂",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "宫",
+          "cn": "宫",
+          "meaning": "王宫、宫相官署通名",
+          "confidence": "史实",
+          "source": "Mayor of the Palace（maior palatii）条目"
+        },
+        {
+          "w": "廷",
+          "cn": "廷",
+          "meaning": "王廷、朝会通名",
+          "confidence": "史实",
+          "source": "Einhard《查理大帝传》"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "修道院、教会学院通名",
+          "confidence": "史实",
+          "source": "Saint-Denis、Saint-Gall 等修道院档案"
+        },
+        {
+          "w": "修院",
+          "cn": "修院",
+          "meaning": "隐修院通名",
+          "confidence": "史实",
+          "source": "本笃会会规（monasterium）"
+        },
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "修会、行会、集会通名",
+          "confidence": "史实",
+          "source": "行会 guild / 修会 ordo 通用"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "军事骑士团、连队通名",
+          "confidence": "史实",
+          "source": "圣殿骑士团（ordo militum Templi）"
+        },
+        {
+          "w": "教区",
+          "cn": "教区",
+          "meaning": "dioecesis，主教辖区通名",
+          "confidence": "史实",
+          "source": "高卢教会会议档案"
+        },
+        {
+          "w": "主教区",
+          "cn": "主教区",
+          "meaning": "episcopatus，主教座堂辖区通名",
+          "confidence": "史实",
+          "source": "Gregory of Tours 史乘"
+        },
+        {
+          "w": "骑士团",
+          "cn": "骑士团",
+          "meaning": "军事修会通名",
+          "confidence": "史实",
+          "source": "圣殿、医护、条顿三骑士团史"
+        },
+        {
+          "w": "行会",
+          "cn": "行会",
+          "meaning": "手工业/商人同业公会通名",
+          "confidence": "通识·待核对",
+          "source": "12世纪城市档案"
+        },
+        {
+          "w": "公社",
+          "cn": "公社",
+          "meaning": "自治城市团体通名",
+          "confidence": "通识·待核对",
+          "source": "拉昂公社（1109）档案"
+        },
+        {
+          "w": "采邑",
+          "cn": "采邑",
+          "meaning": "封土通名",
+          "confidence": "史实",
+          "source": "加洛林封赐档案"
+        },
+        {
+          "w": "庄园",
+          "cn": "庄园",
+          "meaning": "manor/villa 通名",
+          "confidence": "史实",
+          "source": "法兰克大地产档案"
+        },
+        {
+          "w": "伯国",
+          "cn": "伯国",
+          "meaning": "comitatus，伯爵领通名",
+          "confidence": "史实",
+          "source": "墨洛温行政区划史"
+        },
+        {
+          "w": "公国",
+          "cn": "公国",
+          "meaning": "ducatus，公爵领通名",
+          "confidence": "史实",
+          "source": "勃艮第、阿基坦等公国史"
+        },
+        {
+          "w": "侯国",
+          "cn": "侯国",
+          "meaning": "marchia，边区侯领通名",
+          "confidence": "通识·待核对",
+          "source": "卡佩朝边区制度"
+        },
+        {
+          "w": "卫队",
+          "cn": "卫队",
+          "meaning": "国王近卫队通名",
+          "confidence": "史实",
+          "source": "trustis / scholae palatinae 史"
+        },
+        {
+          "w": "亲兵队",
+          "cn": "亲兵队",
+          "meaning": "antrustiones 扈从队通名",
+          "confidence": "史实",
+          "source": "《萨利克法典》antrustiones 条"
+        },
+        {
+          "w": "兄弟会",
+          "cn": "兄弟会",
+          "meaning": "平信徒联谊通名",
+          "confidence": "通识·待核对",
+          "source": "13世纪教区档案"
+        },
+        {
+          "w": "分修院",
+          "cn": "分修院",
+          "meaning": "priora，附属修院通名",
+          "confidence": "通识·待核对",
+          "source": "克吕尼修会分修院体系"
+        },
+        {
+          "w": "座堂",
+          "cn": "座堂",
+          "meaning": "cathedralis，主教座堂通名",
+          "confidence": "史实",
+          "source": "兰斯、巴黎圣母院档案"
+        },
+        {
+          "w": "教堂",
+          "cn": "教堂",
+          "meaning": "ecclesia / collégiale 通名",
+          "confidence": "史实",
+          "source": "高卢-法兰克教会史"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "城市同盟、贵族同盟通名",
+          "confidence": "通识·待核对",
+          "source": "中世纪城市同盟档案"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "战团、部族分队通名",
+          "confidence": "史实",
+          "source": "法兰克人氏族分队（pagus）"
+        },
+        {
+          "w": "堡",
+          "cn": "堡",
+          "meaning": "城堡、军事要塞通名",
+          "confidence": "史实",
+          "source": "加洛林时期 burh/城堡档案"
+        }
+      ]
+    },
+    "deityTail": {
+      "confidence": "推测",
+      "source": "中文神号通名（常见译法）",
+      "entries": [
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "尊",
+          "cn": "尊",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "大神",
+          "cn": "大神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        }
+      ]
+    },
+    "stateForm": {
+      "confidence": "通识·待核对",
+      "source": "本章政体表",
+      "entries": [
+        {
+          "w": "王国",
+          "cn": "王国",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        },
+        {
+          "w": "帝国",
+          "cn": "帝国",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        }
+      ]
+    },
+    "itemChar": {
+      "confidence": "通识·待核对",
+      "source": "12世纪十字军东征后欧洲进口记录；Limoges 珐琅圣髑盒（12-13世纪）；中世纪冶金档案；中世纪圣物崇拜文献；中世纪弓匠档案；中世纪欧洲钢铁冶炼史；中世纪武备考古；兰斯加冕圣瓶（Sainte Ampoule）档案；加洛林贸易档案；卡洛林文艺复兴象牙雕刻（Lorsch 福音书封面）；圣德尼、Limoges 圣髑盒档案；圣德尼修道院宝藏档案；法兰克墓葬皮革残件；法兰克墓葬铁器出土（Metropolitan Museum 条目）；法国王冠珠宝档案（Louvre）；法国王室礼服档案；法国王室纹章与礼服档案；英国长弓史（法国同期亦用）",
+      "entries": [
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁器材料字",
+          "confidence": "史实",
+          "source": "法兰克墓葬铁器出土（Metropolitan Museum 条目）"
+        },
+        {
+          "w": "钢",
+          "cn": "钢",
+          "meaning": "锻钢材料字",
+          "confidence": "通识·待核对",
+          "source": "中世纪欧洲钢铁冶炼史"
+        },
+        {
+          "w": "乌兹",
+          "cn": "乌兹",
+          "meaning": "大马士革钢（进口）材料字",
+          "confidence": "通识·待核对",
+          "source": "12世纪十字军东征后欧洲进口记录"
+        },
+        {
+          "w": "皮革",
+          "cn": "皮革",
+          "meaning": "皮具、皮甲材料字",
+          "confidence": "史实",
+          "source": "法兰克墓葬皮革残件"
+        },
+        {
+          "w": "橡木",
+          "cn": "橡木",
+          "meaning": "盾、弓、枪杆材料字",
+          "confidence": "史实",
+          "source": "中世纪武备考古"
+        },
+        {
+          "w": "紫杉",
+          "cn": "紫杉",
+          "meaning": "长弓材料字",
+          "confidence": "通识·待核对",
+          "source": "英国长弓史（法国同期亦用）"
+        },
+        {
+          "w": "黄杨",
+          "cn": "黄杨",
+          "meaning": "弓背细木材料字",
+          "confidence": "通识·待核对",
+          "source": "中世纪弓匠档案"
+        },
+        {
+          "w": "鲸骨",
+          "cn": "鲸骨",
+          "meaning": "维京/法兰克进口材料字",
+          "confidence": "通识·待核对",
+          "source": "加洛林贸易档案"
+        },
+        {
+          "w": "象牙",
+          "cn": "象牙",
+          "meaning": "法器、封面镶嵌材料字",
+          "confidence": "史实",
+          "source": "卡洛林文艺复兴象牙雕刻（Lorsch 福音书封面）"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金器、加冕礼器材料字",
+          "confidence": "史实",
+          "source": "法国王冠珠宝档案（Louvre）"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "银器、圣髑盒材料字",
+          "confidence": "史实",
+          "source": "圣德尼修道院宝藏档案"
+        },
+        {
+          "w": "铜",
+          "cn": "铜",
+          "meaning": "铜器材料字",
+          "confidence": "史实",
+          "source": "中世纪冶金档案"
+        },
+        {
+          "w": "珐琅",
+          "cn": "珐琅",
+          "meaning": "champlevé 珐琅（Limoges）材料字",
+          "confidence": "史实",
+          "source": "Limoges 珐琅圣髑盒（12-13世纪）"
+        },
+        {
+          "w": "紫杉木",
+          "cn": "紫杉木",
+          "meaning": "即紫杉，长弓材料",
+          "confidence": "通识·待核对",
+          "source": "中世纪弓匠档案"
+        },
+        {
+          "w": "锦缎",
+          "cn": "锦缎",
+          "meaning": "拜占庭/东方进口丝料字",
+          "confidence": "通识·待核对",
+          "source": "加洛林贸易档案"
+        },
+        {
+          "w": "貂",
+          "cn": "貂",
+          "meaning": "貂皮（王室披风毛皮）字",
+          "confidence": "史实",
+          "source": "法国王室礼服档案"
+        },
+        {
+          "w": "白鼬",
+          "cn": "白鼬",
+          "meaning": "ermine，王室礼服毛皮字",
+          "confidence": "史实",
+          "source": "法国王室纹章与礼服档案"
+        },
+        {
+          "w": "圣髑",
+          "cn": "圣髑",
+          "meaning": "圣徒遗骸、遗物字",
+          "confidence": "史实",
+          "source": "圣德尼、Limoges 圣髑盒档案"
+        },
+        {
+          "w": "圣油",
+          "cn": "圣油",
+          "meaning": "chrism，涂油圣油字",
+          "confidence": "史实",
+          "source": "兰斯加冕圣瓶（Sainte Ampoule）档案"
+        },
+        {
+          "w": "真十字架",
+          "cn": "真十字架",
+          "meaning": "圣钉、真十字架残片字",
+          "confidence": "通识·待核对",
+          "source": "中世纪圣物崇拜文献"
+        }
+      ]
+    },
+    "itemTail": {
+      "confidence": "通识·待核对",
+      "source": "11世纪弩在欧洲普及史；11世纪骑士武备文献；Einhard《查理大帝传》；Gregory of Tours 史乘；法兰克墓葬出土；Limoges 珐琅 châsse 档案；Metropolitan Museum \"Arms and Armor in Medieval Europe\"；Spangenhelm / nasal helmet 考古；《罗兰之歌》（Chanson de Roland）；中世纪教会器物；中世纪武备文献；中世纪王权象征；兰斯加冕礼器档案（Palais du Tau）；加冕礼器档案；加冕礼袍档案；卡洛林手抄本（Lorsch、Ada 福音书）；弥撒礼器；法兰克墓葬出土 angon 等；法国王冠珠宝档案；锁子甲、板甲考古；骑士礼器档案",
+      "entries": [
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "刀剑通名",
+          "confidence": "史实",
+          "source": "Einhard《查理大帝传》"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "战斧通名（含飞斧 francisca）",
+          "confidence": "史实",
+          "source": "Gregory of Tours 史乘；法兰克墓葬出土"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "长矛、标矛通名",
+          "confidence": "史实",
+          "source": "法兰克墓葬出土 angon 等"
+        },
+        {
+          "w": "枪",
+          "cn": "枪",
+          "meaning": "骑枪 lance 通名",
+          "confidence": "史实",
+          "source": "11世纪骑士武备文献"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾牌通名",
+          "confidence": "史实",
+          "source": "Metropolitan Museum \"Arms and Armor in Medieval Europe\""
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓通名",
+          "confidence": "史实",
+          "source": "中世纪武备文献"
+        },
+        {
+          "w": "弩",
+          "cn": "弩",
+          "meaning": "十字弩通名",
+          "confidence": "通识·待核对",
+          "source": "11世纪弩在欧洲普及史"
+        },
+        {
+          "w": "盔",
+          "cn": "盔",
+          "meaning": "头盔通名",
+          "confidence": "史实",
+          "source": "Spangenhelm / nasal helmet 考古"
+        },
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "铠甲通名",
+          "confidence": "史实",
+          "source": "锁子甲、板甲考古"
+        },
+        {
+          "w": "号角",
+          "cn": "号角",
+          "meaning": "olifant（象牙号角，罗兰所用）通名",
+          "confidence": "史实",
+          "source": "《罗兰之歌》（Chanson de Roland）"
+        },
+        {
+          "w": "王冠",
+          "cn": "王冠",
+          "meaning": "corona 通名",
+          "confidence": "史实",
+          "source": "法国王冠珠宝档案"
+        },
+        {
+          "w": "权杖",
+          "cn": "权杖",
+          "meaning": "sceptrum / bâton de justice 通名",
+          "confidence": "史实",
+          "source": "兰斯加冕礼器档案（Palais du Tau）"
+        },
+        {
+          "w": "宝球",
+          "cn": "宝球",
+          "meaning": "globus cruciger 通名",
+          "confidence": "通识·待核对",
+          "source": "中世纪王权象征"
+        },
+        {
+          "w": "戒指",
+          "cn": "戒指",
+          "meaning": "anneau 通名",
+          "confidence": "史实",
+          "source": "加冕礼器档案"
+        },
+        {
+          "w": "马刺",
+          "cn": "马刺",
+          "meaning": "éperons 通名",
+          "confidence": "史实",
+          "source": "骑士礼器档案"
+        },
+        {
+          "w": "圣髑盒",
+          "cn": "圣髑盒",
+          "meaning": "châsse / reliquaire 通名",
+          "confidence": "史实",
+          "source": "Limoges 珐琅 châsse 档案"
+        },
+        {
+          "w": "福音书",
+          "cn": "福音书",
+          "meaning": "装饰福音书通名",
+          "confidence": "史实",
+          "source": "卡洛林手抄本（Lorsch、Ada 福音书）"
+        },
+        {
+          "w": "十字架",
+          "cn": "十字架",
+          "meaning": "十字架通名",
+          "confidence": "史实",
+          "source": "中世纪教会器物"
+        },
+        {
+          "w": "香炉",
+          "cn": "香炉",
+          "meaning": "thurible 通名",
+          "confidence": "史实",
+          "source": "弥撒礼器"
+        },
+        {
+          "w": "披风",
+          "cn": "披风",
+          "meaning": "manteau 通名",
+          "confidence": "史实",
+          "source": "加冕礼袍档案"
+        }
+      ]
+    },
+    "weaponChar": {
+      "confidence": "通识·待核对",
+      "source": "11世纪弩普及史；11世纪骑士战术文献；13世纪英法百年战争前史；14世纪武备文献；15世纪后期剑术传统；6-7世纪日耳曼墓葬出土；6-7世纪法兰克墓葬出土；罗马后期史籍；Gregory of Tours《法兰克人史》；后期罗马史籍；Liechtenauer 剑谱（14世纪，德国剑术传统）；Louvre 馆藏 Joyeuse；法国王冠珠宝档案；《罗兰之歌》系武功歌；《罗兰之歌》罗兰吹 olifant；《罗兰之歌》（11世纪武功歌）；中世纪后期剑谱；中世纪武功歌对 Durendal 内藏圣髑的描写，仅作风格参照；后世武备文学对 francisca 射程的演绎；塔西佗《日耳曼尼亚志》framea；法兰克战术史；罗马史籍对 francisca 破盾效果的描述；罗马后期兵书；法兰克墓葬出土",
+      "entries": [
+        {
+          "w": "法兰克",
+          "cn": "法兰克",
+          "meaning": "飞斧 francisca 冠字（法兰克人标志性投掷斧）",
+          "confidence": "史实",
+          "source": "6-7世纪法兰克墓葬出土；罗马后期史籍"
+        },
+        {
+          "w": "斯帕塔",
+          "cn": "斯帕塔",
+          "meaning": "spatha，罗马-法兰克长剑冠字",
+          "confidence": "史实",
+          "source": "罗马后期兵书；法兰克墓葬出土"
+        },
+        {
+          "w": "斯卡马",
+          "cn": "斯卡马",
+          "meaning": "scramaseax / seax，单刃长刀冠字",
+          "confidence": "史实",
+          "source": "6-7世纪日耳曼墓葬出土"
+        },
+        {
+          "w": "安贡",
+          "cn": "安贡",
+          "meaning": "angon，带倒钩投矛冠字",
+          "confidence": "史实",
+          "source": "Gregory of Tours《法兰克人史》；后期罗马史籍"
+        },
+        {
+          "w": "杜兰达尔",
+          "cn": "杜兰达尔",
+          "meaning": "Durendal，罗兰之剑（武功歌传说层）",
+          "confidence": "史实",
+          "source": "《罗兰之歌》（11世纪武功歌）"
+        },
+        {
+          "w": "乔耶乌斯",
+          "cn": "乔耶乌斯",
+          "meaning": "Joyeuse，查理曼传说之剑，法国加冕用剑",
+          "confidence": "史实",
+          "source": "Louvre 馆藏 Joyeuse；法国王冠珠宝档案"
+        },
+        {
+          "w": "阿尔芒德",
+          "cn": "阿尔芒德",
+          "meaning": "Almace，罗兰传说中圣骑士之剑",
+          "confidence": "通识·待核对",
+          "source": "《罗兰之歌》系武功歌"
+        },
+        {
+          "w": "骑枪",
+          "cn": "骑枪",
+          "meaning": "lance，马上夹枪冲锋用枪冠字",
+          "confidence": "史实",
+          "source": "11世纪骑士战术文献"
+        },
+        {
+          "w": "飞斧",
+          "cn": "飞斧",
+          "meaning": "francisca 投掷用法冠字",
+          "confidence": "史实",
+          "source": "法兰克战术史"
+        },
+        {
+          "w": "标矛",
+          "cn": "标矛",
+          "meaning": "angon / framea 投掷矛冠字",
+          "confidence": "史实",
+          "source": "塔西佗《日耳曼尼亚志》framea"
+        },
+        {
+          "w": "长弓",
+          "cn": "长弓",
+          "meaning": "longbow 冠字",
+          "confidence": "通识·待核对",
+          "source": "13世纪英法百年战争前史"
+        },
+        {
+          "w": "十字弩",
+          "cn": "十字弩",
+          "meaning": "arbalête / crossbow 冠字",
+          "confidence": "通识·待核对",
+          "source": "11世纪弩普及史"
+        },
+        {
+          "w": "战锤",
+          "cn": "战锤",
+          "meaning": "war hammer 冠字",
+          "confidence": "通识·待核对",
+          "source": "14世纪武备文献"
+        },
+        {
+          "w": "阔刃",
+          "cn": "阔刃",
+          "meaning": "broadsword 冠字",
+          "confidence": "通识·待核对",
+          "source": "中世纪后期剑谱"
+        },
+        {
+          "w": "长剑",
+          "cn": "长剑",
+          "meaning": "longsword 冠字",
+          "confidence": "史实",
+          "source": "Liechtenauer 剑谱（14世纪，德国剑术传统）"
+        },
+        {
+          "w": "双手",
+          "cn": "双手",
+          "meaning": "Zweihänder 双手剑冠字",
+          "confidence": "通识·待核对",
+          "source": "15世纪后期剑术传统"
+        },
+        {
+          "w": "七步",
+          "cn": "七步",
+          "meaning": "法兰克战斧投程传说词素",
+          "confidence": "推测",
+          "source": "后世武备文学对 francisca 射程的演绎"
+        },
+        {
+          "w": "斩盾",
+          "cn": "斩盾",
+          "meaning": "战斧劈盾描写词素",
+          "confidence": "推测",
+          "source": "罗马史籍对 francisca 破盾效果的描述"
+        },
+        {
+          "w": "圣铁",
+          "cn": "圣铁",
+          "meaning": "传说中剑刃熔入圣铁/圣物的词素",
+          "confidence": "架空词素",
+          "source": "中世纪武功歌对 Durendal 内藏圣髑的描写，仅作风格参照"
+        },
+        {
+          "w": "象牙",
+          "cn": "象牙",
+          "meaning": "olifant 象牙号角冠字",
+          "confidence": "史实",
+          "source": "《罗兰之歌》罗兰吹 olifant"
+        }
+      ]
+    },
+    "weaponTail": {
+      "confidence": "通识·待核对",
+      "source": "11世纪弩普及；11世纪骑士武备；14-15世纪步兵武备；14世纪武备文献；Einhard《查理大帝传》；angon / framea；angon 等出土；francisca；scramaseax；scramaseax 等出土；《罗兰之歌》olifant；中世纪后期武备；中世纪武备；中世纪轻武器；旧约与中世纪牧羊人武备；法兰克墓葬出土；法兰克战术文学偶见；骑士武备",
+      "entries": [
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑类尾缀",
+          "confidence": "史实",
+          "source": "Einhard《查理大帝传》"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "斧类尾缀",
+          "confidence": "史实",
+          "source": "法兰克墓葬出土"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "矛类尾缀",
+          "confidence": "史实",
+          "source": "angon 等出土"
+        },
+        {
+          "w": "枪",
+          "cn": "枪",
+          "meaning": "骑枪类尾缀",
+          "confidence": "史实",
+          "source": "11世纪骑士武备"
+        },
+        {
+          "w": "锤",
+          "cn": "锤",
+          "meaning": "战锤类尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪后期武备"
+        },
+        {
+          "w": "匕首",
+          "cn": "匕首",
+          "meaning": "短剑/匕首尾缀",
+          "confidence": "史实",
+          "source": "scramaseax 等出土"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓类尾缀",
+          "confidence": "史实",
+          "source": "中世纪武备"
+        },
+        {
+          "w": "弩",
+          "cn": "弩",
+          "meaning": "弩类尾缀",
+          "confidence": "通识·待核对",
+          "source": "11世纪弩普及"
+        },
+        {
+          "w": "号角",
+          "cn": "号角",
+          "meaning": "信号号角尾缀",
+          "confidence": "史实",
+          "source": "《罗兰之歌》olifant"
+        },
+        {
+          "w": "投矛",
+          "cn": "投矛",
+          "meaning": "投掷矛尾缀",
+          "confidence": "史实",
+          "source": "angon / framea"
+        },
+        {
+          "w": "骑枪",
+          "cn": "骑枪",
+          "meaning": "马上枪尾缀",
+          "confidence": "史实",
+          "source": "骑士武备"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "单刃刀尾缀",
+          "confidence": "史实",
+          "source": "scramaseax"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭尾缀",
+          "confidence": "史实",
+          "source": "中世纪武备"
+        },
+        {
+          "w": "套索",
+          "cn": "套索",
+          "meaning": "投索/套索尾缀",
+          "confidence": "推测",
+          "source": "法兰克战术文学偶见"
+        },
+        {
+          "w": "飞斧",
+          "cn": "飞斧",
+          "meaning": "投掷斧尾缀",
+          "confidence": "史实",
+          "source": "francisca"
+        },
+        {
+          "w": "链枷",
+          "cn": "链枷",
+          "meaning": "连枷棍（flail）尾缀",
+          "confidence": "通识·待核对",
+          "source": "14世纪武备文献"
+        },
+        {
+          "w": "战戟",
+          "cn": "战戟",
+          "meaning": "戟枪（halberd）尾缀",
+          "confidence": "通识·待核对",
+          "source": "14-15世纪步兵武备"
+        },
+        {
+          "w": "流星锤",
+          "cn": "流星锤",
+          "meaning": "带刺锤头（morning star）尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪后期武备"
+        },
+        {
+          "w": "飞镖",
+          "cn": "飞镖",
+          "meaning": "飞镖/短镖尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪轻武器"
+        },
+        {
+          "w": "投石索",
+          "cn": "投石索",
+          "meaning": "投石索（sling）尾缀",
+          "confidence": "史实",
+          "source": "旧约与中世纪牧羊人武备"
+        }
+      ]
+    },
+    "armorChar": {
+      "confidence": "通识·待核对",
+      "source": "12世纪十字军考古；13-14世纪武备；13世纪武备；14世纪后期武备；14世纪后期武备史；Kunsthistorisches Museum Nasalhelm 条目；Kunsthistorisches Museum 条目；Metropolitan Museum \"Arms and Armor in Medieval Europe\"；Metropolitan Museum 条目（byrnie）；Metropolitan Museum 条目（oval or round shield）；Metropolitan Museum 条目（scale of iron/bronze/horn）；中世纪武备；中世纪武备考古；巴约挂毯（11世纪）；法兰克墓葬出土",
+      "entries": [
+        {
+          "w": "分段",
+          "cn": "分段",
+          "meaning": "spangenhelm（条带拼板盔）冠字",
+          "confidence": "史实",
+          "source": "Metropolitan Museum \"Arms and Armor in Medieval Europe\""
+        },
+        {
+          "w": "鼻护",
+          "cn": "鼻护",
+          "meaning": "nasal helmet（鼻护盔，9-12世纪西欧主流）冠字",
+          "confidence": "史实",
+          "source": "Kunsthistorisches Museum Nasalhelm 条目"
+        },
+        {
+          "w": "大盔",
+          "cn": "大盔",
+          "meaning": "great helm（桶盔，12世纪十字军时期）冠字",
+          "confidence": "通识·待核对",
+          "source": "12世纪十字军考古"
+        },
+        {
+          "w": "锁子",
+          "cn": "锁子",
+          "meaning": "mail / byrnie / hauberk 锁子甲冠字",
+          "confidence": "史实",
+          "source": "Metropolitan Museum 条目（byrnie）"
+        },
+        {
+          "w": "板甲",
+          "cn": "板甲",
+          "meaning": "plate armor 冠字（14世纪后期）",
+          "confidence": "史实",
+          "source": "14世纪后期武备史"
+        },
+        {
+          "w": "鳞甲",
+          "cn": "鳞甲",
+          "meaning": "scale armor 冠字",
+          "confidence": "史实",
+          "source": "Metropolitan Museum 条目（scale of iron/bronze/horn）"
+        },
+        {
+          "w": "札甲",
+          "cn": "札甲",
+          "meaning": "札片甲冠字",
+          "confidence": "通识·待核对",
+          "source": "中世纪武备考古"
+        },
+        {
+          "w": "锁子头巾",
+          "cn": "锁子头巾",
+          "meaning": "mail coif 冠字",
+          "confidence": "史实",
+          "source": "Kunsthistorisches Museum Nasalhelm 条目"
+        },
+        {
+          "w": "颈帘",
+          "cn": "颈帘",
+          "meaning": "aventail（盔下锁子颈帘）冠字",
+          "confidence": "通识·待核对",
+          "source": "中世纪武备考古"
+        },
+        {
+          "w": "胸甲",
+          "cn": "胸甲",
+          "meaning": "cuirass 冠字",
+          "confidence": "通识·待核对",
+          "source": "14世纪后期武备"
+        },
+        {
+          "w": "臂甲",
+          "cn": "臂甲",
+          "meaning": "rerebrace / vambrace 冠字",
+          "confidence": "通识·待核对",
+          "source": "13-14世纪武备"
+        },
+        {
+          "w": "腿甲",
+          "cn": "腿甲",
+          "meaning": "greave 冠字",
+          "confidence": "通识·待核对",
+          "source": "13-14世纪武备"
+        },
+        {
+          "w": "肩甲",
+          "cn": "肩甲",
+          "meaning": "pauldron 冠字",
+          "confidence": "通识·待核对",
+          "source": "14世纪后期武备"
+        },
+        {
+          "w": "护膝",
+          "cn": "护膝",
+          "meaning": "knee cops / poleyn 冠字",
+          "confidence": "通识·待核对",
+          "source": "13世纪武备"
+        },
+        {
+          "w": "护胫",
+          "cn": "护胫",
+          "meaning": "greave 护小腿冠字",
+          "confidence": "通识·待核对",
+          "source": "中世纪武备"
+        },
+        {
+          "w": "圆盾",
+          "cn": "圆盾",
+          "meaning": "round shield 冠字（早期法兰克）",
+          "confidence": "史实",
+          "source": "Metropolitan Museum 条目（oval or round shield）"
+        },
+        {
+          "w": "筝形",
+          "cn": "筝形",
+          "meaning": "kite shield 冠字（11-12世纪骑士盾）",
+          "confidence": "史实",
+          "source": "巴约挂毯（11世纪）"
+        },
+        {
+          "w": "棕",
+          "cn": "棕",
+          "meaning": "橡木皮盾（wood + leather）冠字",
+          "confidence": "史实",
+          "source": "法兰克墓葬出土"
+        },
+        {
+          "w": "铁框",
+          "cn": "铁框",
+          "meaning": "铁包边盾冠字",
+          "confidence": "通识·待核对",
+          "source": "中世纪武备考古"
+        },
+        {
+          "w": "锁子长",
+          "cn": "锁子长",
+          "meaning": "hauberk（及膝锁子长衣）冠字",
+          "confidence": "史实",
+          "source": "Kunsthistorisches Museum 条目"
+        }
+      ]
+    },
+    "armorTail": {
+      "confidence": "通识·待核对",
+      "source": "13-14世纪武备；13世纪后期；14世纪后期板甲；14世纪大盔面甲；14世纪板甲考古；Kunsthistorisches Museum 条目；Metropolitan Museum byrnie 条目；Metropolitan Museum 条目；Spangenhelm / nasal helmet 考古；中世纪武备；中世纪骑士服饰；十字军时期服饰；大盔面甲",
+      "entries": [
+        {
+          "w": "盔",
+          "cn": "盔",
+          "meaning": "头盔通名",
+          "confidence": "史实",
+          "source": "Spangenhelm / nasal helmet 考古"
+        },
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "铠甲通名",
+          "confidence": "史实",
+          "source": "中世纪武备"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾牌通名",
+          "confidence": "史实",
+          "source": "Metropolitan Museum 条目"
+        },
+        {
+          "w": "衣",
+          "cn": "衣",
+          "meaning": "锁子长衣（hauberk）通名",
+          "confidence": "史实",
+          "source": "Kunsthistorisches Museum 条目"
+        },
+        {
+          "w": "衫",
+          "cn": "衫",
+          "meaning": "短锁子衫（byrnie）通名",
+          "confidence": "史实",
+          "source": "Metropolitan Museum 条目"
+        },
+        {
+          "w": "裙",
+          "cn": "裙",
+          "meaning": "锁子战裙通名",
+          "confidence": "通识·待核对",
+          "source": "中世纪武备"
+        },
+        {
+          "w": "臂甲",
+          "cn": "臂甲",
+          "meaning": "臂甲通名",
+          "confidence": "通识·待核对",
+          "source": "13-14世纪武备"
+        },
+        {
+          "w": "腿甲",
+          "cn": "腿甲",
+          "meaning": "腿甲通名",
+          "confidence": "通识·待核对",
+          "source": "13-14世纪武备"
+        },
+        {
+          "w": "护面",
+          "cn": "护面",
+          "meaning": "面甲通名",
+          "confidence": "通识·待核对",
+          "source": "大盔面甲"
+        },
+        {
+          "w": "颈帘",
+          "cn": "颈帘",
+          "meaning": "aventail 通名",
+          "confidence": "通识·待核对",
+          "source": "中世纪武备"
+        },
+        {
+          "w": "披风",
+          "cn": "披风",
+          "meaning": "战袍披风通名",
+          "confidence": "通识·待核对",
+          "source": "中世纪骑士服饰"
+        },
+        {
+          "w": "靴",
+          "cn": "靴",
+          "meaning": "铁靴/护足通名",
+          "confidence": "通识·待核对",
+          "source": "中世纪武备"
+        },
+        {
+          "w": "手套",
+          "cn": "手套",
+          "meaning": "铁手套通名",
+          "confidence": "通识·待核对",
+          "source": "13世纪后期"
+        },
+        {
+          "w": "腰带",
+          "cn": "腰带",
+          "meaning": "剑带通名",
+          "confidence": "通识·待核对",
+          "source": "中世纪骑士服饰"
+        },
+        {
+          "w": "罩袍",
+          "cn": "罩袍",
+          "meaning": "surcoat（甲外罩袍）通名",
+          "confidence": "通识·待核对",
+          "source": "十字军时期服饰"
+        },
+        {
+          "w": "面罩",
+          "cn": "面罩",
+          "meaning": "面甲（visor）通名",
+          "confidence": "通识·待核对",
+          "source": "14世纪大盔面甲"
+        },
+        {
+          "w": "护颈",
+          "cn": "护颈",
+          "meaning": "颈甲（gorget）通名",
+          "confidence": "通识·待核对",
+          "source": "14世纪后期板甲"
+        },
+        {
+          "w": "护腕",
+          "cn": "护腕",
+          "meaning": "护臂腕甲（vambrace）通名",
+          "confidence": "通识·待核对",
+          "source": "13-14世纪武备"
+        },
+        {
+          "w": "甲片",
+          "cn": "甲片",
+          "meaning": "板甲片通名",
+          "confidence": "通识·待核对",
+          "source": "14世纪板甲考古"
+        },
+        {
+          "w": "锁环",
+          "cn": "锁环",
+          "meaning": "锁子甲铁环通名",
+          "confidence": "史实",
+          "source": "Metropolitan Museum byrnie 条目"
+        }
+      ]
+    },
+    "charmChar": {
+      "confidence": "通识·待核对",
+      "source": "13世纪圣母侍从会；13世纪圣母侍从会档案；Limoges châsse；Limoges châsse 档案；Lorsch、Ada 福音书（卡洛林）；中世纪圣物文献；中世纪教会器物；中世纪朝圣徽章（pilgrim badge）；中世纪艺术；中世纪艺术史；兰斯主教座堂档案；兰斯圣瓶 Sainte Ampoule；卡洛林象牙雕刻；圣德尼修道院档案；圣德尼宝藏；圣德尼（巴黎首任主教，殉道于约250年）；圣髑崇拜文献；弥撒礼器；弥撒礼器档案",
+      "entries": [
+        {
+          "w": "圣",
+          "cn": "圣",
+          "meaning": "圣物、圣徒冠名冠字",
+          "confidence": "史实",
+          "source": "圣德尼修道院档案"
+        },
+        {
+          "w": "圣髑",
+          "cn": "圣髑",
+          "meaning": "圣徒遗骸冠字",
+          "confidence": "史实",
+          "source": "Limoges châsse 档案"
+        },
+        {
+          "w": "圣油",
+          "cn": "圣油",
+          "meaning": "涂油圣油冠字",
+          "confidence": "史实",
+          "source": "兰斯圣瓶 Sainte Ampoule"
+        },
+        {
+          "w": "圣瓶",
+          "cn": "圣瓶",
+          "meaning": "Sainte Ampoule 圣油瓶冠字",
+          "confidence": "史实",
+          "source": "兰斯主教座堂档案"
+        },
+        {
+          "w": "真十字架",
+          "cn": "真十字架",
+          "meaning": "真十字架残片冠字",
+          "confidence": "通识·待核对",
+          "source": "中世纪圣物文献"
+        },
+        {
+          "w": "圣钉",
+          "cn": "圣钉",
+          "meaning": "受难圣钉冠字",
+          "confidence": "通识·待核对",
+          "source": "中世纪圣物文献"
+        },
+        {
+          "w": "福音",
+          "cn": "福音",
+          "meaning": "装饰福音书冠字",
+          "confidence": "史实",
+          "source": "Lorsch、Ada 福音书（卡洛林）"
+        },
+        {
+          "w": "十字架",
+          "cn": "十字架",
+          "meaning": "十字架法器冠字",
+          "confidence": "史实",
+          "source": "中世纪教会器物"
+        },
+        {
+          "w": "念珠",
+          "cn": "念珠",
+          "meaning": "玫瑰经念珠冠字",
+          "confidence": "通识·待核对",
+          "source": "13世纪圣母侍从会档案"
+        },
+        {
+          "w": "圣牌",
+          "cn": "圣牌",
+          "meaning": "圣牌/奖章冠字",
+          "confidence": "通识·待核对",
+          "source": "中世纪朝圣徽章（pilgrim badge）"
+        },
+        {
+          "w": "圣像",
+          "cn": "圣像",
+          "meaning": "圣像牌冠字",
+          "confidence": "通识·待核对",
+          "source": "中世纪艺术史"
+        },
+        {
+          "w": "香",
+          "cn": "香",
+          "meaning": "乳香、没药冠字",
+          "confidence": "史实",
+          "source": "弥撒礼器档案"
+        },
+        {
+          "w": "珐琅",
+          "cn": "珐琅",
+          "meaning": "珐琅圣髑盒冠字",
+          "confidence": "史实",
+          "source": "Limoges châsse"
+        },
+        {
+          "w": "象牙",
+          "cn": "象牙",
+          "meaning": "象牙圣牌、象牙封面冠字",
+          "confidence": "史实",
+          "source": "卡洛林象牙雕刻"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金箔圣物冠字",
+          "confidence": "史实",
+          "source": "圣德尼宝藏"
+        },
+        {
+          "w": "遗",
+          "cn": "遗",
+          "meaning": "遗体、遗物冠字",
+          "confidence": "史实",
+          "source": "圣髑崇拜文献"
+        },
+        {
+          "w": "殉道",
+          "cn": "殉道",
+          "meaning": "殉道者圣髑冠字",
+          "confidence": "史实",
+          "source": "圣德尼（巴黎首任主教，殉道于约250年）"
+        },
+        {
+          "w": "天使",
+          "cn": "天使",
+          "meaning": "天使冠像冠字",
+          "confidence": "通识·待核对",
+          "source": "中世纪艺术"
+        },
+        {
+          "w": "玫瑰",
+          "cn": "玫瑰",
+          "meaning": "圣母玫瑰经冠字",
+          "confidence": "通识·待核对",
+          "source": "13世纪圣母侍从会"
+        },
+        {
+          "w": "烛",
+          "cn": "烛",
+          "meaning": "圣烛、逾越节烛冠字",
+          "confidence": "通识·待核对",
+          "source": "弥撒礼器"
+        }
+      ]
+    },
+    "charmTail": {
+      "confidence": "通识·待核对",
+      "source": "Limoges 珐琅 châsse；Sainte Ampoule；中世纪教会器物；中世纪教堂陈设；中世纪朝圣徽章；中世纪艺术；加冕礼袍档案；卡洛林手抄本；卡洛林福音书装帧；圣德尼宝藏档案；天主教驱魔礼书；弥撒礼仪；弥撒礼器；弥撒礼器（chalice）；弥撒礼器（paten）；玫瑰经念珠史；神职人员礼仪服饰",
+      "entries": [
+        {
+          "w": "圣髑盒",
+          "cn": "圣髑盒",
+          "meaning": "châsse / reliquaire 通名",
+          "confidence": "史实",
+          "source": "Limoges 珐琅 châsse"
+        },
+        {
+          "w": "匣",
+          "cn": "匣",
+          "meaning": "宝匣、圣物匣通名",
+          "confidence": "史实",
+          "source": "圣德尼宝藏档案"
+        },
+        {
+          "w": "瓶",
+          "cn": "瓶",
+          "meaning": "圣油瓶通名",
+          "confidence": "史实",
+          "source": "Sainte Ampoule"
+        },
+        {
+          "w": "杯",
+          "cn": "杯",
+          "meaning": "圣杯/圣餐杯通名",
+          "confidence": "史实",
+          "source": "弥撒礼器（chalice）"
+        },
+        {
+          "w": "盘",
+          "cn": "盘",
+          "meaning": "圣餐盘通名",
+          "confidence": "史实",
+          "source": "弥撒礼器（paten）"
+        },
+        {
+          "w": "十字架",
+          "cn": "十字架",
+          "meaning": "十字架通名",
+          "confidence": "史实",
+          "source": "中世纪教会器物"
+        },
+        {
+          "w": "像",
+          "cn": "像",
+          "meaning": "圣像通名",
+          "confidence": "通识·待核对",
+          "source": "中世纪艺术"
+        },
+        {
+          "w": "牌",
+          "cn": "牌",
+          "meaning": "朝圣徽章/圣牌通名",
+          "confidence": "通识·待核对",
+          "source": "中世纪朝圣徽章"
+        },
+        {
+          "w": "念珠",
+          "cn": "念珠",
+          "meaning": "念珠通名",
+          "confidence": "通识·待核对",
+          "source": "玫瑰经念珠史"
+        },
+        {
+          "w": "香炉",
+          "cn": "香炉",
+          "meaning": "香炉通名",
+          "confidence": "史实",
+          "source": "弥撒礼器"
+        },
+        {
+          "w": "蜡烛",
+          "cn": "蜡烛",
+          "meaning": "圣烛通名",
+          "confidence": "通识·待核对",
+          "source": "弥撒礼器"
+        },
+        {
+          "w": "福音书",
+          "cn": "福音书",
+          "meaning": "装饰福音书通名",
+          "confidence": "史实",
+          "source": "卡洛林手抄本"
+        },
+        {
+          "w": "法衣",
+          "cn": "法衣",
+          "meaning": "祭披通名",
+          "confidence": "通识·待核对",
+          "source": "弥撒礼仪"
+        },
+        {
+          "w": "披风",
+          "cn": "披风",
+          "meaning": "王室/主教披风通名",
+          "confidence": "史实",
+          "source": "加冕礼袍档案"
+        },
+        {
+          "w": "经",
+          "cn": "经",
+          "meaning": "经书、日课经通名",
+          "confidence": "史实",
+          "source": "卡洛林手抄本"
+        },
+        {
+          "w": "圣水壶",
+          "cn": "圣水壶",
+          "meaning": "圣水壶（aspersorium）通名",
+          "confidence": "通识·待核对",
+          "source": "弥撒礼仪"
+        },
+        {
+          "w": "圣带",
+          "cn": "圣带",
+          "meaning": "圣带（stole）通名",
+          "confidence": "通识·待核对",
+          "source": "神职人员礼仪服饰"
+        },
+        {
+          "w": "圣幕",
+          "cn": "圣幕",
+          "meaning": "圣体龛（tabernacle）通名",
+          "confidence": "通识·待核对",
+          "source": "中世纪教堂陈设"
+        },
+        {
+          "w": "圣盐",
+          "cn": "圣盐",
+          "meaning": "祝圣盐通名",
+          "confidence": "通识·待核对",
+          "source": "天主教驱魔礼书"
+        },
+        {
+          "w": "经匣",
+          "cn": "经匣",
+          "meaning": "福音书匣通名",
+          "confidence": "通识·待核对",
+          "source": "卡洛林福音书装帧"
+        }
+      ]
+    },
+    "skillChar": {
+      "confidence": "通识·待核对",
+      "source": "1066年圣马丁修道院编年史首记；11-12世纪建筑史；11-13世纪奥克语游吟诗人传统；11-13世纪比武文献；11世纪骑士制度文献；12世纪宫廷爱情文学；12世纪纹章起源文献；Einhard《查理大帝传》记查理好猎；Liechtenauer 剑谱（14世纪）；Sainte Ampoule 涂油礼；World History Encyclopedia \"Jousting\"；World History Encyclopedia \"Medieval Tournament\"；《所罗门之钥》（Clavicula Salomonis，14-15世纪）；《罗兰之歌》（11世纪）；中世纪教会音乐；中世纪驱魔礼书；中世纪骑士训练；中世纪鹰猎典籍（《猎鹰术》）；兰斯加冕档案（Palais du Tau）；卡洛林哥特手抄本；卡洛林文艺复兴抄书人；圣德尼修道院叙热院长（1144）；本笃会会规；罗马弥撒经书",
+      "entries": [
+        {
+          "w": "骑士",
+          "cn": "骑士",
+          "meaning": "骑士技艺冠字",
+          "confidence": "史实",
+          "source": "11世纪骑士制度文献"
+        },
+        {
+          "w": "马上",
+          "cn": "马上",
+          "meaning": "马上枪术冠字",
+          "confidence": "史实",
+          "source": "World History Encyclopedia \"Jousting\""
+        },
+        {
+          "w": "比武",
+          "cn": "比武",
+          "meaning": "tournament 混战比武冠字",
+          "confidence": "史实",
+          "source": "1066年圣马丁修道院编年史首记"
+        },
+        {
+          "w": "枪术",
+          "cn": "枪术",
+          "meaning": "马上枪术（jousting）冠字",
+          "confidence": "史实",
+          "source": "11-13世纪比武文献"
+        },
+        {
+          "w": "剑术",
+          "cn": "剑术",
+          "meaning": "中世纪剑术冠字",
+          "confidence": "史实",
+          "source": "Liechtenauer 剑谱（14世纪）"
+        },
+        {
+          "w": "混战",
+          "cn": "混战",
+          "meaning": "mêlée（团体马上战）冠字",
+          "confidence": "史实",
+          "source": "World History Encyclopedia \"Medieval Tournament\""
+        },
+        {
+          "w": "游吟",
+          "cn": "游吟",
+          "meaning": "troubadour 游吟诗人冠字",
+          "confidence": "史实",
+          "source": "11-13世纪奥克语游吟诗人传统"
+        },
+        {
+          "w": "叙事",
+          "cn": "叙事",
+          "meaning": "chanson de geste 武功歌冠字",
+          "confidence": "史实",
+          "source": "《罗兰之歌》（11世纪）"
+        },
+        {
+          "w": "宫廷",
+          "cn": "宫廷",
+          "meaning": "宫廷礼仪、宫廷爱情冠字",
+          "confidence": "史实",
+          "source": "12世纪宫廷爱情文学"
+        },
+        {
+          "w": "加冕",
+          "cn": "加冕",
+          "meaning": "sacre / coronation 加冕礼冠字",
+          "confidence": "史实",
+          "source": "兰斯加冕档案（Palais du Tau）"
+        },
+        {
+          "w": "涂油",
+          "cn": "涂油",
+          "meaning": "国王涂油礼冠字",
+          "confidence": "史实",
+          "source": "Sainte Ampoule 涂油礼"
+        },
+        {
+          "w": "弥撒",
+          "cn": "弥撒",
+          "meaning": "弥撒礼冠字",
+          "confidence": "史实",
+          "source": "罗马弥撒经书"
+        },
+        {
+          "w": "晚祷",
+          "cn": "晚祷",
+          "meaning": "vespers 日课冠字",
+          "confidence": "通识·待核对",
+          "source": "本笃会会规"
+        },
+        {
+          "w": "赞美",
+          "cn": "赞美",
+          "meaning": "赞美诗冠字",
+          "confidence": "史实",
+          "source": "中世纪教会音乐"
+        },
+        {
+          "w": "抄写",
+          "cn": "抄写",
+          "meaning": "手抄本抄写技艺冠字",
+          "confidence": "史实",
+          "source": "卡洛林文艺复兴抄书人"
+        },
+        {
+          "w": "彩绘",
+          "cn": "彩绘",
+          "meaning": "泥金装饰手抄本冠字",
+          "confidence": "史实",
+          "source": "卡洛林哥特手抄本"
+        },
+        {
+          "w": "纹章",
+          "cn": "纹章",
+          "meaning": "heraldry 纹章术冠字",
+          "confidence": "史实",
+          "source": "12世纪纹章起源文献"
+        },
+        {
+          "w": "骑术",
+          "cn": "骑术",
+          "meaning": "骑马驭术冠字",
+          "confidence": "史实",
+          "source": "中世纪骑士训练"
+        },
+        {
+          "w": "狩猎",
+          "cn": "狩猎",
+          "meaning": "王室狩猎冠字",
+          "confidence": "史实",
+          "source": "Einhard《查理大帝传》记查理好猎"
+        },
+        {
+          "w": "鹰猎",
+          "cn": "鹰猎",
+          "meaning": "falconry 鹰猎冠字",
+          "confidence": "史实",
+          "source": "中世纪鹰猎典籍（《猎鹰术》）"
+        },
+        {
+          "w": "驯养",
+          "cn": "驯养",
+          "meaning": "驯马、驯鹰冠字",
+          "confidence": "通识·待核对",
+          "source": "中世纪骑士训练"
+        },
+        {
+          "w": "哥特",
+          "cn": "哥特",
+          "meaning": "哥特式建筑冠字",
+          "confidence": "史实",
+          "source": "圣德尼修道院叙热院长（1144）"
+        },
+        {
+          "w": "罗马式",
+          "cn": "罗马式",
+          "meaning": "Romanesque 建筑冠字",
+          "confidence": "通识·待核对",
+          "source": "11-12世纪建筑史"
+        },
+        {
+          "w": "召唤",
+          "cn": "召唤",
+          "meaning": "魔法书召唤术冠字",
+          "confidence": "推测",
+          "source": "《所罗门之钥》（Clavicula Salomonis，14-15世纪）"
+        },
+        {
+          "w": "驱魔",
+          "cn": "驱魔",
+          "meaning": "驱魔仪冠字",
+          "confidence": "通识·待核对",
+          "source": "中世纪驱魔礼书"
+        }
+      ]
+    },
+    "skillTail": {
+      "confidence": "通识·待核对",
+      "source": "11世纪法国比武文献；12世纪纹章文献；Einhard 记查理好猎；Liechtenauer 剑谱；chanson de geste；jousting 文献；troubadour canso；《所罗门之钥》类魔法书；中世纪典籍通名；中世纪宗教音乐；中世纪音乐；中世纪魔法书咒语传统；加冕礼、弥撒礼；加洛林敕令文书；卡洛林抄本；弥撒礼仪；弥撒经书；日课经；装饰福音书；骑士训练",
+      "entries": [
+        {
+          "w": "比武",
+          "cn": "比武",
+          "meaning": "比武尾缀",
+          "confidence": "史实",
+          "source": "11世纪法国比武文献"
+        },
+        {
+          "w": "枪术",
+          "cn": "枪术",
+          "meaning": "马上枪术尾缀",
+          "confidence": "史实",
+          "source": "jousting 文献"
+        },
+        {
+          "w": "剑术",
+          "cn": "剑术",
+          "meaning": "剑术尾缀",
+          "confidence": "史实",
+          "source": "Liechtenauer 剑谱"
+        },
+        {
+          "w": "诗",
+          "cn": "诗",
+          "meaning": "游吟诗人诗作尾缀",
+          "confidence": "史实",
+          "source": "troubadour canso"
+        },
+        {
+          "w": "歌",
+          "cn": "歌",
+          "meaning": "武功歌/独唱歌曲尾缀",
+          "confidence": "史实",
+          "source": "chanson de geste"
+        },
+        {
+          "w": "颂",
+          "cn": "颂",
+          "meaning": "颂歌尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪宗教音乐"
+        },
+        {
+          "w": "曲",
+          "cn": "曲",
+          "meaning": "乐曲尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪音乐"
+        },
+        {
+          "w": "礼",
+          "cn": "礼",
+          "meaning": "仪式尾缀",
+          "confidence": "史实",
+          "source": "加冕礼、弥撒礼"
+        },
+        {
+          "w": "仪",
+          "cn": "仪",
+          "meaning": "礼仪尾缀",
+          "confidence": "史实",
+          "source": "弥撒礼仪"
+        },
+        {
+          "w": "弥撒",
+          "cn": "弥撒",
+          "meaning": "弥撒尾缀",
+          "confidence": "史实",
+          "source": "弥撒经书"
+        },
+        {
+          "w": "祷",
+          "cn": "祷",
+          "meaning": "祷文尾缀",
+          "confidence": "通识·待核对",
+          "source": "日课经"
+        },
+        {
+          "w": "文",
+          "cn": "文",
+          "meaning": "文书、敕令尾缀",
+          "confidence": "史实",
+          "source": "加洛林敕令文书"
+        },
+        {
+          "w": "卷",
+          "cn": "卷",
+          "meaning": "手抄卷尾缀",
+          "confidence": "史实",
+          "source": "卡洛林抄本"
+        },
+        {
+          "w": "书",
+          "cn": "书",
+          "meaning": "书册、福音书尾缀",
+          "confidence": "史实",
+          "source": "装饰福音书"
+        },
+        {
+          "w": "纹章",
+          "cn": "纹章",
+          "meaning": "纹章术尾缀",
+          "confidence": "史实",
+          "source": "12世纪纹章文献"
+        },
+        {
+          "w": "猎",
+          "cn": "猎",
+          "meaning": "狩猎尾缀",
+          "confidence": "史实",
+          "source": "Einhard 记查理好猎"
+        },
+        {
+          "w": "骑术",
+          "cn": "骑术",
+          "meaning": "骑术尾缀",
+          "confidence": "史实",
+          "source": "骑士训练"
+        },
+        {
+          "w": "术",
+          "cn": "术",
+          "meaning": "技艺、法术尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪典籍通名"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "法术尾缀（魔法书传统）",
+          "confidence": "推测",
+          "source": "《所罗门之钥》类魔法书"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "咒语尾缀",
+          "confidence": "推测",
+          "source": "中世纪魔法书咒语传统"
+        }
+      ]
+    },
+    "monsterStem": {
+      "confidence": "通识·待核对",
+      "source": "14世纪欧洲艺术与文学；Bestiary.ca 条目；Bestiary.ca 条目；13世纪 Bartholomaeus Anglicus《事物性质论》；Bestiary.ca 条目；Isidore《词源》；Gervase of Tilbury《Otia Imperialia》（12-13世纪）；Isidore《词源》；York Bestiary 条目；York Bestiary（12世纪）；Bestiary.ca；《罗兰之歌》系武功歌；中世纪东方流传动物志；中世纪动物寓言集；中世纪动物寓言集（Bestiary）；Isidore《词源》；中世纪后期法国民间传说；中世纪后期骑士文学；中世纪手抄本插图；中世纪教堂雕刻装饰；中世纪纹章与文学",
+      "entries": [
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "dragon，中世纪 bestiary 龙（象征恶魔）",
+          "confidence": "史实",
+          "source": "中世纪动物寓言集（Bestiary）；Isidore《词源》"
+        },
+        {
+          "w": "狮鹫",
+          "cn": "狮鹫",
+          "meaning": "griffin，鹰首狮身兽",
+          "confidence": "史实",
+          "source": "Bestiary.ca 条目；13世纪 Bartholomaeus Anglicus《事物性质论》"
+        },
+        {
+          "w": "独角兽",
+          "cn": "独角兽",
+          "meaning": "unicorn，只被处女怀抱降服",
+          "confidence": "史实",
+          "source": "York Bestiary（12世纪）；Bestiary.ca"
+        },
+        {
+          "w": "狼人",
+          "cn": "狼人",
+          "meaning": "loup-garou，人形化狼",
+          "confidence": "史实",
+          "source": "Gervase of Tilbury《Otia Imperialia》（12-13世纪）"
+        },
+        {
+          "w": "巨人",
+          "cn": "巨人",
+          "meaning": "giant，<罗兰之歌>中撒拉森巨人 Ferracutus",
+          "confidence": "史实",
+          "source": "《罗兰之歌》系武功歌"
+        },
+        {
+          "w": "食人魔",
+          "cn": "食人魔",
+          "meaning": "ogre，源自 Orcus/意大利语 orco，中世纪后期民间传说",
+          "confidence": "通识·待核对",
+          "source": "中世纪后期法国民间传说"
+        },
+        {
+          "w": "无头",
+          "cn": "无头",
+          "meaning": "无头骑士（chevalier sans tête）民间传说",
+          "confidence": "推测",
+          "source": "中世纪后期骑士文学"
+        },
+        {
+          "w": "美人鱼",
+          "cn": "美人鱼",
+          "meaning": "mermaid / sirena，bestiary 海妖",
+          "confidence": "史实",
+          "source": "York Bestiary 条目"
+        },
+        {
+          "w": "凤凰",
+          "cn": "凤凰",
+          "meaning": "phoenix，bestiary 不死鸟",
+          "confidence": "史实",
+          "source": "York Bestiary 条目"
+        },
+        {
+          "w": "蛇怪",
+          "cn": "蛇怪",
+          "meaning": "basilisk，王冠蛇（喷毒目视杀人）",
+          "confidence": "史实",
+          "source": "Bestiary.ca 条目；Isidore《词源》"
+        },
+        {
+          "w": "蝎狮",
+          "cn": "蝎狮",
+          "meaning": "manticore，人面狮身蝎尾兽",
+          "confidence": "通识·待核对",
+          "source": "中世纪东方流传动物志"
+        },
+        {
+          "w": "鹰马",
+          "cn": "鹰马",
+          "meaning": "hippogriff，狮鹫与马杂交",
+          "confidence": "通识·待核对",
+          "source": "中世纪纹章与文学"
+        },
+        {
+          "w": "半人马",
+          "cn": "半人马",
+          "meaning": "centaur，古典传入中世纪",
+          "confidence": "通识·待核对",
+          "source": "中世纪动物寓言集"
+        },
+        {
+          "w": "萨堤",
+          "cn": "萨堤",
+          "meaning": "satyr，半羊人（教会误读为恶魔）",
+          "confidence": "通识·待核对",
+          "source": "中世纪动物寓言集"
+        },
+        {
+          "w": "塞壬",
+          "cn": "塞壬",
+          "meaning": "siren，海妖（bestiary 中常误为半鸟半人）",
+          "confidence": "史实",
+          "source": "Bestiary.ca 条目"
+        },
+        {
+          "w": "林野人",
+          "cn": "林野人",
+          "meaning": "wodewose / villein des bois，无毛林野野人",
+          "confidence": "通识·待核对",
+          "source": "14世纪欧洲艺术与文学"
+        },
+        {
+          "w": "鹿头",
+          "cn": "鹿头",
+          "meaning": "鹿角人头怪（教堂雕塑层）",
+          "confidence": "推测",
+          "source": "中世纪教堂雕刻装饰"
+        },
+        {
+          "w": "双头犬",
+          "cn": "双头犬",
+          "meaning": "orthrus / Cerberus 传入中世纪",
+          "confidence": "通识·待核对",
+          "source": "中世纪动物寓言集"
+        },
+        {
+          "w": "美杜莎",
+          "cn": "美杜莎",
+          "meaning": "蛇发女妖，古典传入",
+          "confidence": "通识·待核对",
+          "source": "中世纪手抄本插图"
+        },
+        {
+          "w": "鹿",
+          "cn": "鹿",
+          "meaning": "hart，bestiary 中象征基督逐蛇（恶魔）",
+          "confidence": "史实",
+          "source": "Bestiary.ca 条目"
+        },
+        {
+          "w": "鹈鹕",
+          "cn": "鹈鹕",
+          "meaning": "pelicanus，啄胸哺子象征基督献血",
+          "confidence": "史实",
+          "source": "Bestiary.ca 条目"
+        },
+        {
+          "w": "孔雀",
+          "cn": "孔雀",
+          "meaning": "pavo，bestiary 中象征不朽",
+          "confidence": "通识·待核对",
+          "source": "中世纪动物寓言集"
+        },
+        {
+          "w": "蜂",
+          "cn": "蜂",
+          "meaning": "apis，bestiary 中象征教会秩序",
+          "confidence": "通识·待核对",
+          "source": "Isidore《词源》"
+        },
+        {
+          "w": "海狸",
+          "cn": "海狸",
+          "meaning": "castor，传说自咬睾丸脱逃",
+          "confidence": "史实",
+          "source": "Bestiary.ca 条目"
+        },
+        {
+          "w": "骆驼",
+          "cn": "骆驼",
+          "meaning": "camelus，bestiary 道德化描写",
+          "confidence": "通识·待核对",
+          "source": "Isidore《词源》"
+        }
+      ]
+    },
+    "monsterTail": {
+      "confidence": "通识·待核对",
+      "source": "14世纪欧洲艺术；15世纪后期东欧传说（后期层）；Bestiary；Bestiary basilisk；Bestiary phoenix；Bestiary siren；Bestiary 通名；York Bestiary；wodewose 等民间传说；《罗兰之歌》Ferracutus；中世纪 demonologia 文献；中世纪传说通名；中世纪动物寓言集；中世纪后期法国传说；中世纪后期骑士文学；中世纪旅行文学与地图（Hereford地图）；中世纪民间信仰；北欧萨迦在中世纪西欧的流传",
+      "entries": [
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "龙属尾缀",
+          "confidence": "史实",
+          "source": "Bestiary"
+        },
+        {
+          "w": "兽",
+          "cn": "兽",
+          "meaning": "异兽尾缀",
+          "confidence": "史实",
+          "source": "Bestiary 通名"
+        },
+        {
+          "w": "怪",
+          "cn": "怪",
+          "meaning": "精怪尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪传说通名"
+        },
+        {
+          "w": "鬼",
+          "cn": "鬼",
+          "meaning": "鬼魂尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪民间信仰"
+        },
+        {
+          "w": "魔",
+          "cn": "魔",
+          "meaning": "恶魔尾缀",
+          "confidence": "史实",
+          "source": "中世纪 demonologia 文献"
+        },
+        {
+          "w": "精",
+          "cn": "精",
+          "meaning": "林野精怪尾缀",
+          "confidence": "通识·待核对",
+          "source": "wodewose 等民间传说"
+        },
+        {
+          "w": "灵",
+          "cn": "灵",
+          "meaning": "精灵尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪民间信仰"
+        },
+        {
+          "w": "巨人",
+          "cn": "巨人",
+          "meaning": "巨人尾缀",
+          "confidence": "史实",
+          "source": "《罗兰之歌》Ferracutus"
+        },
+        {
+          "w": "食人魔",
+          "cn": "食人魔",
+          "meaning": "食人魔尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪后期法国传说"
+        },
+        {
+          "w": "骑士",
+          "cn": "骑士",
+          "meaning": "幽灵骑士/无头骑士尾缀",
+          "confidence": "推测",
+          "source": "中世纪后期骑士文学"
+        },
+        {
+          "w": "女妖",
+          "cn": "女妖",
+          "meaning": "siren / lamia 尾缀",
+          "confidence": "史实",
+          "source": "Bestiary siren"
+        },
+        {
+          "w": "人鱼",
+          "cn": "人鱼",
+          "meaning": "mermaid 尾缀",
+          "confidence": "史实",
+          "source": "York Bestiary"
+        },
+        {
+          "w": "凤凰",
+          "cn": "凤凰",
+          "meaning": "phoenix 尾缀",
+          "confidence": "史实",
+          "source": "Bestiary phoenix"
+        },
+        {
+          "w": "蛇怪",
+          "cn": "蛇怪",
+          "meaning": "basilisk 尾缀",
+          "confidence": "史实",
+          "source": "Bestiary basilisk"
+        },
+        {
+          "w": "林野人",
+          "cn": "林野人",
+          "meaning": "wodewose 尾缀",
+          "confidence": "通识·待核对",
+          "source": "14世纪欧洲艺术"
+        },
+        {
+          "w": "萨堤",
+          "cn": "萨堤",
+          "meaning": "satyr 半羊人尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪动物寓言集"
+        },
+        {
+          "w": "幽灵",
+          "cn": "幽灵",
+          "meaning": "鬼魂尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪民间信仰"
+        },
+        {
+          "w": "吸血鬼",
+          "cn": "吸血鬼",
+          "meaning": "15世纪后期东欧传说传入西欧",
+          "confidence": "通识·待核对",
+          "source": "15世纪后期东欧传说（后期层）"
+        },
+        {
+          "w": "巨魔",
+          "cn": "巨魔",
+          "meaning": "troll（北欧传说传入西欧）尾缀",
+          "confidence": "通识·待核对",
+          "source": "北欧萨迦在中世纪西欧的流传"
+        },
+        {
+          "w": "狗头人",
+          "cn": "狗头人",
+          "meaning": "cynocephaly（旅行文学中的狗头人）尾缀",
+          "confidence": "通识·待核对",
+          "source": "中世纪旅行文学与地图（Hereford地图）"
+        }
+      ]
+    }
+  },
+  "historical": [
+    {
+      "name": "克洛维",
+      "original": "*Hlodowig",
+      "category": "person",
+      "era": "墨洛温王朝，5-6世纪",
+      "meaning": "复合名：*hludaz（著名、响亮）+ *wiganan（战斗），意为著名的战士；后演变为法语 Louis（路易，共18位法国国王用此名）",
+      "source": "https://handwiki.org/wiki/History:Clovis_I",
+      "confidence": "史实"
+    },
+    {
+      "name": "查理",
+      "original": "Carolus",
+      "category": "person",
+      "era": "加洛林王朝，8-9世纪",
+      "meaning": "源自日耳曼语 *karlaz（自由人、普通男子），与英语 churl、德语 Kerl 同源；Charlemagne 为古法语 Charles le Magne（查理大帝）",
+      "source": "http://donahuefamilytree.homestead.com/Charlemagne.html",
+      "confidence": "史实"
+    },
+    {
+      "name": "克洛泰尔",
+      "original": "Chlotharius",
+      "category": "person",
+      "era": "墨洛温王朝，6世纪",
+      "meaning": "复合名：*hludaz（著名）+ *harjaz（军队），意为著名的军队领袖；墨洛温诸王多名",
+      "source": "https://handwiki.org/wiki/History:Clovis_I",
+      "confidence": "史实"
+    },
+    {
+      "name": "提乌德里克",
+      "original": "Theuderic",
+      "category": "person",
+      "era": "墨洛温王朝，6-7世纪",
+      "meaning": "复合名：*theudo（人民）+ *riks（统治者），意为人民的统治者；后演变为法语 Thierry",
+      "source": "https://www.etymonline.com/search?q=Theuderic",
+      "confidence": "史实"
+    },
+    {
+      "name": "希尔德贝尔特",
+      "original": "Childebert",
+      "category": "person",
+      "era": "墨洛温王朝，6世纪",
+      "meaning": "复合名：*hiltj-（战斗）+ *berhtaz（明亮），意为战斗中声名显赫的",
+      "source": "https://www.etymonline.com/search?q=Childebert",
+      "confidence": "史实"
+    },
+    {
+      "name": "贝特兰",
+      "original": "*Berhtram",
+      "category": "person",
+      "era": "墨洛温至加洛林时期",
+      "meaning": "复合名：*berhtaz（明亮）+ *hraman（乌鸦），主流解释为显赫的乌鸦；具体第二要素词源有争议",
+      "source": "https://www.etymonline.com/search?q=Bertram",
+      "confidence": "史实"
+    },
+    {
+      "name": "奥德加",
+      "original": "Audegar",
+      "category": "person",
+      "era": "墨洛温时期",
+      "meaning": "复合名：aud（财富、命运）+ gar（长矛），意为以财富为矛或持财富者",
+      "source": "Behind the Name, Germanic Submitted Names",
+      "confidence": "史实"
+    },
+    {
+      "name": "克洛蒂尔德",
+      "original": "Clotilda",
+      "category": "person",
+      "era": "墨洛温王朝，5-6世纪",
+      "meaning": "女性复合名：*hludaz（著名）+ *hildiz（战斗），意为著名的女战士；克洛维之妻，后被尊为圣徒",
+      "source": "https://www.etymonline.com/search?q=Clotilda",
+      "confidence": "史实"
+    },
+    {
+      "name": "巴尔蒂尔德",
+      "original": "Balthild",
+      "category": "person",
+      "era": "7世纪",
+      "meaning": "女性复合名：*baltiz（坚强）+ *hildiz（战斗），意为坚强的女战士；盎格鲁-撒克逊出身的法兰克王后",
+      "source": "https://www.etymonline.com/search?q=Balthild",
+      "confidence": "史实"
+    },
+    {
+      "name": "路易",
+      "original": "LudovicusPius",
+      "category": "person",
+      "era": "加洛林王朝，8-9世纪",
+      "meaning": "Ludovicus 即 *Hlodowig 的拉丁化形式；Pius/le Pieux（虔诚者）为绰号尊号，非本名要素；加洛林诸王多以绰号加本名区分",
+      "source": "https://handwiki.org/wiki/History:Clovis_I",
+      "confidence": "史实"
+    },
+    {
+      "name": "高卢",
+      "original": "Gallia",
+      "category": "country",
+      "era": "罗马行省，前1世纪至5世纪",
+      "meaning": "罗马人对阿尔卑斯山以北凯尔特地区的统称；高卢语自称 *Gala 一词的词源不确定，可能与密林或勇敢者有关",
+      "source": "https://en.wikipedia.org/wiki/Gaul",
+      "confidence": "史实"
+    },
+    {
+      "name": "法兰克王国",
+      "original": "Francia",
+      "category": "country",
+      "era": "墨洛温王朝，5-8世纪",
+      "meaning": "由 Francus（法兰克人）+ -ia（土地）构成，意为法兰克人的王国；原指整个法兰克帝国，后专指西法兰克",
+      "source": "https://en.wivipedia.org/wiki/France",
+      "confidence": "史实"
+    },
+    {
+      "name": "西法兰克王国",
+      "original": "FranciaOccidentalis",
+      "category": "country",
+      "era": "加洛林分裂，843年凡尔登条约",
+      "meaning": "Francia（法兰克）+ Occidentalis（西方的），即西法兰克；为法兰西王国的直接前身",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Name_of_France",
+      "confidence": "史实"
+    },
+    {
+      "name": "法兰西王国",
+      "original": "RoyaumedeFrance",
+      "category": "country",
+      "era": "卡佩王朝，10世纪起",
+      "meaning": "由 Francia 演化而来；987年于格·卡佩当选国王后，法兰西逐渐专指巴黎盆地为核心的西法兰克残余",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Name_of_France",
+      "confidence": "史实"
+    },
+    {
+      "name": "法兰克帝国",
+      "original": "imperiumFrancorum",
+      "category": "country",
+      "era": "加洛林王朝，800年查理曼加冕",
+      "meaning": "imperium（帝国、统辖权）+ Francorum（法兰克人的）；查理曼加冕为罗马人的皇帝后使用",
+      "source": "https://en.wivipedia.org/wiki/France",
+      "confidence": "史实"
+    },
+    {
+      "name": "法兰克人",
+      "original": "Francus",
+      "category": "country",
+      "era": "民族名，3世纪起",
+      "meaning": "与英语 frank（自由的、直率的）同源；中古拉丁语 francus 兼有法兰克人与自由人二义；族名本身词源有争议（一说与长矛 *frankon 有关）",
+      "source": "https://www.etymonline.com/search?q=France",
+      "confidence": "史实"
+    },
+    {
+      "name": "巴黎",
+      "original": "LutetiaParisiorum",
+      "category": "place",
+      "era": "高卢-罗马时期",
+      "meaning": "Paris 得名于高卢部族 Parisii；部族名词源不确定，传统说源自凯尔特语 par-（船），与该部族渔猎交通有关；Lutetia 本义沼泽地",
+      "source": "https://www.etymonline.com/es/word/Paris",
+      "confidence": "史实"
+    },
+    {
+      "name": "里昂",
+      "original": "Lugdunum",
+      "category": "place",
+      "era": "高卢-罗马时期",
+      "meaning": "由凯尔特神名 Lug（或 *lugus 光）+ dunon（山丘堡垒）构成，意为 Lug 神之丘或光明显耀之丘；后音节缩减为 Lyon",
+      "source": "http://ling.cass.cn/keyan/xueshuchengguo/cgtj/201905/t20190506_4874644.html",
+      "confidence": "史实"
+    },
+    {
+      "name": "塞纳河",
+      "original": "Sequana",
+      "category": "place",
+      "era": "高卢时期",
+      "meaning": "高卢河神名，本义不确定；一说 *seik-ow-an-a 意为缓缓流出者或滴淌者；阴性形式反映高卢语河流多为阴性，与拉丁语阳性河流名不同",
+      "source": "https://hal.science/hal-03275671v1/file/N.%20Beck%20-%20M%C3%A9langes%20P.Y.%20Lambert.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "琉提西亚",
+      "original": "Lutetia",
+      "category": "place",
+      "era": "高卢-罗马时期",
+      "meaning": "可能源自凯尔特语 luco-（沼泽、湿地），意为沼泽中的居留地；与该城位于塞纳河沙洲的地理环境吻合",
+      "source": "https://www.etymonline.com/es/word/Paris",
+      "confidence": "史实"
+    },
+    {
+      "name": "马赛",
+      "original": "Massalia",
+      "category": "place",
+      "era": "希腊殖民时期，前6世纪",
+      "meaning": "源自希腊人殖民城市 Massalia，为弗凯亚希腊人所建；名称为希腊语，具体含义不确定",
+      "source": "https://en.wikipedia.org/wiki/Marseille",
+      "confidence": "史实"
+    },
+    {
+      "name": "波尔多",
+      "original": "Burdigala",
+      "category": "place",
+      "era": "高卢-罗马时期",
+      "meaning": "前罗马时期高卢聚落名，词源不确定；可能与凯尔特语 *bord-（隘口、通道）有关；罗马化为 Burdigala",
+      "source": "https://en.wikipedia.org/wiki/Bordeaux",
+      "confidence": "史实"
+    },
+    {
+      "name": "卢格神",
+      "original": "Lugus",
+      "category": "deity",
+      "era": "高卢",
+      "meaning": "光明技艺之神；罗马人等同于 Mercury",
+      "source": "https://www.worldhistory.org/article/1715/the-ancient-celtic-pantheon/",
+      "confidence": "史实"
+    },
+    {
+      "name": "塔拉尼斯",
+      "original": "Taranis",
+      "category": "deity",
+      "era": "高卢",
+      "meaning": "雷神；凯尔特语 *torano- 雷",
+      "source": "https://handwiki.org/wiki/Religion:Taranis",
+      "confidence": "史实"
+    },
+    {
+      "name": "塞尔努诺斯",
+      "original": "Cernunnos",
+      "category": "deity",
+      "era": "高卢",
+      "meaning": "karnon 角 + -on 指大后缀",
+      "source": "https://www.hyperlinked.wiki/wiki.php?slug=Kernunnos",
+      "confidence": "史实"
+    },
+    {
+      "name": "埃塞斯",
+      "original": "Esus",
+      "category": "deity",
+      "era": "高卢",
+      "meaning": "仅见 Lucan 记载；词源不确定",
+      "source": "https://www.worldhistory.org/article/1715/the-ancient-celtic-pantheon/",
+      "confidence": "史实"
+    },
+    {
+      "name": "塞夸纳",
+      "original": "Sequana",
+      "category": "deity",
+      "era": "高卢",
+      "meaning": "塞纳河源头女神",
+      "source": "https://www.nationalgeographic.com/history/article/sequana-goddess-seine-river-paris",
+      "confidence": "史实"
+    },
+    {
+      "name": "圣但尼",
+      "original": "Saint-Denis",
+      "category": "deity",
+      "era": "基督教化",
+      "meaning": "Sanctus + Dionysius",
+      "source": "https://en.wikipedia.org/wiki/Saint-Denis",
+      "confidence": "史实"
+    },
+    {
+      "name": "国王",
+      "original": "rex",
+      "category": "org",
+      "era": "法兰克",
+      "meaning": "拉丁语 rex",
+      "source": "https://en.wikipedia.org/wiki/King",
+      "confidence": "史实"
+    },
+    {
+      "name": "公爵",
+      "original": "dux",
+      "category": "org",
+      "era": "罗马晚期",
+      "meaning": "dux 领导者",
+      "source": "https://kototyph.home.blog/2018/07/30/french-nobility/",
+      "confidence": "史实"
+    },
+    {
+      "name": "伯爵",
+      "original": "comes",
+      "category": "org",
+      "era": "罗马晚期",
+      "meaning": "comes 同伴",
+      "source": "https://dictionnaire-academie.fr/article/A9C3336",
+      "confidence": "史实"
+    },
+    {
+      "name": "子爵",
+      "original": "vicomte",
+      "category": "org",
+      "era": "中世纪",
+      "meaning": "vice+comes",
+      "source": "https://fedoroff.net/publ/history/istoriya/skhemy_feodalnoj_ierarkhii/90-1-0-713",
+      "confidence": "史实"
+    },
+    {
+      "name": "男爵",
+      "original": "baron",
+      "category": "org",
+      "era": "中世纪",
+      "meaning": "baro 武士",
+      "source": "https://kototyph.home.blog/2018/07/30/french-nobility/",
+      "confidence": "史实"
+    },
+    {
+      "name": "骑士",
+      "original": "chevalier",
+      "category": "org",
+      "era": "中世纪",
+      "meaning": "caballus 马",
+      "source": "https://www.archeologie-et-histoire-morestel.fr/les-titres-de-noblesse-en-france/",
+      "confidence": "史实"
+    },
+    {
+      "name": "领主",
+      "original": "seigneur",
+      "category": "org",
+      "era": "中世纪",
+      "meaning": "senior 长者",
+      "source": "https://en.wikipedia.org/wiki/Seigneur",
+      "confidence": "史实"
+    },
+    {
+      "name": "宫相",
+      "original": "maior domus / maior palatii",
+      "category": "org",
+      "era": "墨洛温 6-8世纪",
+      "meaning": "国王宫廷总管，后为实权首相，加洛林家族由此篡位",
+      "source": "Mayor of the Palace 条目；Einhard《查理大帝传》",
+      "confidence": "史实"
+    },
+    {
+      "name": "圣殿骑士团",
+      "original": "Ordo Pauperum Commilitonum Christi Templique Salomonici",
+      "category": "org",
+      "era": "1119年创立",
+      "meaning": "基督与所罗门圣殿贫苦骑士团，法国香槟贵族雨果·德·帕英创立",
+      "source": "World History Encyclopedia \"Knights Templar\"",
+      "confidence": "史实"
+    },
+    {
+      "name": "飞斧",
+      "original": "francisca",
+      "category": "item",
+      "era": "6-7世纪法兰克",
+      "meaning": "法兰克人标志性投掷斧，重铁头S形弧刃，旋转飞行破盾",
+      "source": "法兰克墓葬出土；罗马后期史籍",
+      "confidence": "史实"
+    },
+    {
+      "name": "乔耶乌斯剑",
+      "original": "Joyeuse",
+      "category": "item",
+      "era": "传说加洛林—实际法国加冕用剑",
+      "meaning": "传为查理曼之剑，卡佩朝起用于法国国王加冕，今藏卢浮宫",
+      "source": "Louvre 馆藏；法国王冠珠宝档案",
+      "confidence": "史实"
+    },
+    {
+      "name": "马上比武",
+      "original": "tournament / hastiludium",
+      "category": "skill",
+      "era": "11世纪法国起源",
+      "meaning": "骑士模拟战训练，最早见1066年圣马丁修道院编年史",
+      "source": "World History Encyclopedia \"Medieval Tournament\"",
+      "confidence": "史实"
+    },
+    {
+      "name": "罗兰之歌",
+      "original": "Chanson de Roland",
+      "category": "skill",
+      "era": "11世纪武功歌",
+      "meaning": "法国武功歌代表作，记罗兰在龙塞斯瓦列斯战死",
+      "source": "《罗兰之歌》牛津本",
+      "confidence": "史实"
+    },
+    {
+      "name": "狼人",
+      "original": "loup-garou / Bisclavret",
+      "category": "monster",
+      "era": "12-13世纪传奇层",
+      "meaning": "人形化狼，Gervase of Tilbury《Otia Imperialia》记 Raimbaud de Pouget 等例",
+      "source": "Gervase of Tilbury《Otia Imperialia》；玛丽·德·法兰西《Bisclavret》",
+      "confidence": "史实"
+    },
+    {
+      "name": "狮鹫",
+      "original": "gryps / griffin",
+      "category": "monster",
+      "era": "中世纪 bestiary",
+      "meaning": "鹰首狮身兽，守护中亚黄金",
+      "source": "Bestiary.ca；Bartholomaeus Anglicus《事物性质论》",
+      "confidence": "史实"
+    }
+  ],
+  "famous": [],
+  "roleNotes": [
+    "法兰克人名以复合词为主流，由两个日耳曼语素前后拼接构成，常见要素包括 hlod-/Chlod-（著名）、-wig（战斗）、-ric（权力）、-fred/-frid（和平）、-berht/-bert（明亮）、-gund/-gonde（战斗）、karl（自由人）、aud-（财富）等。女性名常在词尾加 -a 阴性后缀。高卢-罗马时期平民则多用拉丁语双名（praenomen + nomen），基督教化后大量采用圣徒名。",
+    "【事实】墨洛温、加洛林王室名均为日耳曼复合名，与现代法语常用名 Jean、Pierre、Marie 无词源关系。【学术推测】*berhtaz（明亮）与 *hildiz（战斗）等要素的原始日耳曼语构拟基于比较语言学，非直接铭文证据。【民间词源】后世常将 Clovis 与罗马名 Claudius 混淆，二者无词源关系。",
+    "需要区分的是：法兰克语是日耳曼语，而法语是罗曼语（拉丁语后裔）。法兰克人作为统治阶层，其语言并未取代高卢-罗曼语，而是在词汇层面对后者产生了叠加影响。这与英语中诺曼法语的影响类似——征服者的语言叠加在被征服者语言之上，但不改变后者的基本语法结构。",
+    "Baron（男爵）：中世纪拉丁语 baro（人、武士），词源不确定，可能源自高卢语。",
+    "Chevalier（骑士）：源自拉丁语 caballus（马），指骑马服役的武士。"
+  ],
+  "rolesCovered": false,
+  "rules": {
+    "person": [
+      {
+        "id": "frankish-person",
+        "template": [
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          }
+        ],
+        "filters": {},
+        "note": "用字重组（不等于资料里的史实名）"
+      }
+    ],
+    "country": [
+      {
+        "id": "frankish-country",
+        "template": [
+          {
+            "pool": "stateStem"
+          },
+          {
+            "pool": "stateForm"
+          }
+        ],
+        "filters": {},
+        "note": "国号语素 + 政体通名（组合生成，非史实名）"
+      }
+    ],
+    "place": [
+      {
+        "id": "frankish-place",
+        "template": [
+          {
+            "pool": "placeStem"
+          }
+        ],
+        "filters": {},
+        "note": "地名词素（组合生成）"
+      }
+    ],
+    "deity": [
+      {
+        "id": "frankish-deity",
+        "template": [
+          {
+            "pool": "deityStem"
+          },
+          {
+            "pool": "deityTail"
+          }
+        ],
+        "filters": {},
+        "note": "神名词素 + 神号通名（组合生成，非史实名）"
+      }
+    ],
+    "org": [
+      {
+        "id": "org-imported",
+        "template": [
+          {
+            "pool": "orgChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "教会组织通名（院/修院/座堂/教堂/教区）与军事骑士团通名（团/骑士团/卫队/亲兵队）分层使用，不混用；世俗政治单位通名（伯国/公国/侯国/采邑/庄园）与宗教组织通名（会/兄弟会/分修院）语感不同，按势力性质选用；\"圣＋圣徒名\"为法兰克—高卢地区修道院、教堂命名最常见格式（Saint-Denis、Saint-Germain、Saint-Maur 等），直接整体作为固定词形引用，不再拆 tail。"
+      }
+    ],
+    "item": [
+      {
+        "id": "item-imported",
+        "template": [
+          {
+            "pool": "itemChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "材料名与器物名分开（材料字如铁/钢/金/银/珐琅/象牙只作冠字，通名如剑/斧/盔/甲/杯/瓶收在 itemTail）；武器细类用 weaponChar＋weaponTail（如\"法兰克＋飞斧\"\"斯帕塔＋剑\"\"骑＋枪\"），护具用 armorChar＋armorTail（如\"分段＋盔\"\"鼻护＋盔\"\"锁子＋衣\"），法器用 charmChar＋charmTail（如\"圣＋髑＋盒\"\"圣＋油＋瓶\"\"真＋十字架\"）；传说名剑名号角（杜兰达尔、乔耶乌斯、olifant）为武功歌固定词形，可整体入 weaponChar 或作为固定词形引用；加冕礼器（王冠、权杖、宝球、戒指、马刺、圣瓶、佩剑）为法国王权固定组合，可整体引用。"
+      }
+    ],
+    "skill": [
+      {
+        "id": "skill-imported",
+        "template": [
+          {
+            "pool": "skillChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "骑士技艺尾缀（比武/枪术/剑术/骑术/猎）与宗教仪式尾缀（礼/仪/弥撒/祷/咒/法）分层使用；游吟诗人传统分南法奥克语（troubadour）与北法奥依语（trouvère）两层，命名时可按设定势力南北归属选用；晚期魔法书传统（《所罗门之钥》类）标推测/后期层，不可与加洛林—卡佩早期史实层混用；经典武功歌名（《罗兰之歌》）、加冕礼（兰斯加冕）为固定词形，可整体引用。"
+      }
+    ],
+    "monster": [
+      {
+        "id": "monster-imported",
+        "template": [
+          {
+            "pool": "monsterStem",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "本池怪物来源分三层——(1) 中世纪动物寓言集（Bestiary，龙/狮鹫/独角兽/蛇怪/鹈鹕/鹿/海狸等，教会道德化象征层）；(2) 武功歌与骑士文学（《罗兰之歌》系巨人 Ferracutus、狼人 Bisclavret 等，12世纪传奇层）；(3) 民间传说（林野人 wodewose、无头骑士、食人魔 ogre，后期层）；命名时按设定层次选用相应词素；不把东方妖怪（龙/凤/麒麟）混入本池——本池\"龙\"为西方 dragon（巨蛇/恶魔象征），与东方龙不同源；bestiary 中成词的异兽名（狮鹫/独角兽/蛇怪/凤凰）本身即完整词形，不再拆尾缀。"
+      }
+    ]
+  }
+}

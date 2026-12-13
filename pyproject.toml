@@ -1,0 +1,38 @@
+# MIDEN 是桌面应用，不作为 Python 包发布。
+# 本文件只承载工具配置（ruff）与项目元数据，便于编辑器与静态检查统一口径。
+
+[project]
+name = "miden"
+version = "0.1.0"
+description = "MIDEN 弥灯 · 以 Markdown 和本地工程为核心的个人 Windows 桌面创作工作台"
+requires-python = ">=3.12"
+license = { text = "PolyForm-Noncommercial-1.0.0" }
+readme = "README.md"
+keywords = ["markdown", "writing", "ide", "worldbuilding", "novel"]
+classifiers = [
+  "Environment :: Win32 (MS Windows)",
+  "Natural Language :: Chinese (Simplified)",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Text Editors",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+extend-exclude = [
+  ".venv",
+  "_private",
+  "app/studio/node_modules",
+  "app/desktop/lib",
+  "app/third_party",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+# 测试与脚本允许更松的写法（局部导入、无 docstring 等）
+"tests/*" = ["I001", "F401"]
+"scripts/*" = ["I001"]

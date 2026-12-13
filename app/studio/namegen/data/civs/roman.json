@@ -1,0 +1,3761 @@
+{
+  "schema": "skiman.namegen.civ/1",
+  "id": "roman",
+  "name": "古罗马",
+  "note": "由《第7章 意大利（IT）》自动转换：中文写法取自该章中文译名；阶层只在资料明确时提供说明，不编造阶层规则。；已合并豆包「补充_roman」的 org/item/skill/monster 资料。；已合并豆包「补充_roman」的 org/item/skill/monster 资料。；已合并豆包「补充_roman」的 org/item/skill/monster 资料。",
+  "chapter": "第7章 意大利（IT）",
+  "sources": [
+    {
+      "title": "豆包《十三文明历史命名体系资料库》第7章 意大利（IT）"
+    },
+    {
+      "title": "凯撒《高卢战记》《内战记》"
+    },
+    {
+      "title": "李维《建城以来史》（Ab Urbe Condita）及补遗（Periochae）"
+    },
+    {
+      "title": "塔西佗《编年史》《历史》《日耳曼尼亚志》"
+    },
+    {
+      "title": "维吉尔《埃涅阿斯纪》"
+    },
+    {
+      "title": "奥维德《变形记》《岁时记》（Fasti）"
+    },
+    {
+      "title": "苏维托尼乌斯《十二凯撒传》"
+    },
+    {
+      "title": "普鲁塔克《希腊罗马名人传》（罗慕路斯、努马、马略、凯撒等传）"
+    },
+    {
+      "title": "波利比乌斯《历史》（卷六罗马政制与军制）"
+    },
+    {
+      "title": "西塞罗《论占卜》《论义务》《反维列斯》"
+    },
+    {
+      "title": "老普林尼《自然史》（Naturalis Historia）"
+    },
+    {
+      "title": "维格提乌斯《罗马军制论》（De Re Militari）"
+    },
+    {
+      "title": "加图《农业志》、瓦罗《论农业》、维特鲁威《论建筑》、Frontinus《论水道》"
+    },
+    {
+      "title": "约瑟夫《犹太战争史》"
+    },
+    {
+      "title": "恩尼乌斯、贺拉斯、奥维德、马尔提亚尔诗作"
+    },
+    {
+      "title": "庞贝、赫库兰尼姆、哈德良长城、德国科尔布堡（Saalburg）、杜拉欧罗波斯等考古遗址出土物条目"
+    },
+    {
+      "title": "大英博物馆、罗马卡皮托利诺博物馆、阿雷佐考古博物馆馆藏罗马兵器、甲胄、祭器、母狼铜像条目"
+    }
+  ],
+  "lexicon": {
+    "givenName": {
+      "confidence": "通识·待核对",
+      "source": "第7章 意大利（IT） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "凯撒",
+          "cn": "凯撒",
+          "meaning": "Gaius+Iulius+Caesar",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Gaius_Julius_Caesar_(name)"
+        },
+        {
+          "w": "西庇阿",
+          "cn": "西庇阿",
+          "meaning": "Cornelius+Scipio+Aemilianus(收养名)",
+          "confidence": "通识·待核对",
+          "source": "https://academic.oup.com/edited-volume/34560/chapter/293267000"
+        },
+        {
+          "w": "奥古斯都",
+          "cn": "奥古斯都",
+          "meaning": "Imperator+Caesar+Augustus(尊号非本名)",
+          "confidence": "通识·待核对",
+          "source": "https://www.klassischearchaeologie.phil.fau.de/ausstellungen/machtszenarien-scenarios-of-power-eine-numismatische-ausstellung/the-names-of-the-roman-emperors/"
+        },
+        {
+          "w": "尤利娅",
+          "cn": "尤利娅",
+          "meaning": "Iulius阴性形式",
+          "confidence": "通识·待核对",
+          "source": "https://en-academic.com/dic.nsf/enwiki/6372853"
+        },
+        {
+          "w": "科尔内利娅",
+          "cn": "科尔内利娅",
+          "meaning": "Cornelius阴性形式",
+          "confidence": "通识·待核对",
+          "source": "https://encycloreader.org/r/wikipedia.php?q=Naming_conventions_for_women_in_ancient_Rome"
+        },
+        {
+          "w": "提贝里乌斯",
+          "cn": "提贝里乌斯",
+          "meaning": "Tiberius(源自台伯河)+Claudius+Nero",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Tiberius"
+        },
+        {
+          "w": "奥勒留",
+          "cn": "奥勒留",
+          "meaning": "Marcus+Aurelius+Antoninus+Augustus",
+          "confidence": "通识·待核对",
+          "source": "https://www.klassischearchaeologie.phil.fau.de/ausstellungen/machtszenarien-scenarios-of-power-eine-numismatische-ausstellung/the-names-of-the-roman-emperors/"
+        },
+        {
+          "w": "塔克文",
+          "cn": "塔克文",
+          "meaning": "Tarquinius(伊特鲁里亚)+Superbus",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Lucius_Tarquinius_Superbus"
+        },
+        {
+          "w": "梅塞纳斯",
+          "cn": "梅塞纳斯",
+          "meaning": "伊特鲁里亚裔氏族名",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Maecenas"
+        },
+        {
+          "w": "爱比克泰德",
+          "cn": "爱比克泰德",
+          "meaning": "希腊语Epiktetos；奴隶用希腊名",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Epictetus"
+        }
+      ]
+    },
+    "placeName": {
+      "confidence": "通识·待核对",
+      "source": "第7章 意大利（IT） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "罗马城",
+          "cn": "罗马城",
+          "meaning": "词源争论",
+          "confidence": "通识·待核对",
+          "source": "https://newikis.com/en/Rome"
+        },
+        {
+          "w": "庞贝",
+          "cn": "庞贝",
+          "meaning": "pompe五",
+          "confidence": "通识·待核对",
+          "source": "https://newikis.com/en/Pompeii"
+        },
+        {
+          "w": "拉丁姆",
+          "cn": "拉丁姆",
+          "meaning": "拉丁人地",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Latium"
+        },
+        {
+          "w": "台伯河",
+          "cn": "台伯河",
+          "meaning": "伊特鲁里亚语",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Tiber"
+        },
+        {
+          "w": "维苏威",
+          "cn": "维苏威",
+          "meaning": "奥斯坎语烟",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+        },
+        {
+          "w": "那不勒斯",
+          "cn": "那不勒斯",
+          "meaning": "希腊语新城",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Naples"
+        },
+        {
+          "w": "里米尼",
+          "cn": "里米尼",
+          "meaning": "河名",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Rimini"
+        },
+        {
+          "w": "佛罗伦萨",
+          "cn": "佛罗伦萨",
+          "meaning": "繁盛的",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Florence"
+        }
+      ]
+    },
+    "stateName": {
+      "confidence": "通识·待核对",
+      "source": "第7章 意大利（IT） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "罗马",
+          "cn": "罗马",
+          "meaning": "词源争论",
+          "confidence": "通识·待核对",
+          "source": "https://newikis.com/en/Rome"
+        },
+        {
+          "w": "帝国",
+          "cn": "帝国",
+          "meaning": "统辖权",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Roman_Empire"
+        },
+        {
+          "w": "拉丁姆",
+          "cn": "拉丁姆",
+          "meaning": "拉丁人地",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Latium"
+        },
+        {
+          "w": "山南高卢",
+          "cn": "山南高卢",
+          "meaning": "阿尔卑斯这侧",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Gallia_Cisalpina"
+        }
+      ]
+    },
+    "deityName": {
+      "confidence": "通识·待核对",
+      "source": "第7章 意大利（IT） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "朱庇特",
+          "cn": "朱庇特",
+          "meaning": "Iov Pater(父神)，与Zeus Pater同源",
+          "confidence": "通识·待核对",
+          "source": "https://newikis.com/en/Rome"
+        },
+        {
+          "w": "玛尔斯",
+          "cn": "玛尔斯",
+          "meaning": "原为农业神，后演变为战神",
+          "confidence": "通识·待核对",
+          "source": "https://newikis.com/en/Pompeii"
+        },
+        {
+          "w": "密涅瓦",
+          "cn": "密涅瓦",
+          "meaning": "可能源自伊特鲁里亚语Menrva",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Latium"
+        },
+        {
+          "w": "维纳斯",
+          "cn": "维纳斯",
+          "meaning": "拉丁语venus(爱欲)",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Tiber"
+        },
+        {
+          "w": "神化奥古斯都",
+          "cn": "神化奥古斯都",
+          "meaning": "Divus(神化的)+Augustus",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+        }
+      ]
+    },
+    "title": {
+      "confidence": "通识·待核对",
+      "source": "第7章 意大利（IT） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "元老",
+          "cn": "元老",
+          "meaning": "senex(老人)派生",
+          "confidence": "通识·待核对",
+          "source": "https://newikis.com/en/Rome"
+        },
+        {
+          "w": "执政官",
+          "cn": "执政官",
+          "meaning": "consulere(商议)",
+          "confidence": "通识·待核对",
+          "source": "https://newikis.com/en/Pompeii"
+        },
+        {
+          "w": "保民官",
+          "cn": "保民官",
+          "meaning": "军事保民官演变",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Latium"
+        },
+        {
+          "w": "独裁官",
+          "cn": "独裁官",
+          "meaning": "dicere(任命)；非常时期长官",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Tiber"
+        },
+        {
+          "w": "统帅",
+          "cn": "统帅",
+          "meaning": "imperare(命令)；军事称号后为皇帝头衔",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+        },
+        {
+          "w": "骑士",
+          "cn": "骑士",
+          "meaning": "eques(骑马者)",
+          "confidence": "通识·待核对",
+          "source": "https://en.wikipedia.org/wiki/Naples"
+        }
+      ]
+    },
+    "placeStem": {
+      "confidence": "推测",
+      "source": "第7章 意大利（IT） 地名译名切分",
+      "entries": [
+        {
+          "w": "罗马",
+          "cn": "罗马",
+          "meaning": "词源争论",
+          "confidence": "推测",
+          "source": "https://newikis.com/en/Rome"
+        },
+        {
+          "w": "庞贝",
+          "cn": "庞贝",
+          "meaning": "pompe五",
+          "confidence": "推测",
+          "source": "https://newikis.com/en/Pompeii"
+        },
+        {
+          "w": "拉丁",
+          "cn": "拉丁",
+          "meaning": "拉丁人地",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Latium"
+        },
+        {
+          "w": "台伯",
+          "cn": "台伯",
+          "meaning": "伊特鲁里亚语",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Tiber"
+        },
+        {
+          "w": "维苏",
+          "cn": "维苏",
+          "meaning": "奥斯坎语烟",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+        },
+        {
+          "w": "那不",
+          "cn": "那不",
+          "meaning": "希腊语新城",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Naples"
+        },
+        {
+          "w": "勒斯",
+          "cn": "勒斯",
+          "meaning": "希腊语新城",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Naples"
+        },
+        {
+          "w": "里米",
+          "cn": "里米",
+          "meaning": "河名",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Rimini"
+        },
+        {
+          "w": "佛罗",
+          "cn": "佛罗",
+          "meaning": "繁盛的",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Florence"
+        },
+        {
+          "w": "伦萨",
+          "cn": "伦萨",
+          "meaning": "繁盛的",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Florence"
+        }
+      ]
+    },
+    "stateStem": {
+      "confidence": "推测",
+      "source": "第7章 意大利（IT） 国号译名切分",
+      "entries": [
+        {
+          "w": "罗马",
+          "cn": "罗马",
+          "meaning": "词源争论",
+          "confidence": "推测",
+          "source": "https://newikis.com/en/Rome"
+        },
+        {
+          "w": "拉丁",
+          "cn": "拉丁",
+          "meaning": "拉丁人地",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Latium"
+        },
+        {
+          "w": "山南",
+          "cn": "山南",
+          "meaning": "阿尔卑斯这侧",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Gallia_Cisalpina"
+        },
+        {
+          "w": "高卢",
+          "cn": "高卢",
+          "meaning": "阿尔卑斯这侧",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Gallia_Cisalpina"
+        }
+      ]
+    },
+    "deityStem": {
+      "confidence": "推测",
+      "source": "第7章 意大利（IT） 神名译名切分",
+      "entries": [
+        {
+          "w": "朱庇",
+          "cn": "朱庇",
+          "meaning": "Iov Pater(父神)，与Zeus Pater同源",
+          "confidence": "推测",
+          "source": "https://newikis.com/en/Rome"
+        },
+        {
+          "w": "玛尔",
+          "cn": "玛尔",
+          "meaning": "原为农业神，后演变为战神",
+          "confidence": "推测",
+          "source": "https://newikis.com/en/Pompeii"
+        },
+        {
+          "w": "密涅",
+          "cn": "密涅",
+          "meaning": "可能源自伊特鲁里亚语Menrva",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Latium"
+        },
+        {
+          "w": "维纳",
+          "cn": "维纳",
+          "meaning": "拉丁语venus(爱欲)",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Tiber"
+        },
+        {
+          "w": "神化",
+          "cn": "神化",
+          "meaning": "Divus(神化的)+Augustus",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+        },
+        {
+          "w": "奥古",
+          "cn": "奥古",
+          "meaning": "Divus(神化的)+Augustus",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+        },
+        {
+          "w": "古斯",
+          "cn": "古斯",
+          "meaning": "Divus(神化的)+Augustus",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+        },
+        {
+          "w": "斯都",
+          "cn": "斯都",
+          "meaning": "Divus(神化的)+Augustus",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+        }
+      ]
+    },
+    "nameChar": {
+      "confidence": "推测",
+      "source": "第7章 意大利（IT） 译名用字重组",
+      "entries": [
+        {
+          "w": "凯",
+          "cn": "凯",
+          "meaning": "Gaius+Iulius+Caesar",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Gaius_Julius_Caesar_(name)"
+        },
+        {
+          "w": "撒",
+          "cn": "撒",
+          "meaning": "Gaius+Iulius+Caesar",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Gaius_Julius_Caesar_(name)"
+        },
+        {
+          "w": "西",
+          "cn": "西",
+          "meaning": "Cornelius+Scipio+Aemilianus(收养名)",
+          "confidence": "推测",
+          "source": "https://academic.oup.com/edited-volume/34560/chapter/293267000"
+        },
+        {
+          "w": "庇",
+          "cn": "庇",
+          "meaning": "Cornelius+Scipio+Aemilianus(收养名)",
+          "confidence": "推测",
+          "source": "https://academic.oup.com/edited-volume/34560/chapter/293267000"
+        },
+        {
+          "w": "阿",
+          "cn": "阿",
+          "meaning": "Cornelius+Scipio+Aemilianus(收养名)",
+          "confidence": "推测",
+          "source": "https://academic.oup.com/edited-volume/34560/chapter/293267000"
+        },
+        {
+          "w": "奥",
+          "cn": "奥",
+          "meaning": "Imperator+Caesar+Augustus(尊号非本名)",
+          "confidence": "推测",
+          "source": "https://www.klassischearchaeologie.phil.fau.de/ausstellungen/machtszenarien-scenarios-of-power-eine-numismatische-ausstellung/the-names-of-the-roman-emperors/"
+        },
+        {
+          "w": "古",
+          "cn": "古",
+          "meaning": "Imperator+Caesar+Augustus(尊号非本名)",
+          "confidence": "推测",
+          "source": "https://www.klassischearchaeologie.phil.fau.de/ausstellungen/machtszenarien-scenarios-of-power-eine-numismatische-ausstellung/the-names-of-the-roman-emperors/"
+        },
+        {
+          "w": "斯",
+          "cn": "斯",
+          "meaning": "Imperator+Caesar+Augustus(尊号非本名)",
+          "confidence": "推测",
+          "source": "https://www.klassischearchaeologie.phil.fau.de/ausstellungen/machtszenarien-scenarios-of-power-eine-numismatische-ausstellung/the-names-of-the-roman-emperors/"
+        },
+        {
+          "w": "都",
+          "cn": "都",
+          "meaning": "Imperator+Caesar+Augustus(尊号非本名)",
+          "confidence": "推测",
+          "source": "https://www.klassischearchaeologie.phil.fau.de/ausstellungen/machtszenarien-scenarios-of-power-eine-numismatische-ausstellung/the-names-of-the-roman-emperors/"
+        },
+        {
+          "w": "尤",
+          "cn": "尤",
+          "meaning": "Iulius阴性形式",
+          "confidence": "推测",
+          "source": "https://en-academic.com/dic.nsf/enwiki/6372853"
+        },
+        {
+          "w": "利",
+          "cn": "利",
+          "meaning": "Iulius阴性形式",
+          "confidence": "推测",
+          "source": "https://en-academic.com/dic.nsf/enwiki/6372853"
+        },
+        {
+          "w": "娅",
+          "cn": "娅",
+          "meaning": "Iulius阴性形式",
+          "confidence": "推测",
+          "source": "https://en-academic.com/dic.nsf/enwiki/6372853"
+        },
+        {
+          "w": "科",
+          "cn": "科",
+          "meaning": "Cornelius阴性形式",
+          "confidence": "推测",
+          "source": "https://encycloreader.org/r/wikipedia.php?q=Naming_conventions_for_women_in_ancient_Rome"
+        },
+        {
+          "w": "尔",
+          "cn": "尔",
+          "meaning": "Cornelius阴性形式",
+          "confidence": "推测",
+          "source": "https://encycloreader.org/r/wikipedia.php?q=Naming_conventions_for_women_in_ancient_Rome"
+        },
+        {
+          "w": "内",
+          "cn": "内",
+          "meaning": "Cornelius阴性形式",
+          "confidence": "推测",
+          "source": "https://encycloreader.org/r/wikipedia.php?q=Naming_conventions_for_women_in_ancient_Rome"
+        },
+        {
+          "w": "提",
+          "cn": "提",
+          "meaning": "Tiberius(源自台伯河)+Claudius+Nero",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Tiberius"
+        },
+        {
+          "w": "贝",
+          "cn": "贝",
+          "meaning": "Tiberius(源自台伯河)+Claudius+Nero",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Tiberius"
+        },
+        {
+          "w": "里",
+          "cn": "里",
+          "meaning": "Tiberius(源自台伯河)+Claudius+Nero",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Tiberius"
+        },
+        {
+          "w": "乌",
+          "cn": "乌",
+          "meaning": "Tiberius(源自台伯河)+Claudius+Nero",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Tiberius"
+        },
+        {
+          "w": "勒",
+          "cn": "勒",
+          "meaning": "Marcus+Aurelius+Antoninus+Augustus",
+          "confidence": "推测",
+          "source": "https://www.klassischearchaeologie.phil.fau.de/ausstellungen/machtszenarien-scenarios-of-power-eine-numismatische-ausstellung/the-names-of-the-roman-emperors/"
+        },
+        {
+          "w": "留",
+          "cn": "留",
+          "meaning": "Marcus+Aurelius+Antoninus+Augustus",
+          "confidence": "推测",
+          "source": "https://www.klassischearchaeologie.phil.fau.de/ausstellungen/machtszenarien-scenarios-of-power-eine-numismatische-ausstellung/the-names-of-the-roman-emperors/"
+        },
+        {
+          "w": "塔",
+          "cn": "塔",
+          "meaning": "Tarquinius(伊特鲁里亚)+Superbus",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Lucius_Tarquinius_Superbus"
+        },
+        {
+          "w": "克",
+          "cn": "克",
+          "meaning": "Tarquinius(伊特鲁里亚)+Superbus",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Lucius_Tarquinius_Superbus"
+        },
+        {
+          "w": "文",
+          "cn": "文",
+          "meaning": "Tarquinius(伊特鲁里亚)+Superbus",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Lucius_Tarquinius_Superbus"
+        },
+        {
+          "w": "梅",
+          "cn": "梅",
+          "meaning": "伊特鲁里亚裔氏族名",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Maecenas"
+        },
+        {
+          "w": "塞",
+          "cn": "塞",
+          "meaning": "伊特鲁里亚裔氏族名",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Maecenas"
+        },
+        {
+          "w": "纳",
+          "cn": "纳",
+          "meaning": "伊特鲁里亚裔氏族名",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Maecenas"
+        },
+        {
+          "w": "爱",
+          "cn": "爱",
+          "meaning": "希腊语Epiktetos；奴隶用希腊名",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Epictetus"
+        },
+        {
+          "w": "比",
+          "cn": "比",
+          "meaning": "希腊语Epiktetos；奴隶用希腊名",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Epictetus"
+        },
+        {
+          "w": "泰",
+          "cn": "泰",
+          "meaning": "希腊语Epiktetos；奴隶用希腊名",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Epictetus"
+        },
+        {
+          "w": "德",
+          "cn": "德",
+          "meaning": "希腊语Epiktetos；奴隶用希腊名",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Epictetus"
+        }
+      ]
+    },
+    "orgChar": {
+      "confidence": "推测",
+      "source": "第7章 意大利（IT） 译名用字重组",
+      "entries": [
+        {
+          "w": "元",
+          "cn": "元",
+          "meaning": "senex(老人)派生",
+          "confidence": "推测",
+          "source": "https://newikis.com/en/Rome"
+        },
+        {
+          "w": "老",
+          "cn": "老",
+          "meaning": "senex(老人)派生",
+          "confidence": "推测",
+          "source": "https://newikis.com/en/Rome"
+        },
+        {
+          "w": "执",
+          "cn": "执",
+          "meaning": "consulere(商议)",
+          "confidence": "推测",
+          "source": "https://newikis.com/en/Pompeii"
+        },
+        {
+          "w": "政",
+          "cn": "政",
+          "meaning": "consulere(商议)",
+          "confidence": "推测",
+          "source": "https://newikis.com/en/Pompeii"
+        },
+        {
+          "w": "官",
+          "cn": "官",
+          "meaning": "consulere(商议)",
+          "confidence": "推测",
+          "source": "https://newikis.com/en/Pompeii"
+        },
+        {
+          "w": "保",
+          "cn": "保",
+          "meaning": "军事保民官演变",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Latium"
+        },
+        {
+          "w": "民",
+          "cn": "民",
+          "meaning": "军事保民官演变",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Latium"
+        },
+        {
+          "w": "独",
+          "cn": "独",
+          "meaning": "dicere(任命)；非常时期长官",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Tiber"
+        },
+        {
+          "w": "裁",
+          "cn": "裁",
+          "meaning": "dicere(任命)；非常时期长官",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Tiber"
+        },
+        {
+          "w": "统",
+          "cn": "统",
+          "meaning": "imperare(命令)；军事称号后为皇帝头衔",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+        },
+        {
+          "w": "帅",
+          "cn": "帅",
+          "meaning": "imperare(命令)；军事称号后为皇帝头衔",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius"
+        },
+        {
+          "w": "骑",
+          "cn": "骑",
+          "meaning": "eques(骑马者)",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Naples"
+        },
+        {
+          "w": "士",
+          "cn": "士",
+          "meaning": "eques(骑马者)",
+          "confidence": "推测",
+          "source": "https://en.wikipedia.org/wiki/Naples"
+        },
+        {
+          "w": "奥古斯都",
+          "cn": "奥古斯都",
+          "meaning": "军团荣誉号\"至尊者\"，形容军团受皇室恩宠",
+          "confidence": "史实",
+          "source": "李维《建城以来史》末卷及奥古斯都《功业述》（Res Gestae）；军团名 Legio II Augusta"
+        },
+        {
+          "w": "孪生",
+          "cn": "孪生",
+          "meaning": "军团荣誉号，由两个军团合并编成",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》卷一；Legio XIII Gemina、XIV Gemina 碑铭"
+        },
+        {
+          "w": "虔敬",
+          "cn": "虔敬",
+          "meaning": "军团荣誉号\"虔敬的\"",
+          "confidence": "史实",
+          "source": "军团碑铭 Legio II Adiutrix Pia Fidelis；塔西佗《历史》"
+        },
+        {
+          "w": "忠诚",
+          "cn": "忠诚",
+          "meaning": "军团荣誉号\"忠诚的\"，常与 Pia 连作 Pia Fidelis",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》卷一；罗马军团碑铭"
+        },
+        {
+          "w": "胜利",
+          "cn": "胜利",
+          "meaning": "军团荣誉号\"胜利者\"",
+          "confidence": "史实",
+          "source": "军团碑铭 Legio VI Victrix、XIV Gemina Martia Victrix"
+        },
+        {
+          "w": "雷霆",
+          "cn": "雷霆",
+          "meaning": "军团荣誉号\"遭雷击者\"，第十二军团称号，传因朱庇特召雷雨退敌",
+          "confidence": "史实",
+          "source": "李维《建城以来史》补遗（Periochae）；塔西佗《编年史》；Legio XII Fulminata 碑铭"
+        },
+        {
+          "w": "战神",
+          "cn": "战神",
+          "meaning": "军团荣誉号\"属玛尔斯战神的\"",
+          "confidence": "史实",
+          "source": "军团碑铭 Legio XIV Gemina Martia Victrix"
+        },
+        {
+          "w": "阿波罗",
+          "cn": "阿波罗",
+          "meaning": "军团荣誉号\"属阿波罗的\"，第十五军团称号",
+          "confidence": "史实",
+          "source": "军团碑铭 Legio XV Apollinaris；奥古斯都以阿波罗为保护神"
+        },
+        {
+          "w": "密涅瓦",
+          "cn": "密涅瓦",
+          "meaning": "军团荣誉号\"属密涅瓦的\"，第一军团称号",
+          "confidence": "史实",
+          "source": "军团碑铭 Legio I Minervia"
+        },
+        {
+          "w": "助援",
+          "cn": "助援",
+          "meaning": "军团荣誉号\"援助力\"，第二、第二十一军团称号",
+          "confidence": "史实",
+          "source": "塔西佗《历史》卷二；军团碑铭"
+        },
+        {
+          "w": "首生",
+          "cn": "首生",
+          "meaning": "军团荣誉号\"朱诺首生女神者\"，第二十二军团称号",
+          "confidence": "史实",
+          "source": "塔西佗《历史》卷四；军团碑铭 Legio XXII Primigenia"
+        },
+        {
+          "w": "母狼",
+          "cn": "母狼",
+          "meaning": "罗马建城传说中哺养罗慕路斯、雷穆斯之母狼，罗马城象征",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一；普鲁塔克《罗慕路斯传》"
+        },
+        {
+          "w": "鹰",
+          "cn": "鹰",
+          "meaning": "军团鹰徽，马略改革后为军团唯一军旗，代指军团本身",
+          "confidence": "史实",
+          "source": "普鲁塔克《马略传》；维格提乌斯《罗马军制论》2.13"
+        },
+        {
+          "w": "朱庇特",
+          "cn": "朱庇特",
+          "meaning": "罗马最高神，组织冠名常取其名（如朱庇特祭司团）",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；西塞罗《论占卜》"
+        },
+        {
+          "w": "奎里努斯",
+          "cn": "奎里努斯",
+          "meaning": "罗马古神，罗慕路斯神化后之称；祭司团 Quirinales",
+          "confidence": "史实",
+          "source": "奥维德《岁时记》（Fasti）卷二；李维《建城以来史》卷一"
+        },
+        {
+          "w": "拉丁",
+          "cn": "拉丁",
+          "meaning": "拉丁同盟、拉丁之名，古拉丁姆地区组织冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷二—卷六（拉丁同盟战争）"
+        },
+        {
+          "w": "同盟",
+          "cn": "同盟",
+          "meaning": "罗马与意大利盟友城邦之同盟关系冠字",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六（罗马军制与同盟兵）"
+        },
+        {
+          "w": "包税",
+          "cn": "包税",
+          "meaning": "罗马包税商行会，承办公共税收与工程",
+          "confidence": "史实",
+          "source": "西塞罗《反维列斯》（In Verrem）；塔西佗《编年史》卷十二"
+        },
+        {
+          "w": "占兆",
+          "cn": "占兆",
+          "meaning": "罗马占兆官团，观鸟卜、雷电卜以定国事",
+          "confidence": "史实",
+          "source": "西塞罗《论占卜》（De Divinatione）；李维《建城以来史》卷一"
+        },
+        {
+          "w": "大祭",
+          "cn": "大祭",
+          "meaning": "罗马最高祭司团，大祭司长 Pontifex Maximus 主之",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一；苏维托尼乌斯《奥古斯都传》"
+        },
+        {
+          "w": "灶贞",
+          "cn": "灶贞",
+          "meaning": "维斯塔贞女团，守护城邦圣火",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一；普鲁塔克《努马传》"
+        },
+        {
+          "w": "角斗",
+          "cn": "角斗",
+          "meaning": "角斗士学校与角斗士团体冠字",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》卷四（Lacus Curtius 角斗士学校）；庞贝考古"
+        },
+        {
+          "w": "凯旋",
+          "cn": "凯旋",
+          "meaning": "凯旋将军及其凯旋式相关团体冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》多部凯旋记录；苏维托尼乌斯《凯撒传》"
+        },
+        {
+          "w": "卡皮托",
+          "cn": "卡皮托",
+          "meaning": "卡皮托利欧山丘朱庇特神庙相关组织冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷五；（朱庇特·卡皮托利努斯神庙）"
+        },
+        {
+          "w": "帕拉",
+          "cn": "帕拉",
+          "meaning": "帕拉蒂诺山丘、皇室所在相关组织冠字",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《奥古斯都传》；考古帕拉蒂诺宫"
+        },
+        {
+          "w": "海军",
+          "cn": "海军",
+          "meaning": "罗马舰队，如米塞努姆舰队、拉文纳舰队",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》；苏维托尼乌斯《提比略传》"
+        },
+        {
+          "w": "百人",
+          "cn": "百人",
+          "meaning": "罗马基层军事与公民投票单位",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；李维《建城以来史》卷一"
+        }
+      ]
+    },
+    "orgTail": {
+      "confidence": "推测",
+      "source": "中文组织通名（常见译法）",
+      "entries": [
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "堂",
+          "cn": "堂",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "军团",
+          "cn": "军团",
+          "meaning": "罗马军团通名",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；维格提乌斯《罗马军制论》"
+        },
+        {
+          "w": "大队",
+          "cn": "大队",
+          "meaning": "军团下属大队（约480人）通名",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六"
+        },
+        {
+          "w": "百人队",
+          "cn": "百人队",
+          "meaning": "军团基层百人队通名",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；罗马军制碑铭"
+        },
+        {
+          "w": "骑兵队",
+          "cn": "骑兵队",
+          "meaning": "辅助军骑兵大队通名",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》；罗马 auxilia 碑铭"
+        },
+        {
+          "w": "辅助军",
+          "cn": "辅助军",
+          "meaning": "非公民辅助部队通名",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》卷四；罗马 auxiliary 碑铭"
+        },
+        {
+          "w": "禁卫军",
+          "cn": "禁卫军",
+          "meaning": "皇帝扈卫军（禁卫军）通名",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》；苏维托尼乌斯《提比略传》"
+        },
+        {
+          "w": "舰队",
+          "cn": "舰队",
+          "meaning": "罗马海军舰队通名",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》；米塞努姆、拉文纳考古"
+        },
+        {
+          "w": "角斗学校",
+          "cn": "角斗学校",
+          "meaning": "角斗士训练学校通名",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》卷四；庞贝角斗士营考古"
+        },
+        {
+          "w": "祭司团",
+          "cn": "祭司团",
+          "meaning": "罗马祭司行会、宗教团体通名",
+          "confidence": "史实",
+          "source": "西塞罗《论占卜》；李维《建城以来史》"
+        },
+        {
+          "w": "贞女团",
+          "cn": "贞女团",
+          "meaning": "维斯塔贞女团体通名",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一；普鲁塔克《努马传》"
+        },
+        {
+          "w": "行会",
+          "cn": "行会",
+          "meaning": "罗马工商、祭祀、丧葬行会通名",
+          "confidence": "史实",
+          "source": "庞贝出土行会碑铭；塔西佗《编年史》"
+        },
+        {
+          "w": "商团",
+          "cn": "商团",
+          "meaning": "包税商人行会通名",
+          "confidence": "史实",
+          "source": "西塞罗《反维列斯》"
+        },
+        {
+          "w": "同盟",
+          "cn": "同盟",
+          "meaning": "罗马与盟友城邦同盟通名",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷二—卷六（拉丁同盟）"
+        },
+        {
+          "w": "元老院",
+          "cn": "元老院",
+          "meaning": "罗马元老院通名",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；李维《建城以来史》"
+        },
+        {
+          "w": "公民大会",
+          "cn": "公民大会",
+          "meaning": "罗马公民集会通名",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；西塞罗《论共和国》"
+        },
+        {
+          "w": "部落",
+          "cn": "部落",
+          "meaning": "罗马公民地域部落通名",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一（罗慕路斯三部落）"
+        },
+        {
+          "w": "营",
+          "cn": "营",
+          "meaning": "罗马军营通名",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六（军营形制）；日耳曼边墙考古"
+        },
+        {
+          "w": "殖民地",
+          "cn": "殖民地",
+          "meaning": "罗马殖民城通名",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；庞贝原为罗马殖民地"
+        },
+        {
+          "w": "扈卫",
+          "cn": "扈卫",
+          "meaning": "将军/皇帝扈卫队通名",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《凯撒传》；塔西佗《编年史》"
+        },
+        {
+          "w": "兄弟会",
+          "cn": "兄弟会",
+          "meaning": "罗马祭祀兄弟会通名",
+          "confidence": "史实",
+          "source": "奥维德《岁时记》；Arvales 兄弟会碑铭"
+        },
+        {
+          "w": "使团",
+          "cn": "使团",
+          "meaning": "罗马外交往来使团通名",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；波利比乌斯《历史》"
+        },
+        {
+          "w": "艺社",
+          "cn": "艺社",
+          "meaning": "诗人、演员行会（如酒神行会战 Sodalitas Bacchorum）",
+          "confidence": "通识·待核对",
+          "source": "庞贝壁画与碑铭；塔西佗《编年史》相关条目"
+        }
+      ]
+    },
+    "deityTail": {
+      "confidence": "推测",
+      "source": "中文神号通名（常见译法）",
+      "entries": [
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "尊",
+          "cn": "尊",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "大神",
+          "cn": "大神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        }
+      ]
+    },
+    "stateForm": {
+      "confidence": "通识·待核对",
+      "source": "本章政体表",
+      "entries": [
+        {
+          "w": "国",
+          "cn": "国",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        }
+      ]
+    },
+    "itemChar": {
+      "confidence": "通识·待核对",
+      "source": "塔西佗《编年史》；罗马军服壁画；奥维德《岁时记》；苏维托尼乌斯《奥古斯都传》；波利比乌斯《历史》卷六；scutum 木框覆皮；维吉尔《埃涅阿斯纪》；老普林尼《自然史》卷十五；罗马军事装备文献（sagum 毛织披风）；罗马遗址出土骨器（常见考古条目）；罗马金属器考古条目；老普林尼《自然史》卷三十七；塔西佗《日耳曼尼亚志》；老普林尼《自然史》卷三十三；老普林尼《自然史》卷三十三相关条目；老普林尼《自然史》卷三十五；阿雷提乌姆陶窑；老普林尼《自然史》卷三十六；庞贝玻璃器考古；老普林尼《自然史》卷三十四；老普林尼《自然史》卷三十四相关条目；老普林尼《自然史》卷三十四；罗马铅水管考古；老普林尼《自然史》卷九；罗马织物考古；老普林尼《自然史》卷八、卷十二；庞贝出土象牙器物；老普林尼《自然史》卷十一；cornu 铜号借角名；老普林尼《自然史》卷十九；老普林尼《自然史》卷十六；老普林尼记公民冠；苏维托尼乌斯《凯撒传》；老普林尼《自然史》卷八；苏维托尼乌斯《罗马帝王传》凯旋式描写；西塞罗《论执政官候选人》（fr.）；苏维托尼乌斯",
+      "entries": [
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "黄金材料字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷三十三"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "白银材料字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷三十三"
+        },
+        {
+          "w": "铜",
+          "cn": "铜",
+          "meaning": "青铜/铜合金材料字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷三十四"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁材料字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷三十四"
+        },
+        {
+          "w": "铅",
+          "cn": "铅",
+          "meaning": "铅材料字（罗马用以水管、弹丸）",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷三十四；罗马铅水管考古"
+        },
+        {
+          "w": "锡",
+          "cn": "锡",
+          "meaning": "锡材料字",
+          "confidence": "通识·待核对",
+          "source": "老普林尼《自然史》卷三十四相关条目"
+        },
+        {
+          "w": "象牙",
+          "cn": "象牙",
+          "meaning": "象牙材料字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷八、卷十二；庞贝出土象牙器物"
+        },
+        {
+          "w": "琥珀",
+          "cn": "琥珀",
+          "meaning": "琥珀材料字（自北方波罗的海输入）",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷三十七；塔西佗《日耳曼尼亚志》"
+        },
+        {
+          "w": "玻璃",
+          "cn": "玻璃",
+          "meaning": "玻璃材料字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷三十六；庞贝玻璃器考古"
+        },
+        {
+          "w": "陶",
+          "cn": "陶",
+          "meaning": "陶瓦、陶器材料字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷三十五；阿雷提乌姆陶窑"
+        },
+        {
+          "w": "骨",
+          "cn": "骨",
+          "meaning": "骨料材料字",
+          "confidence": "通识·待核对",
+          "source": "罗马遗址出土骨器（常见考古条目）"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "兽角材料字（号、杯）",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷十一；cornu 铜号借角名"
+        },
+        {
+          "w": "皮",
+          "cn": "皮",
+          "meaning": "皮革材料字（盾蒙面、甲片皮带）",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；scutum 木框覆皮"
+        },
+        {
+          "w": "毛",
+          "cn": "毛",
+          "meaning": "兽皮、毛毡材料字",
+          "confidence": "通识·待核对",
+          "source": "罗马军事装备文献（sagum 毛织披风）"
+        },
+        {
+          "w": "麻",
+          "cn": "麻",
+          "meaning": "亚麻材料字（绳索、帆）",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷十九"
+        },
+        {
+          "w": "紫",
+          "cn": "紫",
+          "meaning": "推罗紫染料材料字（皇室与元老袍色）",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷九；罗马织物考古"
+        },
+        {
+          "w": "月桂",
+          "cn": "月桂",
+          "meaning": "月桂叶材料字（凯旋冠、皇帝冠）",
+          "confidence": "史实",
+          "source": "奥维德《岁时记》；苏维托尼乌斯《奥古斯都传》"
+        },
+        {
+          "w": "橡",
+          "cn": "橡",
+          "meaning": "橡叶材料字（公民冠 corona civica）",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷十六；老普林尼记公民冠"
+        },
+        {
+          "w": "桃金娘",
+          "cn": "桃金娘",
+          "meaning": "桃金娘材料字（凯旋冠另一种，武将所戴）",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》；老普林尼《自然史》卷十五"
+        },
+        {
+          "w": "绘",
+          "cn": "绘",
+          "meaning": "描花、绘彩字（如 toga picta 绘紫袍）",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《罗马帝王传》凯旋式描写"
+        },
+        {
+          "w": "绣",
+          "cn": "绣",
+          "meaning": "绣掌纹字（toga palmata 凯旋将军袍）",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《凯撒传》；老普林尼《自然史》卷八"
+        },
+        {
+          "w": "镀",
+          "cn": "镀",
+          "meaning": "镀金字（镀金银器）",
+          "confidence": "通识·待核对",
+          "source": "老普林尼《自然史》卷三十三相关条目"
+        },
+        {
+          "w": "描银",
+          "cn": "描银",
+          "meaning": "银饰字",
+          "confidence": "通识·待核对",
+          "source": "罗马金属器考古条目"
+        },
+        {
+          "w": "红",
+          "cn": "红",
+          "meaning": "红赭色字（军队披风 paludamentum 为紫红）",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》；罗马军服壁画"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "白色字（候选人 candidates 着白袍 toga candida）",
+          "confidence": "史实",
+          "source": "西塞罗《论执政官候选人》（fr.）；苏维托尼乌斯"
+        }
+      ]
+    },
+    "itemTail": {
+      "confidence": "通识·待核对",
+      "source": "塔西佗《编年史》；罗马军服考古；奥古斯都《功业述》（Ara Pacis 和平祭坛）；奥维德《岁时记》；罗马祭器出土；庞贝出土大量陶灯；老普林尼《自然史》；普鲁塔克《马略传》；维格提乌斯《罗马军制论》2.13；李维《建城以来史》卷一（法西斯束斧）；波利比乌斯《历史》卷六（lorica hamata）；波利比乌斯《历史》卷六；cornu 铜号出土；波利比乌斯《历史》卷六；庞贝出土 gladius；波利比乌斯《历史》卷六；特拉西梅诺湖战役描写；波利比乌斯《历史》卷六；维格提乌斯《罗马军制论》；波利比乌斯《历史》卷六；罗马盔出土；波利比乌斯《历史》卷六；雕像与出土；维吉尔《埃涅阿斯纪》；克里特弓手 auxilia；维吉尔《埃涅阿斯纪》；罗马箭镞出土；罗马兵营遗址出土容器条目；罗马封印出土；老普林尼《自然史》；罗马纤维器考古；老普林尼《自然史》；老普林尼《自然史》卷十三；庞贝纸草别墅；老普林尼《自然史》卷十六；苏维托尼乌斯《奥古斯都传》；苏维托尼乌斯《凯撒传》（凯撒遇刺匕首）；庞贝 pugio 出土；苏维托尼乌斯《卡利古拉传》；罗马军靴出土；苏维托尼乌斯《奥古斯都传》；碑铭与雕像；苏维托尼乌斯《奥古斯都传》；维苏威蜡板出土；马萨达遗址与罗马兵营出土；维格提乌斯《罗马军制论》",
+      "entries": [
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "短剑通名",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；庞贝出土 gladius"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "大曲盾通名",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；特拉西梅诺湖战役描写"
+        },
+        {
+          "w": "盔",
+          "cn": "盔",
+          "meaning": "头盔通名",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；罗马盔出土"
+        },
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "铠甲通名",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六（lorica hamata）"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓通名",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》；克里特弓手 auxilia"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭矢通名",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》；罗马箭镞出土"
+        },
+        {
+          "w": "匕",
+          "cn": "匕",
+          "meaning": "匕首通名",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《凯撒传》（凯撒遇刺匕首）；庞贝 pugio 出土"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "战斧、扈卫插束斧通名",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一（法西斯束斧）"
+        },
+        {
+          "w": "军旗",
+          "cn": "军旗",
+          "meaning": "中队军旗通名",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；维格提乌斯《罗马军制论》"
+        },
+        {
+          "w": "鹰徽",
+          "cn": "鹰徽",
+          "meaning": "军团鹰旗通名",
+          "confidence": "史实",
+          "source": "普鲁塔克《马略传》；维格提乌斯《罗马军制论》2.13"
+        },
+        {
+          "w": "冠",
+          "cn": "冠",
+          "meaning": "桂冠、公民冠等冠冕通名",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷十六；苏维托尼乌斯《奥古斯都传》"
+        },
+        {
+          "w": "托加",
+          "cn": "托加",
+          "meaning": "罗马公民袍通名",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《奥古斯都传》；碑铭与雕像"
+        },
+        {
+          "w": "披风",
+          "cn": "披风",
+          "meaning": "军披风通名",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》；罗马军服考古"
+        },
+        {
+          "w": "水壶",
+          "cn": "水壶",
+          "meaning": "行军水壶通名",
+          "confidence": "通识·待核对",
+          "source": "罗马兵营遗址出土容器条目"
+        },
+        {
+          "w": "囊",
+          "cn": "囊",
+          "meaning": "士兵行军背囊通名",
+          "confidence": "史实",
+          "source": "马萨达遗址与罗马兵营出土；维格提乌斯《罗马军制论》"
+        },
+        {
+          "w": "书卷",
+          "cn": "书卷",
+          "meaning": "纸草卷通名",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷十三；庞贝纸草别墅"
+        },
+        {
+          "w": "蜡板",
+          "cn": "蜡板",
+          "meaning": "蜡书板通名",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《奥古斯都传》；维苏威蜡板出土"
+        },
+        {
+          "w": "印章",
+          "cn": "印章",
+          "meaning": "印章通名",
+          "confidence": "史实",
+          "source": "罗马封印出土；老普林尼《自然史》"
+        },
+        {
+          "w": "灯",
+          "cn": "灯",
+          "meaning": "陶油灯通名",
+          "confidence": "史实",
+          "source": "庞贝出土大量陶灯；老普林尼《自然史》"
+        },
+        {
+          "w": "祭碗",
+          "cn": "祭碗",
+          "meaning": "奠酒浅碗通名",
+          "confidence": "史实",
+          "source": "奥维德《岁时记》；罗马祭器出土"
+        },
+        {
+          "w": "祭坛",
+          "cn": "祭坛",
+          "meaning": "祭坛通名",
+          "confidence": "史实",
+          "source": "奥古斯都《功业述》（Ara Pacis 和平祭坛）"
+        },
+        {
+          "w": "号",
+          "cn": "号",
+          "meaning": "军号通名",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；cornu 铜号出土"
+        },
+        {
+          "w": "靴",
+          "cn": "靴",
+          "meaning": "军靴通名（小靴 Caligula 由此得名）",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《卡利古拉传》；罗马军靴出土"
+        },
+        {
+          "w": "扣针",
+          "cn": "扣针",
+          "meaning": "衣扣别针通名",
+          "confidence": "史实",
+          "source": "罗马纤维器考古；老普林尼《自然史》"
+        },
+        {
+          "w": "带",
+          "cn": "带",
+          "meaning": "剑带通名",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；雕像与出土"
+        }
+      ]
+    },
+    "weaponChar": {
+      "confidence": "通识·待核对",
+      "source": "凯撒《高卢战记》卷七（戈戈维亚攻城）；维格提乌斯；凯撒《高卢战记》卷五；约瑟夫《犹太战争史》；塔西佗《历史》；图拉真纪功柱浮雕；塔西佗《日耳曼尼亚志》（framea）；塔西佗《编年史》卷六；塔西佗《日耳曼尼亚志》；庞贝角斗士壁画；马尔提亚尔《警句集》；庞贝角斗士营考古；近现代罗马武备史条目；李维《建城以来史》卷二十一；庞培 auxiliary 记录；李维《建城以来史》；凯撒《高卢战记》卷四；波利比乌斯《历史》卷三—卷六；庞贝出土 gladius hispaniensis；约瑟夫《犹太战争史》卷三—卷六；罗马攻城浮雕；维吉尔《埃涅阿斯纪》卷一；奥维德《变形记》；维吉尔《埃涅阿斯纪》；塔西佗《编年史》auxilia 条目；维吉尔《埃涅阿斯纪》；维格提乌斯《罗马军制论》；维格提乌斯《罗马军制论》4.22；维格提乌斯《罗马军制论》；罗马遗址 plumbata 出土；维格提乌斯《罗马军制论》；老普林尼《自然史》；老普林尼《自然史》；被维前锋 glans 出土；近现代武备史对庞贝出土短剑之分类命名",
+      "entries": [
+        {
+          "w": "西班牙",
+          "cn": "西班牙",
+          "meaning": "短剑名\"西班牙式\"，第二次布匿战争后自伊比利亚引入",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷三—卷六；庞贝出土 gladius hispaniensis"
+        },
+        {
+          "w": "庞贝",
+          "cn": "庞贝",
+          "meaning": "短剑形制名\"庞贝式\"（帝国初期标准型）",
+          "confidence": "通识·待核对",
+          "source": "近现代武备史对庞贝出土短剑之分类命名"
+        },
+        {
+          "w": "达契",
+          "cn": "达契",
+          "meaning": "达契亚镰刀 falx Dacica，图密善、图拉真征达契亚时所见",
+          "confidence": "史实",
+          "source": "塔西佗《历史》；图拉真纪功柱浮雕"
+        },
+        {
+          "w": "克里特",
+          "cn": "克里特",
+          "meaning": "克里特弓手、克里特弓冠字",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》；塔西佗《编年史》auxilia 条目"
+        },
+        {
+          "w": "巴利阿里",
+          "cn": "巴利阿里",
+          "meaning": "巴利阿里投石兵、投石索冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷二十一；庞培 auxiliary 记录"
+        },
+        {
+          "w": "努米底",
+          "cn": "努米底",
+          "meaning": "努米底标枪骑兵冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；凯撒《高卢战记》卷四"
+        },
+        {
+          "w": "萨尔马",
+          "cn": "萨尔马",
+          "meaning": "萨尔马提亚重甲骑兵、重骑枪冠字",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》卷六；塔西佗《日耳曼尼亚志》"
+        },
+        {
+          "w": "日耳曼",
+          "cn": "日耳曼",
+          "meaning": "日耳曼长 framea 冠字",
+          "confidence": "史实",
+          "source": "塔西佗《日耳曼尼亚志》（framea）"
+        },
+        {
+          "w": "雷",
+          "cn": "雷",
+          "meaning": "朱庇特雷霆，神话中神用武器",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》卷一；奥维德《变形记》"
+        },
+        {
+          "w": "三叉",
+          "cn": "三叉",
+          "meaning": "三叉戟，网斗士 retiarius 武器",
+          "confidence": "史实",
+          "source": "庞贝角斗士壁画；马尔提亚尔《警句集》"
+        },
+        {
+          "w": "网",
+          "cn": "网",
+          "meaning": "网斗士所携渔网",
+          "confidence": "史实",
+          "source": "庞贝角斗士壁画；马尔提亚尔《警句集》"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "木剑，角斗士训练与获释纪念",
+          "confidence": "通识·待核对",
+          "source": "庞贝角斗士营考古；近现代罗马武备史条目"
+        },
+        {
+          "w": "飞",
+          "cn": "飞",
+          "meaning": "轻型投枪冠字",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》；维格提乌斯《罗马军制论》"
+        },
+        {
+          "w": "铅",
+          "cn": "铅",
+          "meaning": "铅坠飞镖冠字",
+          "confidence": "史实",
+          "source": "维格提乌斯《罗马军制论》；罗马遗址 plumbata 出土"
+        },
+        {
+          "w": "石",
+          "cn": "石",
+          "meaning": "投石索铅/石弹冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》；被维前锋 glans 出土"
+        },
+        {
+          "w": "旋",
+          "cn": "旋",
+          "meaning": "扭力弩炮冠字",
+          "confidence": "史实",
+          "source": "维格提乌斯《罗马军制论》；老普林尼《自然史》"
+        },
+        {
+          "w": "野驴",
+          "cn": "野驴",
+          "meaning": "野驴投石机（因后坐力如驴踢得名）",
+          "confidence": "史实",
+          "source": "维格提乌斯《罗马军制论》4.22"
+        },
+        {
+          "w": "蝎",
+          "cn": "蝎",
+          "meaning": "蝎形小弩炮冠字",
+          "confidence": "史实",
+          "source": "凯撒《高卢战记》卷七（戈戈维亚攻城）；维格提乌斯"
+        },
+        {
+          "w": "公羊",
+          "cn": "公羊",
+          "meaning": "攻城槌（公羊撞城）",
+          "confidence": "史实",
+          "source": "约瑟夫《犹太战争史》卷三—卷六；罗马攻城浮雕"
+        },
+        {
+          "w": "龟",
+          "cn": "龟",
+          "meaning": "龟甲攻城队形（盾顶相接如龟壳）",
+          "confidence": "史实",
+          "source": "凯撒《高卢战记》卷五；约瑟夫《犹太战争史》"
+        }
+      ]
+    },
+    "weaponTail": {
+      "confidence": "史实",
+      "source": "凯撒《高卢战记》卷七；凯撒《高卢战记》卷三（gaesum 高卢投矛）；图拉真纪功柱浮雕；塔西佗《日耳曼尼亚志》；塔西佗《编年史》；罗马后期武备出土；庞贝角斗士壁画；李维《建城以来史》卷一；李维《建城以来史》卷一；hasta publica 拍卖权标；波利比乌斯《历史》卷六；波利比乌斯《历史》卷六；凯撒《高卢战记》；约瑟夫《犹太战争史》；维吉尔《埃涅阿斯纪》；维格提乌斯《罗马军制论》；维格提乌斯《罗马军制论》4.22；维格提乌斯《罗马军制论》；老普林尼《自然史》；老普林尼《自然史》；巴利阿里投石兵记载；苏维托尼乌斯《凯撒传》",
+      "entries": [
+        {
+          "w": "短剑",
+          "cn": "短剑",
+          "meaning": "短剑类武器尾缀",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六"
+        },
+        {
+          "w": "长剑",
+          "cn": "长剑",
+          "meaning": "长剑尾缀（帝国后期骑兵主用）",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》；罗马后期武备出土"
+        },
+        {
+          "w": "匕首",
+          "cn": "匕首",
+          "meaning": "匕首尾缀",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《凯撒传》"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "长矛尾缀（hasta 亦为\"投标\"象征）",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一；hasta publica 拍卖权标"
+        },
+        {
+          "w": "投矛",
+          "cn": "投矛",
+          "meaning": "重投矛尾缀",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；凯撒《高卢战记》"
+        },
+        {
+          "w": "标枪",
+          "cn": "标枪",
+          "meaning": "轻标枪尾缀",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓类尾缀",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭矢尾缀",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》"
+        },
+        {
+          "w": "投石索",
+          "cn": "投石索",
+          "meaning": "投石索尾缀",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》；巴利阿里投石兵记载"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "战斧尾缀",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一"
+        },
+        {
+          "w": "镰",
+          "cn": "镰",
+          "meaning": "长镰（达契亚镰）尾缀",
+          "confidence": "史实",
+          "source": "图拉真纪功柱浮雕"
+        },
+        {
+          "w": "三叉戟",
+          "cn": "三叉戟",
+          "meaning": "三叉戟尾缀",
+          "confidence": "史实",
+          "source": "庞贝角斗士壁画"
+        },
+        {
+          "w": "弩炮",
+          "cn": "弩炮",
+          "meaning": "扭力弩炮尾缀",
+          "confidence": "史实",
+          "source": "维格提乌斯《罗马军制论》；老普林尼《自然史》"
+        },
+        {
+          "w": "投石机",
+          "cn": "投石机",
+          "meaning": "投石机尾缀",
+          "confidence": "史实",
+          "source": "维格提乌斯《罗马军制论》4.22"
+        },
+        {
+          "w": "蝎弩",
+          "cn": "蝎弩",
+          "meaning": "蝎形小弩尾缀",
+          "confidence": "史实",
+          "source": "凯撒《高卢战记》卷七"
+        },
+        {
+          "w": "撞槌",
+          "cn": "撞槌",
+          "meaning": "攻城槌尾缀",
+          "confidence": "史实",
+          "source": "约瑟夫《犹太战争史》"
+        },
+        {
+          "w": "飞镖",
+          "cn": "飞镖",
+          "meaning": "铅坠飞镖尾缀",
+          "confidence": "史实",
+          "source": "维格提乌斯《罗马军制论》"
+        },
+        {
+          "w": "长枪",
+          "cn": "长枪",
+          "meaning": "日耳曼式长枪尾缀",
+          "confidence": "史实",
+          "source": "塔西佗《日耳曼尼亚志》"
+        },
+        {
+          "w": "网",
+          "cn": "网",
+          "meaning": "角斗士渔网尾缀",
+          "confidence": "史实",
+          "source": "庞贝角斗士壁画"
+        },
+        {
+          "w": "矛投",
+          "cn": "矛投",
+          "meaning": "高卢式重投矛尾缀",
+          "confidence": "史实",
+          "source": "凯撒《高卢战记》卷三（gaesum 高卢投矛）"
+        }
+      ]
+    },
+    "armorChar": {
+      "confidence": "通识·待核对",
+      "source": "图拉真纪功柱浮雕；杜拉欧罗波斯出土；塔西佗《编年史》；罗马军服壁画；李维《建城以来史》卷七（罗马人自高卢获 torques）；李维《建城以来史》卷八；波利比乌斯记 scutum 取代 cliopeus；李维《建城以来史》；罗马胫甲出土；波利比乌斯《历史》卷六（scutum 为长形曲面盾）；波利比乌斯《历史》卷六；盾、甲皮带；波利比乌斯《历史》卷六；罗马铁环甲出土；罗马军服考古条目；罗马武备考古条目；罗马盔出土（galea 颊片）；罗马盾饰出土（如杜拉欧罗波斯盾）；罗马雕像与出土青铜胸甲；老普林尼《自然史》卷三十四；埃特鲁里亚青铜甲出土；苏维托尼乌斯《凯撒传》；苏维托尼乌斯《罗马帝王传》；近现代武备史对德国科尔布堡等地出土罗马板甲之命名；近现代武备史对罗马鱼鳞甲之命名；叙利亚杜拉欧罗波斯出土",
+      "entries": [
+        {
+          "w": "段",
+          "cn": "段",
+          "meaning": "板条甲冠字（lorica segmentata，罗马帝国标志性甲）",
+          "confidence": "通识·待核对",
+          "source": "近现代武备史对德国科尔布堡等地出土罗马板甲之命名"
+        },
+        {
+          "w": "锁",
+          "cn": "锁",
+          "meaning": "锁子甲冠字（lorica hamata）",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；罗马铁环甲出土"
+        },
+        {
+          "w": "鳞",
+          "cn": "鳞",
+          "meaning": "鳞甲冠字（lorica squamata）",
+          "confidence": "通识·待核对",
+          "source": "近现代武备史对罗马鱼鳞甲之命名；叙利亚杜拉欧罗波斯出土"
+        },
+        {
+          "w": "肌肉",
+          "cn": "肌肉",
+          "meaning": "肌肉青铜胸甲冠字（希腊式，罗马将官沿用）",
+          "confidence": "通识·待核对",
+          "source": "罗马雕像与出土青铜胸甲"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁甲冠字",
+          "confidence": "通识·待核对",
+          "source": "罗马武备考古条目"
+        },
+        {
+          "w": "铜",
+          "cn": "铜",
+          "meaning": "铜甲冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷三十四；埃特鲁里亚青铜甲出土"
+        },
+        {
+          "w": "皮",
+          "cn": "皮",
+          "meaning": "皮甲冠字",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；盾、甲皮带"
+        },
+        {
+          "w": "红",
+          "cn": "红",
+          "meaning": "红色军披风冠字（paludamentum）",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》；罗马军服壁画"
+        },
+        {
+          "w": "紫",
+          "cn": "紫",
+          "meaning": "紫袍冠字（皇室与凯旋将所服）",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《罗马帝王传》"
+        },
+        {
+          "w": "绘",
+          "cn": "绘",
+          "meaning": "绘花袍冠字（toga picta）",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《凯撒传》"
+        },
+        {
+          "w": "绣掌",
+          "cn": "绣掌",
+          "meaning": "绣掌纹袍冠字（toga palmata）",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《凯撒传》"
+        },
+        {
+          "w": "颊",
+          "cn": "颊",
+          "meaning": "盔颊护冠字",
+          "confidence": "通识·待核对",
+          "source": "罗马盔出土（galea 颊片）"
+        },
+        {
+          "w": "颈",
+          "cn": "颈",
+          "meaning": "颈环冠字（高卢战利品，亦为军人勋章）",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷七（罗马人自高卢获 torques）"
+        },
+        {
+          "w": "臂",
+          "cn": "臂",
+          "meaning": "臂甲冠字",
+          "confidence": "通识·待核对",
+          "source": "图拉真纪功柱浮雕；杜拉欧罗波斯出土"
+        },
+        {
+          "w": "胫",
+          "cn": "胫",
+          "meaning": "胫甲冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；罗马胫甲出土"
+        },
+        {
+          "w": "胸",
+          "cn": "胸",
+          "meaning": "胸护冠字",
+          "confidence": "通识·待核对",
+          "source": "罗马武备考古条目"
+        },
+        {
+          "w": "毛",
+          "cn": "毛",
+          "meaning": "毛织披风冠字",
+          "confidence": "通识·待核对",
+          "source": "罗马军服考古条目"
+        },
+        {
+          "w": "长",
+          "cn": "长",
+          "meaning": "长盾冠字（scutum longum）",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六（scutum 为长形曲面盾）"
+        },
+        {
+          "w": "方",
+          "cn": "方",
+          "meaning": "圆/方古典盾冠字（cliopeus 自希腊，共和早期用）",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷八；波利比乌斯记 scutum 取代 cliopeus"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "银饰盾冠字",
+          "confidence": "通识·待核对",
+          "source": "罗马盾饰出土（如杜拉欧罗波斯盾）"
+        }
+      ]
+    },
+    "armorTail": {
+      "confidence": "通识·待核对",
+      "source": "图拉真纪功柱浮雕；塔西佗《编年史》；李维《建城以来史》；李维《建城以来史》卷七；李维《建城以来史》卷八；波利比乌斯《历史》卷六；碑铭与雕像；苏维托尼乌斯；罗马军事勋章碑铭；罗马军事荣誉碑铭；罗马武备考古条目；罗马盔出土；罗马纤维器考古；罗马雕像与浮雕；苏维托尼乌斯《凯撒传》；苏维托尼乌斯《卡利古拉传》；苏维托尼乌斯《奥古斯都传》",
+      "entries": [
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "铠甲尾缀",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "大盾尾缀",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六"
+        },
+        {
+          "w": "圆盾",
+          "cn": "圆盾",
+          "meaning": "古典圆盾尾缀",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷八"
+        },
+        {
+          "w": "盔",
+          "cn": "盔",
+          "meaning": "头盔尾缀",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六"
+        },
+        {
+          "w": "胫甲",
+          "cn": "胫甲",
+          "meaning": "胫甲尾缀",
+          "confidence": "史实",
+          "source": "李维《建城以来史》"
+        },
+        {
+          "w": "臂甲",
+          "cn": "臂甲",
+          "meaning": "臂甲尾缀",
+          "confidence": "通识·待核对",
+          "source": "图拉真纪功柱浮雕"
+        },
+        {
+          "w": "胸甲",
+          "cn": "胸甲",
+          "meaning": "胸甲尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗马武备考古条目"
+        },
+        {
+          "w": "披风",
+          "cn": "披风",
+          "meaning": "将军披风尾缀",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《凯撒传》"
+        },
+        {
+          "w": "军氅",
+          "cn": "军氅",
+          "meaning": "士兵毛氅尾缀",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》"
+        },
+        {
+          "w": "托加",
+          "cn": "托加",
+          "meaning": "公民袍尾缀",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《奥古斯都传》"
+        },
+        {
+          "w": "短袍",
+          "cn": "短袍",
+          "meaning": "内衣短袍尾缀",
+          "confidence": "史实",
+          "source": "碑铭与雕像；苏维托尼乌斯"
+        },
+        {
+          "w": "战裙",
+          "cn": "战裙",
+          "meaning": "皮条战裙尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗马雕像与浮雕"
+        },
+        {
+          "w": "军靴",
+          "cn": "军靴",
+          "meaning": "军靴尾缀",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《卡利古拉传》"
+        },
+        {
+          "w": "扣针",
+          "cn": "扣针",
+          "meaning": "衣扣尾缀",
+          "confidence": "史实",
+          "source": "罗马纤维器考古"
+        },
+        {
+          "w": "剑带",
+          "cn": "剑带",
+          "meaning": "剑带尾缀",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六"
+        },
+        {
+          "w": "颈环",
+          "cn": "颈环",
+          "meaning": "颈环尾缀",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷七"
+        },
+        {
+          "w": "臂环",
+          "cn": "臂环",
+          "meaning": "臂环尾缀（军功勋章）",
+          "confidence": "通识·待核对",
+          "source": "罗马军事勋章碑铭"
+        },
+        {
+          "w": "头冠",
+          "cn": "头冠",
+          "meaning": "盔（古典词）尾缀",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六"
+        },
+        {
+          "w": "护颊",
+          "cn": "护颊",
+          "meaning": "盔颊护尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗马盔出土"
+        },
+        {
+          "w": "盾徽",
+          "cn": "盾徽",
+          "meaning": "盾形荣誉牌尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗马军事荣誉碑铭"
+        }
+      ]
+    },
+    "charmChar": {
+      "confidence": "史实",
+      "source": "奥维德《变形记》卷一（达佛涅化月桂）；奥维德《变形记》卷四；罗马盾、甲、建筑额饰；奥维德《岁时记》卷二（Parentalia 节）；奥维德《岁时记》卷五（Lemuria 节）；奥维德《岁时记》；普鲁塔克《努马传》；普鲁塔克《马略传》；维格提乌斯《罗马军制论》2.13；李维《建城以来史》卷一；卡皮托利诺母狼铜像；李维《建城以来史》卷一；奥维德《岁时记》；李维《建城以来史》卷一；罗马币与碑刻 lituus；李维《建城以来史》卷二；维吉尔《埃涅阿斯纪》；李维《建城以来史》；十二表法 sacer 条款；李维《建城以来史》；庞贝儿童墓出土 bulla；维吉尔《埃涅阿斯纪》；奥维德《岁时记》；维吉尔《埃涅阿斯纪》；李维《建城以来史》；维吉尔《埃涅阿斯纪》；罗马祭仪描写；维吉尔《埃涅阿斯纪》；老普林尼《自然史》；老普林尼《自然史》卷二十八；Twelve Tables 咒条；老普林尼《自然史》卷二十八；庞贝 fascinum 出土；老普林尼《自然史》卷十六；奥古斯都门前公民冠；老普林尼《自然史》；庞贝家神神龛（lararium）；老普林尼《自然史》；碑铭 Genium Augusti；苏维托尼乌斯《奥古斯都传》；碑铭 Divus；西塞罗《论占卜》；普里内斯特抽签出处；西塞罗《论占卜》；李维《建城以来史》；西塞罗《论占卜》；李维《建城以来史》卷一",
+      "entries": [
+        {
+          "w": "宝",
+          "cn": "宝",
+          "meaning": "儿童金/皮坠护身符冠字，出生九日挂于颈",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；庞贝儿童墓出土 bulla"
+        },
+        {
+          "w": "护",
+          "cn": "护",
+          "meaning": "生殖器形护身符（辟邪）冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷二十八；庞贝 fascinum 出土"
+        },
+        {
+          "w": "邪",
+          "cn": "邪",
+          "meaning": "戈耳工面辟邪徽冠字（希腊借入层）",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷四；罗马盾、甲、建筑额饰"
+        },
+        {
+          "w": "鹰",
+          "cn": "鹰",
+          "meaning": "军团鹰徽（兼具圣物与军旗性质）冠字",
+          "confidence": "史实",
+          "source": "普鲁塔克《马略传》；维格提乌斯《罗马军制论》2.13"
+        },
+        {
+          "w": "狼",
+          "cn": "狼",
+          "meaning": "母狼铜像/塑像，罗马城辟邪圣物冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一；卡皮托利诺母狼铜像"
+        },
+        {
+          "w": "月桂",
+          "cn": "月桂",
+          "meaning": "月桂枝/环，阿波罗与凯旋象征冠字",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷一（达佛涅化月桂）"
+        },
+        {
+          "w": "橡",
+          "cn": "橡",
+          "meaning": "橡叶公民冠，救罗马公民命者所得",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷十六；奥古斯都门前公民冠"
+        },
+        {
+          "w": "桃金娘",
+          "cn": "桃金娘",
+          "meaning": "桃金娘冠，维纳斯与凯旋将另一种冠",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》；老普林尼《自然史》"
+        },
+        {
+          "w": "家",
+          "cn": "家",
+          "meaning": "家神（复数 Lares）冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》；庞贝家神神龛（lararium）"
+        },
+        {
+          "w": "灶",
+          "cn": "灶",
+          "meaning": "灶圣火冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一；奥维德《岁时记》"
+        },
+        {
+          "w": "佩纳特斯",
+          "cn": "佩纳特斯",
+          "meaning": "灶内家藏神冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷二；维吉尔《埃涅阿斯纪》"
+        },
+        {
+          "w": "魂",
+          "cn": "魂",
+          "meaning": "先祖亡灵冠字",
+          "confidence": "史实",
+          "source": "奥维德《岁时记》卷二（Parentalia 节）"
+        },
+        {
+          "w": "厉",
+          "cn": "厉",
+          "meaning": "厉鬼亡灵冠字",
+          "confidence": "史实",
+          "source": "奥维德《岁时记》卷五（Lemuria 节）"
+        },
+        {
+          "w": "元灵",
+          "cn": "元灵",
+          "meaning": "个人/氏族守护元灵冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》；碑铭 Genium Augusti"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "拉丁咒诗冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷二十八；Twelve Tables 咒条"
+        },
+        {
+          "w": "谶",
+          "cn": "谶",
+          "meaning": "神签谶语冠字",
+          "confidence": "史实",
+          "source": "西塞罗《论占卜》；普里内斯特抽签出处"
+        },
+        {
+          "w": "鸟",
+          "cn": "鸟",
+          "meaning": "鸟兆占卜冠字",
+          "confidence": "史实",
+          "source": "西塞罗《论占卜》；李维《建城以来史》卷一"
+        },
+        {
+          "w": "雷",
+          "cn": "雷",
+          "meaning": "朱庇特雷电兆冠字",
+          "confidence": "史实",
+          "source": "西塞罗《论占卜》；李维《建城以来史》"
+        },
+        {
+          "w": "权",
+          "cn": "权",
+          "meaning": "占兆官弯杖冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一；罗马币与碑刻 lituus"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "盐麦祭团冠字（维斯塔贞女所制）",
+          "confidence": "史实",
+          "source": "奥维德《岁时记》；普鲁塔克《努马传》"
+        },
+        {
+          "w": "熏",
+          "cn": "熏",
+          "meaning": "乳香熏祭冠字",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》；罗马祭仪描写"
+        },
+        {
+          "w": "血",
+          "cn": "血",
+          "meaning": "牺牲血祭冠字",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》；李维《建城以来史》"
+        },
+        {
+          "w": "酒",
+          "cn": "酒",
+          "meaning": "奠酒冠字",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》；奥维德《岁时记》"
+        },
+        {
+          "w": "圣",
+          "cn": "圣",
+          "meaning": "圣物、圣地冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；十二表法 sacer 条款"
+        },
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神化、神性冠字（如 Divus Augustus）",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《奥古斯都传》；碑铭 Divus"
+        }
+      ]
+    },
+    "charmTail": {
+      "confidence": "通识·待核对",
+      "source": "奥古斯都《功业述》（Ara Pacis）；奥维德《变形记》卷四；罗马盾饰出土；奥维德《岁时记》；罗马祭器；庞贝出土陶灯； lararium 壁画；庞贝家宅 lararium 壁画与出土；李维《建城以来史》卷一；罗马币；李维《建城以来史》；庞贝出土 bulla；李维《建城以来史》；罗马神庙遗址；维苏威纸草别墅；罗马奉献碑出土；罗马封印出土；蜡板印章；罗马碑铭与蜡板；罗马祭仪容器出土；罗马祭器出土条目（希腊借入形制）；老普林尼《自然史》卷三十三；罗马戒指出土；老普林尼《自然史》卷三十五；维吉尔《埃涅阿斯纪》；老普林尼《自然史》卷二十八；老普林尼《自然史》卷十六；西塞罗《论占卜》",
+      "entries": [
+        {
+          "w": "护身符",
+          "cn": "护身符",
+          "meaning": "儿童护身符尾缀",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；庞贝出土 bulla"
+        },
+        {
+          "w": "护符",
+          "cn": "护符",
+          "meaning": "辟邪护符尾缀",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷二十八"
+        },
+        {
+          "w": "面",
+          "cn": "面",
+          "meaning": "辟邪面徽尾缀",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷四；罗马盾饰出土"
+        },
+        {
+          "w": "弯杖",
+          "cn": "弯杖",
+          "meaning": "占兆官弯杖尾缀",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一；罗马币"
+        },
+        {
+          "w": "冠",
+          "cn": "冠",
+          "meaning": "礼冠尾缀（桂冠、公民冠、海战冠等）",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷十六"
+        },
+        {
+          "w": "祭碗",
+          "cn": "祭碗",
+          "meaning": "奠祭浅碗尾缀",
+          "confidence": "史实",
+          "source": "奥维德《岁时记》；罗马祭器"
+        },
+        {
+          "w": "祭坛",
+          "cn": "祭坛",
+          "meaning": "祭坛尾缀",
+          "confidence": "史实",
+          "source": "奥古斯都《功业述》（Ara Pacis）"
+        },
+        {
+          "w": "神庙",
+          "cn": "神庙",
+          "meaning": "神庙尾缀",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；罗马神庙遗址"
+        },
+        {
+          "w": "神龛",
+          "cn": "神龛",
+          "meaning": "家神小龛尾缀",
+          "confidence": "史实",
+          "source": "庞贝家宅 lararium 壁画与出土"
+        },
+        {
+          "w": "神像",
+          "cn": "神像",
+          "meaning": "神像尾缀",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷三十五；维吉尔《埃涅阿斯纪》"
+        },
+        {
+          "w": "签",
+          "cn": "签",
+          "meaning": "神签尾缀",
+          "confidence": "史实",
+          "source": "西塞罗《论占卜》"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "咒诗尾缀",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷二十八"
+        },
+        {
+          "w": "香鼎",
+          "cn": "香鼎",
+          "meaning": "熏香鼎尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗马祭器出土条目（希腊借入形制）"
+        },
+        {
+          "w": "灯",
+          "cn": "灯",
+          "meaning": "祭灯、家灯尾缀",
+          "confidence": "史实",
+          "source": "庞贝出土陶灯； lararium 壁画"
+        },
+        {
+          "w": "瓶",
+          "cn": "瓶",
+          "meaning": "奠酒小瓶尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗马祭仪容器出土"
+        },
+        {
+          "w": "戒指",
+          "cn": "戒指",
+          "meaning": "印章戒指尾缀",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷三十三；罗马戒指出土"
+        },
+        {
+          "w": "印章",
+          "cn": "印章",
+          "meaning": "封印尾缀",
+          "confidence": "史实",
+          "source": "罗马封印出土；蜡板印章"
+        },
+        {
+          "w": "书板",
+          "cn": "书板",
+          "meaning": "祭祀记录书板尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗马碑铭与蜡板"
+        },
+        {
+          "w": "卷",
+          "cn": "卷",
+          "meaning": "咒书、谶书卷尾缀",
+          "confidence": "通识·待核对",
+          "source": "维苏威纸草别墅"
+        },
+        {
+          "w": "牌",
+          "cn": "牌",
+          "meaning": "祭祀奉献牌尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗马奉献碑出土"
+        }
+      ]
+    },
+    "skillChar": {
+      "confidence": "通识·待核对",
+      "source": "凯撒《高卢战记》卷七；约瑟夫《犹太战争史》；凯撒《高卢战记》卷五；约瑟夫《犹太战争史》；加图《农业志》（De Agri Cultura）；瓦罗《论农业》；塔西佗《编年史》卷十四；庞贝；塔西佗《编年史》；马尔提亚尔《警句集》；庞贝角斗士营；马尔提亚尔《警句集》；恩尼乌斯《编年纪》；老普林尼《自然史》；李维《建城以来史》卷一；奥维德《岁时记》；李维《建城以来史》卷八（罗马方阵改革）；波利比乌斯卷六；李维《建城以来史》；Frontinus《道路论》；李维《建城以来史》；波利比乌斯《历史》；李维《建城以来史》；苏维托尼乌斯《凯撒传》；波利比乌斯《历史》卷六；凯撒《高卢战记》营垒描写；波利比乌斯《历史》卷六；维格提乌斯；盖乌斯《法学阶梯》；十二表法；维吉尔《埃涅阿斯纪》；维吉尔《埃涅阿斯纪》；奥维德《岁时记》；维格提乌斯《罗马军制论》；维格提乌斯《罗马军制论》；塔西佗《编年史》；老普林尼《自然史》卷三十六；Frontinus《论水道》；老普林尼《自然史》卷三十六；罗马凯旋门遗址；老普林尼《自然史》卷十三；碑铭书写；老普林尼《自然史》卷十九；斯特拉波《地理学》；西塞罗《论义务》（De Officiis）；西塞罗《论占卜》；李维《建城以来史》卷一；西塞罗《论演说家》（De Oratore）",
+      "entries": [
+        {
+          "w": "占",
+          "cn": "占",
+          "meaning": "占卜冠字",
+          "confidence": "史实",
+          "source": "西塞罗《论占卜》；李维《建城以来史》卷一"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "祭祀冠字",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》；奥维德《岁时记》"
+        },
+        {
+          "w": "奠",
+          "cn": "奠",
+          "meaning": "奠酒冠字",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》"
+        },
+        {
+          "w": "凯旋",
+          "cn": "凯旋",
+          "meaning": "凯旋式冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；苏维托尼乌斯《凯撒传》"
+        },
+        {
+          "w": "龟甲",
+          "cn": "龟甲",
+          "meaning": "龟甲阵冠字",
+          "confidence": "史实",
+          "source": "凯撒《高卢战记》卷五；约瑟夫《犹太战争史》"
+        },
+        {
+          "w": "方阵",
+          "cn": "方阵",
+          "meaning": "阵列战法冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷八（罗马方阵改革）；波利比乌斯卷六"
+        },
+        {
+          "w": "攻城",
+          "cn": "攻城",
+          "meaning": "攻城术冠字",
+          "confidence": "史实",
+          "source": "凯撒《高卢战记》卷七；约瑟夫《犹太战争史》"
+        },
+        {
+          "w": "道路",
+          "cn": "道路",
+          "meaning": "道路工程冠字（如阿皮亚大道）",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；Frontinus《道路论》"
+        },
+        {
+          "w": "水道",
+          "cn": "水道",
+          "meaning": "水道工程冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷三十六；Frontinus《论水道》"
+        },
+        {
+          "w": "拱",
+          "cn": "拱",
+          "meaning": "拱券工程冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷三十六；罗马凯旋门遗址"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑术冠字",
+          "confidence": "史实",
+          "source": "庞贝角斗士营；马尔提亚尔《警句集》"
+        },
+        {
+          "w": "角斗",
+          "cn": "角斗",
+          "meaning": "角斗训练冠字",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》卷十四；庞贝"
+        },
+        {
+          "w": "赛车",
+          "cn": "赛车",
+          "meaning": "赛马竞技冠字",
+          "confidence": "史实",
+          "source": "塔西佗《编年史》；马尔提亚尔《警句集》"
+        },
+        {
+          "w": "诗",
+          "cn": "诗",
+          "meaning": "拉丁诗咒冠字",
+          "confidence": "史实",
+          "source": "恩尼乌斯《编年纪》；老普林尼《自然史》"
+        },
+        {
+          "w": "律",
+          "cn": "律",
+          "meaning": "罗马法冠字",
+          "confidence": "史实",
+          "source": "盖乌斯《法学阶梯》；十二表法"
+        },
+        {
+          "w": "修辞",
+          "cn": "修辞",
+          "meaning": "雄辩术冠字",
+          "confidence": "史实",
+          "source": "西塞罗《论演说家》（De Oratore）"
+        },
+        {
+          "w": "农",
+          "cn": "农",
+          "meaning": "农耕术冠字",
+          "confidence": "史实",
+          "source": "加图《农业志》（De Agri Cultura）；瓦罗《论农业》"
+        },
+        {
+          "w": "军",
+          "cn": "军",
+          "meaning": "军纪律法冠字",
+          "confidence": "史实",
+          "source": "维格提乌斯《罗马军制论》"
+        },
+        {
+          "w": "信号",
+          "cn": "信号",
+          "meaning": "军号信号冠字",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；维格提乌斯"
+        },
+        {
+          "w": "工事",
+          "cn": "工事",
+          "meaning": "营垒工事冠字",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六；凯撒《高卢战记》营垒描写"
+        },
+        {
+          "w": "海",
+          "cn": "海",
+          "meaning": "航海术冠字",
+          "confidence": "通识·待核对",
+          "source": "老普林尼《自然史》卷十九；斯特拉波《地理学》"
+        },
+        {
+          "w": "商",
+          "cn": "商",
+          "meaning": "商业术冠字",
+          "confidence": "通识·待核对",
+          "source": "西塞罗《论义务》（De Officiis）"
+        },
+        {
+          "w": "书",
+          "cn": "书",
+          "meaning": "书写术冠字",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷十三；碑铭书写"
+        },
+        {
+          "w": "禳",
+          "cn": "禳",
+          "meaning": "祓除仪式冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一；奥维德《岁时记》"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "立盟誓约冠字",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；波利比乌斯《历史》"
+        },
+        {
+          "w": "誓",
+          "cn": "誓",
+          "meaning": "军誓/誓约冠字",
+          "confidence": "史实",
+          "source": "维格提乌斯《罗马军制论》；塔西佗《编年史》"
+        }
+      ]
+    },
+    "skillTail": {
+      "confidence": "通识·待核对",
+      "source": "Frontinus《论水道》；凯撒《高卢战记》营垒描写；凯撒《高卢战记》；日耳曼边墙；十二表法；盖乌斯《法学阶梯》；奥维德《岁时记》；奥维德《岁时记》；李维《建城以来史》；庞贝角斗士营；马尔提亚尔；李维《建城以来史》；李维《建城以来史》卷一；塔西佗《编年史》；李维《建城以来史》；老普林尼《自然史》卷三十六；波利比乌斯《历史》卷六；维吉尔、贺拉斯作品；维吉尔《埃涅阿斯纪》；维格提乌斯《罗马军制论》；维格提乌斯《罗马军制论》；西塞罗；维特鲁威《论建筑》（De Architectura）；罗马凯旋门遗址；罗马戏剧与宗教歌队文献；老普林尼《自然史》；老普林尼《自然史》卷二十八；老普林尼《自然史》卷十九；苏维托尼乌斯《凯撒传》；老普林尼；西塞罗《论义务》；西塞罗演说辞；阿皮亚大道等遗址",
+      "entries": [
+        {
+          "w": "阵",
+          "cn": "阵",
+          "meaning": "战阵尾缀",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "技艺、军法尾缀",
+          "confidence": "史实",
+          "source": "维格提乌斯《罗马军制论》；西塞罗"
+        },
+        {
+          "w": "术",
+          "cn": "术",
+          "meaning": "技艺尾缀",
+          "confidence": "史实",
+          "source": "维特鲁威《论建筑》（De Architectura）"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "祭祀尾缀",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》"
+        },
+        {
+          "w": "礼",
+          "cn": "礼",
+          "meaning": "仪礼尾缀",
+          "confidence": "史实",
+          "source": "奥维德《岁时记》；李维《建城以来史》"
+        },
+        {
+          "w": "仪",
+          "cn": "仪",
+          "meaning": "仪式尾缀",
+          "confidence": "史实",
+          "source": "奥维德《岁时记》"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "咒诗尾缀",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷二十八"
+        },
+        {
+          "w": "歌",
+          "cn": "歌",
+          "meaning": "歌吟尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗马戏剧与宗教歌队文献"
+        },
+        {
+          "w": "诗",
+          "cn": "诗",
+          "meaning": "诗歌尾缀",
+          "confidence": "史实",
+          "source": "维吉尔、贺拉斯作品"
+        },
+        {
+          "w": "道",
+          "cn": "道",
+          "meaning": "道路工程尾缀",
+          "confidence": "史实",
+          "source": "阿皮亚大道等遗址"
+        },
+        {
+          "w": "桥",
+          "cn": "桥",
+          "meaning": "桥梁工程尾缀",
+          "confidence": "史实",
+          "source": "李维《建城以来史》；老普林尼《自然史》卷三十六"
+        },
+        {
+          "w": "渠",
+          "cn": "渠",
+          "meaning": "水道尾缀",
+          "confidence": "史实",
+          "source": "Frontinus《论水道》"
+        },
+        {
+          "w": "拱",
+          "cn": "拱",
+          "meaning": "拱券尾缀",
+          "confidence": "史实",
+          "source": "罗马凯旋门遗址"
+        },
+        {
+          "w": "营",
+          "cn": "营",
+          "meaning": "营筑尾缀",
+          "confidence": "史实",
+          "source": "波利比乌斯《历史》卷六"
+        },
+        {
+          "w": "壕",
+          "cn": "壕",
+          "meaning": "壕沟尾缀",
+          "confidence": "史实",
+          "source": "凯撒《高卢战记》营垒描写"
+        },
+        {
+          "w": "壁",
+          "cn": "壁",
+          "meaning": "壁垒尾缀",
+          "confidence": "史实",
+          "source": "凯撒《高卢战记》；日耳曼边墙"
+        },
+        {
+          "w": "书",
+          "cn": "书",
+          "meaning": "书写尾缀",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》"
+        },
+        {
+          "w": "律",
+          "cn": "律",
+          "meaning": "法律尾缀",
+          "confidence": "史实",
+          "source": "十二表法；盖乌斯《法学阶梯》"
+        },
+        {
+          "w": "论",
+          "cn": "论",
+          "meaning": "演说尾缀",
+          "confidence": "史实",
+          "source": "西塞罗演说辞"
+        },
+        {
+          "w": "航",
+          "cn": "航",
+          "meaning": "航海尾缀",
+          "confidence": "通识·待核对",
+          "source": "老普林尼《自然史》卷十九"
+        },
+        {
+          "w": "贸",
+          "cn": "贸",
+          "meaning": "商业尾缀",
+          "confidence": "通识·待核对",
+          "source": "西塞罗《论义务》"
+        },
+        {
+          "w": "冠",
+          "cn": "冠",
+          "meaning": "授冠礼尾缀",
+          "confidence": "史实",
+          "source": "苏维托尼乌斯《凯撒传》；老普林尼"
+        },
+        {
+          "w": "凯旋式",
+          "cn": "凯旋式",
+          "meaning": "凯旋仪式尾缀",
+          "confidence": "史实",
+          "source": "李维《建城以来史》"
+        },
+        {
+          "w": "角斗",
+          "cn": "角斗",
+          "meaning": "角斗技尾缀",
+          "confidence": "通识·待核对",
+          "source": "庞贝角斗士营；马尔提亚尔"
+        },
+        {
+          "w": "赛",
+          "cn": "赛",
+          "meaning": "赛事尾缀（大赛 Ludi Romani）",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一；塔西佗《编年史》"
+        },
+        {
+          "w": "誓",
+          "cn": "誓",
+          "meaning": "宣誓尾缀",
+          "confidence": "史实",
+          "source": "维格提乌斯《罗马军制论》"
+        },
+        {
+          "w": "约",
+          "cn": "约",
+          "meaning": "盟约尾缀",
+          "confidence": "史实",
+          "source": "李维《建城以来史》"
+        }
+      ]
+    },
+    "monsterStem": {
+      "confidence": "通识·待核对",
+      "source": "卡利马科斯诗与罗马庞贝壁画；奥维德《变形记》卷八；奥维德《变形记》卷一；奥维德《变形记》卷七；庞贝壁画；奥维德《变形记》卷九；老普林尼《自然史》；奥维德《变形记》卷五（与朱庇特之战）；奥维德《变形记》卷五；维吉尔《埃涅阿斯纪》卷五；奥维德《变形记》卷十三；维吉尔《埃涅阿斯纪》卷三（波吕斐摩斯）；奥维德《变形记》卷十二；庞贝壁画；奥维德《变形记》卷四；奥维德《变形记》卷四、卷五；奥维德《变形记》卷四（珀耳修斯故事）；庞贝壁画；奥维德《变形记》；李维《建城以来史》卷一；卡皮托利诺母狼铜像；维吉尔《埃涅阿斯纪》卷七；奥维德《岁时记》；维吉尔《埃涅阿斯纪》卷三（Strophades 岛哈耳庇厄）；维吉尔《埃涅阿斯纪》卷三；奥维德《变形记》卷十三；维吉尔《埃涅阿斯纪》卷三；奥维德《变形记》卷十三—十四；维吉尔《埃涅阿斯纪》卷六；伊特鲁里亚青铜喀迈拉像；维吉尔《埃涅阿斯纪》卷六；奥维德《变形记》；维吉尔《埃涅阿斯纪》卷六；奥维德《变形记》卷九；罗马时代所传希腊神话辑录；罗马时代所传希腊神话辑录（阿波洛多罗斯《书库》拉丁传本）；罗马时代所传希腊神话辑录；后并入罗马民间怪谈；罗马时代所传赫拉克勒斯十二功文献；老普林尼《自然史》卷七；庞贝马赛克",
+      "entries": [
+        {
+          "w": "独目",
+          "cn": "独目",
+          "meaning": "独目巨人（希腊借入层，奥德赛故事入罗马文学）",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷十三；维吉尔《埃涅阿斯纪》卷三（波吕斐摩斯）"
+        },
+        {
+          "w": "半人马",
+          "cn": "半人马",
+          "meaning": "半人半马肯陶洛斯族（希腊借入层）",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷十二；庞贝壁画"
+        },
+        {
+          "w": "戈耳工",
+          "cn": "戈耳工",
+          "meaning": "蛇发三女妖（希腊借入层）",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷四"
+        },
+        {
+          "w": "美杜莎",
+          "cn": "美杜莎",
+          "meaning": "戈耳工之一，直视者化为石（希腊借入层）",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷四（珀耳修斯故事）"
+        },
+        {
+          "w": "九头蛇",
+          "cn": "九头蛇",
+          "meaning": "勒尔那九头水蛇（希腊借入层，赫拉克勒斯十二功之一）",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷九；老普林尼《自然史》"
+        },
+        {
+          "w": "弥诺陶",
+          "cn": "弥诺陶",
+          "meaning": "克里特迷宫牛头人（希腊借入层）",
+          "confidence": "通识·待核对",
+          "source": "卡利马科斯诗与罗马庞贝壁画；奥维德《变形记》卷八"
+        },
+        {
+          "w": "喀迈拉",
+          "cn": "喀迈拉",
+          "meaning": "狮头羊身蛇尾喷火兽（希腊借入层）",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》卷六；伊特鲁里亚青铜喀迈拉像"
+        },
+        {
+          "w": "鹰身女妖",
+          "cn": "鹰身女妖",
+          "meaning": "狂风鸟身女妖（希腊借入层）",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》卷三（Strophades 岛哈耳庇厄）"
+        },
+        {
+          "w": "狮鹫",
+          "cn": "狮鹫",
+          "meaning": "狮身鹰首兽（希腊—东方借入层）",
+          "confidence": "史实",
+          "source": "老普林尼《自然史》卷七；庞贝马赛克"
+        },
+        {
+          "w": "斯芬克斯",
+          "cn": "斯芬克斯",
+          "meaning": "狮身人面有翼兽（希腊借入层，源自埃及）",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷七；庞贝壁画"
+        },
+        {
+          "w": "塞壬",
+          "cn": "塞壬",
+          "meaning": "海妖，以歌惑水手（希腊借入层）",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷五；维吉尔《埃涅阿斯纪》卷五"
+        },
+        {
+          "w": "三头犬",
+          "cn": "三头犬",
+          "meaning": "冥府三头犬（希腊借入层）",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》卷六；奥维德《变形记》卷九"
+        },
+        {
+          "w": "飞马",
+          "cn": "飞马",
+          "meaning": "珀耳修斯斩美杜莎所生飞马（希腊借入层）",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷四、卷五"
+        },
+        {
+          "w": "堤丰",
+          "cn": "堤丰",
+          "meaning": "万怪之父，百头巨怪（希腊借入层）",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷五（与朱庇特之战）"
+        },
+        {
+          "w": "厄客德娜",
+          "cn": "厄客德娜",
+          "meaning": "半女半蛇之怪，百怪之母（希腊借入层）",
+          "confidence": "通识·待核对",
+          "source": "罗马时代所传希腊神话辑录（阿波洛多罗斯《书库》拉丁传本）"
+        },
+        {
+          "w": "皮同",
+          "cn": "皮同",
+          "meaning": "德尔斐巨蛇，阿波罗所杀（希腊借入层）",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷一"
+        },
+        {
+          "w": "拉弥亚",
+          "cn": "拉弥亚",
+          "meaning": "食人女怪（希腊借入层）",
+          "confidence": "通识·待核对",
+          "source": "罗马时代所传希腊神话辑录；后并入罗马民间怪谈"
+        },
+        {
+          "w": "斯库拉",
+          "cn": "斯库拉",
+          "meaning": "海峡六头海怪（希腊借入层）",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》卷三；奥维德《变形记》卷十三—十四"
+        },
+        {
+          "w": "卡律布狄",
+          "cn": "卡律布狄",
+          "meaning": "大漩涡海怪（希腊借入层）",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》卷三；奥维德《变形记》卷十三"
+        },
+        {
+          "w": "涅米亚狮",
+          "cn": "涅米亚狮",
+          "meaning": "涅米亚刀枪不入之狮（希腊借入层）",
+          "confidence": "通识·待核对",
+          "source": "罗马时代所传赫拉克勒斯十二功文献"
+        },
+        {
+          "w": "百臂",
+          "cn": "百臂",
+          "meaning": "五十头百臂巨人（希腊借入层）",
+          "confidence": "通识·待核对",
+          "source": "罗马时代所传希腊神话辑录"
+        },
+        {
+          "w": "母狼",
+          "cn": "母狼",
+          "meaning": "罗马建城传说中哺养双王之狼（拉丁原生层）",
+          "confidence": "史实",
+          "source": "李维《建城以来史》卷一；卡皮托利诺母狼铜像"
+        },
+        {
+          "w": "法翁",
+          "cn": "法翁",
+          "meaning": "罗马林间半羊精灵（拉丁原生层，对应希腊 Pan/Satyrus）",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》卷七；奥维德《岁时记》"
+        },
+        {
+          "w": "萨堤",
+          "cn": "萨堤",
+          "meaning": "半羊林精（希腊借入层）",
+          "confidence": "史实",
+          "source": "庞贝壁画；奥维德《变形记》"
+        },
+        {
+          "w": "复仇",
+          "cn": "复仇",
+          "meaning": "复仇三女神（希腊 Erinyes 之罗马借入）",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》卷六；奥维德《变形记》"
+        }
+      ]
+    },
+    "monsterTail": {
+      "confidence": "通识·待核对",
+      "source": "奥维德《变形记》卷一（巨人与诸神之战）；奥维德《变形记》卷十二；奥维德《变形记》；维吉尔《埃涅阿斯纪》；奥维德《岁时记》卷二；墓碑铭文 Dis Manibus；奥维德《岁时记》卷五（Lemuria 节）；据 alatus（有翼）+ 怪 合成，文献中无独立成词；据 multi-caput 描述合成，文献中以具体怪名出现；李维《建城以来史》序及各卷 prodigia 记录；老普林尼；碑铭 Genius；奥维德《变形记》（Nympha）；维吉尔《埃涅阿斯纪》卷三（Harpy）；维吉尔《埃涅阿斯纪》卷二；塔西佗《编年史》卷十三；维吉尔《埃涅阿斯纪》卷六；维吉尔《埃涅阿斯纪》；奥维德；维吉尔《埃涅阿斯纪》；奥维德《变形记》；维吉尔《埃涅阿斯纪》；老普林尼《自然史》卷八；罗马文献以具体怪名（centaurus）出现，\"半人\"为描述；老普林尼《自然史》卷九海洋生物条目",
+      "entries": [
+        {
+          "w": "怪",
+          "cn": "怪",
+          "meaning": "异象怪物通名",
+          "confidence": "史实",
+          "source": "李维《建城以来史》序及各卷 prodigia 记录；老普林尼"
+        },
+        {
+          "w": "兽",
+          "cn": "兽",
+          "meaning": "巨兽通名",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》；老普林尼《自然史》卷八"
+        },
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "蛇怪通名",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》；奥维德《变形记》"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "大蛇/巨龙通名（拉丁原生，与东方龙不同）",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》卷二；塔西佗《编年史》卷十三"
+        },
+        {
+          "w": "鸟",
+          "cn": "鸟",
+          "meaning": "妖鸟通名",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》卷三（Harpy）"
+        },
+        {
+          "w": "犬",
+          "cn": "犬",
+          "meaning": "犬怪通名（如 Cerberus）",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》卷六"
+        },
+        {
+          "w": "马",
+          "cn": "马",
+          "meaning": "马怪通名（如半人马）",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷十二"
+        },
+        {
+          "w": "巨人",
+          "cn": "巨人",
+          "meaning": "巨人族通名",
+          "confidence": "史实",
+          "source": "奥维德《变形记》卷一（巨人与诸神之战）"
+        },
+        {
+          "w": "女妖",
+          "cn": "女妖",
+          "meaning": "女妖通名",
+          "confidence": "史实",
+          "source": "奥维德《变形记》；维吉尔《埃涅阿斯纪》"
+        },
+        {
+          "w": "厉鬼",
+          "cn": "厉鬼",
+          "meaning": "亡灵厉鬼通名",
+          "confidence": "史实",
+          "source": "奥维德《岁时记》卷五（Lemuria 节）"
+        },
+        {
+          "w": "魂",
+          "cn": "魂",
+          "meaning": "先祖亡灵通名",
+          "confidence": "史实",
+          "source": "奥维德《岁时记》卷二；墓碑铭文 Dis Manibus"
+        },
+        {
+          "w": "海怪",
+          "cn": "海怪",
+          "meaning": "海怪通名",
+          "confidence": "通识·待核对",
+          "source": "老普林尼《自然史》卷九海洋生物条目"
+        },
+        {
+          "w": "山怪",
+          "cn": "山怪",
+          "meaning": "山林精怪通名",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》；奥维德"
+        },
+        {
+          "w": "翼怪",
+          "cn": "翼怪",
+          "meaning": "有翼怪通名（合成词形）",
+          "confidence": "推测",
+          "source": "据 alatus（有翼）+ 怪 合成，文献中无独立成词"
+        },
+        {
+          "w": "多头",
+          "cn": "多",
+          "meaning": "多头怪通名（合成词形）",
+          "confidence": "推测",
+          "source": "据 multi-caput 描述合成，文献中以具体怪名出现"
+        },
+        {
+          "w": "半人",
+          "cn": "半半",
+          "meaning": "半人兽通名（合成词形）",
+          "confidence": "推测",
+          "source": "罗马文献以具体怪名（centaurus）出现，\"半人\"为描述"
+        },
+        {
+          "w": "复仇女神",
+          "cn": "复仇女神",
+          "meaning": "复仇女神通名",
+          "confidence": "史实",
+          "source": "维吉尔《埃涅阿斯纪》卷六"
+        },
+        {
+          "w": "精",
+          "cn": "灵",
+          "meaning": "精灵通名（nimpha 为希腊借入）",
+          "confidence": "史实",
+          "source": "碑铭 Genius；奥维德《变形记》（Nympha）"
+        }
+      ]
+    }
+  },
+  "historical": [
+    {
+      "name": "凯撒",
+      "original": "GaiusIuliusCaesar",
+      "category": "person",
+      "era": "共和末期",
+      "meaning": "Gaius+Iulius+Caesar",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Gaius_Julius_Caesar_(name)",
+      "confidence": "史实"
+    },
+    {
+      "name": "西庇阿",
+      "original": "ScipioAemilianus",
+      "category": "person",
+      "era": "共和中期",
+      "meaning": "Cornelius+Scipio+Aemilianus(收养名)",
+      "source": "https://academic.oup.com/edited-volume/34560/chapter/293267000",
+      "confidence": "史实"
+    },
+    {
+      "name": "奥古斯都",
+      "original": "ImperatorCaesarAugustus",
+      "category": "person",
+      "era": "帝国初期",
+      "meaning": "Imperator+Caesar+Augustus(尊号非本名)",
+      "source": "https://www.klassischearchaeologie.phil.fau.de/ausstellungen/machtszenarien-scenarios-of-power-eine-numismatische-ausstellung/the-names-of-the-roman-emperors/",
+      "confidence": "史实"
+    },
+    {
+      "name": "尤利娅",
+      "original": "Iulia",
+      "category": "person",
+      "era": "共和至帝国",
+      "meaning": "Iulius阴性形式",
+      "source": "https://en-academic.com/dic.nsf/enwiki/6372853",
+      "confidence": "史实"
+    },
+    {
+      "name": "科尔内利娅",
+      "original": "Cornelia",
+      "category": "person",
+      "era": "共和时期",
+      "meaning": "Cornelius阴性形式",
+      "source": "https://encycloreader.org/r/wikipedia.php?q=Naming_conventions_for_women_in_ancient_Rome",
+      "confidence": "史实"
+    },
+    {
+      "name": "提贝里乌斯",
+      "original": "TiberiusClaudiusNero",
+      "category": "person",
+      "era": "帝国初期",
+      "meaning": "Tiberius(源自台伯河)+Claudius+Nero",
+      "source": "https://en.wikipedia.org/wiki/Tiberius",
+      "confidence": "史实"
+    },
+    {
+      "name": "马可·奥勒留",
+      "original": "MarcusAurelius",
+      "category": "person",
+      "era": "帝国盛期",
+      "meaning": "Marcus+Aurelius+Antoninus+Augustus",
+      "source": "https://www.klassischearchaeologie.phil.fau.de/ausstellungen/machtszenarien-scenarios-of-power-eine-numismatische-ausstellung/the-names-of-the-roman-emperors/",
+      "confidence": "史实"
+    },
+    {
+      "name": "塔克文",
+      "original": "TarquiniusSuperbus",
+      "category": "person",
+      "era": "王政末期",
+      "meaning": "Tarquinius(伊特鲁里亚)+Superbus",
+      "source": "https://en.wikipedia.org/wiki/Lucius_Tarquinius_Superbus",
+      "confidence": "史实"
+    },
+    {
+      "name": "梅塞纳斯",
+      "original": "Maecenas",
+      "category": "person",
+      "era": "共和末期",
+      "meaning": "伊特鲁里亚裔氏族名",
+      "source": "https://en.wikipedia.org/wiki/Maecenas",
+      "confidence": "史实"
+    },
+    {
+      "name": "爱比克泰德",
+      "original": "Epictetus",
+      "category": "person",
+      "era": "帝国初期",
+      "meaning": "希腊语Epiktetos；奴隶用希腊名",
+      "source": "https://en.wikipedia.org/wiki/Epictetus",
+      "confidence": "史实"
+    },
+    {
+      "name": "罗马",
+      "original": "Roma",
+      "category": "country",
+      "era": "王政起",
+      "meaning": "词源争论",
+      "source": "https://newikis.com/en/Rome",
+      "confidence": "史实"
+    },
+    {
+      "name": "帝国",
+      "original": "ImperiumRomanum",
+      "category": "country",
+      "era": "前27",
+      "meaning": "统辖权",
+      "source": "https://en.wikipedia.org/wiki/Roman_Empire",
+      "confidence": "史实"
+    },
+    {
+      "name": "拉丁姆",
+      "original": "Latium",
+      "category": "country",
+      "era": "王政",
+      "meaning": "拉丁人地",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Latium",
+      "confidence": "史实"
+    },
+    {
+      "name": "山南高卢",
+      "original": "GalliaCisalpina",
+      "category": "country",
+      "era": "共和",
+      "meaning": "阿尔卑斯这侧",
+      "source": "https://en.wikipedia.org/wiki/Gallia_Cisalpina",
+      "confidence": "史实"
+    },
+    {
+      "name": "罗马城",
+      "original": "Roma",
+      "category": "place",
+      "era": "王政",
+      "meaning": "词源争论",
+      "source": "https://newikis.com/en/Rome",
+      "confidence": "史实"
+    },
+    {
+      "name": "庞贝",
+      "original": "Pompeii",
+      "category": "place",
+      "era": "奥斯坎",
+      "meaning": "pompe五",
+      "source": "https://newikis.com/en/Pompeii",
+      "confidence": "史实"
+    },
+    {
+      "name": "拉丁姆",
+      "original": "Latium",
+      "category": "place",
+      "era": "王政",
+      "meaning": "拉丁人地",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Latium",
+      "confidence": "史实"
+    },
+    {
+      "name": "台伯河",
+      "original": "Tiberis",
+      "category": "place",
+      "era": "王政",
+      "meaning": "伊特鲁里亚语",
+      "source": "https://en.wikipedia.org/wiki/Tiber",
+      "confidence": "史实"
+    },
+    {
+      "name": "维苏威",
+      "original": "Vesuvius",
+      "category": "place",
+      "era": "罗马",
+      "meaning": "奥斯坎语烟",
+      "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+      "confidence": "史实"
+    },
+    {
+      "name": "那不勒斯",
+      "original": "Neapolis",
+      "category": "place",
+      "era": "希腊",
+      "meaning": "希腊语新城",
+      "source": "https://en.wikipedia.org/wiki/Naples",
+      "confidence": "史实"
+    },
+    {
+      "name": "里米尼",
+      "original": "Ariminum",
+      "category": "place",
+      "era": "罗马",
+      "meaning": "河名",
+      "source": "https://en.wikipedia.org/wiki/Rimini",
+      "confidence": "史实"
+    },
+    {
+      "name": "佛罗伦萨",
+      "original": "Florentia",
+      "category": "place",
+      "era": "罗马",
+      "meaning": "繁盛的",
+      "source": "https://en.wikipedia.org/wiki/Florence",
+      "confidence": "史实"
+    },
+    {
+      "name": "朱庇特",
+      "original": "Iuppiter",
+      "category": "deity",
+      "era": "王政至共和",
+      "meaning": "Iov Pater(父神)，与Zeus Pater同源",
+      "source": "https://newikis.com/en/Rome",
+      "confidence": "史实"
+    },
+    {
+      "name": "玛尔斯",
+      "original": "Mars",
+      "category": "deity",
+      "era": "王政至共和",
+      "meaning": "原为农业神，后演变为战神",
+      "source": "https://newikis.com/en/Pompeii",
+      "confidence": "史实"
+    },
+    {
+      "name": "密涅瓦",
+      "original": "Minerva",
+      "category": "deity",
+      "era": "共和至帝国",
+      "meaning": "可能源自伊特鲁里亚语Menrva",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Latium",
+      "confidence": "史实"
+    },
+    {
+      "name": "维纳斯",
+      "original": "Venus",
+      "category": "deity",
+      "era": "共和至帝国",
+      "meaning": "拉丁语venus(爱欲)",
+      "source": "https://en.wikipedia.org/wiki/Tiber",
+      "confidence": "史实"
+    },
+    {
+      "name": "神化奥古斯都",
+      "original": "DivusAugustus",
+      "category": "deity",
+      "era": "帝国",
+      "meaning": "Divus(神化的)+Augustus",
+      "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+      "confidence": "史实"
+    },
+    {
+      "name": "大祭司",
+      "original": "PontifexMaximus",
+      "category": "deity",
+      "era": "王政至帝国",
+      "meaning": "最高祭司称号；词源可能与建桥有关",
+      "source": "https://en.wikipedia.org/wiki/Naples",
+      "confidence": "史实"
+    },
+    {
+      "name": "元老",
+      "original": "Senator",
+      "category": "org",
+      "era": "王政至帝国",
+      "meaning": "senex(老人)派生",
+      "source": "https://newikis.com/en/Rome",
+      "confidence": "史实"
+    },
+    {
+      "name": "执政官",
+      "original": "Consul",
+      "category": "org",
+      "era": "共和",
+      "meaning": "consulere(商议)",
+      "source": "https://newikis.com/en/Pompeii",
+      "confidence": "史实"
+    },
+    {
+      "name": "保民官",
+      "original": "Tribunus",
+      "category": "org",
+      "era": "共和",
+      "meaning": "军事保民官演变",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Latium",
+      "confidence": "史实"
+    },
+    {
+      "name": "独裁官",
+      "original": "Dictator",
+      "category": "org",
+      "era": "共和",
+      "meaning": "dicere(任命)；非常时期长官",
+      "source": "https://en.wikipedia.org/wiki/Tiber",
+      "confidence": "史实"
+    },
+    {
+      "name": "统帅",
+      "original": "Imperator",
+      "category": "org",
+      "era": "共和至帝国",
+      "meaning": "imperare(命令)；军事称号后为皇帝头衔",
+      "source": "https://en.wikipedia.org/wiki/Mount_Vesuvius",
+      "confidence": "史实"
+    },
+    {
+      "name": "骑士",
+      "original": "Eques",
+      "category": "org",
+      "era": "共和至帝国",
+      "meaning": "eques(骑马者)",
+      "source": "https://en.wikipedia.org/wiki/Naples",
+      "confidence": "史实"
+    },
+    {
+      "name": "第十二雷霆军团",
+      "original": "Legio XII Fulminata",
+      "category": "org",
+      "era": "共和末期—帝国",
+      "meaning": "荣誉号\"遭雷击者\"，传朱庇特召雷雨退敌",
+      "source": "李维《建城以来史》补遗；塔西佗《编年史》",
+      "confidence": "史实"
+    },
+    {
+      "name": "维斯塔贞女团",
+      "original": "Collegium Virginum Vestalium",
+      "category": "org",
+      "era": "王政—帝国",
+      "meaning": "守护城邦圣火的贞女祭司团，传由努马王设立",
+      "source": "李维《建城以来史》卷一；普鲁塔克《努马传》",
+      "confidence": "史实"
+    },
+    {
+      "name": "西班牙短剑",
+      "original": "Gladius Hispaniensis",
+      "category": "item",
+      "era": "共和中期",
+      "meaning": "第二次布匿战争后自伊比利亚引入的罗马标志性短剑",
+      "source": "波利比乌斯《历史》卷三—卷六；庞贝出土短剑",
+      "confidence": "史实"
+    },
+    {
+      "name": "军团鹰徽",
+      "original": "Aquila Legionis",
+      "category": "item",
+      "era": "马略改革后",
+      "meaning": "银（后金）鹰，马略改革后为军团唯一军旗，丧鹰为奇耻",
+      "source": "普鲁塔克《马略传》；维格提乌斯《罗马军制论》2.13",
+      "confidence": "史实"
+    },
+    {
+      "name": "凯旋式",
+      "original": "Triumphus",
+      "category": "skill",
+      "era": "王政—帝国",
+      "meaning": "获大胜将军乘四驾战车入城赴卡皮托利诺献祭的仪式",
+      "source": "李维《建城以来史》；苏维托尼乌斯《凯撒传》",
+      "confidence": "史实"
+    },
+    {
+      "name": "占兆术",
+      "original": "Augurium / Auspicia",
+      "category": "skill",
+      "era": "王政—共和国",
+      "meaning": "占兆官观鸟飞、雷电、兽肠以断国事吉凶之术",
+      "source": "西塞罗《论占卜》；李维《建城以来史》卷一",
+      "confidence": "史实"
+    },
+    {
+      "name": "喀迈拉",
+      "original": "Chimaera",
+      "category": "monster",
+      "era": "希腊神话借入罗马文学",
+      "meaning": "狮头羊身蛇尾喷火怪兽（希腊借入层）",
+      "source": "维吉尔《埃涅阿斯纪》卷六；阿雷佐青铜喀迈拉像",
+      "confidence": "史实"
+    },
+    {
+      "name": "母狼",
+      "original": "Lupa Capitolina",
+      "category": "monster",
+      "era": "罗马建城传说",
+      "meaning": "卡皮托利诺母狼铜像，传为埃特鲁里亚—罗马作品，哺罗慕路斯、雷穆斯（拉丁原生层）",
+      "source": "李维《建城以来史》卷一；卡皮托利诺博物馆藏母狼铜像",
+      "confidence": "史实"
+    }
+  ],
+  "famous": [],
+  "roleNotes": [
+    "罗马命名制度是意大利半岛命名体系的核心，其三名制（tria nomina）仅适用于罗马公民，奴隶、解放奴、外省人命名规则完全不同。",
+    "罗马男性公民标准名为三名制（tria nomina）：praenomen（个人名）+ nomen gentilicium（氏族名）+ cognomen（家族分支名）。女性无 praenomen，仅用氏族名阴性形式。奴隶无正式公民名，解放奴通常保留主人 praenomen。",
+    "三段式命名（个人名+氏族名+分支名）可系统生成贵族政治体人名。",
+    "### 关于奴隶与解放奴命名",
+    "罗马奴隶无公民权，故无正式罗马名。奴隶通常由主人取名，常用希腊名（如 Epictetus）、职业名（如 Onesimus 意为有用的）、或主人名的变形。解放奴（libertus）获得公民权后，保留主人的 praenomen 作为自己的 praenomen，以主人的氏族名为 nomen，再取一个 cognomen。例如，被凯撒解放的奴隶，其全名将为 [凯撒的 praenomen] Iulius [自己的 cognomen]。这一制度解释了",
+    "Senator（元老）：源自 senex（老人），最初指国王的咨询长老，后成为共和国最高等级的身份标识。元老并非选举产生，而是由监察官（censor）遴选，任职终身。"
+  ],
+  "rolesCovered": false,
+  "rules": {
+    "person": [
+      {
+        "id": "roman-person",
+        "template": [
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          }
+        ],
+        "filters": {},
+        "note": "用字重组（不等于资料里的史实名）"
+      }
+    ],
+    "country": [
+      {
+        "id": "roman-country",
+        "template": [
+          {
+            "pool": "stateStem"
+          },
+          {
+            "pool": "stateForm"
+          }
+        ],
+        "filters": {},
+        "note": "国号语素 + 政体通名（组合生成，非史实名）"
+      }
+    ],
+    "place": [
+      {
+        "id": "roman-place",
+        "template": [
+          {
+            "pool": "placeStem"
+          }
+        ],
+        "filters": {},
+        "note": "地名词素（组合生成）"
+      }
+    ],
+    "deity": [
+      {
+        "id": "roman-deity",
+        "template": [
+          {
+            "pool": "deityStem"
+          },
+          {
+            "pool": "deityTail"
+          }
+        ],
+        "filters": {},
+        "note": "神名词素 + 神号通名（组合生成，非史实名）"
+      }
+    ],
+    "org": [
+      {
+        "id": "org-imported",
+        "template": [
+          {
+            "pool": "orgChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "罗马军团标准命名为\"序数（第一/第十二……）＋荣誉号＋军团\"，如\"第十二＋雷霆＋军团\"；荣誉号（Pia/Fidelis/Victrix/Fulminata/Gemina/Augusta）为固定词形，不与其他 orgChar 随意拼合；祭司团用\"职能＋祭司团\"（占兆＋祭司团、大祭＋祭司团），不与军事通名（军团/大队/百人队）混用；行会类（行会/商团/兄弟会）与军事类（军团/营/扈卫）分层使用。"
+      }
+    ],
+    "item": [
+      {
+        "id": "item-imported",
+        "template": [
+          {
+            "pool": "itemChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "材料字（金/银/铜/铁/紫/月桂/橡）只作冠字，器物通名（剑/盾/盔/甲/冠/托加）收在 itemTail；武器细类用 weaponChar＋weaponTail（\"西班牙＋短剑\"\"达契＋镰\"\"野驴＋投石机\"），护具用 armorChar＋armorTail（\"段＋甲\"\"锁＋甲\"\"红＋披风\"），宗教/辟邪物用 charmChar＋charmTail（\"宝＋护身符\"\"护＋面\"\"权＋弯杖\"）；名剑名甲多为\"形制来源＋器名\"（西班牙式短剑、庞贝式短剑），不直接以人名冠名。"
+      }
+    ],
+    "skill": [
+      {
+        "id": "skill-imported",
+        "template": [
+          {
+            "pool": "skillChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "武技尾缀（阵/法/术/角斗）与仪式尾缀（祭/礼/仪/咒/誓/约）分层使用；工程技艺尾缀（道/桥/渠/拱/营/壕/壁）自成一类，不与武技混用；罗马\"术/法\"多以学科或军事纪律命名（disciplina、ars），不出现东方\"剑派/拳门\"式尾缀；经典战役名（龟甲阵、攻城术）为固定词形，可整体引用。"
+      }
+    ],
+    "monster": [
+      {
+        "id": "monster-imported",
+        "template": [
+          {
+            "pool": "monsterStem",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "罗马—希腊神话怪物名多为希腊借入层（独目/戈耳工/喀迈拉/鹰身女妖/斯库拉等），须在含义列标注\"希腊借入层\"；罗马原生怪物语素极少（母狼、法翁、厉鬼 Lemures、复仇女神），使用时与希腊借入层区分；文献成词的怪物名（喀迈拉、斯库拉、卡律布狄、美杜莎）本身即完整词形，不再强拆尾缀；\"半人/多头/翼怪\"等为描述性合成词，可信度标\"推测\"，仅作命名拼装辅助。"
+      }
+    ]
+  }
+}

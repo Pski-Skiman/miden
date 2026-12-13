@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "skiman.namegen.civilizations/1",
+  "title": "取名器文明目录",
+  "type": "object",
+  "required": ["schema", "civilizations"],
+  "properties": {
+    "schema": { "const": "skiman.namegen.civilizations/1" },
+    "multiLanguages": { "type": "array", "items": { "type": "string" } },
+    "civilizations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "group", "status"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z][a-z0-9-]*$" },
+          "name": { "type": "string", "minLength": 1 },
+          "group": { "enum": ["东方", "西方", "中央", "海洋"] },
+          "languages": { "type": "array", "items": { "type": "string" } },
+          "status": { "enum": ["ready", "pending", "partial"] },
+          "dataFile": { "type": ["string", "null"] }
+        },
+        "additionalProperties": true
+      }
+    },
+    "samples": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "dataFile"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "dataFile": { "type": "string" },
+          "note": { "type": "string" }
+        }
+      }
+    }
+  }
+}

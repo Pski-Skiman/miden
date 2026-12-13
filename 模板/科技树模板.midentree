@@ -1,0 +1,1214 @@
+{
+  "format": "skiman.tree",
+  "version": 1,
+  "meta": {
+    "id": "89e7a931e3de4332ae7cb08ff0857f88",
+    "resourceType": "tech_tree",
+    "标题": "科技树模板",
+    "状态": "草稿",
+    "模板适用": "tech_tree",
+    "模板分类": "世界与设定"
+  },
+  "tree": {
+    "kind": "tech",
+    "lanes": [
+      {
+        "id": "ERA_ANCIENT",
+        "name": "远古时代"
+      },
+      {
+        "id": "ERA_CLASSICAL",
+        "name": "古典时期"
+      },
+      {
+        "id": "ERA_MEDIEVAL",
+        "name": "中世纪"
+      },
+      {
+        "id": "ERA_RENAISSANCE",
+        "name": "文艺复兴时期"
+      },
+      {
+        "id": "ERA_INDUSTRIAL",
+        "name": "工业时代"
+      },
+      {
+        "id": "ERA_MODERN",
+        "name": "现代"
+      },
+      {
+        "id": "ERA_ATOMIC",
+        "name": "原子能时代"
+      },
+      {
+        "id": "ERA_INFORMATION",
+        "name": "信息时代"
+      },
+      {
+        "id": "ERA_FUTURE",
+        "name": "ERA_FUTURE"
+      }
+    ],
+    "rows": [
+      {
+        "id": "tech",
+        "name": "科技"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "TECH_POTTERY",
+        "name": "制陶术",
+        "lane": "ERA_ANCIENT",
+        "row": "tech",
+        "col": 0,
+        "cost": "25",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_ANIMAL_HUSBANDRY",
+        "name": "畜牧业",
+        "lane": "ERA_ANCIENT",
+        "row": "tech",
+        "col": 1,
+        "cost": "25",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_MINING",
+        "name": "采矿业",
+        "lane": "ERA_ANCIENT",
+        "row": "tech",
+        "col": 3,
+        "cost": "25",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_SAILING",
+        "name": "航海术",
+        "lane": "ERA_ANCIENT",
+        "row": "tech",
+        "col": -3,
+        "cost": "50",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_ASTROLOGY",
+        "name": "占星术",
+        "lane": "ERA_ANCIENT",
+        "row": "tech",
+        "col": -2,
+        "cost": "50",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_IRRIGATION",
+        "name": "灌溉",
+        "lane": "ERA_ANCIENT",
+        "row": "tech",
+        "col": -1,
+        "cost": "50",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_ARCHERY",
+        "name": "箭术",
+        "lane": "ERA_ANCIENT",
+        "row": "tech",
+        "col": 1,
+        "cost": "50",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_WRITING",
+        "name": "写作",
+        "lane": "ERA_ANCIENT",
+        "row": "tech",
+        "col": 0,
+        "cost": "50",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_MASONRY",
+        "name": "砌砖",
+        "lane": "ERA_ANCIENT",
+        "row": "tech",
+        "col": 2,
+        "cost": "80",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_BRONZE_WORKING",
+        "name": "铸铜术",
+        "lane": "ERA_ANCIENT",
+        "row": "tech",
+        "col": 3,
+        "cost": "80",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_THE_WHEEL",
+        "name": "轮子",
+        "lane": "ERA_ANCIENT",
+        "row": "tech",
+        "col": 4,
+        "cost": "80",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_CELESTIAL_NAVIGATION",
+        "name": "天文导航",
+        "lane": "ERA_CLASSICAL",
+        "row": "tech",
+        "col": -2,
+        "cost": "120",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_CURRENCY",
+        "name": "货币",
+        "lane": "ERA_CLASSICAL",
+        "row": "tech",
+        "col": 0,
+        "cost": "120",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_HORSEBACK_RIDING",
+        "name": "骑马",
+        "lane": "ERA_CLASSICAL",
+        "row": "tech",
+        "col": 1,
+        "cost": "120",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_IRON_WORKING",
+        "name": "炼铁术",
+        "lane": "ERA_CLASSICAL",
+        "row": "tech",
+        "col": 3,
+        "cost": "120",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_SHIPBUILDING",
+        "name": "造船术",
+        "lane": "ERA_CLASSICAL",
+        "row": "tech",
+        "col": -3,
+        "cost": "200",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_MATHEMATICS",
+        "name": "数学",
+        "lane": "ERA_CLASSICAL",
+        "row": "tech",
+        "col": -1,
+        "cost": "200",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_CONSTRUCTION",
+        "name": "建造",
+        "lane": "ERA_CLASSICAL",
+        "row": "tech",
+        "col": 2,
+        "cost": "200",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_ENGINEERING",
+        "name": "工程",
+        "lane": "ERA_CLASSICAL",
+        "row": "tech",
+        "col": 4,
+        "cost": "200",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_MILITARY_TACTICS",
+        "name": "战术",
+        "lane": "ERA_MEDIEVAL",
+        "row": "tech",
+        "col": -2,
+        "cost": "300",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_APPRENTICESHIP",
+        "name": "学徒",
+        "lane": "ERA_MEDIEVAL",
+        "row": "tech",
+        "col": 0,
+        "cost": "300",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_MACHINERY",
+        "name": "机械",
+        "lane": "ERA_MEDIEVAL",
+        "row": "tech",
+        "col": 4,
+        "cost": "300",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_EDUCATION",
+        "name": "教育",
+        "lane": "ERA_MEDIEVAL",
+        "row": "tech",
+        "col": -1,
+        "cost": "390",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_STIRRUPS",
+        "name": "马镫",
+        "lane": "ERA_MEDIEVAL",
+        "row": "tech",
+        "col": 1,
+        "cost": "390",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_MILITARY_ENGINEERING",
+        "name": "军事工程学",
+        "lane": "ERA_MEDIEVAL",
+        "row": "tech",
+        "col": 2,
+        "cost": "390",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_CASTLES",
+        "name": "城堡",
+        "lane": "ERA_MEDIEVAL",
+        "row": "tech",
+        "col": 3,
+        "cost": "390",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_CARTOGRAPHY",
+        "name": "制图学",
+        "lane": "ERA_RENAISSANCE",
+        "row": "tech",
+        "col": -3,
+        "cost": "540",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_MASS_PRODUCTION",
+        "name": "批量生产",
+        "lane": "ERA_RENAISSANCE",
+        "row": "tech",
+        "col": -2,
+        "cost": "540",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_BANKING",
+        "name": "银行业",
+        "lane": "ERA_RENAISSANCE",
+        "row": "tech",
+        "col": 0,
+        "cost": "540",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_GUNPOWDER",
+        "name": "火药",
+        "lane": "ERA_RENAISSANCE",
+        "row": "tech",
+        "col": 1,
+        "cost": "540",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_PRINTING",
+        "name": "印刷术",
+        "lane": "ERA_RENAISSANCE",
+        "row": "tech",
+        "col": 4,
+        "cost": "540",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_SQUARE_RIGGING",
+        "name": "横帆装置",
+        "lane": "ERA_RENAISSANCE",
+        "row": "tech",
+        "col": -3,
+        "cost": "660",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_ASTRONOMY",
+        "name": "天文学",
+        "lane": "ERA_RENAISSANCE",
+        "row": "tech",
+        "col": -1,
+        "cost": "660",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_METAL_CASTING",
+        "name": "金属铸造",
+        "lane": "ERA_RENAISSANCE",
+        "row": "tech",
+        "col": 1,
+        "cost": "660",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_SIEGE_TACTICS",
+        "name": "攻城术",
+        "lane": "ERA_RENAISSANCE",
+        "row": "tech",
+        "col": 3,
+        "cost": "660",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_INDUSTRIALIZATION",
+        "name": "工业化",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "tech",
+        "col": -2,
+        "cost": "845",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_SCIENTIFIC_THEORY",
+        "name": "科学理论",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "tech",
+        "col": -1,
+        "cost": "845",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_BALLISTICS",
+        "name": "弹道学",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "tech",
+        "col": 1,
+        "cost": "845",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_MILITARY_SCIENCE",
+        "name": "军事学",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "tech",
+        "col": 3,
+        "cost": "845",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_STEAM_POWER",
+        "name": "蒸汽动力",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "tech",
+        "col": -3,
+        "cost": "970",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_SANITATION",
+        "name": "卫生设备",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "tech",
+        "col": -1,
+        "cost": "970",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_ECONOMICS",
+        "name": "经济",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "tech",
+        "col": 0,
+        "cost": "970",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_RIFLING",
+        "name": "膛线",
+        "lane": "ERA_INDUSTRIAL",
+        "row": "tech",
+        "col": 3,
+        "cost": "970",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_FLIGHT",
+        "name": "飞行",
+        "lane": "ERA_MODERN",
+        "row": "tech",
+        "col": -2,
+        "cost": "1140",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_REPLACEABLE_PARTS",
+        "name": "零件规格化",
+        "lane": "ERA_MODERN",
+        "row": "tech",
+        "col": 0,
+        "cost": "1140",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_STEEL",
+        "name": "钢铁",
+        "lane": "ERA_MODERN",
+        "row": "tech",
+        "col": 1,
+        "cost": "1140",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_ELECTRICITY",
+        "name": "电力",
+        "lane": "ERA_MODERN",
+        "row": "tech",
+        "col": -3,
+        "cost": "1250",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_RADIO",
+        "name": "无线电",
+        "lane": "ERA_MODERN",
+        "row": "tech",
+        "col": -2,
+        "cost": "1250",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_CHEMISTRY",
+        "name": "化学",
+        "lane": "ERA_MODERN",
+        "row": "tech",
+        "col": -1,
+        "cost": "1250",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_COMBUSTION",
+        "name": "内燃机",
+        "lane": "ERA_MODERN",
+        "row": "tech",
+        "col": 2,
+        "cost": "1250",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_ADVANCED_FLIGHT",
+        "name": "现代航空",
+        "lane": "ERA_ATOMIC",
+        "row": "tech",
+        "col": -2,
+        "cost": "1410",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_ROCKETRY",
+        "name": "火箭研究",
+        "lane": "ERA_ATOMIC",
+        "row": "tech",
+        "col": -1,
+        "cost": "1410",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_ADVANCED_BALLISTICS",
+        "name": "高级弹道学",
+        "lane": "ERA_ATOMIC",
+        "row": "tech",
+        "col": 0,
+        "cost": "1410",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_COMBINED_ARMS",
+        "name": "联合作战",
+        "lane": "ERA_ATOMIC",
+        "row": "tech",
+        "col": 1,
+        "cost": "1410",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_PLASTICS",
+        "name": "塑料",
+        "lane": "ERA_ATOMIC",
+        "row": "tech",
+        "col": 2,
+        "cost": "1410",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_COMPUTERS",
+        "name": "电脑",
+        "lane": "ERA_ATOMIC",
+        "row": "tech",
+        "col": -3,
+        "cost": "1580",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_NUCLEAR_FISSION",
+        "name": "核裂变",
+        "lane": "ERA_ATOMIC",
+        "row": "tech",
+        "col": 1,
+        "cost": "1580",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_SYNTHETIC_MATERIALS",
+        "name": "合成材料",
+        "lane": "ERA_ATOMIC",
+        "row": "tech",
+        "col": 2,
+        "cost": "1580",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_TELECOMMUNICATIONS",
+        "name": "远程通信",
+        "lane": "ERA_INFORMATION",
+        "row": "tech",
+        "col": -3,
+        "cost": "1850",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_SATELLITES",
+        "name": "卫星",
+        "lane": "ERA_INFORMATION",
+        "row": "tech",
+        "col": -1,
+        "cost": "1850",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_GUIDANCE_SYSTEMS",
+        "name": "制导系统",
+        "lane": "ERA_INFORMATION",
+        "row": "tech",
+        "col": 0,
+        "cost": "1850",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_LASERS",
+        "name": "激光",
+        "lane": "ERA_INFORMATION",
+        "row": "tech",
+        "col": 1,
+        "cost": "1850",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_COMPOSITES",
+        "name": "复合材料",
+        "lane": "ERA_INFORMATION",
+        "row": "tech",
+        "col": 2,
+        "cost": "1850",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_STEALTH_TECHNOLOGY",
+        "name": "隐形技术",
+        "lane": "ERA_INFORMATION",
+        "row": "tech",
+        "col": 3,
+        "cost": "1850",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_ROBOTICS",
+        "name": "机器人技术",
+        "lane": "ERA_INFORMATION",
+        "row": "tech",
+        "col": -2,
+        "cost": "2155",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_NANOTECHNOLOGY",
+        "name": "纳米技术",
+        "lane": "ERA_INFORMATION",
+        "row": "tech",
+        "col": 2,
+        "cost": "2155",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_NUCLEAR_FUSION",
+        "name": "核聚变",
+        "lane": "ERA_INFORMATION",
+        "row": "tech",
+        "col": 1,
+        "cost": "2155",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_FUTURE_TECH",
+        "name": "未来科技",
+        "lane": "ERA_FUTURE",
+        "row": "tech",
+        "col": 0,
+        "cost": "2600",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_BUTTRESS",
+        "name": "扶壁",
+        "lane": "ERA_MEDIEVAL",
+        "row": "tech",
+        "col": -3,
+        "cost": "300",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_REFINING",
+        "name": "精炼",
+        "lane": "ERA_MODERN",
+        "row": "tech",
+        "col": 3,
+        "cost": "1140",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_SEASTEADS",
+        "name": "海洋家园",
+        "lane": "ERA_FUTURE",
+        "row": "tech",
+        "col": -3,
+        "cost": "2200",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_ADVANCED_AI",
+        "name": "高级人工智能",
+        "lane": "ERA_FUTURE",
+        "row": "tech",
+        "col": -2,
+        "cost": "2200",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_ADVANCED_POWER_CELLS",
+        "name": "高级能量电池",
+        "lane": "ERA_FUTURE",
+        "row": "tech",
+        "col": -1,
+        "cost": "2200",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_CYBERNETICS",
+        "name": "控制论",
+        "lane": "ERA_FUTURE",
+        "row": "tech",
+        "col": 0,
+        "cost": "2200",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_SMART_MATERIALS",
+        "name": "智能材料",
+        "lane": "ERA_FUTURE",
+        "row": "tech",
+        "col": 1,
+        "cost": "2200",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_PREDICTIVE_SYSTEMS",
+        "name": "预报系统",
+        "lane": "ERA_FUTURE",
+        "row": "tech",
+        "col": 2,
+        "cost": "2200",
+        "status": "草稿"
+      },
+      {
+        "id": "TECH_OFFWORLD_MISSION",
+        "name": "外星任务",
+        "lane": "ERA_FUTURE",
+        "row": "tech",
+        "col": 0,
+        "cost": "2500",
+        "status": "草稿"
+      }
+    ],
+    "edges": [
+      {
+        "id": "e644f30fbd9",
+        "from": "TECH_POTTERY",
+        "to": "TECH_IRRIGATION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ec04ce98c83",
+        "from": "TECH_ANIMAL_HUSBANDRY",
+        "to": "TECH_ARCHERY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "eea0377c21f",
+        "from": "TECH_POTTERY",
+        "to": "TECH_WRITING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e55d99018d3",
+        "from": "TECH_MINING",
+        "to": "TECH_MASONRY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ec47650437a",
+        "from": "TECH_MINING",
+        "to": "TECH_BRONZE_WORKING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e0f8978b987",
+        "from": "TECH_MINING",
+        "to": "TECH_THE_WHEEL",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e3e5dcabef0",
+        "from": "TECH_ASTROLOGY",
+        "to": "TECH_CELESTIAL_NAVIGATION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ea5528e3aae",
+        "from": "TECH_WRITING",
+        "to": "TECH_CURRENCY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e3225f69d0e",
+        "from": "TECH_ARCHERY",
+        "to": "TECH_HORSEBACK_RIDING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e05cfa06afa",
+        "from": "TECH_BRONZE_WORKING",
+        "to": "TECH_IRON_WORKING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e31728f6bb9",
+        "from": "TECH_SAILING",
+        "to": "TECH_SHIPBUILDING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e10a6f9a9c0",
+        "from": "TECH_CURRENCY",
+        "to": "TECH_MATHEMATICS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "eda80c8d70d",
+        "from": "TECH_HORSEBACK_RIDING",
+        "to": "TECH_CONSTRUCTION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e1f57dd9697",
+        "from": "TECH_THE_WHEEL",
+        "to": "TECH_ENGINEERING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e1040804fc4",
+        "from": "TECH_MATHEMATICS",
+        "to": "TECH_MILITARY_TACTICS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ed576620f18",
+        "from": "TECH_HORSEBACK_RIDING",
+        "to": "TECH_APPRENTICESHIP",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ee6d84266d0",
+        "from": "TECH_ENGINEERING",
+        "to": "TECH_MACHINERY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ef90d11b776",
+        "from": "TECH_APPRENTICESHIP",
+        "to": "TECH_EDUCATION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e8a81aff178",
+        "from": "TECH_APPRENTICESHIP",
+        "to": "TECH_STIRRUPS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e605b402bdb",
+        "from": "TECH_CONSTRUCTION",
+        "to": "TECH_MILITARY_ENGINEERING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e3fe2274a56",
+        "from": "TECH_CONSTRUCTION",
+        "to": "TECH_CASTLES",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ea2097137f6",
+        "from": "TECH_BUTTRESS",
+        "to": "TECH_CARTOGRAPHY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e6901f31fde",
+        "from": "TECH_MILITARY_TACTICS",
+        "to": "TECH_MASS_PRODUCTION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e78d16dde88",
+        "from": "TECH_STIRRUPS",
+        "to": "TECH_BANKING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e88c7220241",
+        "from": "TECH_MILITARY_ENGINEERING",
+        "to": "TECH_GUNPOWDER",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ea18b0322dc",
+        "from": "TECH_MACHINERY",
+        "to": "TECH_PRINTING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e34ada398d6",
+        "from": "TECH_CARTOGRAPHY",
+        "to": "TECH_SQUARE_RIGGING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "edfea815a9c",
+        "from": "TECH_EDUCATION",
+        "to": "TECH_ASTRONOMY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e680ff5e5e4",
+        "from": "TECH_GUNPOWDER",
+        "to": "TECH_METAL_CASTING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e71b271bf3b",
+        "from": "TECH_CASTLES",
+        "to": "TECH_SIEGE_TACTICS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e37f48d08a0",
+        "from": "TECH_MASS_PRODUCTION",
+        "to": "TECH_INDUSTRIALIZATION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ee8cdde8665",
+        "from": "TECH_BANKING",
+        "to": "TECH_SCIENTIFIC_THEORY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "edd16f9a867",
+        "from": "TECH_METAL_CASTING",
+        "to": "TECH_BALLISTICS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ef892766453",
+        "from": "TECH_PRINTING",
+        "to": "TECH_MILITARY_SCIENCE",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ecec63a2ccf",
+        "from": "TECH_INDUSTRIALIZATION",
+        "to": "TECH_STEAM_POWER",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e0931ccc7aa",
+        "from": "TECH_SCIENTIFIC_THEORY",
+        "to": "TECH_SANITATION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e20c33a96b1",
+        "from": "TECH_METAL_CASTING",
+        "to": "TECH_ECONOMICS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e0f77c5d7e1",
+        "from": "TECH_MILITARY_SCIENCE",
+        "to": "TECH_RIFLING",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e4a47bcba84",
+        "from": "TECH_SCIENTIFIC_THEORY",
+        "to": "TECH_FLIGHT",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ecdd395df8c",
+        "from": "TECH_ECONOMICS",
+        "to": "TECH_REPLACEABLE_PARTS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ef222766ef4",
+        "from": "TECH_RIFLING",
+        "to": "TECH_STEEL",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e94e2d9609b",
+        "from": "TECH_STEAM_POWER",
+        "to": "TECH_ELECTRICITY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e40f27efe11",
+        "from": "TECH_FLIGHT",
+        "to": "TECH_RADIO",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ec9c0fd761a",
+        "from": "TECH_REPLACEABLE_PARTS",
+        "to": "TECH_CHEMISTRY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e354e4ccf46",
+        "from": "TECH_REFINING",
+        "to": "TECH_COMBUSTION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ecfb7e30fb7",
+        "from": "TECH_RADIO",
+        "to": "TECH_ADVANCED_FLIGHT",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e3d4ae87e38",
+        "from": "TECH_CHEMISTRY",
+        "to": "TECH_ROCKETRY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e5925ca7921",
+        "from": "TECH_STEEL",
+        "to": "TECH_ADVANCED_BALLISTICS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ed117576f58",
+        "from": "TECH_COMBUSTION",
+        "to": "TECH_COMBINED_ARMS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e943b4c289c",
+        "from": "TECH_COMBUSTION",
+        "to": "TECH_PLASTICS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ea2bf5374bb",
+        "from": "TECH_RADIO",
+        "to": "TECH_COMPUTERS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e0188e21482",
+        "from": "TECH_COMBINED_ARMS",
+        "to": "TECH_NUCLEAR_FISSION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ee64fe93fd3",
+        "from": "TECH_PLASTICS",
+        "to": "TECH_SYNTHETIC_MATERIALS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ebd3a9b3291",
+        "from": "TECH_COMPUTERS",
+        "to": "TECH_TELECOMMUNICATIONS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ef5f668ffda",
+        "from": "TECH_ROCKETRY",
+        "to": "TECH_SATELLITES",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ee93ab38d30",
+        "from": "TECH_ADVANCED_BALLISTICS",
+        "to": "TECH_GUIDANCE_SYSTEMS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "eb4911ffd1a",
+        "from": "TECH_NUCLEAR_FISSION",
+        "to": "TECH_LASERS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ee79db59149",
+        "from": "TECH_SYNTHETIC_MATERIALS",
+        "to": "TECH_COMPOSITES",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "eff0ac63047",
+        "from": "TECH_SYNTHETIC_MATERIALS",
+        "to": "TECH_STEALTH_TECHNOLOGY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "ec4601efa59",
+        "from": "TECH_LASERS",
+        "to": "TECH_ROBOTICS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e87571b9c50",
+        "from": "TECH_COMPOSITES",
+        "to": "TECH_NANOTECHNOLOGY",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e2a483466d2",
+        "from": "TECH_LASERS",
+        "to": "TECH_NUCLEAR_FUSION",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e10cb17d107",
+        "from": "TECH_NUCLEAR_FUSION",
+        "to": "TECH_FUTURE_TECH",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e308e63aecd",
+        "from": "TECH_MATHEMATICS",
+        "to": "TECH_BUTTRESS",
+        "kind": "requires",
+        "label": ""
+      },
+      {
+        "id": "e3a8ad7f281",
+        "from": "TECH_RIFLING",
+        "to": "TECH_REFINING",
+        "kind": "requires",
+        "label": ""
+      }
+    ],
+    "view": {
+      "zoom": 0.8
+    }
+  }
+}

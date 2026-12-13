@@ -1,0 +1,4056 @@
+{
+  "schema": "skiman.namegen.civ/1",
+  "id": "malay",
+  "name": "古马来",
+  "note": "由《第12章 马来（MY）》自动转换：中文写法取自该章中文译名；阶层只在资料明确时提供说明，不编造阶层规则。；已合并豆包「补充_malay」的 org/item/skill/monster 资料。；已合并豆包「补充_malay」的 org/item/skill/monster 资料。；已合并豆包「补充_malay」的 org/item/skill/monster 资料。",
+  "chapter": "第12章 马来（MY）",
+  "sources": [
+    {
+      "title": "豆包《十三文明历史命名体系资料库》第12章 马来（MY）"
+    },
+    {
+      "title": "C.C. Brown (trans.), *Sejarah Melayu (Malay Annals)*, Oxford University Press, 1970.（《马来纪年》）"
+    },
+    {
+      "title": "元·汪大渊《岛夷志略》（苏继廎校释本，中华书局）。"
+    },
+    {
+      "title": "清·张廷玉等《明史·满剌加传》。"
+    },
+    {
+      "title": "义净《南海寄归内法传》（王邦维校注本）——室利佛逝僧坊。"
+    },
+    {
+      "title": "Paul Michel Munoz, *Early Kingdoms of the Indonesian Archipelago and the Malay Peninsula*, Didier Millet, 2006.（室利佛逝碑铭）"
+    },
+    {
+      "title": "O.W. Wolters, *The Fall of Srivijaya in Malay History*, Cornell University Press, 1970."
+    },
+    {
+      "title": "Barbara Watson Andaya, \"The Search for the 'Origins' of Melayu\", *Journal of Southeast Asian Studies*, 2001."
+    },
+    {
+      "title": "R.J. Wilkinson, *A Malay-English Dictionary*, Macmillan, 1932."
+    },
+    {
+      "title": "Jabatan Muzium Malaysia（马来西亚博物馆局）《Keris in the Malay World》《Keris Semenanjung》条目，https://www.jmm.gov.my/。"
+    },
+    {
+      "title": "Jabatan Warisan Negara（马来西亚国家文物局）《The Malay Martial Arts / Silat》《Wayang Kulit Kelantan》《Songket》inventory。"
+    },
+    {
+      "title": "Majlis Agama Islam Selangor (MAIS), *Tangkal dan Azimat*，https://www.mais.gov.my/tangkal-dan-azimat/。"
+    },
+    {
+      "title": "National Library Board Singapore（新加坡国家图书馆管理局）《Orang Laut》《Orang Laut/Sea Nomads》《Sang Nila Utama and Singapura》条目，https://www.nlb.gov.sg/。"
+    },
+    {
+      "title": "Pitt Rivers Museum（牛津大学），Asia: Arms and Armour — sumpitan blowpipe 条目，https://web.prm.ox.ac.uk/weapons/。"
+    },
+    {
+      "title": "Smithsonian National Museum of Natural History, Wooden Blowpipe (Temoq, Pahang, Malaysia)，https://www.si.edu/object/wooden-blowpipe:nmnhanthropology_11088914。"
+    },
+    {
+      "title": "Museum Nasional Indonesia（印尼国家博物馆），Kota Kapur 碑铭条目。"
+    },
+    {
+      "title": "UNESCO, *Pencak Silat* Intangible Cultural Heritage List, 2019."
+    },
+    {
+      "title": "中国驻印度尼西亚大使馆《带您领略印尼非物质文化遗产（之一）：克里斯短剑》，2018。"
+    },
+    {
+      "title": "Skeat, W.W., *Malay Magic: An Introduction to the Folklore of the Malay Peninsula*, 1900（pontianak / hantu 早期民俗学记录）。"
+    }
+  ],
+  "lexicon": {
+    "givenName": {
+      "confidence": "通识·待核对",
+      "source": "第12章 马来（MY） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "拜里米苏拉",
+          "cn": "拜里米苏拉",
+          "meaning": "\"Parameswara\"为梵语\"最高主宰\"（parama最高+Isvara主），印度教-佛教王号遗存；皈依伊斯兰教后改用阿拉伯/波斯式称号\"Sultan Iskandar Shah\"（Iskandar即亚历山大大帝波斯式名号，Shah波斯语\"君王\"）",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Malacca_Sultanate"
+        },
+        {
+          "w": "汉都亚",
+          "cn": "汉都亚",
+          "meaning": "\"Hang-\"为马来半岛对出身民间的武士/英雄的尊称前缀（词源不确定，或与南岛底层语相关）；\"Tuah\"意为\"运气/福分\"；历史真实性有争议，部分学者认为其为《马来纪年》传奇人物",
+          "confidence": "通识·待核对",
+          "source": "https://pemilu.kompas.com/read/2019/03/12/21281801/biografi-tokoh-dunia-hang-tuah-pahlawan-dan-laksamana-malaka"
+        },
+        {
+          "w": "汉惹拔",
+          "cn": "汉惹拔",
+          "meaning": "\"Hang-\"尊称；\"Jebat\"词源不确定（传说人物名，不见于碑铭）；为Hang Tuah传说中五位结义兄弟之一",
+          "confidence": "通识·待核对",
+          "source": "https://icaption.perzim.gov.my/ms-era-kesultanan-melaka/"
+        },
+        {
+          "w": "霹雳",
+          "cn": "霹雳",
+          "meaning": "\"Tun-\"为高级贵族世袭尊称（起源于苏门答腊Pasai苏丹国贵族称号，后用于马六甲首相家族）；\"Perak\"为霹雳河/霹雳州地名，以地名为名；官拜Bendahara（首相）",
+          "confidence": "通识·待核对",
+          "source": "https://www.melaka.gov.my/kerajaan/info-negeri/sejarah"
+        },
+        {
+          "w": "汉卡斯杜里",
+          "cn": "汉卡斯杜里",
+          "meaning": "\"Hang-\"尊称；\"Kasturi\"源自梵语kastuuri，意为\"麝香\"，香料名入名；传说人物",
+          "confidence": "通识·待核对",
+          "source": "https://icaption.perzim.gov.my/ms-era-kesultanan-melaka/"
+        },
+        {
+          "w": "阿里",
+          "cn": "阿里",
+          "meaning": "\"Tun-\"贵族尊称；\"Ali\"阿拉伯人名（阿里，第四任哈里发名）；伊斯兰化后贵族名普遍改用阿拉伯人名",
+          "confidence": "通识·待核对",
+          "source": "https://www.studocu.com/my/document/multimedia-university/malaysian-legal-history/mlh-chapter-1-melaka-and-aborigines/14036245"
+        }
+      ]
+    },
+    "placeName": {
+      "confidence": "通识·待核对",
+      "source": "第12章 马来（MY） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "马六甲",
+          "cn": "马六甲",
+          "meaning": "见MY·PT-03；传说源自pokok melaka树（余甘子树），另说阿拉伯语malakat；【民间传说层】",
+          "confidence": "通识·待核对",
+          "source": "https://wiki.tahlwyn.zone/content/wikipedia_en_top_maxi_2026-03/Malacca"
+        },
+        {
+          "w": "苏门答腊",
+          "cn": "苏门答腊",
+          "meaning": "梵语samudra（海）+bhumi（地），即Sumatrabhumi\"海洋之地\"；最早见于1017年室利佛逝王遣使中国所具名号\"Haji Sumatrabhumi\"；古称Suwarnadvipa\"金岛\"、Suwarnabhumi\"金地\"",
+          "confidence": "通识·待核对",
+          "source": "https://kaikki.org/dictionary/English/meaning/S/Su/Sumatra.html"
+        },
+        {
+          "w": "新加坡",
+          "cn": "新加坡",
+          "meaning": "梵语siṃha（狮）+pura（城），\"狮子城\"；原名Temasek（淡马锡，马来语\"海镇\"，tasek湖/海）；传说层见MY·PT-04",
+          "confidence": "通识·待核对",
+          "source": "https://minka-sdg.org/places/wikipedia/Singapore"
+        },
+        {
+          "w": "马来由河",
+          "cn": "马来由河",
+          "meaning": "sungai（河，南岛底层词）+Melayu（河名，后为族称来源）；位于Batang Hari河上游",
+          "confidence": "通识·待核对",
+          "source": "https://www.sejarahmalaysia.com/en/tempat-bernama-melayu"
+        },
+        {
+          "w": "日莱山",
+          "cn": "日莱山",
+          "meaning": "gunung（山，南岛底层词）+Jerai（专名，词源不确定）；古代马来半岛北部重要地标",
+          "confidence": "通识·待核对",
+          "source": "https://portal.kincaimedia.net/search?q=gunung"
+        },
+        {
+          "w": "吉隆坡",
+          "cn": "吉隆坡",
+          "meaning": "kuala（河口，南岛底层词）+lumpur（泥/淤泥），意为\"泥泞的河口\"；为巴生河与鹅麦河交汇处",
+          "confidence": "通识·待核对",
+          "source": "https://jeffrockers.wordpress.com/category/melayu-2/"
+        },
+        {
+          "w": "槟榔屿",
+          "cn": "槟榔屿",
+          "meaning": "pulau（岛）+pinang（槟榔树），\"槟榔树之岛\"；pinang为南岛底层词",
+          "confidence": "通识·待核对",
+          "source": "https://jeffrockers.wordpress.com/category/melayu-2/"
+        },
+        {
+          "w": "占米都浪湾",
+          "cn": "占米都浪湾",
+          "meaning": "teluk（湾）+cempedak（一种热带果树，Artocarpus integer）；以果树名命名海湾",
+          "confidence": "通识·待核对",
+          "source": "https://jeffrockers.wordpress.com/category/melayu-2/"
+        },
+        {
+          "w": "马来亚",
+          "cn": "马来亚",
+          "meaning": "tanah（土地）+Melayu（马来人），\"马来人的土地\"；为马来半岛的自称地理名",
+          "confidence": "通识·待核对",
+          "source": "https://en.wivipedia.org/wiki/Malay_people"
+        }
+      ]
+    },
+    "stateName": {
+      "confidence": "通识·待核对",
+      "source": "第12章 马来（MY） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "室利佛逝",
+          "cn": "室利佛逝",
+          "meaning": "梵语复合：Śrī（吉祥、光辉、富饶）+ vijaya（胜利、卓越），意为\"光辉的胜利\"；宋代中国史籍音译\"三佛齐\"",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Srivijaya"
+        },
+        {
+          "w": "马来尤王国",
+          "cn": "马来尤王国",
+          "meaning": "以苏门答腊Batang Hari河上游支流Sungai Melayu为名；一说源自爪哇语melayu/mlayu\"急速奔流\"（形容河水）；后演变为族称\"马来\"",
+          "confidence": "通识·待核对",
+          "source": "https://www.sejarahmalaysia.com/en/tempat-bernama-melayu"
+        },
+        {
+          "w": "新加坡拉王国",
+          "cn": "新加坡拉王国",
+          "meaning": "梵语复合：siṃha（狮子）+ pura（城），意为\"狮子城\"；传说Palembang王子Sang Nila Utama在Temasek（淡马锡）见一异兽，误认作狮子，遂改名；【民间传说层】狮子在马来半岛实际无分布，传说成分浓厚",
+          "confidence": "通识·待核对",
+          "source": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=7dc04ff9-f9fb-44ba-867e-8b714f87b324"
+        }
+      ]
+    },
+    "deityName": {
+      "confidence": "通识·待核对",
+      "source": "第12章 马来（MY） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "安拉",
+          "cn": "安拉",
+          "meaning": "阿拉伯语الله（al-\"定冠词\"+ilah\"神\"），伊斯兰唯一神；取代前伊斯兰期所有神名",
+          "confidence": "通识·待核对",
+          "source": "https://en-academic.com/dic.nsf/enwiki/11682291"
+        },
+        {
+          "w": "室利女",
+          "cn": "室利女",
+          "meaning": "Dewi（梵语devi\"女神\"）+Sri（梵语\"吉祥/丰饶\"）；源自印度Lakshmi，在爪哇-马来世界演变为水稻与丰饶女神",
+          "confidence": "通识·待核对",
+          "source": "https://newikis.com/en/Malays_(ethnic_group)"
+        },
+        {
+          "w": "湿婆",
+          "cn": "湿婆",
+          "meaning": "梵语Śiva\"吉祥者\"；室利佛逝碑铭中可见\"devaraja\"（神王）崇拜，将统治者与湿婆/佛陀合一",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Srivijaya"
+        },
+        {
+          "w": "庞蒂亚娜",
+          "cn": "庞蒂亚娜",
+          "meaning": "马来语perempuan（女人）+mati（死）+beranak（生产）缩略而成，意为\"产难而死之女\"；后成为地名（坤甸市Pontianak，西加里曼丹首府）",
+          "confidence": "通识·待核对",
+          "source": "https://www.crazyalchemist.com/bestiary/pontianak/"
+        },
+        {
+          "w": "飞头女鬼",
+          "cn": "飞头女鬼",
+          "meaning": "马来语penanggal（\"脱离者\"，源自tanggal\"脱离/摘下\"）；指头部离体、带肠胃飞行的女鬼",
+          "confidence": "通识·待核对",
+          "source": "https://oldfolklore.com/penanggalan-pontianak-the-disembodied-head-with-entrails/"
+        },
+        {
+          "w": "汉都",
+          "cn": "汉都",
+          "meaning": "马来语hantu\"鬼/精灵\"，为前伊斯兰本土泛灵论残留；与伊斯兰一神教并存于民间",
+          "confidence": "通识·待核对",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Kuntilanak"
+        }
+      ]
+    },
+    "title": {
+      "confidence": "通识·待核对",
+      "source": "第12章 马来（MY） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "苏丹",
+          "cn": "苏丹",
+          "meaning": "阿拉伯语سلطان（sulṭān\"权威/统治者\"），伊斯兰君主称号；取代前伊斯兰期devaraja",
+          "confidence": "通识·待核对",
+          "source": "https://vectree.io/c/malacca-sultanate"
+        },
+        {
+          "w": "首相",
+          "cn": "首相",
+          "meaning": "马来语bendahara（词源或与梵语bhandara\"库藏\"相关），首席大臣，苏丹之下最高行政官，Tun Perak为最著名者",
+          "confidence": "通识·待核对",
+          "source": "https://www.studocu.com/my/document/multimedia-university/malaysian-legal-history/mlh-chapter-1-melaka-and-aborigines/14036245"
+        },
+        {
+          "w": "治安长官",
+          "cn": "治安长官",
+          "meaning": "马来语temenggung（词源不确定），掌首都治安、警察与司法",
+          "confidence": "通识·待核对",
+          "source": "https://vectree.io/c/malacca-sultanate"
+        },
+        {
+          "w": "海军提督",
+          "cn": "海军提督",
+          "meaning": "源自梵语lakshmana（\"吉祥标志\"，亦为《罗摩衍那》罗摩之弟名），马来化为海军最高指挥官；Hang Tuah曾任此职",
+          "confidence": "通识·待核对",
+          "source": "https://vectree.io/c/malacca-sultanate"
+        },
+        {
+          "w": "哈吉",
+          "cn": "哈吉",
+          "meaning": "阿拉伯语حاج（ḥājj\"朝觐过麦加者\"），为完成朝觐功课者的荣誉称号，置于人名前",
+          "confidence": "通识·待核对",
+          "source": "https://genname.io/gen/malay-names"
+        },
+        {
+          "w": "拉惹",
+          "cn": "拉惹",
+          "meaning": "梵语rāja\"王\"，前伊斯兰期马来统治者称号；伊斯兰期后用于王室成员（Tengku/Raja）",
+          "confidence": "通识·待核对",
+          "source": "https://mynewskini.wordpress.com/2017/09/19/nama-panggilan-gelaran-pangkat-nama-nama-keturunan-2/"
+        }
+      ]
+    },
+    "placeStem": {
+      "confidence": "推测",
+      "source": "第12章 马来（MY） 地名译名切分",
+      "entries": [
+        {
+          "w": "马六",
+          "cn": "马六",
+          "meaning": "见MY·PT-03；传说源自pokok melaka树（余甘子树），另说阿拉伯语malakat；【民间传说层】",
+          "confidence": "推测",
+          "source": "https://wiki.tahlwyn.zone/content/wikipedia_en_top_maxi_2026-03/Malacca"
+        },
+        {
+          "w": "苏门",
+          "cn": "苏门",
+          "meaning": "梵语samudra（海）+bhumi（地），即Sumatrabhumi\"海洋之地\"；最早见于1017年室利佛逝王遣使中国所具名号\"Haji Sumatrabhumi\"；古称Suwarnadvipa\"金岛\"、Suwarnabhumi\"金地\"",
+          "confidence": "推测",
+          "source": "https://kaikki.org/dictionary/English/meaning/S/Su/Sumatra.html"
+        },
+        {
+          "w": "答腊",
+          "cn": "答腊",
+          "meaning": "梵语samudra（海）+bhumi（地），即Sumatrabhumi\"海洋之地\"；最早见于1017年室利佛逝王遣使中国所具名号\"Haji Sumatrabhumi\"；古称Suwarnadvipa\"金岛\"、Suwarnabhumi\"金地\"",
+          "confidence": "推测",
+          "source": "https://kaikki.org/dictionary/English/meaning/S/Su/Sumatra.html"
+        },
+        {
+          "w": "新加",
+          "cn": "新加",
+          "meaning": "梵语siṃha（狮）+pura（城），\"狮子城\"；原名Temasek（淡马锡，马来语\"海镇\"，tasek湖/海）；传说层见MY·PT-04",
+          "confidence": "推测",
+          "source": "https://minka-sdg.org/places/wikipedia/Singapore"
+        },
+        {
+          "w": "马来",
+          "cn": "马来",
+          "meaning": "sungai（河，南岛底层词）+Melayu（河名，后为族称来源）；位于Batang Hari河上游",
+          "confidence": "推测",
+          "source": "https://www.sejarahmalaysia.com/en/tempat-bernama-melayu"
+        },
+        {
+          "w": "日莱",
+          "cn": "日莱",
+          "meaning": "gunung（山，南岛底层词）+Jerai（专名，词源不确定）；古代马来半岛北部重要地标",
+          "confidence": "推测",
+          "source": "https://portal.kincaimedia.net/search?q=gunung"
+        },
+        {
+          "w": "吉隆",
+          "cn": "吉隆",
+          "meaning": "kuala（河口，南岛底层词）+lumpur（泥/淤泥），意为\"泥泞的河口\"；为巴生河与鹅麦河交汇处",
+          "confidence": "推测",
+          "source": "https://jeffrockers.wordpress.com/category/melayu-2/"
+        },
+        {
+          "w": "槟榔",
+          "cn": "槟榔",
+          "meaning": "pulau（岛）+pinang（槟榔树），\"槟榔树之岛\"；pinang为南岛底层词",
+          "confidence": "推测",
+          "source": "https://jeffrockers.wordpress.com/category/melayu-2/"
+        },
+        {
+          "w": "占米",
+          "cn": "占米",
+          "meaning": "teluk（湾）+cempedak（一种热带果树，Artocarpus integer）；以果树名命名海湾",
+          "confidence": "推测",
+          "source": "https://jeffrockers.wordpress.com/category/melayu-2/"
+        },
+        {
+          "w": "都浪",
+          "cn": "都浪",
+          "meaning": "teluk（湾）+cempedak（一种热带果树，Artocarpus integer）；以果树名命名海湾",
+          "confidence": "推测",
+          "source": "https://jeffrockers.wordpress.com/category/melayu-2/"
+        },
+        {
+          "w": "城",
+          "cn": "城",
+          "meaning": "kota / pura 城冠字——梵语 pura（梵语层）",
+          "confidence": "史实",
+          "source": "第12章 MY·PT-04 Siṃhapura；Wilkinson kota 条"
+        },
+        {
+          "w": "寨",
+          "cn": "寨",
+          "meaning": "kubu / kota 栅寨冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson kubu 条；河栅"
+        },
+        {
+          "w": "塔",
+          "cn": "塔",
+          "meaning": "candi 塔—寺冠字——爪哇—室利佛逝佛寺遗址（梵语 caitya 借入）",
+          "confidence": "史实",
+          "source": "Museum Nasional Indonesia《Kota Kapur 碑铭》candi 条"
+        },
+        {
+          "w": "井",
+          "cn": "井",
+          "meaning": "telaga 泉井冠字——Telaga Batu 碑铭出土地（南岛底层）",
+          "confidence": "史实",
+          "source": "Telaga Batu 碑铭（约686）；第12章 §12.1"
+        },
+        {
+          "w": "洞",
+          "cn": "洞",
+          "meaning": "gua 洞冠字——圣洞—古洞遗址（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson gua 条；马来半岛岩居遗址"
+        },
+        {
+          "w": "石",
+          "cn": "石",
+          "meaning": "batu 石冠字——batu 碑—巨石（南岛底层）",
+          "confidence": "史实",
+          "source": "Kota Kapur / Telaga Batu 碑；Wilkinson batu 条"
+        },
+        {
+          "w": "礁",
+          "cn": "礁",
+          "meaning": "karang 礁冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson karang 条；南海礁"
+        },
+        {
+          "w": "滩",
+          "cn": "滩",
+          "meaning": "pasir 沙滩冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson pasir 条"
+        },
+        {
+          "w": "泥",
+          "cn": "泥",
+          "meaning": "lumpur 泥冠字——Kuala Lumpur 泥河口（南岛底层）",
+          "confidence": "史实",
+          "source": "第12章 MY·PL-06 Kuala Lumpur"
+        },
+        {
+          "w": "林",
+          "cn": "林",
+          "meaning": "hutan 雨林冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson hutan 条"
+        },
+        {
+          "w": "田",
+          "cn": "田",
+          "meaning": "sawah 稻田冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson sawah 条；水稻女神 Dewi Sri"
+        },
+        {
+          "w": "园",
+          "cn": "园",
+          "meaning": "kebun 园冠字——胡椒园—椰园（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson kebun 条"
+        },
+        {
+          "w": "场",
+          "cn": "场",
+          "meaning": "padang 广场—校场冠字（波斯 padang 借入？南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson padang 条；Merdeka 广场"
+        },
+        {
+          "w": "路",
+          "cn": "路",
+          "meaning": "jalan 路冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson jalan 条"
+        },
+        {
+          "w": "丘",
+          "cn": "丘",
+          "meaning": "bukit 小丘冠字——Bukit Broga / Bukit Merah（南岛底层）",
+          "confidence": "史实",
+          "source": "therakyatpost《Bukit Broga Orang Bunian》；Wilkinson bukit 条"
+        },
+        {
+          "w": "谷",
+          "cn": "谷",
+          "meaning": "lembah 河谷冠字——Lembah Klang / Lembah Bujang（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson lembah 条；吉打 Lembah Bujang 遗址"
+        },
+        {
+          "w": "湖",
+          "cn": "湖",
+          "meaning": "tasik 湖泊冠字——Tasik Chini 圣湖（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson tasik 条；Tasik Chini 民间传说"
+        },
+        {
+          "w": "泽",
+          "cn": "泽",
+          "meaning": "paya 沼泽冠字——Paya Indah / 雪兰莪湿地（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson paya 条"
+        },
+        {
+          "w": "泉",
+          "cn": "泉",
+          "meaning": "pancur / air terjun 泉瀑冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson pancur 条；马来半岛瀑布圣所"
+        },
+        {
+          "w": "矶",
+          "cn": "矶",
+          "meaning": "batuan 礁石冠字——南中国海礁（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson batuan 条"
+        },
+        {
+          "w": "桥",
+          "cn": "桥",
+          "meaning": "jambatan 桥冠字（印度—马来词 setu 借入）",
+          "confidence": "推测",
+          "source": "资料不足，不补"
+        }
+      ]
+    },
+    "stateStem": {
+      "confidence": "推测",
+      "source": "第12章 马来（MY） 国号译名切分",
+      "entries": [
+        {
+          "w": "室利",
+          "cn": "室利",
+          "meaning": "梵语复合：Śrī（吉祥、光辉、富饶）+ vijaya（胜利、卓越），意为\"光辉的胜利\"；宋代中国史籍音译\"三佛齐\"",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Srivijaya"
+        },
+        {
+          "w": "佛逝",
+          "cn": "佛逝",
+          "meaning": "梵语复合：Śrī（吉祥、光辉、富饶）+ vijaya（胜利、卓越），意为\"光辉的胜利\"；宋代中国史籍音译\"三佛齐\"",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Srivijaya"
+        },
+        {
+          "w": "马来",
+          "cn": "马来",
+          "meaning": "以苏门答腊Batang Hari河上游支流Sungai Melayu为名；一说源自爪哇语melayu/mlayu\"急速奔流\"（形容河水）；后演变为族称\"马来\"",
+          "confidence": "推测",
+          "source": "https://www.sejarahmalaysia.com/en/tempat-bernama-melayu"
+        },
+        {
+          "w": "新加",
+          "cn": "新加",
+          "meaning": "梵语复合：siṃha（狮子）+ pura（城），意为\"狮子城\"；传说Palembang王子Sang Nila Utama在Temasek（淡马锡）见一异兽，误认作狮子，遂改名；【民间传说层】狮子在马来半岛实际无分布，传说成分浓厚",
+          "confidence": "推测",
+          "source": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=7dc04ff9-f9fb-44ba-867e-8b714f87b324"
+        },
+        {
+          "w": "坡拉",
+          "cn": "坡拉",
+          "meaning": "梵语复合：siṃha（狮子）+ pura（城），意为\"狮子城\"；传说Palembang王子Sang Nila Utama在Temasek（淡马锡）见一异兽，误认作狮子，遂改名；【民间传说层】狮子在马来半岛实际无分布，传说成分浓厚",
+          "confidence": "推测",
+          "source": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=7dc04ff9-f9fb-44ba-867e-8b714f87b324"
+        }
+      ]
+    },
+    "deityStem": {
+      "confidence": "推测",
+      "source": "第12章 马来（MY） 神名译名切分",
+      "entries": [
+        {
+          "w": "安拉",
+          "cn": "安拉",
+          "meaning": "阿拉伯语الله（al-\"定冠词\"+ilah\"神\"），伊斯兰唯一神；取代前伊斯兰期所有神名",
+          "confidence": "推测",
+          "source": "https://en-academic.com/dic.nsf/enwiki/11682291"
+        },
+        {
+          "w": "室利",
+          "cn": "室利",
+          "meaning": "Dewi（梵语devi\"女神\"）+Sri（梵语\"吉祥/丰饶\"）；源自印度Lakshmi，在爪哇-马来世界演变为水稻与丰饶女神",
+          "confidence": "推测",
+          "source": "https://newikis.com/en/Malays_(ethnic_group)"
+        },
+        {
+          "w": "湿婆",
+          "cn": "湿婆",
+          "meaning": "梵语Śiva\"吉祥者\"；室利佛逝碑铭中可见\"devaraja\"（神王）崇拜，将统治者与湿婆/佛陀合一",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Srivijaya"
+        },
+        {
+          "w": "庞蒂",
+          "cn": "庞蒂",
+          "meaning": "马来语perempuan（女人）+mati（死）+beranak（生产）缩略而成，意为\"产难而死之女\"；后成为地名（坤甸市Pontianak，西加里曼丹首府）",
+          "confidence": "推测",
+          "source": "https://www.crazyalchemist.com/bestiary/pontianak/"
+        },
+        {
+          "w": "亚娜",
+          "cn": "亚娜",
+          "meaning": "马来语perempuan（女人）+mati（死）+beranak（生产）缩略而成，意为\"产难而死之女\"；后成为地名（坤甸市Pontianak，西加里曼丹首府）",
+          "confidence": "推测",
+          "source": "https://www.crazyalchemist.com/bestiary/pontianak/"
+        },
+        {
+          "w": "飞头",
+          "cn": "飞头",
+          "meaning": "马来语penanggal（\"脱离者\"，源自tanggal\"脱离/摘下\"）；指头部离体、带肠胃飞行的女鬼",
+          "confidence": "推测",
+          "source": "https://oldfolklore.com/penanggalan-pontianak-the-disembodied-head-with-entrails/"
+        },
+        {
+          "w": "女鬼",
+          "cn": "女鬼",
+          "meaning": "马来语penanggal（\"脱离者\"，源自tanggal\"脱离/摘下\"）；指头部离体、带肠胃飞行的女鬼",
+          "confidence": "推测",
+          "source": "https://oldfolklore.com/penanggalan-pontianak-the-disembodied-head-with-entrails/"
+        },
+        {
+          "w": "汉都",
+          "cn": "汉都",
+          "meaning": "马来语hantu\"鬼/精灵\"，为前伊斯兰本土泛灵论残留；与伊斯兰一神教并存于民间",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Kuntilanak"
+        }
+      ]
+    },
+    "nameChar": {
+      "confidence": "推测",
+      "source": "第12章 马来（MY） 译名用字重组",
+      "entries": [
+        {
+          "w": "拜",
+          "cn": "拜",
+          "meaning": "\"Parameswara\"为梵语\"最高主宰\"（parama最高+Isvara主），印度教-佛教王号遗存；皈依伊斯兰教后改用阿拉伯/波斯式称号\"Sultan Iskandar Shah\"（Iskandar即亚历山大大帝波斯式名号，Shah波斯语\"君王\"）",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Malacca_Sultanate"
+        },
+        {
+          "w": "里",
+          "cn": "里",
+          "meaning": "\"Parameswara\"为梵语\"最高主宰\"（parama最高+Isvara主），印度教-佛教王号遗存；皈依伊斯兰教后改用阿拉伯/波斯式称号\"Sultan Iskandar Shah\"（Iskandar即亚历山大大帝波斯式名号，Shah波斯语\"君王\"）",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Malacca_Sultanate"
+        },
+        {
+          "w": "米",
+          "cn": "米",
+          "meaning": "\"Parameswara\"为梵语\"最高主宰\"（parama最高+Isvara主），印度教-佛教王号遗存；皈依伊斯兰教后改用阿拉伯/波斯式称号\"Sultan Iskandar Shah\"（Iskandar即亚历山大大帝波斯式名号，Shah波斯语\"君王\"）",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Malacca_Sultanate"
+        },
+        {
+          "w": "苏",
+          "cn": "苏",
+          "meaning": "\"Parameswara\"为梵语\"最高主宰\"（parama最高+Isvara主），印度教-佛教王号遗存；皈依伊斯兰教后改用阿拉伯/波斯式称号\"Sultan Iskandar Shah\"（Iskandar即亚历山大大帝波斯式名号，Shah波斯语\"君王\"）",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Malacca_Sultanate"
+        },
+        {
+          "w": "拉",
+          "cn": "拉",
+          "meaning": "\"Parameswara\"为梵语\"最高主宰\"（parama最高+Isvara主），印度教-佛教王号遗存；皈依伊斯兰教后改用阿拉伯/波斯式称号\"Sultan Iskandar Shah\"（Iskandar即亚历山大大帝波斯式名号，Shah波斯语\"君王\"）",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Malacca_Sultanate"
+        },
+        {
+          "w": "汉",
+          "cn": "汉",
+          "meaning": "\"Hang-\"为马来半岛对出身民间的武士/英雄的尊称前缀（词源不确定，或与南岛底层语相关）；\"Tuah\"意为\"运气/福分\"；历史真实性有争议，部分学者认为其为《马来纪年》传奇人物",
+          "confidence": "推测",
+          "source": "https://pemilu.kompas.com/read/2019/03/12/21281801/biografi-tokoh-dunia-hang-tuah-pahlawan-dan-laksamana-malaka"
+        },
+        {
+          "w": "都",
+          "cn": "都",
+          "meaning": "\"Hang-\"为马来半岛对出身民间的武士/英雄的尊称前缀（词源不确定，或与南岛底层语相关）；\"Tuah\"意为\"运气/福分\"；历史真实性有争议，部分学者认为其为《马来纪年》传奇人物",
+          "confidence": "推测",
+          "source": "https://pemilu.kompas.com/read/2019/03/12/21281801/biografi-tokoh-dunia-hang-tuah-pahlawan-dan-laksamana-malaka"
+        },
+        {
+          "w": "亚",
+          "cn": "亚",
+          "meaning": "\"Hang-\"为马来半岛对出身民间的武士/英雄的尊称前缀（词源不确定，或与南岛底层语相关）；\"Tuah\"意为\"运气/福分\"；历史真实性有争议，部分学者认为其为《马来纪年》传奇人物",
+          "confidence": "推测",
+          "source": "https://pemilu.kompas.com/read/2019/03/12/21281801/biografi-tokoh-dunia-hang-tuah-pahlawan-dan-laksamana-malaka"
+        },
+        {
+          "w": "惹",
+          "cn": "惹",
+          "meaning": "\"Hang-\"尊称；\"Jebat\"词源不确定（传说人物名，不见于碑铭）；为Hang Tuah传说中五位结义兄弟之一",
+          "confidence": "推测",
+          "source": "https://icaption.perzim.gov.my/ms-era-kesultanan-melaka/"
+        },
+        {
+          "w": "拔",
+          "cn": "拔",
+          "meaning": "\"Hang-\"尊称；\"Jebat\"词源不确定（传说人物名，不见于碑铭）；为Hang Tuah传说中五位结义兄弟之一",
+          "confidence": "推测",
+          "source": "https://icaption.perzim.gov.my/ms-era-kesultanan-melaka/"
+        },
+        {
+          "w": "霹",
+          "cn": "霹",
+          "meaning": "\"Tun-\"为高级贵族世袭尊称（起源于苏门答腊Pasai苏丹国贵族称号，后用于马六甲首相家族）；\"Perak\"为霹雳河/霹雳州地名，以地名为名；官拜Bendahara（首相）",
+          "confidence": "推测",
+          "source": "https://www.melaka.gov.my/kerajaan/info-negeri/sejarah"
+        },
+        {
+          "w": "雳",
+          "cn": "雳",
+          "meaning": "\"Tun-\"为高级贵族世袭尊称（起源于苏门答腊Pasai苏丹国贵族称号，后用于马六甲首相家族）；\"Perak\"为霹雳河/霹雳州地名，以地名为名；官拜Bendahara（首相）",
+          "confidence": "推测",
+          "source": "https://www.melaka.gov.my/kerajaan/info-negeri/sejarah"
+        },
+        {
+          "w": "卡",
+          "cn": "卡",
+          "meaning": "\"Hang-\"尊称；\"Kasturi\"源自梵语kastuuri，意为\"麝香\"，香料名入名；传说人物",
+          "confidence": "推测",
+          "source": "https://icaption.perzim.gov.my/ms-era-kesultanan-melaka/"
+        },
+        {
+          "w": "斯",
+          "cn": "斯",
+          "meaning": "\"Hang-\"尊称；\"Kasturi\"源自梵语kastuuri，意为\"麝香\"，香料名入名；传说人物",
+          "confidence": "推测",
+          "source": "https://icaption.perzim.gov.my/ms-era-kesultanan-melaka/"
+        },
+        {
+          "w": "杜",
+          "cn": "杜",
+          "meaning": "\"Hang-\"尊称；\"Kasturi\"源自梵语kastuuri，意为\"麝香\"，香料名入名；传说人物",
+          "confidence": "推测",
+          "source": "https://icaption.perzim.gov.my/ms-era-kesultanan-melaka/"
+        },
+        {
+          "w": "阿",
+          "cn": "阿",
+          "meaning": "\"Tun-\"贵族尊称；\"Ali\"阿拉伯人名（阿里，第四任哈里发名）；伊斯兰化后贵族名普遍改用阿拉伯人名",
+          "confidence": "推测",
+          "source": "https://www.studocu.com/my/document/multimedia-university/malaysian-legal-history/mlh-chapter-1-melaka-and-aborigines/14036245"
+        }
+      ]
+    },
+    "orgChar": {
+      "confidence": "推测",
+      "source": "第12章 马来（MY） 译名用字重组",
+      "entries": [
+        {
+          "w": "苏",
+          "cn": "苏",
+          "meaning": "阿拉伯语سلطان（sulṭān\"权威/统治者\"），伊斯兰君主称号；取代前伊斯兰期devaraja",
+          "confidence": "推测",
+          "source": "https://vectree.io/c/malacca-sultanate"
+        },
+        {
+          "w": "丹",
+          "cn": "丹",
+          "meaning": "阿拉伯语سلطان（sulṭān\"权威/统治者\"），伊斯兰君主称号；取代前伊斯兰期devaraja",
+          "confidence": "推测",
+          "source": "https://vectree.io/c/malacca-sultanate"
+        },
+        {
+          "w": "首",
+          "cn": "首",
+          "meaning": "马来语bendahara（词源或与梵语bhandara\"库藏\"相关），首席大臣，苏丹之下最高行政官，Tun Perak为最著名者",
+          "confidence": "推测",
+          "source": "https://www.studocu.com/my/document/multimedia-university/malaysian-legal-history/mlh-chapter-1-melaka-and-aborigines/14036245"
+        },
+        {
+          "w": "相",
+          "cn": "相",
+          "meaning": "马来语bendahara（词源或与梵语bhandara\"库藏\"相关），首席大臣，苏丹之下最高行政官，Tun Perak为最著名者",
+          "confidence": "推测",
+          "source": "https://www.studocu.com/my/document/multimedia-university/malaysian-legal-history/mlh-chapter-1-melaka-and-aborigines/14036245"
+        },
+        {
+          "w": "治",
+          "cn": "治",
+          "meaning": "马来语temenggung（词源不确定），掌首都治安、警察与司法",
+          "confidence": "推测",
+          "source": "https://vectree.io/c/malacca-sultanate"
+        },
+        {
+          "w": "安",
+          "cn": "安",
+          "meaning": "马来语temenggung（词源不确定），掌首都治安、警察与司法",
+          "confidence": "推测",
+          "source": "https://vectree.io/c/malacca-sultanate"
+        },
+        {
+          "w": "长",
+          "cn": "长",
+          "meaning": "马来语temenggung（词源不确定），掌首都治安、警察与司法",
+          "confidence": "推测",
+          "source": "https://vectree.io/c/malacca-sultanate"
+        },
+        {
+          "w": "官",
+          "cn": "官",
+          "meaning": "马来语temenggung（词源不确定），掌首都治安、警察与司法",
+          "confidence": "推测",
+          "source": "https://vectree.io/c/malacca-sultanate"
+        },
+        {
+          "w": "海",
+          "cn": "海",
+          "meaning": "源自梵语lakshmana（\"吉祥标志\"，亦为《罗摩衍那》罗摩之弟名），马来化为海军最高指挥官；Hang Tuah曾任此职",
+          "confidence": "推测",
+          "source": "https://vectree.io/c/malacca-sultanate"
+        },
+        {
+          "w": "军",
+          "cn": "军",
+          "meaning": "源自梵语lakshmana（\"吉祥标志\"，亦为《罗摩衍那》罗摩之弟名），马来化为海军最高指挥官；Hang Tuah曾任此职",
+          "confidence": "推测",
+          "source": "https://vectree.io/c/malacca-sultanate"
+        },
+        {
+          "w": "提",
+          "cn": "提",
+          "meaning": "源自梵语lakshmana（\"吉祥标志\"，亦为《罗摩衍那》罗摩之弟名），马来化为海军最高指挥官；Hang Tuah曾任此职",
+          "confidence": "推测",
+          "source": "https://vectree.io/c/malacca-sultanate"
+        },
+        {
+          "w": "督",
+          "cn": "督",
+          "meaning": "源自梵语lakshmana（\"吉祥标志\"，亦为《罗摩衍那》罗摩之弟名），马来化为海军最高指挥官；Hang Tuah曾任此职",
+          "confidence": "推测",
+          "source": "https://vectree.io/c/malacca-sultanate"
+        },
+        {
+          "w": "哈",
+          "cn": "哈",
+          "meaning": "阿拉伯语حاج（ḥājj\"朝觐过麦加者\"），为完成朝觐功课者的荣誉称号，置于人名前",
+          "confidence": "推测",
+          "source": "https://genname.io/gen/malay-names"
+        },
+        {
+          "w": "吉",
+          "cn": "吉",
+          "meaning": "阿拉伯语حاج（ḥājj\"朝觐过麦加者\"），为完成朝觐功课者的荣誉称号，置于人名前",
+          "confidence": "推测",
+          "source": "https://genname.io/gen/malay-names"
+        },
+        {
+          "w": "拉",
+          "cn": "拉",
+          "meaning": "梵语rāja\"王\"，前伊斯兰期马来统治者称号；伊斯兰期后用于王室成员（Tengku/Raja）",
+          "confidence": "推测",
+          "source": "https://mynewskini.wordpress.com/2017/09/19/nama-panggilan-gelaran-pangkat-nama-nama-keturunan-2/"
+        },
+        {
+          "w": "惹",
+          "cn": "惹",
+          "meaning": "梵语rāja\"王\"，前伊斯兰期马来统治者称号；伊斯兰期后用于王室成员（Tengku/Raja）",
+          "confidence": "推测",
+          "source": "https://mynewskini.wordpress.com/2017/09/19/nama-panggilan-gelaran-pangkat-nama-nama-keturunan-2/"
+        },
+        {
+          "w": "室利",
+          "cn": "室利",
+          "meaning": "梵语 Śrī\"吉祥/光辉\"，王室、寺院、王号冠字（梵语层）",
+          "confidence": "史实",
+          "source": "Kedukan Bukit / Talang Tuo 碑铭（683—686），见第12章 MY·PN-01、MY·RT-04"
+        },
+        {
+          "w": "苏丹",
+          "cn": "苏丹",
+          "meaning": "阿拉伯语 Sulṭān\"权威/君主\"，苏丹国、王廷组织冠字（阿拉伯层）",
+          "confidence": "史实",
+          "source": "第12章 MY·MG-07；《马来纪年》Sejarah Melayu 满剌加朝廷条"
+        },
+        {
+          "w": "拉惹",
+          "cn": "拉惹",
+          "meaning": "梵语 rāja\"王\"，前伊斯兰期王号与王室组织冠字（梵语层）",
+          "confidence": "史实",
+          "source": "第12章 MY·MG-12"
+        },
+        {
+          "w": "盘陀",
+          "cn": "盘陀诃罗",
+          "meaning": "马来语 Bendahara\"库藏—首相\"，首席大臣府冠字（南岛—梵语混合层）",
+          "confidence": "史实",
+          "source": "第12章 MY·MG-08；《马来纪年》Tun Perak 条"
+        },
+        {
+          "w": "天猛",
+          "cn": "天猛公",
+          "meaning": "马来语 Temenggung\"治安长官\"，王城警署冠字（南岛底层，词源未确）",
+          "confidence": "史实",
+          "source": "第12章 MY·MG-09"
+        },
+        {
+          "w": "海都",
+          "cn": "海都",
+          "meaning": "梵语 lakshmana 马来化为 Laksamana\"海军提督\"，水师衙署冠字（梵语层）",
+          "confidence": "史实",
+          "source": "第12章 MY·MG-10；Hang Tuah 任 Laksamana 传说"
+        },
+        {
+          "w": "港长",
+          "cn": "港长",
+          "meaning": "波斯语 shahbandar\"港务长\"，番坊港务署冠字（波斯—阿拉伯层）",
+          "confidence": "史实",
+          "source": "第12章 §12.6；《岛夷志略》\"EG-咯嘶\"等番长记载"
+        },
+        {
+          "w": "僧伽",
+          "cn": "僧伽",
+          "meaning": "梵语 sangha\"僧团\"，室利佛逝佛教僧团冠字（梵语层）",
+          "confidence": "史实",
+          "source": "义净《南海寄归内法传》室利佛逝僧坊记载；Kedukan Bukit 碑佛教用语"
+        },
+        {
+          "w": "海人",
+          "cn": "奥朗劳特",
+          "meaning": "马来语 Orang Laut\"海人\"，海峡游牧水师/王室海上同盟冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "新加坡国家图书馆 NLB《Orang Laut》条目；《马来纪年》Parameswara 携三十 Celates 来奔"
+        },
+        {
+          "w": "拉姜",
+          "cn": "拉姜",
+          "meaning": "马来语 lanun\"海盗/劫掠者\"，海上劫掠集团冠字（南岛底层，词源或来自伊班语 lanun）",
+          "confidence": "史实",
+          "source": "Facts and Details《Orang Laut—Sea Nomads》；Atlantis Press《Orang Laut and Palembang》论文"
+        },
+        {
+          "w": "武吉",
+          "cn": "武吉斯",
+          "meaning": "Bugis（布吉人），南苏拉威西航海—商帮族群冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "《马来纪年》柔佛—廖内朝布吉人辅政条；Andaya《The Heritage of Arung Palakka》"
+        },
+        {
+          "w": "爪哇",
+          "cn": "爪哇",
+          "meaning": "Jawa，爪哇商帮—满者伯夷遗民冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "《岛夷志略》\"重迦罗\"\"爪哇\"条；《马来纪年》爪哇使节条"
+        },
+        {
+          "w": "亚齐",
+          "cn": "亚齐",
+          "meaning": "Aceh，苏门答腊北端伊斯兰商帮冠字（阿拉伯—南岛混合层）",
+          "confidence": "史实",
+          "source": "《马来纪年》亚齐—满剌加战争条；须文那·巴赛苏丹国 MY·PT-07"
+        },
+        {
+          "w": "米南",
+          "cn": "米南加保",
+          "meaning": "Minangkabau，西苏门答腊航海—母系商帮冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wolters《The Fall of Srivijaya》米南贸易网络；Minangkabau merantau 传统"
+        },
+        {
+          "w": "波斯",
+          "cn": "波斯",
+          "meaning": "Parsi/Farsi，波斯—古吉拉特海商番坊冠字（波斯—阿拉伯层）",
+          "confidence": "史实",
+          "source": "《岛夷志略》\"波斯\"条；满剌加番坊 Syahbandar 管辖波斯—阿拉伯商客"
+        },
+        {
+          "w": "阿剌",
+          "cn": "阿剌伯",
+          "meaning": "Arab，阿拉伯朝贡—传教师商团冠字（阿拉伯层）",
+          "confidence": "史实",
+          "source": "《明史·满剌加传》满剌加遣使奉金叶表；《岛夷志略》阿拉伯商"
+        },
+        {
+          "w": "商",
+          "cn": "商",
+          "meaning": "马来语 saudagar\"商人\"，商帮冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "R.J. Wilkinson《A Malay-English Dictionary》saudagar 条"
+        },
+        {
+          "w": "舶",
+          "cn": "舶",
+          "meaning": "南船—海舶，船队冠字；马来语 jong\"戎船\"对音（南岛底层）",
+          "confidence": "史实",
+          "source": "《岛夷志略》\"勾兰\"\"大八丹\"等海舶条；《武经总要》北宋\"南蕃海舶\""
+        },
+        {
+          "w": "朝",
+          "cn": "朝",
+          "meaning": "朝贡使团冠字（汉地文献语境，非马来本土词）",
+          "confidence": "史实",
+          "source": "《明史·满剌加传》满剌加五年一朝；《岛夷志略》汪大渊随舶"
+        },
+        {
+          "w": "御",
+          "cn": "御",
+          "meaning": "王宫御林军冠字（马来语 pengawal istana，南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "《马来纪年》满剌加王宫 pengawal raja 条；宫廷卫卒称 hulubalang"
+        },
+        {
+          "w": "香",
+          "cn": "香",
+          "meaning": "香料商帮冠字——胡椒、苏木、沉香、檀香贸易集团（南岛—阿拉伯混合层）",
+          "confidence": "史实",
+          "source": "《岛夷志略》\"胡椒\"\"檀香\"\"沉香\"诸条；满剌加为香料中转港"
+        },
+        {
+          "w": "锦",
+          "cn": "锦",
+          "meaning": "织金锦 songket 行会冠字（马来 tenun songket，南岛底层）",
+          "confidence": "史实",
+          "source": "Jabatan Warisan Negara《Songket》条目；吉打—吉兰丹王宫织造传统"
+        },
+        {
+          "w": "蜡染",
+          "cn": "蜡染",
+          "meaning": "batik 蜡染行会冠字（爪哇—马来词，南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Muzium Warisan Melayu UPM《Jiwa Batik Keris》展览条目；马来半岛蜡染晚于爪哇"
+        },
+        {
+          "w": "皮影",
+          "cn": "皮影",
+          "meaning": "wayang kulit 戏班冠字（爪哇—泰南传入，南岛—梵语混合层）",
+          "confidence": "史实",
+          "source": "Jabatan Warisan Negara《Wayang Kulit Kelantan》条目"
+        },
+        {
+          "w": "藤",
+          "cn": "藤",
+          "meaning": "藤器—藤甲—藤棍行会冠字（马来 rotan，南岛底层）",
+          "confidence": "史实",
+          "source": "Pitt Rivers Museum 东南亚 rotan 器物条；马来半岛藤编传统"
+        }
+      ]
+    },
+    "orgTail": {
+      "confidence": "推测",
+      "source": "中文组织通名（常见译法）",
+      "entries": [
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "堂",
+          "cn": "堂",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "寺",
+          "cn": "寺",
+          "meaning": "佛教寺院通名，马来语 vihara / wat（梵语—巴利语层）",
+          "confidence": "史实",
+          "source": "义净《南海寄归内法传》室利佛逝\"佛寺\"；爪哇 Candi 遗迹"
+        },
+        {
+          "w": "庙",
+          "cn": "庙",
+          "meaning": "印度教神庙通名，马来语 kuil / pura（梵语层）",
+          "confidence": "史实",
+          "source": "第12章 MY·MG-03；室利佛逝—夏连特拉期印度教神庙"
+        },
+        {
+          "w": "僧团",
+          "cn": "僧团",
+          "meaning": "梵语 sangha，佛教僧伽通名（梵语层）",
+          "confidence": "史实",
+          "source": "义净《南海寄归内法传》室利佛逝僧伽；Kedukan Bukit 碑"
+        },
+        {
+          "w": "国",
+          "cn": "国",
+          "meaning": "梵语 nagara / 阿拉伯语 kesultanan，王国—苏丹国通名",
+          "confidence": "史实",
+          "source": "第12章 MY·PT-01 Śrīvijaya、MY·PT-03 Kesultanan Melaka"
+        },
+        {
+          "w": "宫",
+          "cn": "宫",
+          "meaning": "马来语 istana\"王宫\"通名（波斯—阿拉伯 istan 借入）",
+          "confidence": "史实",
+          "source": "《马来纪年》满剌加 istana 条；Muzium Negara 王宫复原"
+        },
+        {
+          "w": "府",
+          "cn": "府",
+          "meaning": "大臣府通名，马来语 rumah bendahara 类（南岛底层）",
+          "confidence": "史实",
+          "source": "《马来纪年》Bendahara / Temenggung 各府第条"
+        },
+        {
+          "w": "署",
+          "cn": "署",
+          "meaning": "港务—官署通名，马来语 pejabat（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Syahbandar 港署条；第12章 §12.6"
+        },
+        {
+          "w": "军",
+          "cn": "军",
+          "meaning": "王师—陆军通名，马来语 tentera（梵语antara 影响，南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "《马来纪年》满剌加兵籍条；tentera 见 Wilkinson 词典"
+        },
+        {
+          "w": "卫",
+          "cn": "卫",
+          "meaning": "宫廷卫队通名，马来语 pengawal / hulubalang（南岛底层）",
+          "confidence": "史实",
+          "source": "《马来纪年》Hang Tuah 为 hulubalang raja 条"
+        },
+        {
+          "w": "寨",
+          "cn": "寨",
+          "meaning": "水寨—栅寨通名，马来语 kota / kubu（南岛底层）",
+          "confidence": "史实",
+          "source": "《岛夷志略》丘陵栅寨记载；满者伯夷 kota 城寨"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "船队—伍队通名，马来语 pasukan（南岛底层）",
+          "confidence": "史实",
+          "source": "《马来纪年》Laksamana 领 pasukan 水师条"
+        },
+        {
+          "w": "舶",
+          "cn": "舶",
+          "meaning": "海舶—船队通名，马来语 jong（南岛底层）",
+          "confidence": "史实",
+          "source": "《岛夷志略》海舶条；宋代\"三佛齐舶\"记载"
+        },
+        {
+          "w": "船",
+          "cn": "船",
+          "meaning": "戎船—古船通名，马来语 perahu / jong（南岛底层）",
+          "confidence": "史实",
+          "source": "马来造船史论文；ijistra《Perkapalan Melayu》kapal jong 条"
+        },
+        {
+          "w": "商",
+          "cn": "商",
+          "meaning": "商帮通名，马来语 saudagar（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson 词典 saudagar 条"
+        },
+        {
+          "w": "帮",
+          "cn": "帮",
+          "meaning": "商帮—同乡会通名（汉地文献语境，马来番坊自称 suku / kaum）",
+          "confidence": "通识·待核对",
+          "source": "《岛夷志略》番商聚居条；满剌加番坊分区"
+        },
+        {
+          "w": "行",
+          "cn": "行",
+          "meaning": "行会通名，马来语 persatuan / guild（近代借词，前近代为 pekan 摊头）",
+          "confidence": "通识·待核对",
+          "source": "Muzium Warisan Melayu UPM 工艺行会条"
+        },
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "结社—戏会通名，马来语 majlis（阿拉伯层）",
+          "confidence": "通识·待核对",
+          "source": "kenduri / majlis 民间集会传统"
+        },
+        {
+          "w": "馆",
+          "cn": "馆",
+          "meaning": "武馆—学馆通名，马来语 perguruan silat（南岛底层）",
+          "confidence": "史实",
+          "source": "UNESCO Pencak Silat 申遗文件 perguruan 条；Jabatan Warisan Negara Silat 条目"
+        },
+        {
+          "w": "派",
+          "cn": "派",
+          "meaning": "武术流派通名，马来语 aliran silat（南岛底层）",
+          "confidence": "史实",
+          "source": "Wikipedia《Silat》aliran / perguruan 条；《List of Silat styles》"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "戏班—使团通名，马来语 kumpulan（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wayang Kulit Kelantan dalang 戏班条"
+        },
+        {
+          "w": "坊",
+          "cn": "坊",
+          "meaning": "作坊—番坊通名，马来语 pekan / kawasan（南岛底层）",
+          "confidence": "史实",
+          "source": "《岛夷志略》番坊条；满剌加番坊分区"
+        },
+        {
+          "w": "村",
+          "cn": "村",
+          "meaning": "村社通名，马来语 kampung（南岛底层）",
+          "confidence": "史实",
+          "source": "第12章 §12.4；马来基本社会单元"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "部落—支族通名，马来语 suku / kaum（南岛底层）",
+          "confidence": "史实",
+          "source": "NLB《Orang Laut》suku 条；Orang Laut 分 suku 组织"
+        },
+        {
+          "w": "支",
+          "cn": "支",
+          "meaning": "族群分支通名，马来语 suku（南岛底层）",
+          "confidence": "史实",
+          "source": "NLB《Orang Laut》suku divisions 条"
+        },
+        {
+          "w": "使",
+          "cn": "使",
+          "meaning": "朝贡使团通名，马来语 utusan（南岛底层）",
+          "confidence": "史实",
+          "source": "《明史·满剌加传》满剌加遣使奉金叶表；《岛夷志略》"
+        }
+      ]
+    },
+    "deityTail": {
+      "confidence": "推测",
+      "source": "中文神号通名（常见译法）",
+      "entries": [
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "尊",
+          "cn": "尊",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "大神",
+          "cn": "大神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        }
+      ]
+    },
+    "stateForm": {
+      "confidence": "通识·待核对",
+      "source": "本章政体表",
+      "entries": [
+        {
+          "w": "王国",
+          "cn": "王国",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        }
+      ]
+    },
+    "itemChar": {
+      "confidence": "通识·待核对",
+      "source": "Jabatan Muzium Malaysia《Keris in the Malay World》pamor 条；Jabatan Warisan Negara《Songket》条目；王宫礼服；MAIS《Tangkal dan Azimat》kemenyan 条；民间仪式用香；Muzium Warisan Melayu UPM《Jiwa Batik Keris》展览；Pitt Rivers Museum rotan 器物条；马来藤盾 perisai rotan；Pitt Rivers Museum sumpitan 条目；Ipoh 箭毒；Wilkinson 词典 baja 条；Wilkinson 词典 besi 条；Keris 锻铁传统；Wilkinson 词典 buluh 条；竹器—吹箭外管；Wilkinson 词典 kapas 条；sarong 纱笼；Wilkinson 词典 kayu arang 条；马来半岛硬木；Wilkinson 词典 kayu 条；kapal jong 木质船；Wilkinson 词典 kulit 条；baju kulit 皮甲；Wilkinson 词典 siput 条；史前贝币；Wilkinson 词典 tanduk 条；keris 柄角雕；Wilkinson 词典 tembaga 条；铜锣 gong 铸造；Wilkinson 词典 tulang 条；keris 柄骨饰；《岛夷志略》\"檀香\"条；印度—马来贸易；《岛夷志略》\"沉香\"条；马来半岛—苏门答腊沉香；《岛夷志略》\"玳瑁\"条；南海贸易品；《岛夷志略》\"珍珠\"条；马鲁古—婆罗洲珠；《岛夷志略》\"胡椒\"条；苏门答腊胡椒贸易；《岛夷志略》\"象牙\"条；室利佛逝象战—象贡；《岛夷志略》\"金\"条；室利佛逝 Suvarnadvipa\"金岛\"；《岛夷志略》\"锡\"条；马六甲为锡贸易港；《岛夷志略》丝货条；满剌加中转中国丝；《岛夷志略》瓷器条；马来半岛窑址出土华瓷；第12章 MY·PT-06；Perak 河产银说",
+      "entries": [
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "马来语 besi，金属材料字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson 词典 besi 条；Keris 锻铁传统"
+        },
+        {
+          "w": "帕莫",
+          "cn": "帕莫",
+          "meaning": "爪哇—马来语 pamor，波纹锻钢层，keris 刃面花纹（南岛底层）",
+          "confidence": "史实",
+          "source": "Jabatan Muzium Malaysia《Keris in the Malay World》pamor 条"
+        },
+        {
+          "w": "钢",
+          "cn": "钢",
+          "meaning": "马来语 baja，钢料字（近代词，前近代以 besi tempa 锻铁称）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson 词典 baja 条"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "马来语 emas，金饰—金器字（南岛底层）",
+          "confidence": "史实",
+          "source": "《岛夷志略》\"金\"条；室利佛逝 Suvarnadvipa\"金岛\""
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "马来语 perak，银料字；霹雳州 Perak 即因银得名（南岛底层）",
+          "confidence": "史实",
+          "source": "第12章 MY·PT-06；Perak 河产银说"
+        },
+        {
+          "w": "铜",
+          "cn": "铜",
+          "meaning": "马来语 tembaga，铜料字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson 词典 tembaga 条；铜锣 gong 铸造"
+        },
+        {
+          "w": "锡",
+          "cn": "锡",
+          "meaning": "马来语 timah，锡料字；马来半岛—邦加锡矿（南岛底层）",
+          "confidence": "史实",
+          "source": "《岛夷志略》\"锡\"条；马六甲为锡贸易港"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "马来语 kayu，木料字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson 词典 kayu 条；kapal jong 木质船"
+        },
+        {
+          "w": "乌木",
+          "cn": "乌木",
+          "meaning": "马来语 kayu arang / eboni，黑硬木字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson 词典 kayu arang 条；马来半岛硬木"
+        },
+        {
+          "w": "沉香",
+          "cn": "沉香",
+          "meaning": "马来语 gaharu，沉香木料字（梵语 agaru 借入）",
+          "confidence": "史实",
+          "source": "《岛夷志略》\"沉香\"条；马来半岛—苏门答腊沉香"
+        },
+        {
+          "w": "檀香",
+          "cn": "檀香",
+          "meaning": "马来语 cendana，檀香木料字（梵语 candana 借入）",
+          "confidence": "史实",
+          "source": "《岛夷志略》\"檀香\"条；印度—马来贸易"
+        },
+        {
+          "w": "藤",
+          "cn": "藤",
+          "meaning": "马来语 rotan，藤料字——盾、棍、甲、编器（南岛底层）",
+          "confidence": "史实",
+          "source": "Pitt Rivers Museum rotan 器物条；马来藤盾 perisai rotan"
+        },
+        {
+          "w": "竹",
+          "cn": "竹",
+          "meaning": "马来语 buluh，竹料字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson 词典 buluh 条；竹器—吹箭外管"
+        },
+        {
+          "w": "骨",
+          "cn": "骨",
+          "meaning": "马来语 tulang，骨料字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson 词典 tulang 条；keris 柄骨饰"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "马来语 tanduk，兽角料字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson 词典 tanduk 条；keris 柄角雕"
+        },
+        {
+          "w": "象牙",
+          "cn": "象牙",
+          "meaning": "马来语 gading，象骨料字（南岛底层）",
+          "confidence": "史实",
+          "source": "《岛夷志略》\"象牙\"条；室利佛逝象战—象贡"
+        },
+        {
+          "w": "贝",
+          "cn": "贝",
+          "meaning": "马来语 tiram / siput，贝料—贝币字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson 词典 siput 条；史前贝币"
+        },
+        {
+          "w": "珠",
+          "cn": "珠",
+          "meaning": "马来语 mutiara，珍珠字（阿拉伯 marjan 影响）",
+          "confidence": "史实",
+          "source": "《岛夷志略》\"珍珠\"条；马鲁古—婆罗洲珠"
+        },
+        {
+          "w": "玳瑁",
+          "cn": "玳瑁",
+          "meaning": "马来语 penyu karah，玳瑁甲字（南岛底层）",
+          "confidence": "史实",
+          "source": "《岛夷志略》\"玳瑁\"条；南海贸易品"
+        },
+        {
+          "w": "皮革",
+          "cn": "皮革",
+          "meaning": "马来语 kulit，皮料字——皮甲、皮盾、鞔鼓（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson 词典 kulit 条；baju kulit 皮甲"
+        },
+        {
+          "w": "锦",
+          "cn": "锦",
+          "meaning": "马来 songket 织金锦料字（南岛底层）",
+          "confidence": "史实",
+          "source": "Jabatan Warisan Negara《Songket》条目；王宫礼服"
+        },
+        {
+          "w": "蜡染",
+          "cn": "蜡染",
+          "meaning": "马来 batik 蜡染布料字（爪哇借入）",
+          "confidence": "通识·待核对",
+          "source": "Muzium Warisan Melayu UPM《Jiwa Batik Keris》展览"
+        },
+        {
+          "w": "丝",
+          "cn": "丝",
+          "meaning": "马来语 sutera，丝料字（波斯—梵语借入）",
+          "confidence": "史实",
+          "source": "《岛夷志略》丝货条；满剌加中转中国丝"
+        },
+        {
+          "w": "棉",
+          "cn": "棉",
+          "meaning": "马来语 kapas，棉料字（梵语 karpasa 借入）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson 词典 kapas 条；sarong 纱笼"
+        },
+        {
+          "w": "瓷",
+          "cn": "瓷",
+          "meaning": "马来语 porselin / belanga，瓷器字（汉地出口，南岛语境）",
+          "confidence": "史实",
+          "source": "《岛夷志略》瓷器条；马来半岛窑址出土华瓷"
+        },
+        {
+          "w": "药",
+          "cn": "药",
+          "meaning": "马来语 racun / ipoh，箭毒—麻药字（南岛底层，Antiaris toxicaria 树汁）",
+          "confidence": "史实",
+          "source": "Pitt Rivers Museum sumpitan 条目；Ipoh 箭毒"
+        },
+        {
+          "w": "香",
+          "cn": "香",
+          "meaning": "马来语 kemenyan 乳香 / dupa，香料字（阿拉伯层）",
+          "confidence": "史实",
+          "source": "MAIS《Tangkal dan Azimat》kemenyan 条；民间仪式用香"
+        },
+        {
+          "w": "胡椒",
+          "cn": "胡椒",
+          "meaning": "马来语 lada hitam，胡椒料字（梵语 marica 借入）",
+          "confidence": "史实",
+          "source": "《岛夷志略》\"胡椒\"条；苏门答腊胡椒贸易"
+        }
+      ]
+    },
+    "itemTail": {
+      "confidence": "通识·待核对",
+      "source": "Artikel Digital《Terabai》（伊班木盾，婆罗洲）；perisai 见 Wilkinson；JKKN《Nobat Diraja Kedah》nafiri / serunai 条；JKKN《Nobat》gendang ibu / gendang anak 条；JKKN《Nobat》gong 条；马来—印度尼西亚青铜锣传统；JKKN《Nobat》吉兰丹附 rebab 条；Jabatan Muzium Malaysia《Keris in the Malay World》；中国驻印尼大使馆《克里斯短剑》条；Jabatan Warisan Negara《Songket》条目；Jabatan Warisan Negara《Wayang Kulit Kelantan》条目；MAIS azimat 佩戴袋条；日常香囊；MAIS《Tangkal dan Azimat》tasbih 条；伊斯兰期民间；MAIS《Tangkal dan Azimat》；Pagan Scholars Library《Malay Poisons》azimat 条；Muzium Negara 武备展；传统马来头盔记载较少；Pitt Rivers Museum sumpitan 条；Smithsonian 藏 Temoq 吹箭；SciSpace《Malay Navigation and Maritime Trade》balance-lug sail 条；The Malay Art Gallery《Badek Bugis》；Working the Flame badik 条；Wilkinson 词典 cap 条；苏丹玺印 cap chop；Wilkinson 词典 kain 条；马来传统衣料；Wilkinson 词典 panah 条；马来战弓；Wilkinson 词典 tempayan 条；马来群岛古代瓮棺；Wilkinson 词典 tepak sirih 条；马来传统漆盒；Wilkinson 词典 tombak / lembing 条；Muzium Negara 武备；Wilkinson 词典 zirah / rantai 条；《马来纪年》苏丹甲胄；Working the Flame《Southeast Asian Swords》karambit 条；形取虎爪；Working the Flame《Southeast Asian Swords》parang 条；ijistra《Perkapalan Melayu》kapal jong 条；《岛夷志略》海舶",
+      "entries": [
+        {
+          "w": "短剑",
+          "cn": "短剑",
+          "meaning": "马来语 keris，马来短剑通名——兵器兼礼器（南岛底层，源自爪哇 ngiris\"刺\"）",
+          "confidence": "史实",
+          "source": "Jabatan Muzium Malaysia《Keris in the Malay World》；中国驻印尼大使馆《克里斯短剑》条"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "马来 parang / golok，开路刀—短刀通名（南岛底层）",
+          "confidence": "史实",
+          "source": "Working the Flame《Southeast Asian Swords》parang 条"
+        },
+        {
+          "w": "短刀",
+          "cn": "短刀",
+          "meaning": "马来 badik，布吉—望加锡短刀通名（南岛底层）",
+          "confidence": "史实",
+          "source": "The Malay Art Gallery《Badek Bugis》；Working the Flame badik 条"
+        },
+        {
+          "w": "爪刀",
+          "cn": "爪刀",
+          "meaning": "马来 karambit，虎爪形回握刀通名（西苏门答腊，南岛底层）",
+          "confidence": "史实",
+          "source": "Working the Flame《Southeast Asian Swords》karambit 条；形取虎爪"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "马来 tombak / lembing，长矛通名（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson 词典 tombak / lembing 条；Muzium Negara 武备"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "马来 panah，弓通名（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson 词典 panah 条；马来战弓"
+        },
+        {
+          "w": "吹箭",
+          "cn": "吹箭",
+          "meaning": "马来 sumpitan / sumpit，吹箭筒通名（婆罗洲—马来半岛，南岛底层）",
+          "confidence": "史实",
+          "source": "Pitt Rivers Museum sumpitan 条；Smithsonian 藏 Temoq 吹箭"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "马来 perisai / terabai（伊班木盾），盾通名（南岛底层）",
+          "confidence": "史实",
+          "source": "Artikel Digital《Terabai》（伊班木盾，婆罗洲）；perisai 见 Wilkinson"
+        },
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "马来 baju zirah / baju rantai，锁子甲通名（波斯 zirah 借入）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson 词典 zirah / rantai 条；《马来纪年》苏丹甲胄"
+        },
+        {
+          "w": "盔",
+          "cn": "盔",
+          "meaning": "马来 topi besi / hem，头盔通名（南岛—波斯混合层）",
+          "confidence": "通识·待核对",
+          "source": "Muzium Negara 武备展；传统马来头盔记载较少"
+        },
+        {
+          "w": "锣",
+          "cn": "锣",
+          "meaning": "马来 gong / tetak，铜锣通名（南岛底层，青铜鼓类）",
+          "confidence": "史实",
+          "source": "JKKN《Nobat》gong 条；马来—印度尼西亚青铜锣传统"
+        },
+        {
+          "w": "鼓",
+          "cn": "鼓",
+          "meaning": "马来 gendang / rebana，鼓通名（南岛底层）",
+          "confidence": "史实",
+          "source": "JKKN《Nobat》gendang ibu / gendang anak 条"
+        },
+        {
+          "w": "号",
+          "cn": "号",
+          "meaning": "马来 nafiri / serunai，皇家铜管—木管号通名（波斯—阿拉伯层）",
+          "confidence": "史实",
+          "source": "JKKN《Nobat Diraja Kedah》nafiri / serunai 条"
+        },
+        {
+          "w": "琴",
+          "cn": "琴",
+          "meaning": "马来 rebab，拉弦琴通名（阿拉伯 rabāb 借入）",
+          "confidence": "史实",
+          "source": "JKKN《Nobat》吉兰丹附 rebab 条"
+        },
+        {
+          "w": "皮影",
+          "cn": "皮影",
+          "meaning": "马来 wayang kulit，皮影戏通名（爪哇—泰南传入，梵语 wayang\"影\"）",
+          "confidence": "史实",
+          "source": "Jabatan Warisan Negara《Wayang Kulit Kelantan》条目"
+        },
+        {
+          "w": "念珠",
+          "cn": "念珠",
+          "meaning": "马来 tasbih，伊斯兰念珠通名（阿拉伯 tasbīḥ 借入）",
+          "confidence": "史实",
+          "source": "MAIS《Tangkal dan Azimat》tasbih 条；伊斯兰期民间"
+        },
+        {
+          "w": "护符",
+          "cn": "护符",
+          "meaning": "马来 azimat / tangkal，护符通名——书写经文或咒物（阿拉伯—南岛混合层）",
+          "confidence": "史实",
+          "source": "MAIS《Tangkal dan Azimat》；Pagan Scholars Library《Malay Poisons》azimat 条"
+        },
+        {
+          "w": "布",
+          "cn": "布",
+          "meaning": "马来 kain，织物通名——纱笼 kain sarong（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson 词典 kain 条；马来传统衣料"
+        },
+        {
+          "w": "锦",
+          "cn": "锦",
+          "meaning": "马来 songket，织金锦通名（南岛底层）",
+          "confidence": "史实",
+          "source": "Jabatan Warisan Negara《Songket》条目"
+        },
+        {
+          "w": "船",
+          "cn": "船",
+          "meaning": "马来 jong / perahu，戎船—帆船通名（南岛底层）",
+          "confidence": "史实",
+          "source": "ijistra《Perkapalan Melayu》kapal jong 条；《岛夷志略》海舶"
+        },
+        {
+          "w": "帆",
+          "cn": "帆",
+          "meaning": "马来 layar，斜平衡帆通名——马来人发明 balance-lug sail（南岛底层）",
+          "confidence": "史实",
+          "source": "SciSpace《Malay Navigation and Maritime Trade》balance-lug sail 条"
+        },
+        {
+          "w": "匣",
+          "cn": "匣",
+          "meaning": "马来 tepak / kotak，妆匣—经匣通名（波斯—南岛混合层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson 词典 tepak sirih 条；马来传统漆盒"
+        },
+        {
+          "w": "瓶",
+          "cn": "瓶",
+          "meaning": "马来 tempayan，瓮瓶通名（南岛底层，古陶瓮）",
+          "confidence": "史实",
+          "source": "Wilkinson 词典 tempayan 条；马来群岛古代瓮棺"
+        },
+        {
+          "w": "袋",
+          "cn": "袋",
+          "meaning": "马来 buah / beg，护符袋通名（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "MAIS azimat 佩戴袋条；日常香囊"
+        },
+        {
+          "w": "印",
+          "cn": "印",
+          "meaning": "马来 meterai / cap，印章—火漆印通名（葡萄牙—马来词 cap）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson 词典 cap 条；苏丹玺印 cap chop"
+        }
+      ]
+    },
+    "weaponChar": {
+      "confidence": "通识·待核对",
+      "source": "Jabatan Muzium Malaysia《Keris Semenanjung》tempa Melaka 条；Jabatan Muzium Malaysia《Keris》luk 条；九波/十一波为王剑；Muzium Negara keris lurus 条目；Muzium Negara keris pusaka 条；马来宗族 pusaka 传统；Muzium Negara pamor 条；克利斯锻钢传统；Muzium Negara pamor 纹样条；Muzium Negara 牙柄 keris 条；Muzium Negara 王室礼器展；keris kerajaan 为苏丹权威象征；Muzium Negara 金柄 keris 条；王室剑；Pitt Rivers Museum sumpitan 条；Ipoh 毒树汁；Pitt Rivers rotan 条；perisai rotan；Smithsonian Temoq blowpipe 条；Pahang 竹吹箭；The Malay Art Gallery《Alameng Bugis》《Badek Bugis》条目；Wilkinson besi 条；keris 锻铁；Wilkinson hitam 条；传统黑铁；Wilkinson kayu 条；warangka 木鞘；Wilkinson perak 条；贵族剑装；Wilkinson tanduk 条；keris hulu 柄材；Working the Flame karambit 条；\"based on a tiger's claws\"；Working the Flame rencong 条；亚齐 16 世纪兵器；《岛夷志略》犀角条；马来半岛犀贡",
+      "entries": [
+        {
+          "w": "波浪",
+          "cn": "波浪",
+          "meaning": "keris luk 波浪刃冠字，luk\"波浪\"（南岛底层，刃身波浪数为等级象征）",
+          "confidence": "史实",
+          "source": "Jabatan Muzium Malaysia《Keris》luk 条；九波/十一波为王剑"
+        },
+        {
+          "w": "直刃",
+          "cn": "直刃",
+          "meaning": "keris lurus 直刃冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Muzium Negara keris lurus 条目"
+        },
+        {
+          "w": "帕莫",
+          "cn": "帕莫",
+          "meaning": "pamor 波纹钢冠字——刃面陨铁花纹（南岛底层）",
+          "confidence": "史实",
+          "source": "Muzium Negara pamor 条；克利斯锻钢传统"
+        },
+        {
+          "w": "马六甲",
+          "cn": "马六甲",
+          "meaning": "tempa Melaka 马六甲锻法冠字——半岛克利斯正宗（南岛底层）",
+          "confidence": "史实",
+          "source": "Jabatan Muzium Malaysia《Keris Semenanjung》tempa Melaka 条"
+        },
+        {
+          "w": "布吉",
+          "cn": "布吉",
+          "meaning": "Bugis 式 badik / alameng 冠字——南苏拉威西形制（南岛底层）",
+          "confidence": "史实",
+          "source": "The Malay Art Gallery《Alameng Bugis》《Badek Bugis》条目"
+        },
+        {
+          "w": "亚齐",
+          "cn": "亚齐",
+          "meaning": "Aceh 式 rencong 冠字——亚齐匕首形制（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Working the Flame rencong 条；亚齐 16 世纪兵器"
+        },
+        {
+          "w": "虎爪",
+          "cn": "虎爪",
+          "meaning": "karambit 冠字——形取 harimau 虎爪（南岛底层）",
+          "confidence": "史实",
+          "source": "Working the Flame karambit 条；\"based on a tiger's claws\""
+        },
+        {
+          "w": "毒",
+          "cn": "毒",
+          "meaning": "racun / ipoh 毒刃冠字——吹箭镞涂箭毒（南岛底层）",
+          "confidence": "史实",
+          "source": "Pitt Rivers Museum sumpitan 条；Ipoh 毒树汁"
+        },
+        {
+          "w": "王室",
+          "cn": "王室",
+          "meaning": "keris kerajaan 王剑冠字——苏丹即位礼器（南岛—阿拉伯混合层）",
+          "confidence": "史实",
+          "source": "Muzium Negara 王室礼器展；keris kerajaan 为苏丹权威象征"
+        },
+        {
+          "w": "传家",
+          "cn": "传家",
+          "meaning": "keris pusaka 传家圣剑冠字——宗族神圣器物（南岛底层）",
+          "confidence": "史实",
+          "source": "Muzium Negara keris pusaka 条；马来宗族 pusaka 传统"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "besi 铁刃冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson besi 条；keris 锻铁"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "emas 金饰柄/金鞘冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Muzium Negara 金柄 keris 条；王室剑"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "perak 银饰冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson perak 条；贵族剑装"
+        },
+        {
+          "w": "象牙",
+          "cn": "象牙",
+          "meaning": "gading 象牙柄冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Muzium Negara 牙柄 keris 条"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "tanduk 角柄冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson tanduk 条；keris hulu 柄材"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "kayu 木柄—木鞘冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson kayu 条；warangka 木鞘"
+        },
+        {
+          "w": "藤",
+          "cn": "藤",
+          "meaning": "rotan 藤盾—藤棍冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Pitt Rivers rotan 条；perisai rotan"
+        },
+        {
+          "w": "竹",
+          "cn": "竹",
+          "meaning": "buluh 竹吹箭冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Smithsonian Temoq blowpipe 条；Pahang 竹吹箭"
+        },
+        {
+          "w": "犀",
+          "cn": "犀",
+          "meaning": "badak 犀角冠字——犀角武器/礼器（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "《岛夷志略》犀角条；马来半岛犀贡"
+        },
+        {
+          "w": "水",
+          "cn": "水",
+          "meaning": "air 水形 pamor 冠字——刃面水波纹（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Muzium Negara pamor 纹样条"
+        },
+        {
+          "w": "花",
+          "cn": "花",
+          "meaning": "bunga 花形 pamor 冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Muzium Negara pamor 纹样条"
+        },
+        {
+          "w": "黑",
+          "cn": "黑",
+          "meaning": "hitam 黑刃冠字——冷锻黑钢（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson hitam 条；传统黑铁"
+        }
+      ]
+    },
+    "weaponTail": {
+      "confidence": "通识·待核对",
+      "source": "Artikel Digital Terabai 条；Jabatan Muzium Malaysia《Keris》；Pitt Rivers sumpitan 条；The Malay Art Gallery Alameng Bugis 条；pedang 见 Wilkinson；The Malay Art Gallery badek 条；Wilkinson anak panah 条；Wilkinson kapak 条；马来战斧；Wilkinson lembing 条；Wilkinson lempar 条；Wilkinson panah 条；Wilkinson rantai 条；链为锁子甲材料兼兵器；Wilkinson rotan 条；silat 藤棍；Wilkinson tali 条；狩猎索；Wilkinson tikam 条；Wilkinson tombak 条；Wilkinson tongkat 条；silat 杖术；Working the Flame karambit 条；Working the Flame parang 条；资料不足，不补",
+      "entries": [
+        {
+          "w": "短剑",
+          "cn": "短剑",
+          "meaning": "keris 短剑尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Jabatan Muzium Malaysia《Keris》"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "parang / golok 刀尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Working the Flame parang 条"
+        },
+        {
+          "w": "短刀",
+          "cn": "短刀",
+          "meaning": "badik 短刀尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "The Malay Art Gallery badek 条"
+        },
+        {
+          "w": "爪刀",
+          "cn": "爪刀",
+          "meaning": "karambit 爪刀尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Working the Flame karambit 条"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "alameng / pedang 长剑尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "The Malay Art Gallery Alameng Bugis 条；pedang 见 Wilkinson"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "tombak 矛尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson tombak 条"
+        },
+        {
+          "w": "枪",
+          "cn": "枪",
+          "meaning": "lembing 投枪尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson lembing 条"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "panah 弓尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson panah 条"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "anak panah 箭矢尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson anak panah 条"
+        },
+        {
+          "w": "吹箭",
+          "cn": "吹箭",
+          "meaning": "sumpitan 吹箭尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Pitt Rivers sumpitan 条"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "perisai / terabai 盾尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Artikel Digital Terabai 条"
+        },
+        {
+          "w": "镖",
+          "cn": "镖",
+          "meaning": "lepar / lempar 飞镖尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson lempar 条"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "kapak 斧尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson kapak 条；马来战斧"
+        },
+        {
+          "w": "棍",
+          "cn": "棍",
+          "meaning": "tongkat 杖棍尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson tongkat 条；silat 杖术"
+        },
+        {
+          "w": "鞭",
+          "cn": "鞭",
+          "meaning": "rotan 藤鞭尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson rotan 条；silat 藤棍"
+        },
+        {
+          "w": "匕",
+          "cn": "匕",
+          "meaning": "tikam 匕首尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson tikam 条"
+        },
+        {
+          "w": "锤",
+          "cn": "锤",
+          "meaning": "pounder 类锤——马来传统锤兵少见",
+          "confidence": "推测",
+          "source": "资料不足，不补"
+        },
+        {
+          "w": "链",
+          "cn": "链",
+          "meaning": "rantai 链兵尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson rantai 条；链为锁子甲材料兼兵器"
+        },
+        {
+          "w": "叉",
+          "cn": "叉",
+          "meaning": "garpu 叉兵尾缀——马来传统叉兵少见",
+          "confidence": "推测",
+          "source": "资料不足，不补"
+        },
+        {
+          "w": "套索",
+          "cn": "套索",
+          "meaning": "lasso / tali 索套尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson tali 条；狩猎索"
+        }
+      ]
+    },
+    "armorChar": {
+      "confidence": "通识·待核对",
+      "source": "Artikel Digital Terabai 条；伊班木雕盾；Jabatan Warisan Negara Songket 条；苏丹典礼服；Muzium Negara 王室金器展；Muzium Negara 铁甲等；马来半岛甲胄出土较少；Pitt Rivers rotan 条；马来藤编盾；Wilkinson kain 条；布面衬甲；Wilkinson kulit 条；水牛皮甲；Wilkinson perak 条；Wilkinson sisik 条；鱼鳞式甲片；Wilkinson tembaga 条；铜片胸饰；Wilkinson tempur 条；Wilkinson zirah 条；伊斯兰期传入；《岛夷志略》象贡条；室利佛逝象战；《马来纪年》苏丹礼服条；婆罗洲—马来半岛竹甲记载；Pitt Rivers；资料不足，不补；马来半岛漆木器；terabai 彩绘；马来群岛史前贝饰；Muzium Negara",
+      "entries": [
+        {
+          "w": "藤",
+          "cn": "藤",
+          "meaning": "perisai rotan 藤盾冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Pitt Rivers rotan 条；马来藤编盾"
+        },
+        {
+          "w": "皮",
+          "cn": "皮",
+          "meaning": "baju kulit 皮甲冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson kulit 条；水牛皮甲"
+        },
+        {
+          "w": "锁子",
+          "cn": "锁子",
+          "meaning": "baju rantai / zirah 锁子甲冠字（波斯 zirah 借入）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson zirah 条；伊斯兰期传入"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "besi 铁札甲冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Muzium Negara 铁甲等；马来半岛甲胄出土较少"
+        },
+        {
+          "w": "铜",
+          "cn": "铜",
+          "meaning": "tembaga 铜饰甲冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson tembaga 条；铜片胸饰"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "emas 金饰王甲冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Muzium Negara 王室金器展"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "perak 银饰甲冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson perak 条"
+        },
+        {
+          "w": "贝",
+          "cn": "贝",
+          "meaning": "siput 贝饰甲冠字——史前—南岛传统（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "马来群岛史前贝饰；Muzium Negara"
+        },
+        {
+          "w": "锦",
+          "cn": "锦",
+          "meaning": "songket 王宫礼服—战礼服冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Jabatan Warisan Negara Songket 条；苏丹典礼服"
+        },
+        {
+          "w": "王",
+          "cn": "王",
+          "meaning": "baju raja 王服冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "《马来纪年》苏丹礼服条"
+        },
+        {
+          "w": "战",
+          "cn": "战",
+          "meaning": "baju tempur 战服冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson tempur 条"
+        },
+        {
+          "w": "竹",
+          "cn": "竹",
+          "meaning": "buluh 竹片甲冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "婆罗洲—马来半岛竹甲记载；Pitt Rivers"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "kayu 木盾冠字——terabai 木盾（南岛底层）",
+          "confidence": "史实",
+          "source": "Artikel Digital Terabai 条；伊班木雕盾"
+        },
+        {
+          "w": "犀",
+          "cn": "犀",
+          "meaning": "badak 犀皮甲冠字——古代犀甲传说（南岛底层）",
+          "confidence": "推测",
+          "source": "资料不足，不补"
+        },
+        {
+          "w": "象",
+          "cn": "象",
+          "meaning": "gajah 象铠冠字——象战护甲（梵语层）",
+          "confidence": "通识·待核对",
+          "source": "《岛夷志略》象贡条；室利佛逝象战"
+        },
+        {
+          "w": "鳞",
+          "cn": "鳞",
+          "meaning": "sisik 鳞片状甲冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson sisik 条；鱼鳞式甲片"
+        },
+        {
+          "w": "札",
+          "cn": "札",
+          "meaning": "札甲冠字——甲片编缀（南岛—汉地语境）",
+          "confidence": "推测",
+          "source": "资料不足，不补"
+        },
+        {
+          "w": "布",
+          "cn": "布",
+          "meaning": "kain 布面甲冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson kain 条；布面衬甲"
+        },
+        {
+          "w": "棉",
+          "cn": "棉",
+          "meaning": "kapas 棉甲冠字（南岛底层）",
+          "confidence": "推测",
+          "source": "资料不足，不补"
+        },
+        {
+          "w": "漆",
+          "cn": "漆",
+          "meaning": "lakuer 漆盾冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "马来半岛漆木器；terabai 彩绘"
+        }
+      ]
+    },
+    "armorTail": {
+      "confidence": "通识·待核对",
+      "source": "Artikel Digital Terabai 条；Muzium Negara；Muzium Negara 武备展；Pitt Rivers rotan 条；Wilkinson baju 条；baju tempur；Wilkinson dada 条；胸饰；Wilkinson gelang 条；Wilkinson gelang 条；臂钏；Wilkinson ikat pinggang 条；Wilkinson jubah 条；伊斯兰期礼服；Wilkinson keping 条；Wilkinson kulit 条；Wilkinson sarong 条；马来男女通服；Wilkinson sisik 条；Wilkinson topeng 条；马来面具舞；Wilkinson topi besi 条；Wilkinson zirah 条；baju rantai 锁子甲；资料不足，不补",
+      "entries": [
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "baju zirah 铠甲尾缀（波斯—南岛混合层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson zirah 条"
+        },
+        {
+          "w": "胄",
+          "cn": "胄",
+          "meaning": "helm 头盔尾缀（波斯—马来混合层）",
+          "confidence": "通识·待核对",
+          "source": "Muzium Negara 武备展"
+        },
+        {
+          "w": "盔",
+          "cn": "盔",
+          "meaning": "topi besi 铁盔尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson topi besi 条"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "perisai / terabai 盾尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Artikel Digital Terabai 条"
+        },
+        {
+          "w": "衣",
+          "cn": "衣",
+          "meaning": "baju 战衣尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson baju 条；baju tempur"
+        },
+        {
+          "w": "袍",
+          "cn": "袍",
+          "meaning": "jubah 袍尾缀（阿拉伯层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson jubah 条；伊斯兰期礼服"
+        },
+        {
+          "w": "裙",
+          "cn": "裙",
+          "meaning": "sarong 纱笼尾缀——战裙—便裙（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson sarong 条；马来男女通服"
+        },
+        {
+          "w": "带",
+          "cn": "带",
+          "meaning": "ikat pinggang 腰带尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson ikat pinggang 条"
+        },
+        {
+          "w": "臂",
+          "cn": "臂",
+          "meaning": "lengai / gelang tangan 臂环尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson gelang 条；臂钏"
+        },
+        {
+          "w": "胫",
+          "cn": "胫",
+          "meaning": "foot 胫甲尾缀——马来传统胫甲记载不足",
+          "confidence": "推测",
+          "source": "资料不足，不补"
+        },
+        {
+          "w": "胸",
+          "cn": "胸",
+          "meaning": "dada 胸甲尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson dada 条；胸饰"
+        },
+        {
+          "w": "片",
+          "cn": "片",
+          "meaning": "keping 甲片尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson keping 条"
+        },
+        {
+          "w": "环",
+          "cn": "环",
+          "meaning": "rantai 环锁尾缀（波斯—马来混合层）",
+          "confidence": "通识·待核对",
+          "source": "baju rantai 锁子甲"
+        },
+        {
+          "w": "鳞",
+          "cn": "鳞",
+          "meaning": "sisik 鳞片尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson sisik 条"
+        },
+        {
+          "w": "藤牌",
+          "cn": "藤牌",
+          "meaning": "perisai rotan 藤盾尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Pitt Rivers rotan 条"
+        },
+        {
+          "w": "皮甲",
+          "cn": "皮甲",
+          "meaning": "baju kulit 皮甲尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson kulit 条"
+        },
+        {
+          "w": "头盔",
+          "cn": "头盔",
+          "meaning": "topi besi 头盔尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Muzium Negara"
+        },
+        {
+          "w": "面具",
+          "cn": "面具",
+          "meaning": "topeng 面具尾缀——战面—舞面两用（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson topeng 条；马来面具舞"
+        },
+        {
+          "w": "腕",
+          "cn": "腕",
+          "meaning": "gelang 腕钏尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson gelang 条"
+        },
+        {
+          "w": "鞋",
+          "cn": "鞋",
+          "meaning": "kasut / terompah 战靴尾缀（葡萄牙—马来混合层）",
+          "confidence": "推测",
+          "source": "资料不足，不补"
+        }
+      ]
+    },
+    "charmChar": {
+      "confidence": "通识·待核对",
+      "source": "JKKN Nobat《mahaguru semambu》条；王宫藤杖；JKKN nobat canang 条；仪式铜铃；MAIS air doa 条；bomoh 圣水；MAIS azimat 金属匣条；MAIS kemenyan 条；pawang 仪式；MAIS keramat 条；马来圣墓崇拜；MAIS tasbih 条；MAIS《Tangkal dan Azimat》\"menolak bala\"；MAIS《Tangkal dan Azimat》；Pagan Scholars Library azimat 条；Muzium Negara pusaka 条；马来宗族 pusaka 传统；Muzium Negara 王室礼器；王剑兼护符；Pagan Scholars Library azimat\"gold cover\"条；Pagan Scholars Library azimat\"silver cover\"条；Pagan Scholars Library《Malay Poisons》ramuan 条；Wilkinson batu 条；马来神石；Wilkinson beras 条；撒米辟邪（toyol 民俗）；Wilkinson cap 条；cap chop 火漆印；Wilkinson cermin 条；马来民俗镜；Wilkinson darah 条；kenduri 祭祀；Wilkinson jampi / mantra 条；bomoh 咒术；Wilkinson kayu 条；pawang 神木；Wilkinson rambut 条；马来黑术；Wilkinson siput 条；Wilkinson taring 条；虎牙护符；Wilkinson tulang 条；pawang 法器",
+      "entries": [
+        {
+          "w": "经",
+          "cn": "经",
+          "meaning": "ayat 经文护符冠字——书写《古兰经》章句于金属/布片（阿拉伯层）",
+          "confidence": "史实",
+          "source": "MAIS《Tangkal dan Azimat》；Pagan Scholars Library azimat 条"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "jampi / mantra 咒文冠字——前伊斯兰—伊斯兰混合咒术（梵语 mantra 借入）",
+          "confidence": "史实",
+          "source": "Wilkinson jampi / mantra 条；bomoh 咒术"
+        },
+        {
+          "w": "护",
+          "cn": "护",
+          "meaning": "tangkal\"抵御\"冠字——挡灾物（南岛底层）",
+          "confidence": "史实",
+          "source": "MAIS《Tangkal dan Azimat》\"menolak bala\""
+        },
+        {
+          "w": "圣",
+          "cn": "圣",
+          "meaning": "keramat 圣物冠字——先贤墓/圣者遗物（阿拉伯 karāma 借入）",
+          "confidence": "史实",
+          "source": "MAIS keramat 条；马来圣墓崇拜"
+        },
+        {
+          "w": "念珠",
+          "cn": "念珠",
+          "meaning": "tasbih 念珠冠字（阿拉伯 tasbīḥ 借入）",
+          "confidence": "史实",
+          "source": "MAIS tasbih 条"
+        },
+        {
+          "w": "香",
+          "cn": "香",
+          "meaning": "kemenyan 乳香冠字——仪式焚香（阿拉伯层）",
+          "confidence": "史实",
+          "source": "MAIS kemenyan 条；pawang 仪式"
+        },
+        {
+          "w": "骨",
+          "cn": "骨",
+          "meaning": "tulang 巫骨冠字——祖先骨/灵兽骨（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson tulang 条；pawang 法器"
+        },
+        {
+          "w": "牙",
+          "cn": "牙",
+          "meaning": "gading / taring 兽牙冠字——虎牙/象牙护符（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson taring 条；虎牙护符"
+        },
+        {
+          "w": "发",
+          "cn": "发",
+          "meaning": "rambut 毛发冠字——仇发/恋人发巫物（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson rambut 条；马来黑术"
+        },
+        {
+          "w": "血",
+          "cn": "血",
+          "meaning": "darah 血冠字——献祭血（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson darah 条；kenduri 祭祀"
+        },
+        {
+          "w": "药",
+          "cn": "药",
+          "meaning": "ramuan 药冠字——巫药—春药—毒药（南岛底层）",
+          "confidence": "史实",
+          "source": "Pagan Scholars Library《Malay Poisons》ramuan 条"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "kayu 神木冠字——kayu 龙骨神木（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson kayu 条；pawang 神木"
+        },
+        {
+          "w": "藤",
+          "cn": "藤",
+          "meaning": "rotan 神藤冠字——semambu 王藤（南岛底层）",
+          "confidence": "史实",
+          "source": "JKKN Nobat《mahaguru semambu》条；王宫藤杖"
+        },
+        {
+          "w": "石",
+          "cn": "石",
+          "meaning": "batu 神石冠字——batu giling / 陨石（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson batu 条；马来神石"
+        },
+        {
+          "w": "贝",
+          "cn": "贝",
+          "meaning": "siput 贝护符冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson siput 条"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "emas 金护符冠字——金盒 azimat（南岛—阿拉伯混合层）",
+          "confidence": "史实",
+          "source": "Pagan Scholars Library azimat\"gold cover\"条"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "perak 银护符冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Pagan Scholars Library azimat\"silver cover\"条"
+        },
+        {
+          "w": "铜",
+          "cn": "铜",
+          "meaning": "tembaga 铜护符冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "MAIS azimat 金属匣条"
+        },
+        {
+          "w": "印",
+          "cn": "印",
+          "meaning": "cap / meterai 印章冠字——苏丹玺—巫印（葡萄牙—马来混合层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson cap 条；cap chop 火漆印"
+        },
+        {
+          "w": "王",
+          "cn": "王",
+          "meaning": "keris kerajaan 王剑护符冠字（南岛—阿拉伯混合层）",
+          "confidence": "史实",
+          "source": "Muzium Negara 王室礼器；王剑兼护符"
+        },
+        {
+          "w": "传",
+          "cn": "传",
+          "meaning": "pusaka 传家宝冠字——宗族神圣器物（南岛底层）",
+          "confidence": "史实",
+          "source": "Muzium Negara pusaka 条；马来宗族 pusaka 传统"
+        },
+        {
+          "w": "水",
+          "cn": "水",
+          "meaning": "air 圣水冠字——air doa 祈福水（阿拉伯—南岛混合层）",
+          "confidence": "史实",
+          "source": "MAIS air doa 条；bomoh 圣水"
+        },
+        {
+          "w": "米",
+          "cn": "米",
+          "meaning": "beras 米护符冠字——辟邪米（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson beras 条；撒米辟邪（toyol 民俗）"
+        },
+        {
+          "w": "镜",
+          "cn": "镜",
+          "meaning": "cermin 镜护符冠字——照妖镜（波斯—马来混合层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson cermin 条；马来民俗镜"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "loceng / canang 铃冠字——仪式铃（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "JKKN nobat canang 条；仪式铜铃"
+        }
+      ]
+    },
+    "charmTail": {
+      "confidence": "通识·待核对",
+      "source": "JKKN nobat 条；MAIS azimat 佩戴袋；MAIS azimat 条；Pagan Scholars Library；MAIS kemenyan 条；MAIS keramat 条；圣墓神龛；MAIS tangkal 条；MAIS tasbih 条；Muzium Negara keris pusaka 条；Pagan Scholars Library azimat\"metal cover\"条；Wilkinson batu 条；Wilkinson cap 条；Wilkinson cermin 条；Wilkinson cincin 条；巫戒；Wilkinson jampi 条；Wilkinson mangkuk 条；佛教僧钵；Wilkinson panji 条；王宫幡旗；Wilkinson tempayan 条；air doa 瓶；Wilkinson tepak sirih 条；pawang 法器条；pawang 神木；wahyu2u《Wafaq dan Tangkal》gelang tangan 条；虎牙护符",
+      "entries": [
+        {
+          "w": "护符",
+          "cn": "护符",
+          "meaning": "azimat 护符尾缀（阿拉伯—南岛混合层）",
+          "confidence": "史实",
+          "source": "MAIS azimat 条；Pagan Scholars Library"
+        },
+        {
+          "w": "符",
+          "cn": "符",
+          "meaning": "tangkal 符尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "MAIS tangkal 条"
+        },
+        {
+          "w": "念珠",
+          "cn": "念珠",
+          "meaning": "tasbih 念珠尾缀（阿拉伯层）",
+          "confidence": "史实",
+          "source": "MAIS tasbih 条"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "jampi / mantra 咒尾缀（梵语—南岛混合层）",
+          "confidence": "史实",
+          "source": "Wilkinson jampi 条"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "loceng 铃尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "JKKN nobat 条"
+        },
+        {
+          "w": "镜",
+          "cn": "镜",
+          "meaning": "cermin 镜尾缀（波斯—马来混合层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson cermin 条"
+        },
+        {
+          "w": "盒",
+          "cn": "盒",
+          "meaning": "kotak 经盒尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Pagan Scholars Library azimat\"metal cover\"条"
+        },
+        {
+          "w": "匣",
+          "cn": "匣",
+          "meaning": "tepak 妆匣—经匣尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson tepak sirih 条"
+        },
+        {
+          "w": "瓶",
+          "cn": "瓶",
+          "meaning": "botol / tempayan 圣水瓶尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson tempayan 条；air doa 瓶"
+        },
+        {
+          "w": "袋",
+          "cn": "袋",
+          "meaning": "buah 护符袋尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "MAIS azimat 佩戴袋"
+        },
+        {
+          "w": "带",
+          "cn": "带",
+          "meaning": "gelang 护符手链尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "wahyu2u《Wafaq dan Tangkal》gelang tangan 条"
+        },
+        {
+          "w": "环",
+          "cn": "环",
+          "meaning": "cincin 戒指—巫戒尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson cincin 条；巫戒"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "keris sakti 圣剑尾缀——keris 兼护符（南岛底层）",
+          "confidence": "史实",
+          "source": "Muzium Negara keris pusaka 条"
+        },
+        {
+          "w": "骨",
+          "cn": "骨",
+          "meaning": "tulang 巫骨尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "pawang 法器条"
+        },
+        {
+          "w": "牙",
+          "cn": "牙",
+          "meaning": "taring 兽牙尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "虎牙护符"
+        },
+        {
+          "w": "石",
+          "cn": "石",
+          "meaning": "batu 神石尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson batu 条"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "kayu 神木尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "pawang 神木"
+        },
+        {
+          "w": "香",
+          "cn": "香",
+          "meaning": "kemenyan 乳香尾缀（阿拉伯层）",
+          "confidence": "史实",
+          "source": "MAIS kemenyan 条"
+        },
+        {
+          "w": "印",
+          "cn": "印",
+          "meaning": "cap 巫印尾缀（葡萄牙—马来混合层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson cap 条"
+        },
+        {
+          "w": "龛",
+          "cn": "龛",
+          "meaning": "relik / keramat 圣龛尾缀（阿拉伯 karāma 借入）",
+          "confidence": "史实",
+          "source": "MAIS keramat 条；圣墓神龛"
+        },
+        {
+          "w": "钵",
+          "cn": "钵",
+          "meaning": "mangkuk 钵碗尾缀——僧钵—巫碗（梵语 patra 借入）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson mangkuk 条；佛教僧钵"
+        },
+        {
+          "w": "幡",
+          "cn": "幡",
+          "meaning": "panji / bendera 幡尾缀——战旗—法旗（梵语 pataka 借入）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson panji 条；王宫幡旗"
+        }
+      ]
+    },
+    "skillChar": {
+      "confidence": "通识·待核对",
+      "source": "DBP ghaib 条；bomoh 隐身术；DBP perubatan 条；bomoh 医；DBP《Kamus Dewan》bomoh 条；folklore.earth Malay Mythology；JKKN Songket 条；JKKN dikir 条；马来说唱；JKKN tari 条；马来传统舞；Jabatan Warisan Negara Songket 条；Jabatan Warisan Negara Wayang Kulit Kelantan 条；Jabatan Warisan Negara《Silat》inventory；UNESCO Pencak Silat；MAIS kenduri 条；马来民间祭；Malay Navigation 星象导航；Wilkinson bintang 条；Muzium Negara 冷兵器术；Muzium Warisan Melayu UPM batik 条；Pagan Scholars Library Malay Poisons；SciSpace Malay Navigation；《岛夷志略》候季风；SciSpace《Malay Navigation》；balance-lug sail；Wilkinson jampi 条；Wilkinson pukul 条；silat 拳法；Wilkinson ramal 条；Wilkinson tapak 条；Wilkinson tendang 条；Wilkinson tongkat 条；silat 杖；folklore.earth Malay Magic；ilmu khodam 类；folklore.earth《Silat and Mystical Arts》ilmu batin 条；ijistra《Perkapalan Melayu》kapal jong 条；silat 藤棍；《岛夷志略》胡椒条；满剌加香料中转；《岛夷志略》象贡条；室利佛逝象战",
+      "entries": [
+        {
+          "w": "希拉",
+          "cn": "希拉",
+          "meaning": "silat 马来武术冠字——源自 siliḥ / elat（南岛底层）",
+          "confidence": "史实",
+          "source": "Jabatan Warisan Negara《Silat》inventory；UNESCO Pencak Silat"
+        },
+        {
+          "w": "拳",
+          "cn": "拳",
+          "meaning": "pukulan 拳击冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson pukul 条；silat 拳法"
+        },
+        {
+          "w": "掌",
+          "cn": "掌",
+          "meaning": "tapak 掌法冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson tapak 条"
+        },
+        {
+          "w": "腿",
+          "cn": "腿",
+          "meaning": "tendangan 腿法冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson tendang 条"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "keris / pisau 刀术冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Muzium Negara 冷兵器术"
+        },
+        {
+          "w": "棍",
+          "cn": "棍",
+          "meaning": "tongkat 杖术冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson tongkat 条；silat 杖"
+        },
+        {
+          "w": "藤",
+          "cn": "藤",
+          "meaning": "rotan 藤棍术冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "silat 藤棍"
+        },
+        {
+          "w": "航海",
+          "cn": "航海",
+          "meaning": "pelayaran 航海术冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "SciSpace《Malay Navigation》；balance-lug sail"
+        },
+        {
+          "w": "季风",
+          "cn": "季风",
+          "meaning": "musim 季风航冠字——西南/东北季风（阿拉伯 mawsim 借入）",
+          "confidence": "史实",
+          "source": "SciSpace Malay Navigation；《岛夷志略》候季风"
+        },
+        {
+          "w": "造船",
+          "cn": "造船",
+          "meaning": "pertukangan kapal 造船冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "ijistra《Perkapalan Melayu》kapal jong 条"
+        },
+        {
+          "w": "织",
+          "cn": "织",
+          "meaning": "tenun 织造冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Jabatan Warisan Negara Songket 条"
+        },
+        {
+          "w": "锦",
+          "cn": "锦",
+          "meaning": "songket 织金冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "JKKN Songket 条"
+        },
+        {
+          "w": "蜡染",
+          "cn": "蜡染",
+          "meaning": "batik 蜡染冠字（爪哇借入）",
+          "confidence": "通识·待核对",
+          "source": "Muzium Warisan Melayu UPM batik 条"
+        },
+        {
+          "w": "皮影",
+          "cn": "皮影",
+          "meaning": "wayang kulit 皮影戏冠字（梵语 wayang 借入）",
+          "confidence": "史实",
+          "source": "Jabatan Warisan Negara Wayang Kulit Kelantan 条"
+        },
+        {
+          "w": "巫",
+          "cn": "巫",
+          "meaning": "bomoh / pawang 巫医冠字（南岛底层；pawang 或源自梵语 pūpū？）",
+          "confidence": "史实",
+          "source": "DBP《Kamus Dewan》bomoh 条；folklore.earth Malay Mythology"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "jampi 咒术冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson jampi 条"
+        },
+        {
+          "w": "内",
+          "cn": "内",
+          "meaning": "ilmu batin 内功冠字——silat 内修（阿拉伯 bāṭin 借入）",
+          "confidence": "史实",
+          "source": "folklore.earth《Silat and Mystical Arts》ilmu batin 条"
+        },
+        {
+          "w": "药",
+          "cn": "药",
+          "meaning": "ramuan 巫药冠字（南岛底层）",
+          "confidence": "史实",
+          "source": "Pagan Scholars Library Malay Poisons"
+        },
+        {
+          "w": "卜",
+          "cn": "卜",
+          "meaning": "ramal 占卜冠字（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson ramal 条"
+        },
+        {
+          "w": "星",
+          "cn": "星",
+          "meaning": "bintang 星象冠字——航海—占卜星（梵语 bhaṭṭāraka 影响）",
+          "confidence": "通识·待核对",
+          "source": "Malay Navigation 星象导航；Wilkinson bintang 条"
+        },
+        {
+          "w": "香",
+          "cn": "香",
+          "meaning": "rempah 香料贸易冠字（梵语 marica 借入）",
+          "confidence": "史实",
+          "source": "《岛夷志略》胡椒条；满剌加香料中转"
+        },
+        {
+          "w": "象",
+          "cn": "象",
+          "meaning": "gajah 象战冠字——象兵驭术（梵语 hastin 借入）",
+          "confidence": "通识·待核对",
+          "source": "《岛夷志略》象贡条；室利佛逝象战"
+        },
+        {
+          "w": "水",
+          "cn": "水",
+          "meaning": "ilmu air 水下术冠字——潜入—闭气（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "folklore.earth Malay Magic；ilmu khodam 类"
+        },
+        {
+          "w": "隐身",
+          "cn": "隐身",
+          "meaning": "ilmu ghaib / halimunan 隐身冠字（阿拉伯 ghayb 借入）",
+          "confidence": "通识·待核对",
+          "source": "DBP ghaib 条；bomoh 隐身术"
+        },
+        {
+          "w": "歌",
+          "cn": "歌",
+          "meaning": "lagu / dikir 歌谣冠字——dikibar Barat / dikir 巴拉（南岛—阿拉伯混合层）",
+          "confidence": "通识·待核对",
+          "source": "JKKN dikir 条；马来说唱"
+        },
+        {
+          "w": "舞",
+          "cn": "舞",
+          "meaning": "tari 舞蹈冠字——tari lilin / tari piring（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "JKKN tari 条；马来传统舞"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "kenduri 祭宴冠字——祖先—地灵祭（阿拉伯—南岛混合层）",
+          "confidence": "史实",
+          "source": "MAIS kenduri 条；马来民间祭"
+        },
+        {
+          "w": "医",
+          "cn": "医",
+          "meaning": "perubatan 医术冠字（阿拉伯 ṭibb 影响，南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "DBP perubatan 条；bomoh 医"
+        }
+      ]
+    },
+    "skillTail": {
+      "confidence": "通识·待核对",
+      "source": "JKKN songket tenun 条；JKKN tari 条；JKKN wayang kulit 条；MAIS kenduri 条；MAIS upacara 条；Muzium Warisan Melayu batik；Pagan Scholars Library Malay Poisons；SciSpace Malay Navigation；UNESCO Pencak Silat langkah 条；UNESCO Pencak Silat perguruan 条；Wilkinson ilmu 条；ilmu batin / ilmu silat；Wilkinson jampi 条；Wilkinson mantra 条；Wilkinson pukul 条；Wilkinson ramal 条；Wilkinson semadi 条；silat 内修；Wilkinson tapak 条；Wilkinson tendang 条；Wilkinson tongkat 条；folklore.earth ilmu batin 条；ijistra Perkapalan Melayu；silat formasi 条；silat pedang；silat rotan；silat 刀术",
+      "entries": [
+        {
+          "w": "拳",
+          "cn": "拳",
+          "meaning": "pukulan 拳尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson pukul 条"
+        },
+        {
+          "w": "掌",
+          "cn": "掌",
+          "meaning": "tapak 掌尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson tapak 条"
+        },
+        {
+          "w": "腿",
+          "cn": "腿",
+          "meaning": "tendangan 腿尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson tendang 条"
+        },
+        {
+          "w": "刀法",
+          "cn": "刀法",
+          "meaning": "seni pisau 刀术尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "silat 刀术"
+        },
+        {
+          "w": "剑法",
+          "cn": "剑法",
+          "meaning": "seni pedang 剑术尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "silat pedang"
+        },
+        {
+          "w": "棍法",
+          "cn": "棍法",
+          "meaning": "seni tongkat 棍术尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson tongkat 条"
+        },
+        {
+          "w": "藤法",
+          "cn": "藤法",
+          "meaning": "seni rotan 藤棍术尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "silat rotan"
+        },
+        {
+          "w": "术",
+          "cn": "术",
+          "meaning": "ilmu 技艺—法术尾缀（阿拉伯 ilm 借入）",
+          "confidence": "史实",
+          "source": "Wilkinson ilmu 条；ilmu batin / ilmu silat"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "ilmu 法尾缀（阿拉伯—南岛混合层）",
+          "confidence": "史实",
+          "source": "folklore.earth ilmu batin 条"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "jampi 咒尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson jampi 条"
+        },
+        {
+          "w": "诀",
+          "cn": "诀",
+          "meaning": "mantra 诀尾缀（梵语 mantra 借入）",
+          "confidence": "史实",
+          "source": "Wilkinson mantra 条"
+        },
+        {
+          "w": "仪",
+          "cn": "仪",
+          "meaning": "upacara 仪式尾缀（梵语 upacāra 借入）",
+          "confidence": "通识·待核对",
+          "source": "MAIS upacara 条"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "kenduri 祭尾缀（阿拉伯—南岛混合层）",
+          "confidence": "史实",
+          "source": "MAIS kenduri 条"
+        },
+        {
+          "w": "舞",
+          "cn": "舞",
+          "meaning": "tari 舞尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "JKKN tari 条"
+        },
+        {
+          "w": "戏",
+          "cn": "戏",
+          "meaning": "wayang 戏尾缀（梵语 wayang 借入）",
+          "confidence": "史实",
+          "source": "JKKN wayang kulit 条"
+        },
+        {
+          "w": "织",
+          "cn": "织",
+          "meaning": "tenun 织尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "JKKN songket tenun 条"
+        },
+        {
+          "w": "染",
+          "cn": "染",
+          "meaning": "batik 染尾缀（爪哇借入）",
+          "confidence": "通识·待核对",
+          "source": "Muzium Warisan Melayu batik"
+        },
+        {
+          "w": "航",
+          "cn": "航",
+          "meaning": "pelayaran 航尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "SciSpace Malay Navigation"
+        },
+        {
+          "w": "船",
+          "cn": "船",
+          "meaning": "pembinaan kapal 造船尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "ijistra Perkapalan Melayu"
+        },
+        {
+          "w": "药",
+          "cn": "药",
+          "meaning": "ramuan 药尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Pagan Scholars Library Malay Poisons"
+        },
+        {
+          "w": "卜",
+          "cn": "卜",
+          "meaning": "ramal 卜尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson ramal 条"
+        },
+        {
+          "w": "阵",
+          "cn": "阵",
+          "meaning": "formasi 阵尾缀——silat 对练阵（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "silat formasi 条"
+        },
+        {
+          "w": "步",
+          "cn": "步",
+          "meaning": "langkah 步法尾缀——silat 步法（南岛底层）",
+          "confidence": "史实",
+          "source": "UNESCO Pencak Silat langkah 条"
+        },
+        {
+          "w": "定",
+          "cn": "定",
+          "meaning": "tapa / semadi 定尾缀（梵语 samādhi 借入）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson semadi 条；silat 内修"
+        },
+        {
+          "w": "谱",
+          "cn": "谱",
+          "meaning": "silat 谱尾缀——aliran 流派谱（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "UNESCO Pencak Silat perguruan 条"
+        }
+      ]
+    },
+    "monsterStem": {
+      "confidence": "通识·待核对",
+      "source": "DBP semangat 条；马来\"人有三十魂\"信仰；Facts and Details《Ghosts in Malaysia》langsuir 条；Sinar Daily；Grahi 佛造像 Naga 条；HD Asian Art《Srivijaya Buddhist Sculpture》Garuda 条；Museum Nasional；MAIS keramat 树崇拜条；NLB / Wikipedia《Ghosts in Malay culture》hantu 条；第12章 MY·MG-06；Orang Laut 信仰；海怪民间故事；Wikipedia Malay ghosts 起尸条；Wikipedia《Ghosts in Malay culture》bajang 条；Wikipedia《Ghosts in Malay culture》pelesit 条；Wilkinson air 条；水精；Wilkinson angin 条；马来风病观；Wilkinson api 条；马来鬼火；Wilkinson bayang 条；wayang 影；Wilkinson buaya 条；马来河鳄崇拜；Wilkinson burung 条；Wilkinson duyung 条；马来半岛海人鱼传说；Wilkinson gajah 条；室利佛逝象战；Wilkinson harimau 条；马来化人虎传说；Wilkinson hutan 条；雨林精怪；Wilkinson kera 条；wayang 猴将；Wilkinson ular 条；马来半岛蛇神话；crazyalchemist《Pontianak》（Skeat 1900 记录）；第12章 MY·MG-04；girlsofmalaysia《Toyol》；Wikipedia《Ghosts in Malay culture》toyol 条；handwiki《Orang bunian》；beastsoflegend《Orang Bunian》；非恶灵，小说中作精怪族处理；oldfolklore《Penanggalan》；第12章 MY·MG-05；southeastasiankingdoms《Srivijaya Buddha of Grahi》七头 Naga 遮佛；therakyatpost《Bukit Broga Orang Bunian》；马来圣山信仰",
+      "entries": [
+        {
+          "w": "那伽",
+          "cn": "那伽",
+          "meaning": "梵语 nāga 龙蛇——室利佛逝七头蛇护佛造像（梵语层）",
+          "confidence": "史实",
+          "source": "southeastasiankingdoms《Srivijaya Buddha of Grahi》七头 Naga 遮佛"
+        },
+        {
+          "w": "迦楼",
+          "cn": "迦楼罗",
+          "meaning": "梵语 garuḍa 金翅鸟——毗湿奴坐骑（梵语层）",
+          "confidence": "史实",
+          "source": "HD Asian Art《Srivijaya Buddhist Sculpture》Garuda 条；Museum Nasional"
+        },
+        {
+          "w": "汉都",
+          "cn": "汉都",
+          "meaning": "马来语 hantu\"鬼\"——前伊斯兰泛灵论残留通称（南岛底层）",
+          "confidence": "史实",
+          "source": "NLB / Wikipedia《Ghosts in Malay culture》hantu 条；第12章 MY·MG-06"
+        },
+        {
+          "w": "庞蒂",
+          "cn": "庞蒂亚娜",
+          "meaning": "马来语 pontianak / kuntilanak——产难女鬼；【民间传说层，当代马来—印尼社会现实敏感题材，小说须按民俗题材谨慎处理，不可轻佻】",
+          "confidence": "史实",
+          "source": "crazyalchemist《Pontianak》（Skeat 1900 记录）；第12章 MY·MG-04"
+        },
+        {
+          "w": "朗苏",
+          "cn": "朗苏尔",
+          "meaning": "马来语 langsuir——死产产妇飞鬼，pontianak 之凶相（南岛底层，民俗敏感）",
+          "confidence": "史实",
+          "source": "Facts and Details《Ghosts in Malaysia》langsuir 条；Sinar Daily"
+        },
+        {
+          "w": "槟阳",
+          "cn": "槟阳",
+          "meaning": "马来语 penanggalan——头离体带肠胃飞行之女鬼（南岛底层，民俗敏感）",
+          "confidence": "史实",
+          "source": "oldfolklore《Penanggalan》；第12章 MY·MG-05"
+        },
+        {
+          "w": "托约",
+          "cn": "托约尔",
+          "meaning": "马来语 toyol / tuyul——死胎炼成婴灵，为人盗财（南岛底层，民俗敏感）",
+          "confidence": "史实",
+          "source": "girlsofmalaysia《Toyol》；Wikipedia《Ghosts in Malay culture》toyol 条"
+        },
+        {
+          "w": "班姜",
+          "cn": "班姜",
+          "meaning": "马来语 bajang——男性小鬼，寄居人家作祟（南岛底层，民俗敏感）",
+          "confidence": "通识·待核对",
+          "source": "Wikipedia《Ghosts in Malay culture》bajang 条"
+        },
+        {
+          "w": "伯利",
+          "cn": "伯利",
+          "meaning": "马来语 pelesit——蟋蟀形女鬼灵，附于妇女腋下（南岛底层，民俗敏感）",
+          "confidence": "通识·待核对",
+          "source": "Wikipedia《Ghosts in Malay culture》pelesit 条"
+        },
+        {
+          "w": "本安",
+          "cn": "本安精灵",
+          "meaning": "马来语 orang bunian\"隐之人\"——隐形高等精灵族，非鬼非怪（南岛底层）",
+          "confidence": "史实",
+          "source": "handwiki《Orang bunian》；beastsoflegend《Orang Bunian》；非恶灵，小说中作精怪族处理"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "naga 龙语素（梵语层）",
+          "confidence": "史实",
+          "source": "Grahi 佛造像 Naga 条"
+        },
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "马来语 ular，蛇语素——ular naga 神龙蛇（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson ular 条；马来半岛蛇神话"
+        },
+        {
+          "w": "鸟",
+          "cn": "鸟",
+          "meaning": "burung，鸟语素——garuda 神鸟（梵语—南岛混合层）",
+          "confidence": "史实",
+          "source": "Wilkinson burung 条"
+        },
+        {
+          "w": "虎",
+          "cn": "虎",
+          "meaning": "harimau，虎语素——harimau jadian 化人虎（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson harimau 条；马来化人虎传说"
+        },
+        {
+          "w": "鳄",
+          "cn": "鳄",
+          "meaning": "buaya，鳄语素——buaya putih 白鳄神兽（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson buaya 条；马来河鳄崇拜"
+        },
+        {
+          "w": "猴",
+          "cn": "猴",
+          "meaning": "kera / beruk，猴语素——哈奴曼式猴神（梵语 hanuman 借入）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson kera 条；wayang 猴将"
+        },
+        {
+          "w": "象",
+          "cn": "象",
+          "meaning": "gajah，象语素——爱罗拉瓦式象王（梵语 airāvata 借入）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson gajah 条；室利佛逝象战"
+        },
+        {
+          "w": "鱼",
+          "cn": "鱼",
+          "meaning": "ikan，鱼语素——ikan duyung 美人鱼（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson duyung 条；马来半岛海人鱼传说"
+        },
+        {
+          "w": "海",
+          "cn": "海",
+          "meaning": "laut，海怪语素——laut 之精（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Orang Laut 信仰；海怪民间故事"
+        },
+        {
+          "w": "山",
+          "cn": "山",
+          "meaning": "gunung，山神语素——gunung keramat 圣山（南岛底层）",
+          "confidence": "史实",
+          "source": "therakyatpost《Bukit Broga Orang Bunian》；马来圣山信仰"
+        },
+        {
+          "w": "林",
+          "cn": "林",
+          "meaning": "hutan，林怪语素——hutan 之精（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson hutan 条；雨林精怪"
+        },
+        {
+          "w": "树",
+          "cn": "树",
+          "meaning": "pokok，树精语素——pokok keramat 圣树（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "MAIS keramat 树崇拜条"
+        },
+        {
+          "w": "水",
+          "cn": "水",
+          "meaning": "air，水怪语素——air terjun 瀑布灵（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson air 条；水精"
+        },
+        {
+          "w": "火",
+          "cn": "火",
+          "meaning": "api，火灵语素——api 鬼火（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson api 条；马来鬼火"
+        },
+        {
+          "w": "风",
+          "cn": "风",
+          "meaning": "angin，风灵语素——angin 病风（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson angin 条；马来风病观"
+        },
+        {
+          "w": "影",
+          "cn": "影",
+          "meaning": "bayang，影语素——bayang-bayang 影灵（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson bayang 条；wayang 影"
+        },
+        {
+          "w": "尸",
+          "cn": "尸",
+          "meaning": "mayat，尸语素——mayat 起尸（南岛底层，民俗敏感）",
+          "confidence": "通识·待核对",
+          "source": "Wikipedia Malay ghosts 起尸条"
+        },
+        {
+          "w": "灵",
+          "cn": "灵",
+          "meaning": "semangat，灵魂语素——semangat 三十魂说（南岛底层）",
+          "confidence": "史实",
+          "source": "DBP semangat 条；马来\"人有三十魂\"信仰"
+        }
+      ]
+    },
+    "monsterTail": {
+      "confidence": "通识·待核对",
+      "source": "DBP semangat 条；Grahi Naga 佛造像；MAIS jinn 条；伊斯兰期精怪观；MAIS syaitan 条；伊斯兰期魔怪观；Sinar Daily langsuir 条；Wikipedia《Ghosts in Malay culture》；Wilkinson binatang 条；Wilkinson buaya 条；Wilkinson burung 条；Wilkinson gajah 条；Wilkinson harimau 条；Wilkinson ikan 条；Wilkinson kera 条；Wilkinson ular 条；girlsofmalaysia toyol 条；handwiki Orang bunian 条；handwiki orang bunian 条；orang minyak 油人鬼（民俗敏感）；oldfolklore penanggalan 条；汉地译法套用于马来传说，仅作风格参照；汉地译法套用，仅作风格参照；第12章 MY·MG-02 Dewi Sri",
+      "entries": [
+        {
+          "w": "鬼",
+          "cn": "鬼",
+          "meaning": "hantu 鬼尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wikipedia《Ghosts in Malay culture》"
+        },
+        {
+          "w": "灵",
+          "cn": "灵",
+          "meaning": "semangat 灵尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "DBP semangat 条"
+        },
+        {
+          "w": "精",
+          "cn": "精",
+          "meaning": "orang bunian / makhluk 精灵尾缀（阿拉伯 makhlūq 借入）",
+          "confidence": "史实",
+          "source": "handwiki Orang bunian 条"
+        },
+        {
+          "w": "怪",
+          "cn": "怪",
+          "meaning": "怪尾缀（汉地译法，马来语无对应单字）",
+          "confidence": "架空词素",
+          "source": "汉地译法套用于马来传说，仅作风格参照"
+        },
+        {
+          "w": "妖",
+          "cn": "妖",
+          "meaning": "妖尾缀（汉地译法，马来语无对应单字）",
+          "confidence": "架空词素",
+          "source": "汉地译法套用，仅作风格参照"
+        },
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "dewa / sri 神尾缀（梵语 deva 借入）",
+          "confidence": "史实",
+          "source": "第12章 MY·MG-02 Dewi Sri"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "naga 龙尾缀（梵语层）",
+          "confidence": "史实",
+          "source": "Grahi Naga 佛造像"
+        },
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "ular 蛇尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson ular 条"
+        },
+        {
+          "w": "鸟",
+          "cn": "鸟",
+          "meaning": "burung 鸟尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson burung 条"
+        },
+        {
+          "w": "兽",
+          "cn": "兽",
+          "meaning": "binatang 兽尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson binatang 条"
+        },
+        {
+          "w": "鱼",
+          "cn": "鱼",
+          "meaning": "ikan 鱼尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson ikan 条"
+        },
+        {
+          "w": "人",
+          "cn": "人",
+          "meaning": "orang…an 精灵人尾缀——orang bunian / orang minyak（南岛底层）",
+          "confidence": "史实",
+          "source": "handwiki orang bunian 条；orang minyak 油人鬼（民俗敏感）"
+        },
+        {
+          "w": "妇",
+          "cn": "妇",
+          "meaning": "perempuan 女鬼尾缀——pontianak / langsuir（南岛底层，民俗敏感）",
+          "confidence": "史实",
+          "source": "Sinar Daily langsuir 条"
+        },
+        {
+          "w": "婴",
+          "cn": "婴",
+          "meaning": "anak / toyol 婴灵尾缀（南岛底层，民俗敏感）",
+          "confidence": "史实",
+          "source": "girlsofmalaysia toyol 条"
+        },
+        {
+          "w": "头",
+          "cn": "头",
+          "meaning": "kepala 飞头尾缀——penanggalan（南岛底层，民俗敏感）",
+          "confidence": "史实",
+          "source": "oldfolklore penanggalan 条"
+        },
+        {
+          "w": "虎",
+          "cn": "虎",
+          "meaning": "harimau 虎尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Wilkinson harimau 条"
+        },
+        {
+          "w": "鳄",
+          "cn": "鳄",
+          "meaning": "buaya 鳄尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson buaya 条"
+        },
+        {
+          "w": "猴",
+          "cn": "猴",
+          "meaning": "kera 猴尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson kera 条"
+        },
+        {
+          "w": "象",
+          "cn": "象",
+          "meaning": "gajah 象尾缀（梵语层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson gajah 条"
+        },
+        {
+          "w": "魔",
+          "cn": "魔",
+          "meaning": "syaitan / iblis 魔尾缀（阿拉伯层）",
+          "confidence": "史实",
+          "source": "MAIS syaitan 条；伊斯兰期魔怪观"
+        },
+        {
+          "w": "魅",
+          "cn": "魅",
+          "meaning": "魅尾缀（汉地译法，马来 jinn 精怪对应）",
+          "confidence": "架空词素",
+          "source": "汉地译法套用，仅作风格参照"
+        },
+        {
+          "w": "精怪",
+          "cn": "精怪",
+          "meaning": "jinn / makhluk 精怪尾缀（阿拉伯层）",
+          "confidence": "通识·待核对",
+          "source": "MAIS jinn 条；伊斯兰期精怪观"
+        }
+      ]
+    },
+    "placeTail": {
+      "confidence": "通识·待核对",
+      "source": "Museum Nasional candi 条；Siṃhapura 条；Wilkinson kota；Syahbandar 港务条；满剌加港；Wilkinson hutan 条；Wilkinson jalan 条；Wilkinson kebun 条；Wilkinson kubu 条；Wilkinson padang 条；Wilkinson pekan 条；Wilkinson sawah 条；Wilkinson tanjung 条；义净室利佛逝佛寺条；第12章 MY·MG-01 Allah；masjid 清真寺；第12章 MY·PL-04 Sungai Melayu；第12章 MY·PL-05 Gunung Jerai；第12章 MY·PL-06 Kuala Lumpur；第12章 MY·PL-07 Pulau Pinang；第12章 MY·PL-08 Teluk Cempedak；第12章 MY·PL-09 Tanah Melayu；第12章 MY·RT-06 kampung",
+      "entries": [
+        {
+          "w": "城",
+          "cn": "城",
+          "meaning": "kota / pura 城尾缀（梵语—南岛混合层）",
+          "confidence": "史实",
+          "source": "Siṃhapura 条；Wilkinson kota"
+        },
+        {
+          "w": "寨",
+          "cn": "寨",
+          "meaning": "kubu 栅寨尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson kubu 条"
+        },
+        {
+          "w": "塔",
+          "cn": "塔",
+          "meaning": "candi 寺塔尾缀（梵语层）",
+          "confidence": "史实",
+          "source": "Museum Nasional candi 条"
+        },
+        {
+          "w": "寺",
+          "cn": "寺",
+          "meaning": "vihara / wat 寺尾缀（梵语—巴利语层）",
+          "confidence": "史实",
+          "source": "义净室利佛逝佛寺条"
+        },
+        {
+          "w": "庙",
+          "cn": "庙",
+          "meaning": "kuil / masjid 庙—寺尾缀（梵语—阿拉伯混合层）",
+          "confidence": "史实",
+          "source": "第12章 MY·MG-01 Allah；masjid 清真寺"
+        },
+        {
+          "w": "村",
+          "cn": "村",
+          "meaning": "kampung 村尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "第12章 MY·RT-06 kampung"
+        },
+        {
+          "w": "镇",
+          "cn": "镇",
+          "meaning": "pekan 镇—市集尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson pekan 条"
+        },
+        {
+          "w": "港",
+          "cn": "港",
+          "meaning": "pelabuhan 港尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "Syahbandar 港务条；满剌加港"
+        },
+        {
+          "w": "河口",
+          "cn": "河口",
+          "meaning": "kuala 河口尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "第12章 MY·PL-06 Kuala Lumpur"
+        },
+        {
+          "w": "河",
+          "cn": "河",
+          "meaning": "sungai 河尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "第12章 MY·PL-04 Sungai Melayu"
+        },
+        {
+          "w": "山",
+          "cn": "山",
+          "meaning": "gunung 山尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "第12章 MY·PL-05 Gunung Jerai"
+        },
+        {
+          "w": "岛",
+          "cn": "岛",
+          "meaning": "pulau 岛尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "第12章 MY·PL-07 Pulau Pinang"
+        },
+        {
+          "w": "湾",
+          "cn": "湾",
+          "meaning": "teluk 湾尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "第12章 MY·PL-08 Teluk Cempedak"
+        },
+        {
+          "w": "岬",
+          "cn": "岬",
+          "meaning": "tanjung 岬尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson tanjung 条"
+        },
+        {
+          "w": "地",
+          "cn": "地",
+          "meaning": "tanah 地尾缀（南岛底层）",
+          "confidence": "史实",
+          "source": "第12章 MY·PL-09 Tanah Melayu"
+        },
+        {
+          "w": "林",
+          "cn": "林",
+          "meaning": "hutan 林尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson hutan 条"
+        },
+        {
+          "w": "田",
+          "cn": "田",
+          "meaning": "sawah 田尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson sawah 条"
+        },
+        {
+          "w": "园",
+          "cn": "园",
+          "meaning": "kebun 园尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson kebun 条"
+        },
+        {
+          "w": "场",
+          "cn": "场",
+          "meaning": "padang 场尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson padang 条"
+        },
+        {
+          "w": "路",
+          "cn": "路",
+          "meaning": "jalan 路尾缀（南岛底层）",
+          "confidence": "通识·待核对",
+          "source": "Wilkinson jalan 条"
+        }
+      ]
+    }
+  },
+  "historical": [
+    {
+      "name": "拜里米苏拉",
+      "original": "Parameswara",
+      "category": "person",
+      "era": "14—15世纪（马六甲开国）",
+      "meaning": "\"Parameswara\"为梵语\"最高主宰\"（parama最高+Isvara主），印度教-佛教王号遗存；皈依伊斯兰教后改用阿拉伯/波斯式称号\"Sultan Iskandar Shah\"（Iskandar即亚历山大大帝波斯式名号，Shah波斯语\"君王\"）",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Malacca_Sultanate",
+      "confidence": "史实"
+    },
+    {
+      "name": "汉都亚",
+      "original": "HangTuah",
+      "category": "person",
+      "era": "15世纪（马六甲）",
+      "meaning": "\"Hang-\"为马来半岛对出身民间的武士/英雄的尊称前缀（词源不确定，或与南岛底层语相关）；\"Tuah\"意为\"运气/福分\"；历史真实性有争议，部分学者认为其为《马来纪年》传奇人物",
+      "source": "https://pemilu.kompas.com/read/2019/03/12/21281801/biografi-tokoh-dunia-hang-tuah-pahlawan-dan-laksamana-malaka",
+      "confidence": "史实"
+    },
+    {
+      "name": "汉惹拔",
+      "original": "HangJebat",
+      "category": "person",
+      "era": "15世纪（马六甲传说）",
+      "meaning": "\"Hang-\"尊称；\"Jebat\"词源不确定（传说人物名，不见于碑铭）；为Hang Tuah传说中五位结义兄弟之一",
+      "source": "https://icaption.perzim.gov.my/ms-era-kesultanan-melaka/",
+      "confidence": "史实"
+    },
+    {
+      "name": "敦·霹雳",
+      "original": "TunPerak",
+      "category": "person",
+      "era": "15世纪（马六甲）",
+      "meaning": "\"Tun-\"为高级贵族世袭尊称（起源于苏门答腊Pasai苏丹国贵族称号，后用于马六甲首相家族）；\"Perak\"为霹雳河/霹雳州地名，以地名为名；官拜Bendahara（首相）",
+      "source": "https://www.melaka.gov.my/kerajaan/info-negeri/sejarah",
+      "confidence": "史实"
+    },
+    {
+      "name": "汉卡斯杜里",
+      "original": "HangKasturi",
+      "category": "person",
+      "era": "15世纪（马六甲传说）",
+      "meaning": "\"Hang-\"尊称；\"Kasturi\"源自梵语kastuuri，意为\"麝香\"，香料名入名；传说人物",
+      "source": "https://icaption.perzim.gov.my/ms-era-kesultanan-melaka/",
+      "confidence": "史实"
+    },
+    {
+      "name": "敦·阿里",
+      "original": "TunAli",
+      "category": "person",
+      "era": "15世纪（马六甲）",
+      "meaning": "\"Tun-\"贵族尊称；\"Ali\"阿拉伯人名（阿里，第四任哈里发名）；伊斯兰化后贵族名普遍改用阿拉伯人名",
+      "source": "https://www.studocu.com/my/document/multimedia-university/malaysian-legal-history/mlh-chapter-1-melaka-and-aborigines/14036245",
+      "confidence": "史实"
+    },
+    {
+      "name": "室利佛逝",
+      "original": "ศรีวิชaya",
+      "category": "country",
+      "era": "7—13世纪",
+      "meaning": "梵语复合：Śrī（吉祥、光辉、富饶）+ vijaya（胜利、卓越），意为\"光辉的胜利\"；宋代中国史籍音译\"三佛齐\"",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Srivijaya",
+      "confidence": "史实"
+    },
+    {
+      "name": "马来尤王国",
+      "original": "Melayu",
+      "category": "country",
+      "era": "7—14世纪（Jambi）",
+      "meaning": "以苏门答腊Batang Hari河上游支流Sungai Melayu为名；一说源自爪哇语melayu/mlayu\"急速奔流\"（形容河水）；后演变为族称\"马来\"",
+      "source": "https://www.sejarahmalaysia.com/en/tempat-bernama-melayu",
+      "confidence": "史实"
+    },
+    {
+      "name": "满剌加苏丹国",
+      "original": "KesultananMelaka",
+      "category": "country",
+      "era": "1400—1511",
+      "meaning": "\"Kesultanan\"为马来语\"苏丹国\"（sultan+后缀-an）；\"Melaka\"词源诸说：一说源自树名pokok melaka（Phyllanthus emblica），为Parameswara歇脚时所见；一说源自阿拉伯语malakat\"商人聚会之地\"；主流观点为树名传说层，历史词源不确定",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Malacca_Sultanate",
+      "confidence": "史实"
+    },
+    {
+      "name": "新加坡拉王国",
+      "original": "Singapura",
+      "category": "country",
+      "era": "1299—约1398",
+      "meaning": "梵语复合：siṃha（狮子）+ pura（城），意为\"狮子城\"；传说Palembang王子Sang Nila Utama在Temasek（淡马锡）见一异兽，误认作狮子，遂改名；【民间传说层】狮子在马来半岛实际无分布，传说成分浓厚",
+      "source": "https://www.nlb.gov.sg/main/article-detail?cmsuuid=7dc04ff9-f9fb-44ba-867e-8b714f87b324",
+      "confidence": "史实"
+    },
+    {
+      "name": "柔佛苏丹国",
+      "original": "KesultananJohor",
+      "category": "country",
+      "era": "1528—18世纪",
+      "meaning": "马六甲陷落后由马六甲王室后裔在柔佛河建立；\"Johor\"词源不确定，一说源自阿拉伯语jauhar\"宝石\"，一说为本土词",
+      "source": "https://vectree.io/c/malacca-sultanate",
+      "confidence": "史实"
+    },
+    {
+      "name": "霹雳苏丹国",
+      "original": "KesultananPerak",
+      "category": "country",
+      "era": "1528年至今",
+      "meaning": "以Perak河（perak马来语\"银\"）为名；【学术推测】或因古代该地产银得名",
+      "source": "https://www.melaka.gov.my/kerajaan/info-negeri/sejarah",
+      "confidence": "史实"
+    },
+    {
+      "name": "马六甲",
+      "original": "Melaka",
+      "category": "place",
+      "era": "15世纪至今",
+      "meaning": "见MY·PT-03；传说源自pokok melaka树（余甘子树），另说阿拉伯语malakat；【民间传说层】",
+      "source": "https://wiki.tahlwyn.zone/content/wikipedia_en_top_maxi_2026-03/Malacca",
+      "confidence": "史实"
+    },
+    {
+      "name": "苏门答腊",
+      "original": "Sumatera",
+      "category": "place",
+      "era": "11世纪起",
+      "meaning": "梵语samudra（海）+bhumi（地），即Sumatrabhumi\"海洋之地\"；最早见于1017年室利佛逝王遣使中国所具名号\"Haji Sumatrabhumi\"；古称Suwarnadvipa\"金岛\"、Suwarnabhumi\"金地\"",
+      "source": "https://kaikki.org/dictionary/English/meaning/S/Su/Sumatra.html",
+      "confidence": "史实"
+    },
+    {
+      "name": "新加坡",
+      "original": "Singapura",
+      "category": "place",
+      "era": "1299年起",
+      "meaning": "梵语siṃha（狮）+pura（城），\"狮子城\"；原名Temasek（淡马锡，马来语\"海镇\"，tasek湖/海）；传说层见MY·PT-04",
+      "source": "https://minka-sdg.org/places/wikipedia/Singapore",
+      "confidence": "史实"
+    },
+    {
+      "name": "马来由河",
+      "original": "SungaiMelayu",
+      "category": "place",
+      "era": "古代（Jambi）",
+      "meaning": "sungai（河，南岛底层词）+Melayu（河名，后为族称来源）；位于Batang Hari河上游",
+      "source": "https://www.sejarahmalaysia.com/en/tempat-bernama-melayu",
+      "confidence": "史实"
+    },
+    {
+      "name": "日莱山",
+      "original": "GunungJerai",
+      "category": "place",
+      "era": "历史层（吉打）",
+      "meaning": "gunung（山，南岛底层词）+Jerai（专名，词源不确定）；古代马来半岛北部重要地标",
+      "source": "https://portal.kincaimedia.net/search?q=gunung",
+      "confidence": "史实"
+    },
+    {
+      "name": "吉隆坡",
+      "original": "KualaLumpur",
+      "category": "place",
+      "era": "19世纪",
+      "meaning": "kuala（河口，南岛底层词）+lumpur（泥/淤泥），意为\"泥泞的河口\"；为巴生河与鹅麦河交汇处",
+      "source": "https://jeffrockers.wordpress.com/category/melayu-2/",
+      "confidence": "史实"
+    },
+    {
+      "name": "槟榔屿",
+      "original": "PulauPinang",
+      "category": "place",
+      "era": "18世纪起",
+      "meaning": "pulau（岛）+pinang（槟榔树），\"槟榔树之岛\"；pinang为南岛底层词",
+      "source": "https://jeffrockers.wordpress.com/category/melayu-2/",
+      "confidence": "史实"
+    },
+    {
+      "name": "占米都浪湾",
+      "original": "TelukCempedak",
+      "category": "place",
+      "era": "历史层（彭亨）",
+      "meaning": "teluk（湾）+cempedak（一种热带果树，Artocarpus integer）；以果树名命名海湾",
+      "source": "https://jeffrockers.wordpress.com/category/melayu-2/",
+      "confidence": "史实"
+    },
+    {
+      "name": "马来亚",
+      "original": "TanahMelayu",
+      "category": "place",
+      "era": "近代",
+      "meaning": "tanah（土地）+Melayu（马来人），\"马来人的土地\"；为马来半岛的自称地理名",
+      "source": "https://en.wivipedia.org/wiki/Malay_people",
+      "confidence": "史实"
+    },
+    {
+      "name": "安拉",
+      "original": "Allah",
+      "category": "deity",
+      "era": "13世纪至今（伊斯兰期）",
+      "meaning": "阿拉伯语الله（al-\"定冠词\"+ilah\"神\"），伊斯兰唯一神；取代前伊斯兰期所有神名",
+      "source": "https://en-academic.com/dic.nsf/enwiki/11682291",
+      "confidence": "史实"
+    },
+    {
+      "name": "室利女神",
+      "original": "DewiSri",
+      "category": "deity",
+      "era": "印度教-佛教期及民间遗存",
+      "meaning": "Dewi（梵语devi\"女神\"）+Sri（梵语\"吉祥/丰饶\"）；源自印度Lakshmi，在爪哇-马来世界演变为水稻与丰饶女神",
+      "source": "https://newikis.com/en/Malays_(ethnic_group)",
+      "confidence": "史实"
+    },
+    {
+      "name": "湿婆",
+      "original": "Siwa",
+      "category": "deity",
+      "era": "印度教-佛教期",
+      "meaning": "梵语Śiva\"吉祥者\"；室利佛逝碑铭中可见\"devaraja\"（神王）崇拜，将统治者与湿婆/佛陀合一",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Srivijaya",
+      "confidence": "史实"
+    },
+    {
+      "name": "庞蒂亚娜",
+      "original": "Pontianak",
+      "category": "deity",
+      "era": "民间传说层",
+      "meaning": "马来语perempuan（女人）+mati（死）+beranak（生产）缩略而成，意为\"产难而死之女\"；后成为地名（坤甸市Pontianak，西加里曼丹首府）",
+      "source": "https://www.crazyalchemist.com/bestiary/pontianak/",
+      "confidence": "史实"
+    },
+    {
+      "name": "飞头女鬼",
+      "original": "Penanggalan",
+      "category": "deity",
+      "era": "民间传说层",
+      "meaning": "马来语penanggal（\"脱离者\"，源自tanggal\"脱离/摘下\"）；指头部离体、带肠胃飞行的女鬼",
+      "source": "https://oldfolklore.com/penanggalan-pontianak-the-disembodied-head-with-entrails/",
+      "confidence": "史实"
+    },
+    {
+      "name": "汉都",
+      "original": "Hantu",
+      "category": "deity",
+      "era": "民间信仰层",
+      "meaning": "马来语hantu\"鬼/精灵\"，为前伊斯兰本土泛灵论残留；与伊斯兰一神教并存于民间",
+      "source": "https://www.hyperlinked.wiki/wiki.php?slug=Kuntilanak",
+      "confidence": "史实"
+    },
+    {
+      "name": "苏丹",
+      "original": "Sultan",
+      "category": "org",
+      "era": "13世纪至今",
+      "meaning": "阿拉伯语سلطان（sulṭān\"权威/统治者\"），伊斯兰君主称号；取代前伊斯兰期devaraja",
+      "source": "https://vectree.io/c/malacca-sultanate",
+      "confidence": "史实"
+    },
+    {
+      "name": "首相",
+      "original": "Bendahara",
+      "category": "org",
+      "era": "马六甲苏丹国",
+      "meaning": "马来语bendahara（词源或与梵语bhandara\"库藏\"相关），首席大臣，苏丹之下最高行政官，Tun Perak为最著名者",
+      "source": "https://www.studocu.com/my/document/multimedia-university/malaysian-legal-history/mlh-chapter-1-melaka-and-aborigines/14036245",
+      "confidence": "史实"
+    },
+    {
+      "name": "治安长官",
+      "original": "Temenggung",
+      "category": "org",
+      "era": "马六甲苏丹国",
+      "meaning": "马来语temenggung（词源不确定），掌首都治安、警察与司法",
+      "source": "https://vectree.io/c/malacca-sultanate",
+      "confidence": "史实"
+    },
+    {
+      "name": "海军提督",
+      "original": "Laksamana",
+      "category": "org",
+      "era": "马六甲苏丹国",
+      "meaning": "源自梵语lakshmana（\"吉祥标志\"，亦为《罗摩衍那》罗摩之弟名），马来化为海军最高指挥官；Hang Tuah曾任此职",
+      "source": "https://vectree.io/c/malacca-sultanate",
+      "confidence": "史实"
+    },
+    {
+      "name": "哈吉",
+      "original": "Haji",
+      "category": "org",
+      "era": "伊斯兰期",
+      "meaning": "阿拉伯语حاج（ḥājj\"朝觐过麦加者\"），为完成朝觐功课者的荣誉称号，置于人名前",
+      "source": "https://genname.io/gen/malay-names",
+      "confidence": "史实"
+    },
+    {
+      "name": "拉惹",
+      "original": "Raja",
+      "category": "org",
+      "era": "印度教-佛教期沿用",
+      "meaning": "梵语rāja\"王\"，前伊斯兰期马来统治者称号；伊斯兰期后用于王室成员（Tengku/Raja）",
+      "source": "https://mynewskini.wordpress.com/2017/09/19/nama-panggilan-gelaran-pangkat-nama-nama-keturunan-2/",
+      "confidence": "史实"
+    },
+    {
+      "name": "Orang Laut",
+      "original": "Orang Laut（اورڠ لاوت）",
+      "category": "org",
+      "era": "14—18世纪",
+      "meaning": "马来语\"海人\"，海峡游牧海上民族，满剌加—柔佛王室水师同盟，后多转为海盗",
+      "source": "新加坡国家图书馆 NLB《Orang Laut》条目",
+      "confidence": "史实"
+    },
+    {
+      "name": "Laksamana Hang Tuah",
+      "original": "Laksamana Hang Tuah（لقسامان هڠ تواه）",
+      "category": "org",
+      "era": "15世纪",
+      "meaning": "马六甲海军提督衙门与任职者，《马来纪年》传奇人物，历史真实性有争议",
+      "source": "《马来纪年》Sejarah Melayu；第12章 MY·PN-03",
+      "confidence": "史实"
+    },
+    {
+      "name": "Keris",
+      "original": "Keris（کريس）",
+      "category": "item",
+      "era": "满剌加苏丹国至今",
+      "meaning": "马来短剑，兵器兼礼器兼护符，波浪刃 luk 数为王权象征，UNESCO 非物质文化遗产",
+      "source": "Jabatan Muzium Malaysia《Keris in the Malay World》；UNESCO 2024 登记",
+      "confidence": "史实"
+    },
+    {
+      "name": "Jong",
+      "original": "Jong（جواوڠ）",
+      "category": "item",
+      "era": "室利佛逝—满者伯夷期",
+      "meaning": "马来大型戎船，四桅木壳榫接，载重 400—1000 吨，balance-lug 平衡斜帆为马来人发明",
+      "source": "ijistra《Perkapalan Melayu》；SciSpace《Malay Navigation》",
+      "confidence": "史实"
+    },
+    {
+      "name": "Silat Melayu",
+      "original": "Silat Melayu（سيلت ملايو）",
+      "category": "skill",
+      "era": "兰卡苏卡（2世纪）—满剌加（15世纪）至今",
+      "meaning": "马来武术总称，融合拳法、兵器、ilmu batin 内修；UNESCO Pencak Silat 2019 列入人类非遗",
+      "source": "Jabatan Warisan Negara《Silat》inventory；UNESCO 2019",
+      "confidence": "史实"
+    },
+    {
+      "name": "Wayang Kulit Kelantan",
+      "original": "Wayang Kulit Kelantan（وايڠ کوليت کلنتن）",
+      "category": "skill",
+      "era": "19世纪至今（吉兰丹）",
+      "meaning": "吉兰丹皮影戏，演《罗摩衍那》Kelantan Patani 方言本，dalang 为说书—咒术者",
+      "source": "Jabatan Warisan Negara《Wayang Kulit Kelantan》",
+      "confidence": "史实"
+    },
+    {
+      "name": "Nāga 七头护佛",
+      "original": "Nāga Mucalinda（नाग मुचलिन्द）",
+      "category": "monster",
+      "era": "室利佛逝期（Grahi 造像）",
+      "meaning": "梵语层龙蛇王 Mucalinda 舒七头遮佛避雨；室利佛逝青铜造像",
+      "source": "southeastasiankingdoms《Srivijaya Buddha of Grahi》",
+      "confidence": "史实"
+    },
+    {
+      "name": "Azimat",
+      "original": "Azimat（عزيمت）",
+      "category": "item",
+      "era": "伊斯兰期至今",
+      "meaning": "马来护符，书《古兰经》章句于金属/布片，封以金/银/铜匣佩戴；MAIS 列为\"非伊斯兰迷信\"",
+      "source": "MAIS《Tangkal dan Azimat》；Pagan Scholars Library《Malay Poisons》Ch.3",
+      "confidence": "史实"
+    }
+  ],
+  "famous": [],
+  "roleNotes": [
+    "影响命名的文化因素**：印度教-佛教文明沿印度洋海路传入，梵语成为宫廷雅言；13世纪后伊斯兰教经印度古吉拉特与阿拉伯商人传入，阿拉伯名取代梵语名；华人航海文献提供了另一套音译记录（宋代\"三佛齐\"、明代\"满剌加\"）。",
+    "结构**：室利佛逝时期（7—11世纪）的王名以\"本土称号＋梵语尊称\"复合，如碑铭中的Dapunta Hyang（本土称号，意为\"尊者/殿下\"）加Sri Jayanasa（梵语化王名，Jaya\"胜利\"+nasa【学术推测】）。伊斯兰化后（13世纪起），马来人名转为阿拉伯式\"教名＋bin/binti＋父名\"结构（如Muhammad bin Abdullah），无固定姓氏。贵族另有世袭尊称前缀：Hang-（武士/出身民间的英雄尊称，Hang ",
+    "男女差异**：男性用bin（\"之子\"），女性用binti（\"之女\"）。王室女性称Sultanah（苏丹王后）、Tengku Puteri（公主）。前伊斯兰期女性人名记录稀少，碑铭中几乎不见女性专名。",
+    "阶层差异**：苏丹（Sultan）为最高统治者称号，其名后常加Shah（波斯/印度借词\"君王\"）；王室成员称Raja、Tengku、Tunku；四大臣（Orang Besar Empat）各有官职名（Bendahara、Temenggung、Laksamana、Penghulu Bendahari），这些是官职而非私名；平民无姓氏，以教名加父名行世。须明确：Sultan、Raja、Bendahara、Laksamana均为称号/官职，不"
+  ],
+  "rolesCovered": false,
+  "rules": {
+    "person": [
+      {
+        "id": "malay-person",
+        "template": [
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          }
+        ],
+        "filters": {},
+        "note": "用字重组（不等于资料里的史实名）"
+      }
+    ],
+    "country": [
+      {
+        "id": "malay-country",
+        "template": [
+          {
+            "pool": "stateStem"
+          },
+          {
+            "pool": "stateForm"
+          }
+        ],
+        "filters": {},
+        "note": "国号语素 + 政体通名（组合生成，非史实名）"
+      }
+    ],
+    "place": [
+      {
+        "id": "malay-place",
+        "template": [
+          {
+            "pool": "placeStem"
+          }
+        ],
+        "filters": {},
+        "note": "地名词素（组合生成）"
+      }
+    ],
+    "deity": [
+      {
+        "id": "malay-deity",
+        "template": [
+          {
+            "pool": "deityStem"
+          },
+          {
+            "pool": "deityTail"
+          }
+        ],
+        "filters": {},
+        "note": "神名词素 + 神号通名（组合生成，非史实名）"
+      }
+    ],
+    "org": [
+      {
+        "id": "org-imported",
+        "template": [
+          {
+            "pool": "orgChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "三层语言层须分层使用——梵语层（室利/拉惹/僧伽/寺/庙/国/nagara）只用于室利佛逝—满者伯夷影响圈（7—13世纪）；阿拉伯层（苏丹/港长/教/宫/kesultanan）只用于13世纪后伊斯兰期；南岛底层（海人/拉姜/村/舶/商/藤/锦）两层皆可。官职冠字（盘陀/天猛/海都/港长）为专有官职，不可与宗教通名（寺/庙/教）混用；商帮冠字（武吉/爪哇/亚齐/波斯/阿剌）后接\"帮/行/坊\"，不接\"军/卫\"。Orang Laut 一类海上民族为\"部/支/队\"，不作\"军\"——其与王室的关系是同盟—贡纳，而非常备军。"
+      }
+    ],
+    "item": [
+      {
+        "id": "item-imported",
+        "template": [
+          {
+            "pool": "itemChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "马来器物命名多为\"材料＋器名\"直陈式，汉地那种\"干将/莫邪/龙渊\"式雅化专名传统较弱，故 weaponChar / armorChar / charmChar 三池宁少勿编。武器细类用 weaponChar＋weaponTail（如\"波浪＋短剑\"\"虎爪＋爪刀\"\"毒＋吹箭\"）；护具用 armorChar＋armorTail（如\"藤＋盾\"\"皮＋甲\"\"木＋盾\"）；护符法器用 charmChar＋charmTail（如\"经＋盒\"\"圣＋龛\"\"传＋剑\"）。keris 一类兼具兵器与护符双重身份，命名时按使用场景入池：实战兵器入 weaponChar/weaponTail，王室礼器—传家护身入 charmChar/charmTail。三层材料分层——梵语层（沉香 gaharu / 檀香 cendana）多用于礼器—贡品；阿拉伯层（香 kemenyan / 经 ayat / 圣 keramat）多用于伊斯兰期护符；南岛底层（木 kayu / 藤 rotan / 竹 buluh / 铁 besi）两层通用。"
+      }
+    ],
+    "skill": [
+      {
+        "id": "skill-imported",
+        "template": [
+          {
+            "pool": "skillChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "silat 为马来武术总名，其流派（aliran）与武馆（perguruan）为组织层，不入 skill 池；招式名不附人名（\"×氏拳法\"式汉地传统不用，改为\"××拳/××掌\"）。武技尾缀（拳/掌/腿/刀法/棍法/藤法/步/阵）与术法尾缀（咒/诀/法/仪/祭/定）分层使用——前者归身体技艺，后者归 bomoh / pawang 巫术。ilmu（\"知识/术\"）为阿拉伯借入的万能尾缀冠字，可接 batin（内）/silat/air/ghaib 等，命名时整体作\"ilmu ××\"处理，汉译可拆为\"××术\"。wayang / tarik / dikir 为表演技艺，尾缀用\"戏/舞/歌\"，不用\"法/咒\"。"
+      }
+    ],
+    "monster": [
+      {
+        "id": "monster-imported",
+        "template": [
+          {
+            "pool": "monsterStem",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "梵语层神兽（那伽 nāga / 迦楼罗 garuḍa / 象 gajah / 猴 kera 源于 hanuman）只用于室利佛逝—满者伯夷影响圈造像—叙事，伊斯兰期后民间不再新造此类神兽；阿拉伯层精怪（jinn / syaitan / iblis）为伊斯兰期精怪观，与前伊斯兰 hantu 系统并存但不混用——hantu 是本土鬼，jinn 是伊斯兰精怪。南岛底层民间鬼灵（pontianak / langsuir / penanggalan / toyol / bajang / pelesit）为当代马来—印尼社会现实敏感题材，小说使用须按民俗题材处理，不可轻佻化、色情化或作为笑料；orang bunian 非恶灵，为\"隐形高等精灵族\"，作精怪族而非鬼。汉地译法套入的\"妖/怪/魔/魅\"等词尾（架空词素）仅作汉译风格参照，不对应马来语原生词。"
+      }
+    ]
+  }
+}

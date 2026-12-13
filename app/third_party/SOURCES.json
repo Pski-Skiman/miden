@@ -1,0 +1,70 @@
+{
+  "_readme": "第三方登记规则：Python 侧手工复制进仓库的源码逐条登记（version/source/license/licenseFile/sha256）；前端 npm 依赖的版本锁在 app/studio/package.json，由 app/studio/build-editor.cjs 打包进 app/studio/vendor/，许可文本随构建生成；手工放入 vendor/ 的单文件（d3 系列）在本文件单独登记。改依赖时同步更新本文件与对应清单。",
+  "qrcode": {
+    "version": "8.2",
+    "source": "https://pypi.org/project/qrcode/8.2/",
+    "repository": "https://github.com/lincolnloop/python-qrcode",
+    "license": "BSD-3-Clause",
+    "licenseFile": "python/qrcode-8.2-LICENSE.txt",
+    "wheelSha256": "16e64e0716c14960108e85d853062c9e8bba5ca8252c0b4d0231b9df4060ff4f",
+    "modifications": "Original package code, tests omitted; used only by desktop QR SVG endpoint"
+  },
+  "frontend": {
+    "manifest": "app/studio/package.json",
+    "builder": "app/studio/build-editor.cjs",
+    "bundles": {
+      "app/studio/vendor/editor.js": {
+        "entry": "editor-entry.js",
+        "licenseFile": "app/studio/vendor/THIRD-PARTY-LICENSES.txt"
+      },
+      "app/studio/vendor/graph.js": {
+        "entry": "graph-entry.js",
+        "licenseFile": "app/studio/vendor/GRAPH-LICENSE.txt"
+      },
+      "app/studio/vendor/graph.css": {
+        "entry": "graph-entry.js",
+        "licenseFile": "app/studio/vendor/GRAPH-LICENSE.txt"
+      },
+      "app/studio/vendor/markdown.js": {
+        "entry": "markdown-entry.js",
+        "licenseFile": "app/studio/vendor/MARKDOWN-LICENSES.txt"
+      },
+      "app/studio/vendor/mermaid.js": {
+        "entry": "mermaid-entry.js",
+        "licenseFile": "app/studio/vendor/MARKDOWN-LICENSES.txt"
+      }
+    }
+  },
+  "d3-array": {
+    "version": "3.2.4",
+    "source": "https://d3js.org/d3-array/",
+    "repository": "https://github.com/d3/d3-array",
+    "license": "ISC",
+    "licenseFile": "app/studio/vendor/D3-GEO-LICENSE.txt",
+    "licenseFileNote": "与 d3-geo 同属 d3（ISC），共用该许可文件；文件头注明「与 d3 相同」",
+    "fileSha256": "80aa70d0cd17dabddf6d056494ea17926a45a69da8b7850220aace331bad671d",
+    "modifications": "未修改，UMD 单文件原样放入 vendor/",
+    "fileNote": "官方发布的 UMD 单文件（dist/*.min.js），版本取自文件头注释"
+  },
+  "d3-geo": {
+    "version": "3.1.1",
+    "source": "https://d3js.org/d3-geo/",
+    "repository": "https://github.com/d3/d3-geo",
+    "license": "ISC",
+    "licenseFile": "app/studio/vendor/D3-GEO-LICENSE.txt",
+    "fileSha256": "23e574f1e8d4716d622bce45356a379b66a277162b145f5f147e4c8daefb73d2",
+    "modifications": "未修改，UMD 单文件原样放入 vendor/",
+    "fileNote": "官方发布的 UMD 单文件（dist/*.min.js），版本取自文件头注释"
+  },
+  "d3-geo-projection": {
+    "version": "4.0.0",
+    "source": "https://d3js.org/d3-geo-projection/",
+    "repository": "https://github.com/d3/d3-geo-projection",
+    "license": "ISC",
+    "licenseFile": "app/studio/vendor/D3-GEO-LICENSE.txt",
+    "licenseFileNote": "与 d3-geo 同属 d3（ISC），共用该许可文件",
+    "fileSha256": "83136941bcf6f37fb8a9e43318601dfacf02901dc604dec13b815a2cd89c813b",
+    "modifications": "未修改，UMD 单文件原样放入 vendor/",
+    "fileNote": "官方发布的 UMD 单文件（dist/*.min.js），版本取自文件头注释"
+  }
+}

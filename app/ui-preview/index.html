@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>弥灯MIDEN · 个人创作空间 · 交互样稿</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="shell">
+  <aside class="global-nav">
+    <a class="brand" href="#home"><img src="assets/cover/writable_book.png" alt="">弥灯MIDEN<span>界面样稿</span></a>
+    <div class="nav-label">我的创作空间</div>
+    <nav aria-label="主要工作区">
+      <button data-page="home"><img src="assets/cover/compass.png" alt="">项目管理器</button>
+      <button data-page="write"><img src="assets/cover/quill.png" alt="">创作工作区</button>
+      <button data-page="library"><img src="assets/cover/book.png" alt="">资料库</button>
+      <button data-page="stats"><img src="assets/cover/ink_bottle.png" alt="">正文统计</button>
+      <button data-page="settings"><img src="assets/cover/clock.png" alt="">设置</button>
+    </nav>
+    <div class="nav-bottom"><span class="status-dot"></span>本地个人空间<br><small>交互样稿 · 不修改原稿</small></div>
+  </aside>
+  <main>
+    <header class="topbar"><div id="breadcrumb">个人中心</div><div class="top-actions">
+      <span class="preview-badge">交互样稿</span>
+      <button id="sound" title="音效开关" aria-pressed="false">音效：关</button>
+      <button id="theme" title="切换深浅色模式">切换浅色</button>
+      <span class="avatar"><img src="assets/cover/jade.png" alt="">我</span>
+    </div></header>
+    <div id="view"></div>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="main.js"></script>
+</body></html>

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "skiman.namegen.project-state/1",
+  "title": "项目级取名台账（收藏与使用历史）",
+  "type": "object",
+  "required": ["favorites", "history"],
+  "properties": {
+    "favorites": {
+      "type": "array",
+      "maxItems": 500,
+      "items": { "$ref": "#/$defs/nameRecord" }
+    },
+    "history": {
+      "type": "array",
+      "maxItems": 300,
+      "items": { "$ref": "#/$defs/nameRecord" }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "nameRecord": {
+      "type": "object",
+      "required": ["name", "civ"],
+      "properties": {
+        "name": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "cn": { "type": "string", "maxLength": 120 },
+        "civ": { "type": "string", "minLength": 1 },
+        "civName": { "type": "string" },
+        "type": { "enum": ["person", "country", "place", "org", "deity", "item", "skill"] },
+        "mode": { "enum": ["rules", "historical", "ai"] },
+        "confidence": { "type": "string" },
+        "meaning": { "type": "string", "maxLength": 2000 },
+        "rationale": { "type": "string", "maxLength": 4000 },
+        "source": { "type": "string", "maxLength": 2000 },
+        "savedAt": { "type": "string" },
+        "usedAt": { "type": "string" }
+      },
+      "additionalProperties": true
+    }
+  }
+}

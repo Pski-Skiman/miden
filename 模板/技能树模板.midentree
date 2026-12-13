@@ -1,0 +1,48 @@
+{
+  "format": "skiman.tree",
+  "version": 1,
+  "meta": {
+    "id": "976da6eb08524d459919e917b87b6bb2",
+    "resourceType": "skill_tree",
+    "标题": "技能树模板",
+    "状态": "草稿",
+    "模板适用": "skill_tree",
+    "模板分类": "实体与名称"
+  },
+  "tree": {
+    "kind": "skill",
+    "lanes": [
+      {
+        "id": "t1",
+        "name": "入门"
+      },
+      {
+        "id": "t2",
+        "name": "一转"
+      },
+      {
+        "id": "t3",
+        "name": "二转"
+      },
+      {
+        "id": "t4",
+        "name": "觉醒"
+      }
+    ],
+    "rows": [
+      {
+        "id": "combat",
+        "name": "战斗"
+      },
+      {
+        "id": "life",
+        "name": "生活"
+      }
+    ],
+    "nodes": [],
+    "edges": [],
+    "view": {
+      "zoom": 1
+    }
+  }
+}

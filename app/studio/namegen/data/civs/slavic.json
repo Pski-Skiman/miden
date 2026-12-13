@@ -1,0 +1,3291 @@
+{
+  "schema": "skiman.namegen.civ/1",
+  "id": "slavic",
+  "name": "东斯拉夫／古罗斯",
+  "note": "由《第10章 俄罗斯（RU）》自动转换：中文写法取自该章中文译名；阶层只在资料明确时提供说明，不编造阶层规则。；已合并豆包「补充_slavic」的 org/item/skill/monster 资料。；已合并豆包「补充_slavic」的 org/item/skill/monster 资料。；已合并豆包「补充_slavic」的 org/item/skill/monster 资料。",
+  "chapter": "第10章 俄罗斯（RU）",
+  "sources": [
+    {
+      "title": "豆包《十三文明历史命名体系资料库》第10章 俄罗斯（RU）"
+    },
+    {
+      "title": "《往年纪事》（Повесть временных лет，涅斯托尔修道士编，拉夫连季/伊帕季抄本）"
+    },
+    {
+      "title": "《伊戈尔远征记》（Слово о полку Игореве，1185 年事件，12 世纪成书）"
+    },
+    {
+      "title": "弗拉基米尔·莫诺马赫《家训》（Поучение детям，《往年纪事》1096 年条附）"
+    },
+    {
+      "title": "《罗斯法典》（Русская правда，《罗斯·真理》雅罗斯拉夫/莫诺马赫条款）"
+    },
+    {
+      "title": "诺夫哥罗德第一编年史（Новгородская первая летопись）"
+    },
+    {
+      "title": "《基辅洞窟修道院修士列传》（Киево-Печерский патерик）"
+    },
+    {
+      "title": "《奥斯特罗米尔福音书》（1057 年抄本，俄罗斯国家图书馆藏）"
+    },
+    {
+      "title": "诺夫哥罗德桦树皮文书（beresta gramoty，1951 年起发掘，现存 1000+ 件；gramoty.ru 在线库）"
+    },
+    {
+      "title": "格涅兹多沃（Гнездово）考古遗址发掘报告；谢斯托维察（Шестовица）墓地发掘报告"
+    },
+    {
+      "title": "兹梅耶维克（змеевик）护符考古（星亚鲁萨 Старая Русса 窖藏；2024 年新发掘件）"
+    },
+    {
+      "title": "阿法纳西耶夫《俄罗斯民间童话集》（Афанасьев, Народные русские сказки）"
+    },
+    {
+      "title": "阿法纳西耶夫《斯拉夫人诗歌中的自然观》（Афанасьев, Поэтические воззрения славян на природу）"
+    },
+    {
+      "title": "斯拉夫民俗学期刊《Живая старина》（活的古代）"
+    },
+    {
+      "title": "Encyclopedia of Ukraine, \"Volkhv\" 条目（First Literary Reference: Primary Chronicle 912）"
+    },
+    {
+      "title": "Russia Beyond, \"Who were the ancient Russian sirens?\"（Alkonost/Sirin/Gamayun 条目）"
+    },
+    {
+      "title": "Katona Csaba, *Rus' warriorhood: Warfare, society and culture in the Viking Age East (ca. 750–1050)*, CEU 2024"
+    },
+    {
+      "title": "俄罗斯国家历史博物馆第 8 展厅\"古罗斯 IX—XII 世纪\"（дружина 说明牌）"
+    }
+  ],
+  "lexicon": {
+    "givenName": {
+      "confidence": "通识·待核对",
+      "source": "第10章 俄罗斯（RU） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "奥列格",
+          "cn": "奥列格",
+          "meaning": "来自古诺斯语 Helgi（\"神圣的、蒙福的\"，heilagr），瓦良格统治者名经东斯拉夫语转写；非斯拉夫原生名【事实】",
+          "confidence": "通识·待核对",
+          "source": "etymonline.com/word/oleg ; Behind the Name Oleg"
+        },
+        {
+          "w": "伊戈尔",
+          "cn": "伊戈尔",
+          "meaning": "来自古诺斯语 Yngvarr（神名 Yngvi 加 herr\"军队\"），瓦良格层【事实】",
+          "confidence": "通识·待核对",
+          "source": "namehub.info/en/name/igor"
+        },
+        {
+          "w": "弗拉基米尔",
+          "cn": "弗拉基米尔",
+          "meaning": "古教会斯拉夫语复合名：vlad-/volod-（владѣти\"统治\"）加 měrŭ；主流释为\"伟大的统治\"，民间词源释为\"统治世界/和平者\"（mir=和平/世界）【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "etymonline.com/word/vladimir"
+        },
+        {
+          "w": "雅罗斯拉夫",
+          "cn": "雅罗斯拉夫",
+          "meaning": "yar-（яръ\"猛烈、明亮、春阳\"）加 slav（光荣）；绰号\"智者\"Мудрый 是身后尊号，非名【事实】",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫人名构词通说"
+        },
+        {
+          "w": "伊万",
+          "cn": "伊万",
+          "meaning": "来自希腊语 Iōannēs，最终源自希伯来语 Yochanan（\"耶和华是仁慈的\"）；988年后教名，非古罗斯原生名【事实】",
+          "confidence": "通识·待核对",
+          "source": "Behind the Name John/Ivan"
+        },
+        {
+          "w": "德米特里",
+          "cn": "德米特里",
+          "meaning": "来自希腊语 Dēmētrios（\"属得墨忒耳的\"），东正教圣名【事实】",
+          "confidence": "通识·待核对",
+          "source": "Behind the Name Dmitry"
+        },
+        {
+          "w": "安德烈",
+          "cn": "安德烈",
+          "meaning": "来自希腊语 Andreas（anēr/andros\"男子\"），东正教圣名【事实】",
+          "confidence": "通识·待核对",
+          "source": "Behind the Name Andrew/Andrey"
+        },
+        {
+          "w": "奥莉加",
+          "cn": "奥莉加",
+          "meaning": "古诺斯语 Helga（Helgi 的阴性形\"神圣的\"）的东斯拉夫转写；瓦良格层，后被尊为东正教圣徒【事实】",
+          "confidence": "通识·待核对",
+          "source": "Behind the Name Olga"
+        },
+        {
+          "w": "父名",
+          "cn": "父名",
+          "meaning": "父名构词：父名加 -ович（男）/-евна/-овна（女），如 Володимир Всеволодович；古罗斯时期为尊称而非固定姓氏，近代才成三段式【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "俄国姓名制度通说"
+        }
+      ]
+    },
+    "placeName": {
+      "confidence": "通识·待核对",
+      "source": "第10章 俄罗斯（RU） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "基辅",
+          "cn": "基辅",
+          "meaning": "传统民间词源出自传说建城人之一\"基伊\"（Kyi）之名；一说源自原始斯拉夫语 *kyjь（\"棍、桩\"，指栅栏式定居点）；词源不确定，主流无定论【学术推测/民间词源并列】",
+          "confidence": "通识·待核对",
+          "source": "dictionary.com/browse/kyiv"
+        },
+        {
+          "w": "诺夫哥罗德",
+          "cn": "诺夫哥罗德",
+          "meaning": "novŭ（\"新\"）加 gorodŭ（\"围寨/城\"），字面\"新城\"；相对旧都而言【事实】",
+          "confidence": "通识·待核对",
+          "source": "en.wikipedia.org/wiki/Veliky_Novgorod"
+        },
+        {
+          "w": "莫斯科",
+          "cn": "莫斯科",
+          "meaning": "城因莫斯科河得名；河名词源不确定，有芬兰-乌戈尔语说（\"黑暗/泥水\"）、波罗的语说等，无定论【词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "en.wikipedia.org/wiki/Moskva_River"
+        },
+        {
+          "w": "伏尔加河",
+          "cn": "伏尔加河",
+          "meaning": "词源有两说：斯拉夫语 volglă/vologa（\"湿、潮湿\"）；芬兰-乌戈尔语底层说；无主流定论【学术推测并列】",
+          "confidence": "通识·待核对",
+          "source": "en.wikipedia.org/wiki/Volga"
+        },
+        {
+          "w": "弗拉基米尔城",
+          "cn": "弗拉基米尔城",
+          "meaning": "城名同王公名复合词（见 RU·PN-03），相传为弗拉基米尔大公所建/得名【事实】",
+          "confidence": "通识·待核对",
+          "source": "en.wikipedia.org/wiki/Vladimir"
+        },
+        {
+          "w": "苏兹达尔",
+          "cn": "苏兹达尔",
+          "meaning": "词源不确定，一说源自芬兰-乌戈尔语；斯拉夫语\"制造/掘地\"说为辅【词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "en.wikipedia.org/wiki/Suzdal"
+        },
+        {
+          "w": "城",
+          "cn": "城",
+          "meaning": "原始斯拉夫语 *gorodŭ（\"围起来的定居点\"，与 garditi\"围筑\"同源）；诺夫哥罗德\"新城\"、察里格勒（Царьград，\"皇帝之城\"=君士坦丁堡）皆用此缀【事实】",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫语源学通说"
+        },
+        {
+          "w": "拉多加",
+          "cn": "拉多加",
+          "meaning": "最早的瓦良格聚落之一；名出拉多加湖/河，词源多认为芬兰-乌戈尔语底层【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "en.wikipedia.org/wiki/Ladoga"
+        },
+        {
+          "w": "普斯科夫",
+          "cn": "普斯科夫",
+          "meaning": "词源不确定，与普斯科瓦河同名，或含芬兰-乌戈尔底层【词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "en.wikipedia.org/wiki/Pskov"
+        }
+      ]
+    },
+    "stateName": {
+      "confidence": "通识·待核对",
+      "source": "第10章 俄罗斯（RU） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "罗斯",
+          "cn": "罗斯",
+          "meaning": "主流说：借自芬兰语 Ruotsi（\"瑞典\"），再溯自古诺斯语 róðr（\"划桨、划桨队/船队征发\"），与瑞典 Roslagen 地区相关；另有斯拉夫河流名说、\"红色\"说（民间词源，主流不取）【学术推测，主流为诺斯桨手说】",
+          "confidence": "通识·待核对",
+          "source": "edgechat.ai/rus-people ; 复旦大学讲义PDF"
+        },
+        {
+          "w": "基辅罗斯",
+          "cn": "基辅罗斯",
+          "meaning": "\"基辅的罗斯\"，19世纪史学界造词以指以基辅为都的早期罗斯国家；当时人自称\"罗斯之地\"【事实：为现代史学术语】",
+          "confidence": "通识·待核对",
+          "source": "en.wikipedia.org/wiki/Kievan_Rus"
+        },
+        {
+          "w": "莫斯科公国",
+          "cn": "莫斯科公国",
+          "meaning": "以莫斯科城命名；\"大公\"（великое княжество）为其爵称层级【事实】",
+          "confidence": "通识·待核对",
+          "source": "en.wikipedia.org/wiki/Grand_Duchy_of_Moscow"
+        },
+        {
+          "w": "留里克王朝",
+          "cn": "留里克王朝",
+          "meaning": "王朝名，意为\"留里克的子孙\"；留里克（Rurik）被《往年纪事》记为862年应召入主的瓦良格首领【事实】",
+          "confidence": "通识·待核对",
+          "source": "en.wikipedia.org/wiki/Rurik"
+        }
+      ]
+    },
+    "deityName": {
+      "confidence": "通识·待核对",
+      "source": "第10章 俄罗斯（RU） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "佩伦",
+          "cn": "佩伦",
+          "meaning": "斯拉夫雷神、战神；名溯原始印欧语 *per-（\"击打\"），与波罗的神 Perkūnas、吠陀 Parjanya 同源；比较神话学重建【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "mythologis.com/perun"
+        },
+        {
+          "w": "韦列斯",
+          "cn": "韦列斯",
+          "meaning": "牧畜、财富、冥界与蛇形神；词源无定论，一说与原始印欧语 *wel-（\"羊毛\"）相关；书面记载稀少【学术推测，词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "wikipedia Veles (god)"
+        },
+        {
+          "w": "斯瓦罗格",
+          "cn": "斯瓦罗格",
+          "meaning": "天空/火/锻冶神；名或与斯拉夫语 svar（\"光、天空\"）相关，一说与梵语 svar（\"太阳、天空\"）比较同源；记载晚出，词源有争议【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "darkslaviclore.com/myths/svarog"
+        },
+        {
+          "w": "莫科什",
+          "cn": "莫科什",
+          "meaning": "神像群中唯一女神，司丰饶、纺织、湿气；名与斯拉夫语 mok-（\"湿\"）相关【学术推测】",
+          "confidence": "通识·待核对",
+          "source": "mythologis.com Primary Chronicle Slavic paganism"
+        },
+        {
+          "w": "波雅尔",
+          "cn": "波雅尔",
+          "meaning": "最高世袭贵族头衔；词源不确定（或与 бой\"战斗\"、或突厥语源相关）【词源不确定】",
+          "confidence": "通识·待核对",
+          "source": "wikipedia Boyar"
+        },
+        {
+          "w": "侍卫队",
+          "cn": "侍卫队",
+          "meaning": "王公的亲兵扈从队；与 drugŭ\"同伴\"同源【事实】",
+          "confidence": "通识·待核对",
+          "source": "wikipedia Druzhina"
+        },
+        {
+          "w": "波萨德尼克",
+          "cn": "波萨德尼克",
+          "meaning": "诺夫哥罗德等城的行政官名：посадник 为维彻推举的行政首长；тысяцкий 源\"千\"，统千人军事区的长官【事实】",
+          "confidence": "通识·待核对",
+          "source": "wikipedia Posadnik"
+        }
+      ]
+    },
+    "title": {
+      "confidence": "通识·待核对",
+      "source": "第10章 俄罗斯（RU） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "王公",
+          "cn": "王公",
+          "meaning": "头衔名，非私名；原始斯拉夫语 *kъnędzь，早期借自原始日耳曼语 *kuningaz（与英语 king、德语 König 同源），本义\"部族首领\"【事实】",
+          "confidence": "通识·待核对",
+          "source": "wikipedia Knyaz"
+        },
+        {
+          "w": "沙皇",
+          "cn": "沙皇",
+          "meaning": "头衔名；古俄语 tsĭsarĭ，经哥特 kaisar 借自拉丁语 Caesar；伊凡四世1547年加冕正式用作俄罗斯君主号【事实】",
+          "confidence": "通识·待核对",
+          "source": "merriam-webster.com/dictionary/Tzars"
+        }
+      ]
+    },
+    "personBit": {
+      "confidence": "通识·待核对",
+      "source": "第10章 俄罗斯（RU） 构词语素表（人名字素）",
+      "entries": [
+        {
+          "w": "世界",
+          "cn": "世界",
+          "meaning": "人名字尾",
+          "confidence": "通识·待核对",
+          "source": "etymonline.com/word/vladimir"
+        }
+      ]
+    },
+    "placeStem": {
+      "confidence": "推测",
+      "source": "第10章 俄罗斯（RU） 地名译名切分",
+      "entries": [
+        {
+          "w": "基辅",
+          "cn": "基辅",
+          "meaning": "传统民间词源出自传说建城人之一\"基伊\"（Kyi）之名；一说源自原始斯拉夫语 *kyjь（\"棍、桩\"，指栅栏式定居点）；词源不确定，主流无定论【学术推测/民间词源并列】",
+          "confidence": "推测",
+          "source": "dictionary.com/browse/kyiv"
+        },
+        {
+          "w": "诺夫",
+          "cn": "诺夫",
+          "meaning": "novŭ（\"新\"）加 gorodŭ（\"围寨/城\"），字面\"新城\"；相对旧都而言【事实】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Veliky_Novgorod"
+        },
+        {
+          "w": "哥罗",
+          "cn": "哥罗",
+          "meaning": "novŭ（\"新\"）加 gorodŭ（\"围寨/城\"），字面\"新城\"；相对旧都而言【事实】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Veliky_Novgorod"
+        },
+        {
+          "w": "罗德",
+          "cn": "罗德",
+          "meaning": "novŭ（\"新\"）加 gorodŭ（\"围寨/城\"），字面\"新城\"；相对旧都而言【事实】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Veliky_Novgorod"
+        },
+        {
+          "w": "莫斯",
+          "cn": "莫斯",
+          "meaning": "城因莫斯科河得名；河名词源不确定，有芬兰-乌戈尔语说（\"黑暗/泥水\"）、波罗的语说等，无定论【词源不确定】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Moskva_River"
+        },
+        {
+          "w": "伏尔",
+          "cn": "伏尔",
+          "meaning": "词源有两说：斯拉夫语 volglă/vologa（\"湿、潮湿\"）；芬兰-乌戈尔语底层说；无主流定论【学术推测并列】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Volga"
+        },
+        {
+          "w": "弗拉",
+          "cn": "弗拉",
+          "meaning": "城名同王公名复合词（见 RU·PN-03），相传为弗拉基米尔大公所建/得名【事实】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Vladimir"
+        },
+        {
+          "w": "基米",
+          "cn": "基米",
+          "meaning": "城名同王公名复合词（见 RU·PN-03），相传为弗拉基米尔大公所建/得名【事实】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Vladimir"
+        },
+        {
+          "w": "米尔",
+          "cn": "米尔",
+          "meaning": "城名同王公名复合词（见 RU·PN-03），相传为弗拉基米尔大公所建/得名【事实】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Vladimir"
+        },
+        {
+          "w": "苏兹",
+          "cn": "苏兹",
+          "meaning": "词源不确定，一说源自芬兰-乌戈尔语；斯拉夫语\"制造/掘地\"说为辅【词源不确定】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Suzdal"
+        },
+        {
+          "w": "达尔",
+          "cn": "达尔",
+          "meaning": "词源不确定，一说源自芬兰-乌戈尔语；斯拉夫语\"制造/掘地\"说为辅【词源不确定】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Suzdal"
+        },
+        {
+          "w": "拉多",
+          "cn": "拉多",
+          "meaning": "最早的瓦良格聚落之一；名出拉多加湖/河，词源多认为芬兰-乌戈尔语底层【学术推测】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Ladoga"
+        },
+        {
+          "w": "普斯",
+          "cn": "普斯",
+          "meaning": "词源不确定，与普斯科瓦河同名，或含芬兰-乌戈尔底层【词源不确定】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Pskov"
+        },
+        {
+          "w": "科夫",
+          "cn": "科夫",
+          "meaning": "词源不确定，与普斯科瓦河同名，或含芬兰-乌戈尔底层【词源不确定】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Pskov"
+        }
+      ]
+    },
+    "stateStem": {
+      "confidence": "推测",
+      "source": "第10章 俄罗斯（RU） 国号译名切分",
+      "entries": [
+        {
+          "w": "罗斯",
+          "cn": "罗斯",
+          "meaning": "主流说：借自芬兰语 Ruotsi（\"瑞典\"），再溯自古诺斯语 róðr（\"划桨、划桨队/船队征发\"），与瑞典 Roslagen 地区相关；另有斯拉夫河流名说、\"红色\"说（民间词源，主流不取）【学术推测，主流为诺斯桨手说】",
+          "confidence": "推测",
+          "source": "edgechat.ai/rus-people ; 复旦大学讲义PDF"
+        },
+        {
+          "w": "基辅",
+          "cn": "基辅",
+          "meaning": "\"基辅的罗斯\"，19世纪史学界造词以指以基辅为都的早期罗斯国家；当时人自称\"罗斯之地\"【事实：为现代史学术语】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Kievan_Rus"
+        },
+        {
+          "w": "莫斯",
+          "cn": "莫斯",
+          "meaning": "以莫斯科城命名；\"大公\"（великое княжество）为其爵称层级【事实】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Grand_Duchy_of_Moscow"
+        },
+        {
+          "w": "留里",
+          "cn": "留里",
+          "meaning": "王朝名，意为\"留里克的子孙\"；留里克（Rurik）被《往年纪事》记为862年应召入主的瓦良格首领【事实】",
+          "confidence": "推测",
+          "source": "en.wikipedia.org/wiki/Rurik"
+        }
+      ]
+    },
+    "deityStem": {
+      "confidence": "推测",
+      "source": "第10章 俄罗斯（RU） 神名译名切分",
+      "entries": [
+        {
+          "w": "佩伦",
+          "cn": "佩伦",
+          "meaning": "斯拉夫雷神、战神；名溯原始印欧语 *per-（\"击打\"），与波罗的神 Perkūnas、吠陀 Parjanya 同源；比较神话学重建【学术推测】",
+          "confidence": "推测",
+          "source": "mythologis.com/perun"
+        },
+        {
+          "w": "韦列",
+          "cn": "韦列",
+          "meaning": "牧畜、财富、冥界与蛇形神；词源无定论，一说与原始印欧语 *wel-（\"羊毛\"）相关；书面记载稀少【学术推测，词源不确定】",
+          "confidence": "推测",
+          "source": "wikipedia Veles (god)"
+        },
+        {
+          "w": "斯瓦",
+          "cn": "斯瓦",
+          "meaning": "天空/火/锻冶神；名或与斯拉夫语 svar（\"光、天空\"）相关，一说与梵语 svar（\"太阳、天空\"）比较同源；记载晚出，词源有争议【学术推测】",
+          "confidence": "推测",
+          "source": "darkslaviclore.com/myths/svarog"
+        },
+        {
+          "w": "罗格",
+          "cn": "罗格",
+          "meaning": "天空/火/锻冶神；名或与斯拉夫语 svar（\"光、天空\"）相关，一说与梵语 svar（\"太阳、天空\"）比较同源；记载晚出，词源有争议【学术推测】",
+          "confidence": "推测",
+          "source": "darkslaviclore.com/myths/svarog"
+        },
+        {
+          "w": "莫科",
+          "cn": "莫科",
+          "meaning": "神像群中唯一女神，司丰饶、纺织、湿气；名与斯拉夫语 mok-（\"湿\"）相关【学术推测】",
+          "confidence": "推测",
+          "source": "mythologis.com Primary Chronicle Slavic paganism"
+        },
+        {
+          "w": "波雅",
+          "cn": "波雅",
+          "meaning": "最高世袭贵族头衔；词源不确定（或与 бой\"战斗\"、或突厥语源相关）【词源不确定】",
+          "confidence": "推测",
+          "source": "wikipedia Boyar"
+        },
+        {
+          "w": "侍卫",
+          "cn": "侍卫",
+          "meaning": "王公的亲兵扈从队；与 drugŭ\"同伴\"同源【事实】",
+          "confidence": "推测",
+          "source": "wikipedia Druzhina"
+        },
+        {
+          "w": "波萨",
+          "cn": "波萨",
+          "meaning": "诺夫哥罗德等城的行政官名：посадник 为维彻推举的行政首长；тысяцкий 源\"千\"，统千人军事区的长官【事实】",
+          "confidence": "推测",
+          "source": "wikipedia Posadnik"
+        },
+        {
+          "w": "德尼",
+          "cn": "德尼",
+          "meaning": "诺夫哥罗德等城的行政官名：посадник 为维彻推举的行政首长；тысяцкий 源\"千\"，统千人军事区的长官【事实】",
+          "confidence": "推测",
+          "source": "wikipedia Posadnik"
+        },
+        {
+          "w": "尼克",
+          "cn": "尼克",
+          "meaning": "诺夫哥罗德等城的行政官名：посадник 为维彻推举的行政首长；тысяцкий 源\"千\"，统千人军事区的长官【事实】",
+          "confidence": "推测",
+          "source": "wikipedia Posadnik"
+        }
+      ]
+    },
+    "nameChar": {
+      "confidence": "推测",
+      "source": "第10章 俄罗斯（RU） 译名用字重组",
+      "entries": [
+        {
+          "w": "奥",
+          "cn": "奥",
+          "meaning": "来自古诺斯语 Helgi（\"神圣的、蒙福的\"，heilagr），瓦良格统治者名经东斯拉夫语转写；非斯拉夫原生名【事实】",
+          "confidence": "推测",
+          "source": "etymonline.com/word/oleg ; Behind the Name Oleg"
+        },
+        {
+          "w": "列",
+          "cn": "列",
+          "meaning": "来自古诺斯语 Helgi（\"神圣的、蒙福的\"，heilagr），瓦良格统治者名经东斯拉夫语转写；非斯拉夫原生名【事实】",
+          "confidence": "推测",
+          "source": "etymonline.com/word/oleg ; Behind the Name Oleg"
+        },
+        {
+          "w": "格",
+          "cn": "格",
+          "meaning": "来自古诺斯语 Helgi（\"神圣的、蒙福的\"，heilagr），瓦良格统治者名经东斯拉夫语转写；非斯拉夫原生名【事实】",
+          "confidence": "推测",
+          "source": "etymonline.com/word/oleg ; Behind the Name Oleg"
+        },
+        {
+          "w": "伊",
+          "cn": "伊",
+          "meaning": "来自古诺斯语 Yngvarr（神名 Yngvi 加 herr\"军队\"），瓦良格层【事实】",
+          "confidence": "推测",
+          "source": "namehub.info/en/name/igor"
+        },
+        {
+          "w": "戈",
+          "cn": "戈",
+          "meaning": "来自古诺斯语 Yngvarr（神名 Yngvi 加 herr\"军队\"），瓦良格层【事实】",
+          "confidence": "推测",
+          "source": "namehub.info/en/name/igor"
+        },
+        {
+          "w": "尔",
+          "cn": "尔",
+          "meaning": "来自古诺斯语 Yngvarr（神名 Yngvi 加 herr\"军队\"），瓦良格层【事实】",
+          "confidence": "推测",
+          "source": "namehub.info/en/name/igor"
+        },
+        {
+          "w": "弗",
+          "cn": "弗",
+          "meaning": "古教会斯拉夫语复合名：vlad-/volod-（владѣти\"统治\"）加 měrŭ；主流释为\"伟大的统治\"，民间词源释为\"统治世界/和平者\"（mir=和平/世界）【学术推测】",
+          "confidence": "推测",
+          "source": "etymonline.com/word/vladimir"
+        },
+        {
+          "w": "拉",
+          "cn": "拉",
+          "meaning": "古教会斯拉夫语复合名：vlad-/volod-（владѣти\"统治\"）加 měrŭ；主流释为\"伟大的统治\"，民间词源释为\"统治世界/和平者\"（mir=和平/世界）【学术推测】",
+          "confidence": "推测",
+          "source": "etymonline.com/word/vladimir"
+        },
+        {
+          "w": "基",
+          "cn": "基",
+          "meaning": "古教会斯拉夫语复合名：vlad-/volod-（владѣти\"统治\"）加 měrŭ；主流释为\"伟大的统治\"，民间词源释为\"统治世界/和平者\"（mir=和平/世界）【学术推测】",
+          "confidence": "推测",
+          "source": "etymonline.com/word/vladimir"
+        },
+        {
+          "w": "米",
+          "cn": "米",
+          "meaning": "古教会斯拉夫语复合名：vlad-/volod-（владѣти\"统治\"）加 měrŭ；主流释为\"伟大的统治\"，民间词源释为\"统治世界/和平者\"（mir=和平/世界）【学术推测】",
+          "confidence": "推测",
+          "source": "etymonline.com/word/vladimir"
+        },
+        {
+          "w": "雅",
+          "cn": "雅",
+          "meaning": "yar-（яръ\"猛烈、明亮、春阳\"）加 slav（光荣）；绰号\"智者\"Мудрый 是身后尊号，非名【事实】",
+          "confidence": "推测",
+          "source": "斯拉夫人名构词通说"
+        },
+        {
+          "w": "罗",
+          "cn": "罗",
+          "meaning": "yar-（яръ\"猛烈、明亮、春阳\"）加 slav（光荣）；绰号\"智者\"Мудрый 是身后尊号，非名【事实】",
+          "confidence": "推测",
+          "source": "斯拉夫人名构词通说"
+        },
+        {
+          "w": "斯",
+          "cn": "斯",
+          "meaning": "yar-（яръ\"猛烈、明亮、春阳\"）加 slav（光荣）；绰号\"智者\"Мудрый 是身后尊号，非名【事实】",
+          "confidence": "推测",
+          "source": "斯拉夫人名构词通说"
+        },
+        {
+          "w": "夫",
+          "cn": "夫",
+          "meaning": "yar-（яръ\"猛烈、明亮、春阳\"）加 slav（光荣）；绰号\"智者\"Мудрый 是身后尊号，非名【事实】",
+          "confidence": "推测",
+          "source": "斯拉夫人名构词通说"
+        },
+        {
+          "w": "万",
+          "cn": "万",
+          "meaning": "来自希腊语 Iōannēs，最终源自希伯来语 Yochanan（\"耶和华是仁慈的\"）；988年后教名，非古罗斯原生名【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name John/Ivan"
+        },
+        {
+          "w": "德",
+          "cn": "德",
+          "meaning": "来自希腊语 Dēmētrios（\"属得墨忒耳的\"），东正教圣名【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Dmitry"
+        },
+        {
+          "w": "特",
+          "cn": "特",
+          "meaning": "来自希腊语 Dēmētrios（\"属得墨忒耳的\"），东正教圣名【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Dmitry"
+        },
+        {
+          "w": "里",
+          "cn": "里",
+          "meaning": "来自希腊语 Dēmētrios（\"属得墨忒耳的\"），东正教圣名【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Dmitry"
+        },
+        {
+          "w": "安",
+          "cn": "安",
+          "meaning": "来自希腊语 Andreas（anēr/andros\"男子\"），东正教圣名【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Andrew/Andrey"
+        },
+        {
+          "w": "烈",
+          "cn": "烈",
+          "meaning": "来自希腊语 Andreas（anēr/andros\"男子\"），东正教圣名【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Andrew/Andrey"
+        },
+        {
+          "w": "莉",
+          "cn": "莉",
+          "meaning": "古诺斯语 Helga（Helgi 的阴性形\"神圣的\"）的东斯拉夫转写；瓦良格层，后被尊为东正教圣徒【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Olga"
+        },
+        {
+          "w": "加",
+          "cn": "加",
+          "meaning": "古诺斯语 Helga（Helgi 的阴性形\"神圣的\"）的东斯拉夫转写；瓦良格层，后被尊为东正教圣徒【事实】",
+          "confidence": "推测",
+          "source": "Behind the Name Olga"
+        },
+        {
+          "w": "父",
+          "cn": "父",
+          "meaning": "父名构词：父名加 -ович（男）/-евна/-овна（女），如 Володимир Всеволодович；古罗斯时期为尊称而非固定姓氏，近代才成三段式【学术推测】",
+          "confidence": "推测",
+          "source": "俄国姓名制度通说"
+        },
+        {
+          "w": "名",
+          "cn": "名",
+          "meaning": "父名构词：父名加 -ович（男）/-евна/-овна（女），如 Володимир Всеволодович；古罗斯时期为尊称而非固定姓氏，近代才成三段式【学术推测】",
+          "confidence": "推测",
+          "source": "俄国姓名制度通说"
+        }
+      ]
+    },
+    "orgChar": {
+      "confidence": "推测",
+      "source": "第10章 俄罗斯（RU） 译名用字重组",
+      "entries": [
+        {
+          "w": "王",
+          "cn": "王",
+          "meaning": "头衔名，非私名；原始斯拉夫语 *kъnędzь，早期借自原始日耳曼语 *kuningaz（与英语 king、德语 König 同源），本义\"部族首领\"【事实】",
+          "confidence": "推测",
+          "source": "wikipedia Knyaz"
+        },
+        {
+          "w": "公",
+          "cn": "公",
+          "meaning": "头衔名，非私名；原始斯拉夫语 *kъnędzь，早期借自原始日耳曼语 *kuningaz（与英语 king、德语 König 同源），本义\"部族首领\"【事实】",
+          "confidence": "推测",
+          "source": "wikipedia Knyaz"
+        },
+        {
+          "w": "沙",
+          "cn": "沙",
+          "meaning": "头衔名；古俄语 tsĭsarĭ，经哥特 kaisar 借自拉丁语 Caesar；伊凡四世1547年加冕正式用作俄罗斯君主号【事实】",
+          "confidence": "推测",
+          "source": "merriam-webster.com/dictionary/Tzars"
+        },
+        {
+          "w": "皇",
+          "cn": "皇",
+          "meaning": "头衔名；古俄语 tsĭsarĭ，经哥特 kaisar 借自拉丁语 Caesar；伊凡四世1547年加冕正式用作俄罗斯君主号【事实】",
+          "confidence": "推测",
+          "source": "merriam-webster.com/dictionary/Tzars"
+        },
+        {
+          "w": "留里克",
+          "cn": "留里克",
+          "meaning": "留里克王朝冠名（瓦良格王公 862 年受召入主诺夫哥罗德）",
+          "confidence": "史实",
+          "source": "《往年纪事》（Повесть временных лет，862 年条）"
+        },
+        {
+          "w": "瓦良格",
+          "cn": "瓦良格",
+          "meaning": "瓦良格人（Varangian/诺斯雇佣军与商人）冠名",
+          "confidence": "史实",
+          "source": "《往年纪事》（862 年\"召瓦良格\"条）；《往年纪事》（\"从瓦良格到希腊之路\"）"
+        },
+        {
+          "w": "基辅",
+          "cn": "基辅",
+          "meaning": "基辅公国、基辅罗斯冠名",
+          "confidence": "史实",
+          "source": "《往年纪事》（882 年奥列格定基辅为\"罗斯众城之母\"）"
+        },
+        {
+          "w": "诺夫哥罗德",
+          "cn": "诺夫哥罗德",
+          "meaning": "诺夫哥罗德共和国冠名（Великий Новгород\"大爷诺夫哥罗德\"）",
+          "confidence": "史实",
+          "source": "《往年纪事》；诺夫哥罗德编年史（Новгородская первая летопись）"
+        },
+        {
+          "w": "斯摩棱斯克",
+          "cn": "斯摩棱斯克",
+          "meaning": "斯摩棱斯克公国冠名（商路枢纽）",
+          "confidence": "史实",
+          "source": "《往年纪事》（862 年列诸城）"
+        },
+        {
+          "w": "波罗茨克",
+          "cn": "波罗茨克",
+          "meaning": "波罗茨克公国冠名（西德维纳河流域）",
+          "confidence": "史实",
+          "source": "《往年纪事》（波洛恰人 Половчане 条）"
+        },
+        {
+          "w": "罗斯托夫",
+          "cn": "罗斯托夫",
+          "meaning": "罗斯托夫—苏兹达尔公国冠名",
+          "confidence": "史实",
+          "source": "《往年纪事》（862 年列诸城）"
+        },
+        {
+          "w": "苏兹达尔",
+          "cn": "苏兹达尔",
+          "meaning": "苏兹达尔公国冠名",
+          "confidence": "史实",
+          "source": "《往年纪事》后期条目"
+        },
+        {
+          "w": "弗拉基米尔",
+          "cn": "弗拉基米尔",
+          "meaning": "弗拉基米尔—苏兹达尔公国冠名（12 世纪后北罗斯中心）",
+          "confidence": "史实",
+          "source": "《往年纪事》（弗拉基米尔·莫诺马赫条目）"
+        },
+        {
+          "w": "加利奇",
+          "cn": "加利奇",
+          "meaning": "加利奇—沃伦公国冠名（西南罗斯）",
+          "confidence": "史实",
+          "source": "《往年纪事》后期条目"
+        },
+        {
+          "w": "全罗斯",
+          "cn": "全罗斯",
+          "meaning": "\"全罗斯大公\"冠名（12 世纪后诸公爵竞用）",
+          "confidence": "史实",
+          "source": "《往年纪事》后期；弗拉基米尔公国铭文"
+        },
+        {
+          "w": "洞窟",
+          "cn": "洞窟",
+          "meaning": "基辅洞窟修道院（Печерская лавра）冠名",
+          "confidence": "史实",
+          "source": "《往年纪事》（1051 年雅罗斯拉夫建洞窟修道院）；《基辅洞窟修道院修士列传》（Киево-Печерский патерик）"
+        },
+        {
+          "w": "圣索菲亚",
+          "cn": "圣索菲亚",
+          "meaning": "教堂冠名（君士坦丁堡圣索菲亚大教堂为拜占庭母本）",
+          "confidence": "史实",
+          "source": "《往年纪事》（989—996 年弗拉基米尔建基辅圣索菲亚）；诺夫哥罗德圣索菲亚（1045—1050）"
+        },
+        {
+          "w": "佩切拉",
+          "cn": "佩切拉",
+          "meaning": "洞窟修道院别名（Печора\"洞窟\"）冠名",
+          "confidence": "史实",
+          "source": "《基辅洞窟修道院修士列传》"
+        },
+        {
+          "w": "戈罗季谢",
+          "cn": "戈罗季谢",
+          "meaning": "王城/设防聚落冠名（городище\"小城寨\"）",
+          "confidence": "通识·待核对",
+          "source": "罗斯考古学通用术语（格涅兹多沃 Гнездово 戈罗季谢条目）"
+        },
+        {
+          "w": "格涅兹多沃",
+          "cn": "格涅兹多沃",
+          "meaning": "第聂伯河上游大型商镇考古遗址冠名",
+          "confidence": "史实",
+          "source": "格涅兹多沃考古发掘报告（1867 年起）；俄罗斯国家历史博物馆格涅兹多沃兵器陈列"
+        },
+        {
+          "w": "谢斯托维察",
+          "cn": "谢斯托维察",
+          "meaning": "切尔尼戈夫附近 chamber-grave 墓地冠名（瓦良格—斯拉夫合葬）",
+          "confidence": "史实",
+          "source": "谢斯托维察 VI 墓地发掘报告（Katona 2024, CEU thesis, Rus' warriorhood）"
+        },
+        {
+          "w": "博亚尔",
+          "cn": "博亚尔",
+          "meaning": "波雅尔贵族会议冠名（бояре\"大贵族\"）",
+          "confidence": "史实",
+          "source": "《往年纪事》（ Igor 945 年条\"波雅尔与侍卫\"）；《罗斯法典》（Русская правда）"
+        },
+        {
+          "w": "千",
+          "cn": "千",
+          "meaning": "千人长（тысяцкий）统领的市民军冠名（诺夫哥罗德共和官职）",
+          "confidence": "史实",
+          "source": "诺夫哥罗德编年史；《罗斯法典》"
+        },
+        {
+          "w": "百",
+          "cn": "百",
+          "meaning": "百户（сотский）冠名（市民军百户制）",
+          "confidence": "史实",
+          "source": "诺夫哥罗德编年史；桦树皮文书（诺夫哥罗德百户长信函）"
+        },
+        {
+          "w": "瓦赫",
+          "cn": "瓦赫",
+          "meaning": "瓦赫节/行会性兄弟会冠名（ухожанье，诺夫哥罗德商人社团）",
+          "confidence": "通识·待核对",
+          "source": "诺夫哥罗德桦树皮文书（гость\"外商\"条目）；汉森《诺夫哥罗德商人》研究"
+        },
+        {
+          "w": "戈斯季",
+          "cn": "戈斯季",
+          "meaning": "外商行会冠名（гость\"贵客/外商\"）",
+          "confidence": "史实",
+          "source": "《罗斯法典》（гость 条目）；诺夫哥罗德编年史"
+        },
+        {
+          "w": "伊兹戈尔",
+          "cn": "伊兹戈尔",
+          "meaning": "伊兹戈尔尼克（изгои，脱离原社群者）冠名",
+          "confidence": "史实",
+          "source": "《罗斯法典》（изгои 条目）；《往年纪事》（988 年条）"
+        }
+      ]
+    },
+    "orgTail": {
+      "confidence": "推测",
+      "source": "中文组织通名（常见译法）",
+      "entries": [
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "堂",
+          "cn": "堂",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "侍卫队",
+          "cn": "侍卫队",
+          "meaning": "王公侍卫队 дружина（亲兵，由 друг\"同伴\"得名）",
+          "confidence": "史实",
+          "source": "《往年纪事》（945 年伊戈尔侍卫怨言条）；俄罗斯国家历史博物馆第 8 展厅\"古罗斯 IX—XII 世纪\"说明牌"
+        },
+        {
+          "w": "市民会议",
+          "cn": "市民会议",
+          "meaning": "谓彻 вече（诺夫哥罗德最高权力机构，鸣谓彻钟召集）",
+          "confidence": "史实",
+          "source": "诺夫哥罗德编年史；诺夫哥罗德圣索菲亚谓彻钟记载"
+        },
+        {
+          "w": "贵族会议",
+          "cn": "贵族会议",
+          "meaning": "波雅尔杜马 боярская дума",
+          "confidence": "史实",
+          "source": "《往年纪事》后期条目；《罗斯法典》"
+        },
+        {
+          "w": "修道院",
+          "cn": "修道院",
+          "meaning": "修道院 монастырь（988 年基督教化后大兴）",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年弗拉基米尔基督教化条）；《基辅洞窟修道院修士列传》"
+        },
+        {
+          "w": "拉夫拉",
+          "cn": "拉夫拉",
+          "meaning": "大修道院/首席修道院 лавра（洞窟修道院后获此衔）",
+          "confidence": "史实",
+          "source": "《基辅洞窟修道院修士列传》；1613 年莫斯科牧首敕封（后起，但词根 лавра 为拜占庭—希腊语借入）"
+        },
+        {
+          "w": "教堂",
+          "cn": "教堂",
+          "meaning": "教堂 церковь（988 年后通名）",
+          "confidence": "史实",
+          "source": "《往年纪事》（989 年基辅什一教堂 Десятинная церковь）"
+        },
+        {
+          "w": "什一堂",
+          "cn": "什一堂",
+          "meaning": "什一教堂 Десятинная церковь（王公以十分之一收入建堂）",
+          "confidence": "史实",
+          "source": "《往年纪事》（989 年条）"
+        },
+        {
+          "w": "商队",
+          "cn": "商队",
+          "meaning": "商队 караван（\"从瓦良格到希腊\"商路）",
+          "confidence": "史实",
+          "source": "《往年纪事》（\"从瓦良格到希腊之路\"章节）；拜占庭《礼仪书》（De Ceremoniis）记罗斯商队觐见"
+        },
+        {
+          "w": "商路",
+          "cn": "商路",
+          "meaning": "商路 путь（瓦希路/瓦希腊路）",
+          "confidence": "史实",
+          "source": "《往年纪事》（\"从瓦良格到希腊之路\"；\"从瓦良格到哈扎尔—阿拉伯之路\"伏加段）"
+        },
+        {
+          "w": "部族",
+          "cn": "部族",
+          "meaning": "斯拉夫部族 племя（波利安/塞维利安/维亚季奇等）",
+          "confidence": "史实",
+          "source": "《往年纪事》（东斯拉夫部族列表）"
+        },
+        {
+          "w": "部族联盟",
+          "cn": "部族联盟",
+          "meaning": "部族 союз 统称（8—9 世纪部落联盟）",
+          "confidence": "通识·待核对",
+          "source": "《往年纪事》部族条目；苏联时期罗斯考古学通论"
+        },
+        {
+          "w": "兄弟会",
+          "cn": "兄弟会",
+          "meaning": "行会性兄弟会 братчина（诺夫哥罗德商人祭祀宴饮社团）",
+          "confidence": "史实",
+          "source": "诺夫哥罗德桦树皮文书（братчина 条目）"
+        },
+        {
+          "w": "行会",
+          "cn": "行会",
+          "meaning": "行会 цех（12 世纪后城市手工业）",
+          "confidence": "通识·待核对",
+          "source": "诺夫哥罗德考古（铁匠/陶工行会遗存）；桦树皮文书"
+        },
+        {
+          "w": "公社",
+          "cn": "公社",
+          "meaning": "农村公社 община/верв（《罗斯法典》维尔夫）",
+          "confidence": "史实",
+          "source": "《罗斯法典》（верв\"连带责任公社\"条目）"
+        },
+        {
+          "w": "教区",
+          "cn": "教区",
+          "meaning": "教区 приход（988 年后教会基层）",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年条）；《罗斯法典》教会条款"
+        },
+        {
+          "w": "牧首区",
+          "cn": "牧首区",
+          "meaning": "都主教区 митрополия（基辅都主教，君士坦丁堡牧首下辖）",
+          "confidence": "史实",
+          "source": "《往年纪事》（989 年设基辅都主教）"
+        },
+        {
+          "w": "卫队",
+          "cn": "卫队",
+          "meaning": "格里斯 гридь（王公侍卫，гридница 侍卫厅）",
+          "confidence": "史实",
+          "source": "《往年纪事》后期条目；《罗斯法典》гридь 条目"
+        },
+        {
+          "w": "远征军",
+          "cn": "远征军",
+          "meaning": "远征 поход（对君士坦丁堡/哈扎尔远征）",
+          "confidence": "史实",
+          "source": "《往年纪事》（907、911、941、944 年奥列格/伊戈尔征君士坦丁堡条）"
+        },
+        {
+          "w": "军",
+          "cn": "军",
+          "meaning": "军 полк（古罗斯军 unit）",
+          "confidence": "史实",
+          "source": "《伊戈尔远征记》（Слово о полку Игореве，полк Игорев\"伊戈尔军\"）"
+        },
+        {
+          "w": "大营",
+          "cn": "大营",
+          "meaning": "大营 стан/лагерь（行军营地）",
+          "confidence": "通识·待核对",
+          "source": "《伊戈尔远征记》（стан 条目）；罗斯编年史"
+        },
+        {
+          "w": "寨",
+          "cn": "寨",
+          "meaning": "寨 град（设防点，городище）",
+          "confidence": "史实",
+          "source": "《往年纪事》（город 词条\"围以栅栏之城\"）"
+        },
+        {
+          "w": "城",
+          "cn": "城",
+          "meaning": "城 град/город（\"围以栅栏\"之义）",
+          "confidence": "史实",
+          "source": "《往年纪事》（862 年列诸城）"
+        },
+        {
+          "w": "宫",
+          "cn": "宫",
+          "meaning": "宫 терем/двор（王公殿庭）",
+          "confidence": "史实",
+          "source": "《往年纪事》（терем 条目）；《伊戈尔远征记》"
+        }
+      ]
+    },
+    "deityTail": {
+      "confidence": "推测",
+      "source": "中文神号通名（常见译法）",
+      "entries": [
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "尊",
+          "cn": "尊",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "大神",
+          "cn": "大神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        }
+      ]
+    },
+    "stateForm": {
+      "confidence": "通识·待核对",
+      "source": "本章政体表",
+      "entries": [
+        {
+          "w": "公国",
+          "cn": "公国",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        },
+        {
+          "w": "王朝",
+          "cn": "王朝",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        }
+      ]
+    },
+    "itemChar": {
+      "confidence": "通识·待核对",
+      "source": "《伊戈尔远征记》（харалужный 条）；《往年纪事》（907 年奥列格悬金盾于君士坦丁堡城门）；《往年纪事》（907 年贡赋含丝绸）；格涅兹多沃丝绸残片；《往年纪事》（988 年从君士坦丁堡带回圣像/教士）；克森涅索斯考古；《往年纪事》（988 年带回圣物条）；《基辅洞窟修道院修士列传》；《往年纪事》（988 年弗拉基米尔取契尔松条）；《往年纪事》（988 年洗礼后十字架）；基辅出土十字饰；《往年纪事》（弗拉基米尔圣母像）；弗拉基米尔圣母像（Constantinople 输入）；基辅索罗特卡亚山珐琅作坊考古；基辅金珐琅十字藏品；斯拉夫护符考古（狼牙护符）；斯拉夫民俗学；格涅兹多沃剑考古类型学；Norman/Carolingian sword 研究；格涅兹多沃剑考古（银丝镶嵌刀柄）；格涅兹多沃窖藏（阿拉伯银币）；《往年纪事》；格涅兹多沃考古（瓦良格式剑）；《往年纪事》；罗斯兵器考古（黑色甲片）；《伊戈尔远征记》；罗斯兵器考古；《伊戈尔远征记》（харалуг\"精钢\"）；罗斯圣像考古（大天使米迦勒像）；兹梅耶维克护符背面；罗斯考古（佩伦斧形护符 топорик Перуна）；罗斯考古（兹梅耶维克青铜护符）；罗斯考古（格涅兹多沃铁器作坊）；《罗斯法典》铁匠条款；罗斯考古（玻璃串珠作坊）；《往年纪事》；罗斯考古（铜香炉/铜钟）；罗斯考古（鞣革作坊）；《罗斯法典》皮革条款；诺夫哥罗德桦树皮文书（берста）；1951 年首次发现；诺夫哥罗德考古（木结构建筑层）；桦树皮文书；诺夫哥罗德考古（骨梳作坊）；谢斯托维察墓地（饮角随葬）；罗斯贵族宴饮图像",
+      "entries": [
+        {
+          "w": "瓦良格",
+          "cn": "瓦良格",
+          "meaning": "瓦良格式（卡罗琳长剑、诺斯装备）冠字",
+          "confidence": "史实",
+          "source": "格涅兹多沃考古（瓦良格式剑）；《往年纪事》"
+        },
+        {
+          "w": "卡罗琳",
+          "cn": "卡罗琳",
+          "meaning": "卡罗琳式（Carolingian）长剑冠字（瓦良格—诺曼剑主流型式）",
+          "confidence": "史实",
+          "source": "格涅兹多沃剑考古类型学；Norman/Carolingian sword 研究"
+        },
+        {
+          "w": "拜占庭",
+          "cn": "拜占庭",
+          "meaning": "拜占庭输入器冠字（丝绸、玻璃、圣像、银币）",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年从君士坦丁堡带回圣像/教士）；克森涅索斯考古"
+        },
+        {
+          "w": "契尔松",
+          "cn": "契尔松",
+          "meaning": "契尔松涅索斯（Chersoneses，克里米亚拜占庭港）输入器冠字",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年弗拉基米尔取契尔松条）"
+        },
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "铁器材料字",
+          "confidence": "史实",
+          "source": "罗斯考古（格涅兹多沃铁器作坊）；《罗斯法典》铁匠条款"
+        },
+        {
+          "w": "钢",
+          "cn": "钢",
+          "meaning": "钢材材料字（布拉特钢/блинда，10 世纪后见）",
+          "confidence": "通识·待核对",
+          "source": "罗斯兵器考古；《伊戈尔远征记》（харалуг\"精钢\"）"
+        },
+        {
+          "w": "精钢",
+          "cn": "精钢",
+          "meaning": "哈拉卢格 харалуг 钢（《伊戈尔远征记》诗中\"精钢剑\"）",
+          "confidence": "史实",
+          "source": "《伊戈尔远征记》（харалужный 条）"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "银器材料字（哈扎尔/阿拉伯银币库 specs）",
+          "confidence": "史实",
+          "source": "格涅兹多沃窖藏（阿拉伯银币）；《往年纪事》"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金器材料字（拜占庭输入）",
+          "confidence": "史实",
+          "source": "《往年纪事》（907 年奥列格悬金盾于君士坦丁堡城门）"
+        },
+        {
+          "w": "青铜",
+          "cn": "青铜",
+          "meaning": "青铜器材料字（护符/钟）",
+          "confidence": "史实",
+          "source": "罗斯考古（兹梅耶维克青铜护符）"
+        },
+        {
+          "w": "铜",
+          "cn": "铜",
+          "meaning": "铜器材料字",
+          "confidence": "史实",
+          "source": "罗斯考古（铜香炉/铜钟）"
+        },
+        {
+          "w": "骨",
+          "cn": "骨",
+          "meaning": "骨器材料字（骨梳、骨箭镞、骨牌）",
+          "confidence": "史实",
+          "source": "诺夫哥罗德考古（骨梳作坊）"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "角器材料字（ Drinking horn 角杯）",
+          "confidence": "史实",
+          "source": "谢斯托维察墓地（饮角随葬）；罗斯贵族宴饮图像"
+        },
+        {
+          "w": "皮",
+          "cn": "皮",
+          "meaning": "皮革材料字（皮甲、皮盾、靴）",
+          "confidence": "史实",
+          "source": "罗斯考古（鞣革作坊）；《罗斯法典》皮革条款"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "木器材料字（盾面、船、建筑）",
+          "confidence": "史实",
+          "source": "诺夫哥罗德考古（木结构建筑层）；桦树皮文书"
+        },
+        {
+          "w": "桦",
+          "cn": "桦",
+          "meaning": "桦树皮材料字（桦树皮文书、桦树皮篮）",
+          "confidence": "史实",
+          "source": "诺夫哥罗德桦树皮文书（берста）；1951 年首次发现"
+        },
+        {
+          "w": "丝",
+          "cn": "丝",
+          "meaning": "丝绸材料字（拜占庭输入）",
+          "confidence": "史实",
+          "source": "《往年纪事》（907 年贡赋含丝绸）；格涅兹多沃丝绸残片"
+        },
+        {
+          "w": "珐琅",
+          "cn": "珐琅",
+          "meaning": "掐丝珐琅材料字（拜占庭—基辅珐琅，11—12 世纪）",
+          "confidence": "史实",
+          "source": "基辅索罗特卡亚山珐琅作坊考古；基辅金珐琅十字藏品"
+        },
+        {
+          "w": "玻璃",
+          "cn": "玻璃",
+          "meaning": "玻璃器材料字（拜占庭输入玻璃串珠/碗）",
+          "confidence": "史实",
+          "source": "罗斯考古（玻璃串珠作坊）；《往年纪事》"
+        },
+        {
+          "w": "镶嵌",
+          "cn": "镶嵌",
+          "meaning": "银丝镶嵌冠字（带镶嵌剑鞘/刀柄）",
+          "confidence": "史实",
+          "source": "格涅兹多沃剑考古（银丝镶嵌刀柄）"
+        },
+        {
+          "w": "乌",
+          "cn": "乌",
+          "meaning": "黑铁/乌金冠字（黑色金属器物）",
+          "confidence": "通识·待核对",
+          "source": "罗斯兵器考古（黑色甲片）；《伊戈尔远征记》"
+        },
+        {
+          "w": "圣",
+          "cn": "圣",
+          "meaning": "圣物冠字（988 年后）",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年带回圣物条）；《基辅洞窟修道院修士列传》"
+        },
+        {
+          "w": "十字",
+          "cn": "十字",
+          "meaning": "十字架冠字",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年洗礼后十字架）；基辅出土十字饰"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "圣母像冠字",
+          "confidence": "史实",
+          "source": "《往年纪事》（弗拉基米尔圣母像）；弗拉基米尔圣母像（Constantinople 输入）"
+        },
+        {
+          "w": "大天使",
+          "cn": "大天使",
+          "meaning": "大天使圣像冠字（米迦勒）",
+          "confidence": "史实",
+          "source": "罗斯圣像考古（大天使米迦勒像）；兹梅耶维克护符背面"
+        },
+        {
+          "w": "鹿角",
+          "cn": "鹿角",
+          "meaning": "鹿角护符材料字（佩伦斧形护符常以鹿角/青铜制）",
+          "confidence": "史实",
+          "source": "罗斯考古（佩伦斧形护符 топорик Перуна）"
+        },
+        {
+          "w": "狼",
+          "cn": "狼",
+          "meaning": "狼牙护符材料字（民间信仰层）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫护符考古（狼牙护符）；斯拉夫民俗学"
+        }
+      ]
+    },
+    "itemTail": {
+      "confidence": "通识·待核对",
+      "source": "《伊戈尔远征记》（стяг 条目）；《往年纪事》；《奥斯特罗米尔福音书》（1057 年现存最早古罗斯抄本）；《往年纪事》后期王公仪典条；弗拉基米尔大公像；《往年纪事》（1065 年条首次记钟）；诺夫哥罗德谓彻钟；《往年纪事》（907 年奥列格\"以盾悬于君士坦丁堡城门\"）；罗斯圆盾/筝形盾考古；《往年纪事》（988 年从君士坦丁堡带回圣像）；《基辅洞窟修道院修士列传》；《往年纪事》（988 年弗拉基米尔令抄书）；《奥斯特罗米尔福音书》（1057）；《往年纪事》（988 年洗礼）；基辅十字饰考古；兹梅耶维克（змеевик）考古（11 世纪双面护符）；星亚鲁萨（Старая Русса）窖藏；格涅兹多沃/谢斯托维察墓地矛镞；《伊戈尔远征记》；格涅兹多沃剑考古；《往年纪事》（945 年伊戈尔侍卫\"佩明剑\"）；罗斯兵器考古（сулица 投矛）；《伊戈尔远征记》；罗斯教堂考古（铜香炉）；988 年后仪轨器物；罗斯考古（10—11 世纪马刀）；《伊戈尔远征记》；罗斯考古（кистень 链锤）；《伊戈尔远征记》；罗斯考古（圆锥盔 шелом）；尤里耶夫-波尔斯基带出土盔；罗斯考古（弓弭/角弓部件）；《伊戈尔远征记》；罗斯考古（战斗斧 боевой топор）；苏兹达尔发掘（少年墓随葬战斧）；罗斯考古（铁/骨箭镞）；《伊戈尔远征记》；罗斯考古（银丝镶嵌剑鞘）；诺夫哥罗德桦树皮文书（ларец）；罗斯考古（锁子甲）；尤里耶夫-波尔斯基带出土环锁甲；诺夫哥罗德桦树皮文书（1050 年起，现存 1000+ 件）；诺夫哥罗德考古（церы 蜡板）；翁菲姆 Онфим 蜡板习字；谢斯托维察墓地饮角随葬；《伊戈尔远征记》饮角意象",
+      "entries": [
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑器通名 меч",
+          "confidence": "史实",
+          "source": "格涅兹多沃剑考古；《往年纪事》（945 年伊戈尔侍卫\"佩明剑\"）"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "马刀/弯刀通名 сабля（10 世纪后从草原传入）",
+          "confidence": "史实",
+          "source": "罗斯考古（10—11 世纪马刀）；《伊戈尔远征记》"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "战斧/手斧通名 топор",
+          "confidence": "史实",
+          "source": "罗斯考古（战斗斧 боевой топор）；苏兹达尔发掘（少年墓随葬战斧）"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "长矛通名 копие",
+          "confidence": "史实",
+          "source": "格涅兹多沃/谢斯托维察墓地矛镞；《伊戈尔远征记》"
+        },
+        {
+          "w": "镖",
+          "cn": "镖",
+          "meaning": "飞矛/投镖通名 сулица",
+          "confidence": "史实",
+          "source": "罗斯兵器考古（сулица 投矛）；《伊戈尔远征记》"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓通名 лук",
+          "confidence": "史实",
+          "source": "罗斯考古（弓弭/角弓部件）；《伊戈尔远征记》"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭通名 стрела",
+          "confidence": "史实",
+          "source": "罗斯考古（铁/骨箭镞）；《伊戈尔远征记》"
+        },
+        {
+          "w": "锤",
+          "cn": "锤",
+          "meaning": "战锤/狼牙锤通名 кистень",
+          "confidence": "史实",
+          "source": "罗斯考古（кистень 链锤）；《伊戈尔远征记》"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾通名 щит",
+          "confidence": "史实",
+          "source": "《往年纪事》（907 年奥列格\"以盾悬于君士坦丁堡城门\"）；罗斯圆盾/筝形盾考古"
+        },
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "铠甲通名 бронь/кольчуга",
+          "confidence": "史实",
+          "source": "罗斯考古（锁子甲）；尤里耶夫-波尔斯基带出土环锁甲"
+        },
+        {
+          "w": "盔",
+          "cn": "盔",
+          "meaning": "头盔通名 шелом/шишак",
+          "confidence": "史实",
+          "source": "罗斯考古（圆锥盔 шелом）；尤里耶夫-波尔斯基带出土盔"
+        },
+        {
+          "w": "旗",
+          "cn": "旗",
+          "meaning": "军旗通名 стяг",
+          "confidence": "史实",
+          "source": "《伊戈尔远征记》（стяг 条目）；《往年纪事》"
+        },
+        {
+          "w": "角杯",
+          "cn": "角杯",
+          "meaning": "饮角通名 рог（贵族宴饮礼器）",
+          "confidence": "史实",
+          "source": "谢斯托维察墓地饮角随葬；《伊戈尔远征记》饮角意象"
+        },
+        {
+          "w": "匣",
+          "cn": "匣",
+          "meaning": "宝匣/剑匣通名 ножны/ларец",
+          "confidence": "史实",
+          "source": "罗斯考古（银丝镶嵌剑鞘）；诺夫哥罗德桦树皮文书（ларец）"
+        },
+        {
+          "w": "十字架",
+          "cn": "十字架",
+          "meaning": "十字架通名 крест（988 年后）",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年洗礼）；基辅十字饰考古"
+        },
+        {
+          "w": "圣像",
+          "cn": "圣像",
+          "meaning": "圣像通名 икона",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年从君士坦丁堡带回圣像）；《基辅洞窟修道院修士列传》"
+        },
+        {
+          "w": "护符",
+          "cn": "护符",
+          "meaning": "护符通名 оберег/змеевик",
+          "confidence": "史实",
+          "source": "兹梅耶维克（змеевик）考古（11 世纪双面护符）；星亚鲁萨（Старая Русса）窖藏"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "铃通名 колокол（教堂钟，10—11 世纪后）",
+          "confidence": "史实",
+          "source": "《往年纪事》（1065 年条首次记钟）；诺夫哥罗德谓彻钟"
+        },
+        {
+          "w": "香炉",
+          "cn": "香炉",
+          "meaning": "香炉通名 кадило",
+          "confidence": "史实",
+          "source": "罗斯教堂考古（铜香炉）；988 年后仪轨器物"
+        },
+        {
+          "w": "权杖",
+          "cn": "权杖",
+          "meaning": "王权杖通名 скипетр（拜占庭仪轨传入）",
+          "confidence": "通识·待核对",
+          "source": "《往年纪事》后期王公仪典条；弗拉基米尔大公像"
+        },
+        {
+          "w": "书",
+          "cn": "书",
+          "meaning": "手抄书通名 книга/кормчая",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年弗拉基米尔令抄书）；《奥斯特罗米尔福音书》（1057）"
+        },
+        {
+          "w": "福音",
+          "cn": "福音",
+          "meaning": "福音书通名 Евангелие",
+          "confidence": "史实",
+          "source": "《奥斯特罗米尔福音书》（1057 年现存最早古罗斯抄本）"
+        },
+        {
+          "w": "桦皮文书",
+          "cn": "桦皮文书",
+          "meaning": "桦树皮文书通名 грамота на берсте",
+          "confidence": "史实",
+          "source": "诺夫哥罗德桦树皮文书（1050 年起，现存 1000+ 件）"
+        },
+        {
+          "w": "蜡板",
+          "cn": "蜡板",
+          "meaning": "蜡板通名 цера（церы，儿童习字板）",
+          "confidence": "史实",
+          "source": "诺夫哥罗德考古（церы 蜡板）；翁菲姆 Онфим 蜡板习字"
+        }
+      ]
+    },
+    "weaponChar": {
+      "confidence": "通识·待核对",
+      "source": "《伊戈尔远征记》（харалужный 条）；《伊戈尔远征记》；罗斯围城考古；格涅兹多沃剑考古（银丝镶嵌刀柄）；格涅兹多沃瓦良格剑考古；Katona 2024 Rus' warriorhood；罗斯—诺斯兵器考古（丹麦斧型）；罗斯兵器分类（боевой топор\"战斗斧\"）；罗斯兵器分类（ручной топор）；罗斯兵器考古分类；罗斯兵器考古（сабля 10 世纪后）；罗斯兵器考古（丹麦长斧 датский топор）；罗斯兵器考古（带刺锤）；罗斯兵器考古（直剑 меч）；罗斯剑考古（双刃直剑）；罗斯步兵装备考古；罗斯狩猎考古（猎弓部件）；《往年纪事》狩猎条；罗斯箭镞考古（骨鸣镝）；草原—罗斯兵器交流；罗斯考古（кистень 链锤）；罗斯骑兵考古；《伊戈尔远征记》；罗斯骑兵装备考古（马鞍/弓韬）",
+      "entries": [
+        {
+          "w": "瓦良格",
+          "cn": "瓦良格",
+          "meaning": "瓦良格式长剑冠字（Mammen/Carolingian 型）",
+          "confidence": "史实",
+          "source": "格涅兹多沃瓦良格剑考古；Katona 2024 Rus' warriorhood"
+        },
+        {
+          "w": "长",
+          "cn": "长",
+          "meaning": "长剑/长斧冠字",
+          "confidence": "史实",
+          "source": "罗斯兵器考古（丹麦长斧 датский топор）"
+        },
+        {
+          "w": "丹",
+          "cn": "丹",
+          "meaning": "丹麦长斧冠字（Dane axe）",
+          "confidence": "通识·待核对",
+          "source": "罗斯—诺斯兵器考古（丹麦斧型）"
+        },
+        {
+          "w": "骑",
+          "cn": "骑",
+          "meaning": "骑矛冠字（骑兵长矛）",
+          "confidence": "史实",
+          "source": "罗斯骑兵考古；《伊戈尔远征记》"
+        },
+        {
+          "w": "步",
+          "cn": "步",
+          "meaning": "步兵战斧冠字",
+          "confidence": "史实",
+          "source": "罗斯步兵装备考古"
+        },
+        {
+          "w": "战",
+          "cn": "战",
+          "meaning": "战斧/战锤冠字",
+          "confidence": "史实",
+          "source": "罗斯兵器分类（боевой топор\"战斗斧\"）"
+        },
+        {
+          "w": "手",
+          "cn": "手",
+          "meaning": "手斧/单手剑冠字",
+          "confidence": "史实",
+          "source": "罗斯兵器分类（ручной топор）"
+        },
+        {
+          "w": "轻",
+          "cn": "轻",
+          "meaning": "轻斧/轻箭冠字",
+          "confidence": "通识·待核对",
+          "source": "罗斯兵器考古分类"
+        },
+        {
+          "w": "重",
+          "cn": "重",
+          "meaning": "重矛/重甲剑冠字",
+          "confidence": "通识·待核对",
+          "source": "罗斯兵器考古分类"
+        },
+        {
+          "w": "精钢",
+          "cn": "精钢",
+          "meaning": "哈拉卢格精钢剑冠字（《伊戈尔远征记》诗中）",
+          "confidence": "史实",
+          "source": "《伊戈尔远征记》（харалужный 条）"
+        },
+        {
+          "w": "银丝",
+          "cn": "银丝",
+          "meaning": "银丝镶嵌剑柄冠字",
+          "confidence": "史实",
+          "source": "格涅兹多沃剑考古（银丝镶嵌刀柄）"
+        },
+        {
+          "w": "直",
+          "cn": "直",
+          "meaning": "直剑冠字（对马刀而言）",
+          "confidence": "史实",
+          "source": "罗斯兵器考古（直剑 меч）"
+        },
+        {
+          "w": "弯",
+          "cn": "弯",
+          "meaning": "弯刀/马刀冠字（对直剑而言）",
+          "confidence": "史实",
+          "source": "罗斯兵器考古（сабля 10 世纪后）"
+        },
+        {
+          "w": "猎",
+          "cn": "猎",
+          "meaning": "猎弓/猎矛冠字",
+          "confidence": "史实",
+          "source": "罗斯狩猎考古（猎弓部件）；《往年纪事》狩猎条"
+        },
+        {
+          "w": "鸣",
+          "cn": "鸣",
+          "meaning": "鸣镝/响箭冠字（стрела свистящая）",
+          "confidence": "通识·待核对",
+          "source": "罗斯箭镞考古（骨鸣镝）；草原—罗斯兵器交流"
+        },
+        {
+          "w": "火",
+          "cn": "火",
+          "meaning": "火箭冠字（燃烧箭）",
+          "confidence": "通识·待核对",
+          "source": "《伊戈尔远征记》；罗斯围城考古"
+        },
+        {
+          "w": "链",
+          "cn": "链",
+          "meaning": "链锤冠字（кистень）",
+          "confidence": "史实",
+          "source": "罗斯考古（кистень 链锤）"
+        },
+        {
+          "w": "狼牙",
+          "cn": "狼牙",
+          "meaning": "狼牙锤冠字（带刺头锤）",
+          "confidence": "通识·待核对",
+          "source": "罗斯兵器考古（带刺锤）"
+        },
+        {
+          "w": "双",
+          "cn": "双",
+          "meaning": "双刃剑冠字",
+          "confidence": "通识·待核对",
+          "source": "罗斯剑考古（双刃直剑）"
+        },
+        {
+          "w": "鞍",
+          "cn": "鞍",
+          "meaning": "鞍侧弓/骑射冠字",
+          "confidence": "通识·待核对",
+          "source": "罗斯骑兵装备考古（马鞍/弓韬）"
+        }
+      ]
+    },
+    "weaponTail": {
+      "confidence": "通识·待核对",
+      "source": "《往年纪事》（907 年奥列格悬盾条）；格涅兹多沃剑考古；罗斯兵器考古（кистень 链鞭）；罗斯兵器考古（сулица）；罗斯考古（10—11 世纪马刀）；罗斯考古（12 世纪后弩 самострел）；《伊戈尔远征记》后期注疏；罗斯考古（кистень）；罗斯考古（战斗斧）；罗斯考古（矛镞）；罗斯考古（角弓部件）；罗斯考古（铁/骨箭镞）",
+      "entries": [
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑类武器尾缀 меч",
+          "confidence": "史实",
+          "source": "格涅兹多沃剑考古"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "马刀类尾缀 сабля",
+          "confidence": "史实",
+          "source": "罗斯考古（10—11 世纪马刀）"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "斧类尾缀 топор",
+          "confidence": "史实",
+          "source": "罗斯考古（战斗斧）"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "矛类尾缀 копие",
+          "confidence": "史实",
+          "source": "罗斯考古（矛镞）"
+        },
+        {
+          "w": "镖",
+          "cn": "镖",
+          "meaning": "投矛类尾缀 сулица",
+          "confidence": "史实",
+          "source": "罗斯兵器考古（сулица）"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓类尾缀 лук",
+          "confidence": "史实",
+          "source": "罗斯考古（角弓部件）"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭类尾缀 стрела",
+          "confidence": "史实",
+          "source": "罗斯考古（铁/骨箭镞）"
+        },
+        {
+          "w": "锤",
+          "cn": "锤",
+          "meaning": "锤类尾缀 кистень",
+          "confidence": "史实",
+          "source": "罗斯考古（кистень）"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾类尾缀 щит",
+          "confidence": "史实",
+          "source": "《往年纪事》（907 年奥列格悬盾条）"
+        },
+        {
+          "w": "鞭",
+          "cn": "鞭",
+          "meaning": "链鞭/马鞭尾缀 бич/кистень",
+          "confidence": "通识·待核对",
+          "source": "罗斯兵器考古（кистень 链鞭）"
+        },
+        {
+          "w": "弩",
+          "cn": "弩",
+          "meaning": "弩类尾缀 самострел",
+          "confidence": "通识·待核对",
+          "source": "罗斯考古（12 世纪后弩 самострел）；《伊戈尔远征记》后期注疏"
+        }
+      ]
+    },
+    "armorChar": {
+      "confidence": "通识·待核对",
+      "source": "《伊戈尔远征记》红披风意象；弗拉基米尔大公像；《往年纪事》（907 年奥列格圆盾）；罗斯圆盾考古；尤里耶夫-波尔斯基带出土环锁甲；罗斯考古；罗斯 11—12 世纪盾像考古；罗斯—草原骑兵装备交流；12 世纪图像；罗斯头盔考古（нос 护鼻条）；罗斯王公礼仪像（白甲）；罗斯甲胄考古；罗斯甲胄考古（黑色甲片）；罗斯考古（12 世纪面甲残片）；罗斯考古（кольчуга 铁环编缀）；罗斯考古（пластинчатый доспех）；罗斯考古（поножие 铁胫甲）；罗斯考古（шелом 圆锥盔）；尤里耶夫-波尔斯基带出土盔；罗斯考古（шишак 尖顶盔）；罗斯考古（鳞片甲片）；11—12 世纪甲片",
+      "entries": [
+        {
+          "w": "锁子",
+          "cn": "锁子",
+          "meaning": "锁子甲冠字 кольчуга",
+          "confidence": "史实",
+          "source": "尤里耶夫-波尔斯基带出土环锁甲；罗斯考古"
+        },
+        {
+          "w": "环",
+          "cn": "环",
+          "meaning": "环锁甲冠字",
+          "confidence": "史实",
+          "source": "罗斯考古（кольчуга 铁环编缀）"
+        },
+        {
+          "w": "鳞",
+          "cn": "鳞",
+          "meaning": "鳞甲冠字（пластинчатый доспех）",
+          "confidence": "史实",
+          "source": "罗斯考古（鳞片甲片）；11—12 世纪甲片"
+        },
+        {
+          "w": "札",
+          "cn": "札",
+          "meaning": "札甲冠字（板甲片编缀）",
+          "confidence": "通识·待核对",
+          "source": "罗斯考古（пластинчатый доспех）"
+        },
+        {
+          "w": "圆锥",
+          "cn": "圆锥",
+          "meaning": "圆锥盔冠字 шелом（罗斯典型尖顶盔）",
+          "confidence": "史实",
+          "source": "罗斯考古（шелом 圆锥盔）；尤里耶夫-波尔斯基带出土盔"
+        },
+        {
+          "w": "尖顶",
+          "cn": "尖顶",
+          "meaning": "尖顶盔冠字（шишак）",
+          "confidence": "史实",
+          "source": "罗斯考古（шишак 尖顶盔）"
+        },
+        {
+          "w": "护鼻",
+          "cn": "护鼻",
+          "meaning": "护鼻梁冠字（нос——盔前铁护条）",
+          "confidence": "史实",
+          "source": "罗斯头盔考古（нос 护鼻条）"
+        },
+        {
+          "w": "面",
+          "cn": "面",
+          "meaning": "面甲冠字（маска，12 世纪后见）",
+          "confidence": "通识·待核对",
+          "source": "罗斯考古（12 世纪面甲残片）"
+        },
+        {
+          "w": "圆",
+          "cn": "圆",
+          "meaning": "圆盾冠字（круглый щит，9—10 世纪）",
+          "confidence": "史实",
+          "source": "《往年纪事》（907 年奥列格圆盾）；罗斯圆盾考古"
+        },
+        {
+          "w": "筝",
+          "cn": "筝",
+          "meaning": "筝形盾冠字（kite shield，11—12 世纪后从西欧传入）",
+          "confidence": "通识·待核对",
+          "source": "罗斯 11—12 世纪盾像考古"
+        },
+        {
+          "w": "马",
+          "cn": "马",
+          "meaning": "马铠冠字（конский доспех，具装）",
+          "confidence": "通识·待核对",
+          "source": "罗斯—草原骑兵装备交流；12 世纪图像"
+        },
+        {
+          "w": "肩",
+          "cn": "肩",
+          "meaning": "肩甲冠字（плечевой доспех）",
+          "confidence": "通识·待核对",
+          "source": "罗斯甲胄考古"
+        },
+        {
+          "w": "胫",
+          "cn": "胫",
+          "meaning": "胫甲冠字（поножие）",
+          "confidence": "史实",
+          "source": "罗斯考古（поножие 铁胫甲）"
+        },
+        {
+          "w": "黑",
+          "cn": "黑",
+          "meaning": "黑铁甲冠字（черный доспех）",
+          "confidence": "通识·待核对",
+          "source": "罗斯甲胄考古（黑色甲片）"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "白甲/银甲冠字（белый доспех，礼仪甲）",
+          "confidence": "通识·待核对",
+          "source": "罗斯王公礼仪像（白甲）"
+        },
+        {
+          "w": "红",
+          "cn": "红",
+          "meaning": "红披风冠字（плащ красный，王公仪仗）",
+          "confidence": "通识·待核对",
+          "source": "《伊戈尔远征记》红披风意象；弗拉基米尔大公像"
+        }
+      ]
+    },
+    "armorTail": {
+      "confidence": "通识·待核对",
+      "source": "《伊戈尔远征记》（плащ 红披风）；《往年纪事》（907 年奥列格悬盾条）；罗斯服饰考古（кафтан 长袍）；罗斯考古；罗斯考古（кольчуга 铁环）；罗斯考古（кольчуга）；罗斯考古（поножие）；罗斯考古（шелом）；罗斯考古（甲片）；罗斯考古；《伊戈尔远征记》；诺夫哥罗德考古（皮手套）；诺夫哥罗德考古（皮靴作坊）",
+      "entries": [
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "铠甲通名 бронь/доспех",
+          "confidence": "史实",
+          "source": "罗斯考古"
+        },
+        {
+          "w": "铠",
+          "cn": "铠",
+          "meaning": "锁子铠通名 кольчуга",
+          "confidence": "史实",
+          "source": "罗斯考古（кольчуга）"
+        },
+        {
+          "w": "盔",
+          "cn": "盔",
+          "meaning": "头盔通名 шелом/шишак",
+          "confidence": "史实",
+          "source": "罗斯考古（шелом）"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "盾牌通名 щит",
+          "confidence": "史实",
+          "source": "《往年纪事》（907 年奥列格悬盾条）"
+        },
+        {
+          "w": "胄",
+          "cn": "胄",
+          "meaning": "头盔/甲胄通名 шелом",
+          "confidence": "通识·待核对",
+          "source": "罗斯考古；《伊戈尔远征记》"
+        },
+        {
+          "w": "片",
+          "cn": "片",
+          "meaning": "甲片通名 пластина",
+          "confidence": "史实",
+          "source": "罗斯考古（甲片）"
+        },
+        {
+          "w": "环",
+          "cn": "环",
+          "meaning": "甲环通名 кольцо（锁子甲环）",
+          "confidence": "史实",
+          "source": "罗斯考古（кольчуга 铁环）"
+        },
+        {
+          "w": "袍",
+          "cn": "袍",
+          "meaning": "战袍/披风通名 плащ",
+          "confidence": "史实",
+          "source": "《伊戈尔远征记》（плащ 红披风）"
+        },
+        {
+          "w": "衣",
+          "cn": "衣",
+          "meaning": "甲衣/战衣通名 кафтан",
+          "confidence": "通识·待核对",
+          "source": "罗斯服饰考古（кафтан 长袍）"
+        },
+        {
+          "w": "胫甲",
+          "cn": "胫甲",
+          "meaning": "胫甲通名 поножие",
+          "confidence": "史实",
+          "source": "罗斯考古（поножие）"
+        },
+        {
+          "w": "靴",
+          "cn": "靴",
+          "meaning": "战靴通名 сапог",
+          "confidence": "史实",
+          "source": "诺夫哥罗德考古（皮靴作坊）"
+        },
+        {
+          "w": "手套",
+          "cn": "手套",
+          "meaning": "护手通名 рукавицы",
+          "confidence": "史实",
+          "source": "诺夫哥罗德考古（皮手套）"
+        }
+      ]
+    },
+    "charmChar": {
+      "confidence": "通识·待核对",
+      "source": "《往年纪事》（988 年洗礼）；基辅十字饰考古；兹梅耶维克正面圣母像；弗拉基米尔圣母像；兹梅耶维克考古（大天使米迦勒）；兹梅耶维克（змеевик）考古（11 世纪，正面圣战士 Feodor Stratilat，背面蛇发女妖）；星亚鲁萨窖藏；斯拉夫护符考古（火纹坠）；斯拉夫护符考古（熊牙护符）；斯拉夫民俗学；斯拉夫护符考古（狼牙护符）；斯拉夫民俗学；斯拉夫护符考古（鹿角坠）；斯拉夫民俗学；斯拉夫民俗学（науз 护符囊）；罗斯圣像/护符考古（圣徒像牌）；罗斯护符考古（圣徒像牌）；罗斯考古（громовник 雷轮纹陶坠）；斯拉夫民俗学；罗斯考古（науз 颈护符）；斯拉夫民俗学；罗斯考古（топорик Перуна 佩伦斧形护符）；《往年纪事》（980 年弗拉基米尔立佩伦神像条）；罗斯考古（小铜铃护符）；斯拉夫民俗学；罗斯考古（金护符残片）；罗斯考古（银兹梅耶维克）；罗斯考古（青铜兹梅耶维克）",
+      "entries": [
+        {
+          "w": "蛇形",
+          "cn": "蛇形",
+          "meaning": "兹梅耶维克蛇形护符冠字（双面：正面圣徒，背面盘蛇/蛇发女妖）",
+          "confidence": "史实",
+          "source": "兹梅耶维克（змеевик）考古（11 世纪，正面圣战士 Feodor Stratilat，背面蛇发女妖）；星亚鲁萨窖藏"
+        },
+        {
+          "w": "佩伦",
+          "cn": "佩伦",
+          "meaning": "佩伦斧形护符冠字（雷神 Perun 小斧形青铜坠）",
+          "confidence": "史实",
+          "source": "罗斯考古（топорик Перуна 佩伦斧形护符）；《往年纪事》（980 年弗拉基米尔立佩伦神像条）"
+        },
+        {
+          "w": "狼",
+          "cn": "狼",
+          "meaning": "狼牙护符冠字（民间信仰层）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫护符考古（狼牙护符）；斯拉夫民俗学"
+        },
+        {
+          "w": "熊",
+          "cn": "熊",
+          "meaning": "熊牙护符冠字（民间信仰层）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫护符考古（熊牙护符）；斯拉夫民俗学"
+        },
+        {
+          "w": "鹿角",
+          "cn": "鹿角",
+          "meaning": "鹿角护符冠字（民间信仰层）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫护符考古（鹿角坠）；斯拉夫民俗学"
+        },
+        {
+          "w": "雷",
+          "cn": "雷",
+          "meaning": "雷纹/佩伦印记冠字（громовник 雷轮符）",
+          "confidence": "史实",
+          "source": "罗斯考古（громовник 雷轮纹陶坠）；斯拉夫民俗学"
+        },
+        {
+          "w": "火",
+          "cn": "火",
+          "meaning": "火纹护符冠字",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫护符考古（火纹坠）"
+        },
+        {
+          "w": "十字",
+          "cn": "十字",
+          "meaning": "十字架护符冠字（988 年后基督教层）",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年洗礼）；基辅十字饰考古"
+        },
+        {
+          "w": "圣",
+          "cn": "圣",
+          "meaning": "圣徒护符冠字",
+          "confidence": "史实",
+          "source": "罗斯圣像/护符考古（圣徒像牌）"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "圣母护符冠字",
+          "confidence": "史实",
+          "source": "兹梅耶维克正面圣母像；弗拉基米尔圣母像"
+        },
+        {
+          "w": "大天使",
+          "cn": "大天使",
+          "meaning": "大天使米迦勒护符冠字",
+          "confidence": "史实",
+          "source": "兹梅耶维克考古（大天使米迦勒）"
+        },
+        {
+          "w": "圣徒",
+          "cn": "圣徒",
+          "meaning": "圣徒牌护符冠字",
+          "confidence": "史实",
+          "source": "罗斯护符考古（圣徒像牌）"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金护符冠字",
+          "confidence": "通识·待核对",
+          "source": "罗斯考古（金护符残片）"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "银护符冠字",
+          "confidence": "史实",
+          "source": "罗斯考古（银兹梅耶维克）"
+        },
+        {
+          "w": "青铜",
+          "cn": "青铜",
+          "meaning": "青铜护符冠字",
+          "confidence": "史实",
+          "source": "罗斯考古（青铜兹梅耶维克）"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "护符铃冠字（带铃护身）",
+          "confidence": "通识·待核对",
+          "source": "罗斯考古（小铜铃护符）；斯拉夫民俗学"
+        },
+        {
+          "w": "囊",
+          "cn": "囊",
+          "meaning": "护符囊冠字（装符/药草小袋）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学（науз 护符囊）"
+        },
+        {
+          "w": "瑙兹",
+          "cn": "瑙兹",
+          "meaning": "瑙兹护符囊 науз（斯拉夫语\"系于颈上之护符\"）",
+          "confidence": "史实",
+          "source": "罗斯考古（науз 颈护符）；斯拉夫民俗学"
+        }
+      ]
+    },
+    "charmTail": {
+      "confidence": "通识·待核对",
+      "source": "兹梅耶维克考古；斯拉夫民俗学（науз 护符囊）；斯拉夫民俗学（науз）；罗斯十字饰考古；罗斯圣像考古；罗斯护符考古（牌饰）；罗斯教堂考古（铜香炉）；罗斯礼器考古；罗斯礼器考古（银碗）；罗斯考古（подвеска 护符坠）；罗斯考古（小铜铃）；罗斯考古（铁环护符）；谢斯托维察墓地饮角",
+      "entries": [
+        {
+          "w": "符",
+          "cn": "符",
+          "meaning": "护符尾缀 оберег",
+          "confidence": "史实",
+          "source": "兹梅耶维克考古"
+        },
+        {
+          "w": "坠",
+          "cn": "坠",
+          "meaning": "坠饰尾缀 подвеска",
+          "confidence": "史实",
+          "source": "罗斯考古（подвеска 护符坠）"
+        },
+        {
+          "w": "像",
+          "cn": "像",
+          "meaning": "圣像尾缀 икона",
+          "confidence": "史实",
+          "source": "罗斯圣像考古"
+        },
+        {
+          "w": "架",
+          "cn": "架",
+          "meaning": "十字架尾缀 крест",
+          "confidence": "史实",
+          "source": "罗斯十字饰考古"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "法铃尾缀 колокольчик",
+          "confidence": "通识·待核对",
+          "source": "罗斯考古（小铜铃）"
+        },
+        {
+          "w": "炉",
+          "cn": "炉",
+          "meaning": "香炉尾缀 кадило",
+          "confidence": "史实",
+          "source": "罗斯教堂考古（铜香炉）"
+        },
+        {
+          "w": "牌",
+          "cn": "牌",
+          "meaning": "圣牌/护符牌尾缀",
+          "confidence": "史实",
+          "source": "罗斯护符考古（牌饰）"
+        },
+        {
+          "w": "环",
+          "cn": "环",
+          "meaning": "护符环尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗斯考古（铁环护符）"
+        },
+        {
+          "w": "带",
+          "cn": "带",
+          "meaning": "护符带尾缀（науз 系带）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学（науз）"
+        },
+        {
+          "w": "囊",
+          "cn": "囊",
+          "meaning": "护符囊尾缀",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学（науз 护符囊）"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "角杯礼器尾缀 рог",
+          "confidence": "史实",
+          "source": "谢斯托维察墓地饮角"
+        },
+        {
+          "w": "碗",
+          "cn": "碗",
+          "meaning": "礼碗尾缀 чаша",
+          "confidence": "史实",
+          "source": "罗斯礼器考古（银碗）"
+        },
+        {
+          "w": "杯",
+          "cn": "杯",
+          "meaning": "礼杯尾缀 чаша/бокал",
+          "confidence": "史实",
+          "source": "罗斯礼器考古"
+        }
+      ]
+    },
+    "skillChar": {
+      "confidence": "通识·待核对",
+      "source": "《伊戈尔远征记》（богатырь 条）；壮士歌谣 былины；《伊戈尔远征记》（射猎/战射）；《伊戈尔远征记》（隼猎意象）；罗斯王公隼猎记载；《往年纪事》（\"从瓦良格到希腊之路\"）；罗斯独木舟 ладья 考古；《往年纪事》（907 年奥列格舟立轮上岸）；罗斯 ладья 船葬考古；《往年纪事》（912 年奥列格死期预言，волхв 条）；《往年纪事》（1071 年雅罗斯拉夫里沃勒赫起事）；《往年纪事》（988 年弗拉基米尔令\"搜集儿童教以书文\"）；《奥斯特罗米尔福音书》抄经；《往年纪事》（988 年洗礼后祈祷）；教堂仪轨；《往年纪事》（988 年设修道院）；《基辅洞窟修道院修士列传》；《往年纪事》（волхв 预言条）；斯拉夫民俗学；《往年纪事》（斋戒条）；东正教仪轨；《往年纪事》（涅斯托尔 Нестор 修道士编）；诺夫哥罗德第一编年史；《往年纪事》（王公围猎条）；弗拉基米尔·莫诺马赫《家训》（Поучение，记围猎）；《罗斯法典》（гость 外商条款）；桦树皮文书；斯拉夫咒语文献（заговоры，15—17 世纪抄本记录，但口传层可上溯古罗斯）；诺夫哥罗德桦树皮文书咒符残片；斯拉夫民俗学（знахарь）；《往年纪事》后期医者条；罗斯武士装备；壮士歌谣；罗斯武士装备；考古；罗斯考古（铁匠作坊）；《罗斯法典》铁匠条款；罗斯考古（陶工作坊）；罗斯骑兵考古；《伊戈尔远征记》；诺夫哥罗德桦树皮文书；翁菲м Онфим 习字；诺夫哥罗德考古（鞣革作坊）",
+      "entries": [
+        {
+          "w": "壮士",
+          "cn": "壮士",
+          "meaning": "壮士/bogatyr 武技冠名（богатырь 史诗武士）",
+          "confidence": "史实",
+          "source": "《伊戈尔远征记》（богатырь 条）；壮士歌谣 былины"
+        },
+        {
+          "w": "骑",
+          "cn": "骑",
+          "meaning": "骑术冠字（конная наука）",
+          "confidence": "史实",
+          "source": "罗斯骑兵考古；《伊戈尔远征记》"
+        },
+        {
+          "w": "射",
+          "cn": "射",
+          "meaning": "射箭冠字（стрельба）",
+          "confidence": "史实",
+          "source": "《伊戈尔远征记》（射猎/战射）"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑术冠字",
+          "confidence": "通识·待核对",
+          "source": "罗斯武士装备；壮士歌谣"
+        },
+        {
+          "w": "斧",
+          "cn": "斧",
+          "meaning": "战斧术冠字",
+          "confidence": "通识·待核对",
+          "source": "罗斯武士装备；考古"
+        },
+        {
+          "w": "猎",
+          "cn": "猎",
+          "meaning": "围猎冠字（зов 围猎呼号）",
+          "confidence": "史实",
+          "source": "《往年纪事》（王公围猎条）；弗拉基米尔·莫诺马赫《家训》（Поучение，记围猎）"
+        },
+        {
+          "w": "鹰",
+          "cn": "鹰",
+          "meaning": "驯鹰/隼猎冠字（соколиная охота）",
+          "confidence": "史实",
+          "source": "《伊戈尔远征记》（隼猎意象）；罗斯王公隼猎记载"
+        },
+        {
+          "w": "航",
+          "cn": "航",
+          "meaning": "河航冠字（\"从瓦良格到希腊\"航路）",
+          "confidence": "史实",
+          "source": "《往年纪事》（\"从瓦良格到希腊之路\"）；罗斯独木舟 ладья 考古"
+        },
+        {
+          "w": "舟",
+          "cn": "舟",
+          "meaning": "驾舟冠字（ладья 独木长船）",
+          "confidence": "史实",
+          "source": "《往年纪事》（907 年奥列格舟立轮上岸）；罗斯 ладья 船葬考古"
+        },
+        {
+          "w": "商",
+          "cn": "商",
+          "meaning": "经商冠字（гостьба 外商行）",
+          "confidence": "史实",
+          "source": "《罗斯法典》（гость 外商条款）；桦树皮文书"
+        },
+        {
+          "w": "巫",
+          "cn": "巫",
+          "meaning": "巫者冠字（волхв 异教祭司/巫师）",
+          "confidence": "史实",
+          "source": "《往年纪事》（912 年奥列格死期预言，волхв 条）；《往年纪事》（1071 年雅罗斯拉夫里沃勒赫起事）"
+        },
+        {
+          "w": "卜",
+          "cn": "卜",
+          "meaning": "占卜冠字（ворожба）",
+          "confidence": "史实",
+          "source": "《往年纪事》（волхв 预言条）；斯拉夫民俗学"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "咒语冠字（заговор 咒语）",
+          "confidence": "史实",
+          "source": "斯拉夫咒语文献（заговоры，15—17 世纪抄本记录，但口传层可上溯古罗斯）；诺夫哥罗德桦树皮文书咒符残片"
+        },
+        {
+          "w": "医",
+          "cn": "医",
+          "meaning": "医者冠字（знахарь 民间医者）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学（знахарь）；《往年纪事》后期医者条"
+        },
+        {
+          "w": "祷",
+          "cn": "祷",
+          "meaning": "祈祷冠字（молитва，988 年后）",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年洗礼后祈祷）；教堂仪轨"
+        },
+        {
+          "w": "修",
+          "cn": "修",
+          "meaning": "修道冠字（монашество）",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年设修道院）；《基辅洞窟修道院修士列传》"
+        },
+        {
+          "w": "持斋",
+          "cn": "持斋",
+          "meaning": "持斋冠字（пост，基督教斋戒）",
+          "confidence": "史实",
+          "source": "《往年纪事》（斋戒条）；东正教仪轨"
+        },
+        {
+          "w": "编年",
+          "cn": "编年",
+          "meaning": "编年史书写冠字（летописание）",
+          "confidence": "史实",
+          "source": "《往年纪事》（涅斯托尔 Нестор 修道士编）；诺夫哥罗德第一编年史"
+        },
+        {
+          "w": "桦书",
+          "cn": "桦书",
+          "meaning": "桦树皮书写冠字（берстяная грамота）",
+          "confidence": "史实",
+          "source": "诺夫哥罗德桦树皮文书；翁菲м Онфим 习字"
+        },
+        {
+          "w": "抄经",
+          "cn": "抄经",
+          "meaning": "抄经冠字（переписывание книг）",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年弗拉基米尔令\"搜集儿童教以书文\"）；《奥斯特罗米尔福音书》抄经"
+        },
+        {
+          "w": "冶",
+          "cn": "冶",
+          "meaning": "冶铁冠字（кузнечное дело）",
+          "confidence": "史实",
+          "source": "罗斯考古（铁匠作坊）；《罗斯法典》铁匠条款"
+        },
+        {
+          "w": "鞣",
+          "cn": "鞣",
+          "meaning": "鞣革冠字（кожевенное дело）",
+          "confidence": "史实",
+          "source": "诺夫哥罗德考古（鞣革作坊）"
+        },
+        {
+          "w": "陶",
+          "cn": "陶",
+          "meaning": "制陶冠字（гончарное дело）",
+          "confidence": "史实",
+          "source": "罗斯考古（陶工作坊）"
+        }
+      ]
+    },
+    "skillTail": {
+      "confidence": "通识·待核对",
+      "source": "《往年纪事》（980 年弗拉基米尔立佩伦神像于 hill 条）；《往年纪事》（988 年条）；《往年纪事》（Повесть временных лет）；壮士歌谣 былины（记录层 17—18 世纪，口传层上溯古罗斯）；弗拉基米尔·莫诺马赫《家训》Поучение детям；斯拉夫咒语文献（заговоры）；斯拉夫民俗学（заклинание）；斯拉夫民俗学；《往年纪事》волхв 鼓舞条；罗斯—斯拉夫民俗学；罗斯—斯拉夫通用构词；罗斯抄本命名；罗斯考古（工匠作坊）；诺夫哥罗德桦树皮文书 грамота",
+      "entries": [
+        {
+          "w": "术",
+          "cn": "术",
+          "meaning": "技艺/法术尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗斯—斯拉夫通用构词"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "术法尾缀",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学（заклинание）"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "咒语尾缀 заговор",
+          "confidence": "史实",
+          "source": "斯拉夫咒语文献（заговоры）"
+        },
+        {
+          "w": "祷",
+          "cn": "祷",
+          "meaning": "祈祷尾缀 молитва",
+          "confidence": "史实",
+          "source": "《往年纪事》（988 年条）"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "祭祀尾缀 требище（异教祭坛）",
+          "confidence": "史实",
+          "source": "《往年纪事》（980 年弗拉基米尔立佩伦神像于 hill 条）"
+        },
+        {
+          "w": "仪",
+          "cn": "仪",
+          "meaning": "仪式尾缀 обряд",
+          "confidence": "史实",
+          "source": "罗斯—斯拉夫民俗学"
+        },
+        {
+          "w": "舞",
+          "cn": "舞",
+          "meaning": "仪式舞尾缀（волхв 仪式踏舞）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学；《往年纪事》волхв 鼓舞条"
+        },
+        {
+          "w": "记",
+          "cn": "记",
+          "meaning": "记事/编年史尾缀 летопись",
+          "confidence": "史实",
+          "source": "《往年纪事》（Повесть временных лет）"
+        },
+        {
+          "w": "录",
+          "cn": "录",
+          "meaning": "录书尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗斯抄本命名"
+        },
+        {
+          "w": "书",
+          "cn": "书",
+          "meaning": "书写尾缀 грамота",
+          "confidence": "史实",
+          "source": "诺夫哥罗德桦树皮文书 грамота"
+        },
+        {
+          "w": "工",
+          "cn": "工",
+          "meaning": "工匠尾缀 мастерство",
+          "confidence": "史实",
+          "source": "罗斯考古（工匠作坊）"
+        },
+        {
+          "w": "艺",
+          "cn": "艺",
+          "meaning": "技艺尾缀",
+          "confidence": "通识·待核对",
+          "source": "罗斯—斯拉夫通用构词"
+        },
+        {
+          "w": "训",
+          "cn": "训",
+          "meaning": "家训/教谕尾缀 поучение",
+          "confidence": "史实",
+          "source": "弗拉基米尔·莫诺马赫《家训》Поучение детям"
+        },
+        {
+          "w": "歌",
+          "cn": "歌",
+          "meaning": "壮士歌尾缀 былина",
+          "confidence": "史实",
+          "source": "壮士歌谣 былины（记录层 17—18 世纪，口传层上溯古罗斯）"
+        }
+      ]
+    },
+    "monsterStem": {
+      "confidence": "通识·待核对",
+      "source": "俄罗斯中世纪天启文学（Голубиная книга 母题）；17 世纪圣像画 Alkonost；俄罗斯中世纪天启文学；17 世纪圣像画 Sirin；Russia Beyond 古代俄罗斯塞壬条目；俄罗斯中世纪天启文学；Russia Beyond 条目；斯拉夫壮士歌谣（былины）；阿法纳西耶夫《斯拉夫诗人自然观》（Афанасьев, Поэтические воззрения славян）；斯拉夫壮士歌谣；阿法纳西耶夫集；斯拉夫民俗学；斯拉夫民俗学（водяной）；斯拉夫民俗学（домовой）；斯拉夫民俗学（леший）；斯拉夫民俗学；阿法纳西耶夫集；斯拉夫民俗学；阿法纳西耶夫集；Open Wiki Russian folklore 条目；斯拉夫民俗学；阿法纳西耶夫集；волк\"狼\"词根；斯拉夫民俗学；阿法纳西耶夫集；《俄罗斯民俗》（Живая старина）期刊；斯拉夫民俗学；阿法纳西耶夫集；白桦—林精信仰记录；斯拉夫神话（Змей）；《伊戈尔远征记》（托利安蛇）；斯拉夫童话；阿法纳西耶夫《俄罗斯民间童话集》；普希金院（Пушкинский Дом）民俗档案；斯拉夫童话；阿法纳西耶夫集；斯拉夫童话；阿法纳西耶夫集；日火鸟母题；果戈理《维》（1835，据小俄罗斯民间母题）；民俗学；阿法纳西耶夫童话集；Пушкинский Дом 民俗研究",
+      "entries": [
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "蛇/龙语素 змей",
+          "confidence": "史实",
+          "source": "斯拉夫神话（Змей）；《伊戈尔远征记》（托利安蛇）"
+        },
+        {
+          "w": "戈雷",
+          "cn": "戈雷",
+          "meaning": "戈雷内奇（\"山之\"）蛇冠字（Змей Горыныч\"山之蛇\"）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫壮士歌谣（былины）；阿法纳西耶夫《斯拉夫诗人自然观》（Афанасьев, Поэтические воззрения славян）"
+        },
+        {
+          "w": "三头",
+          "cn": "三头",
+          "meaning": "三头蛇冠字（戈雷内奇经典三头）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫壮士歌谣；阿法纳西耶夫集"
+        },
+        {
+          "w": "巴巴",
+          "cn": "巴巴",
+          "meaning": "巴巴雅嘎冠字（Баба-Яга\"老妪—雅嘎\"）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫童话；阿法纳西耶夫《俄罗斯民间童话集》；普希金院（Пушкинский Дом）民俗档案"
+        },
+        {
+          "w": "雅嘎",
+          "cn": "雅嘎",
+          "meaning": "雅嘎（独立语素，义不详，或与\"骨腿\"相关）",
+          "confidence": "通识·待核对",
+          "source": "阿法纳西耶夫童话集；Пушкинский Дом 民俗研究"
+        },
+        {
+          "w": "鲁萨",
+          "cn": "鲁萨",
+          "meaning": "鲁萨尔卡冠字（русалка 水泽少女灵，基督教化前为播种灵）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学；阿法纳西耶夫集；《俄罗斯民俗》（Живая старина）期刊"
+        },
+        {
+          "w": "列谢",
+          "cn": "列谢",
+          "meaning": "列希冠字（леший 林精，\"林之主\"）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学；阿法纳西耶夫集；白桦—林精信仰记录"
+        },
+        {
+          "w": "沃德",
+          "cn": "沃德",
+          "meaning": "沃佳诺伊冠字（водяной 水之主）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学；阿法纳西耶夫集"
+        },
+        {
+          "w": "多莫",
+          "cn": "多莫",
+          "meaning": "多莫沃伊冠字（домовой 家灵，家之祖灵）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学；阿法纳西耶夫集；Open Wiki Russian folklore 条目"
+        },
+        {
+          "w": "乌库",
+          "cn": "乌库",
+          "meaning": "班尼克冠字（банник 澡堂灵）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学；阿法纳西耶夫集"
+        },
+        {
+          "w": "奥温",
+          "cn": "奥温",
+          "meaning": "奥温尼克冠字（овинник 烘谷棚灵）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学；阿法纳西耶夫集"
+        },
+        {
+          "w": "阿尔科",
+          "cn": "阿尔科诺斯特",
+          "meaning": "人首鸟身语素 Alkonost，歌生喜乐，闻者忘忧",
+          "confidence": "通识·待核对",
+          "source": "俄罗斯中世纪天启文学（Голубиная книга 母题）；17 世纪圣像画 Alkonost"
+        },
+        {
+          "w": "西林",
+          "cn": "西林",
+          "meaning": "人首鸟身语素 Sirin，歌生悲戚，闻者丧志",
+          "confidence": "通识·待核对",
+          "source": "俄罗斯中世纪天启文学；17 世纪圣像画 Sirin；Russia Beyond 古代俄罗斯塞壬条目"
+        },
+        {
+          "w": "伽玛",
+          "cn": "伽玛云",
+          "meaning": "预言鸟语素 Gamayun，预言之鸟",
+          "confidence": "通识·待核对",
+          "source": "俄罗斯中世纪天启文学；Russia Beyond 条目"
+        },
+        {
+          "w": "火鸟",
+          "cn": "火鸟",
+          "meaning": "火鸟语素 Жар-птица，童话中的火羽神鸟",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫童话；阿法纳西耶夫集；日火鸟母题"
+        },
+        {
+          "w": "狼",
+          "cn": "狼",
+          "meaning": "狼/沃尔科拉克语素 волколак，狼人",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学；阿法纳西耶夫集；волк\"狼\"词根"
+        },
+        {
+          "w": "科谢",
+          "cn": "科谢伊",
+          "meaning": "不死者科谢伊语素 Кощей Бессмертный",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫童话；阿法纳西耶夫集"
+        },
+        {
+          "w": "莫罗",
+          "cn": "莫罗兹",
+          "meaning": "霜父莫罗兹科语素 Морозко，严寒老人",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫童话；阿法纳西耶夫集"
+        },
+        {
+          "w": "维",
+          "cn": "维",
+          "meaning": "重睑死神维语素 Вий",
+          "confidence": "通识·待核对",
+          "source": "果戈理《维》（1835，据小俄罗斯民间母题）；民俗学"
+        },
+        {
+          "w": "黑",
+          "cn": "黑",
+          "meaning": "黑/夜之灵冠字（черт 黑魔/邪魔）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学；阿法纳西耶夫集"
+        },
+        {
+          "w": "林",
+          "cn": "林",
+          "meaning": "林之灵冠字",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学（леший）"
+        },
+        {
+          "w": "水",
+          "cn": "水",
+          "meaning": "水之灵冠字",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学（водяной）"
+        },
+        {
+          "w": "家",
+          "cn": "家",
+          "meaning": "家之灵冠字",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学（домовой）"
+        },
+        {
+          "w": "野",
+          "cn": "野",
+          "meaning": "野田之灵冠字（полевой 田灵）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学；阿法纳西耶夫集"
+        },
+        {
+          "w": "夜",
+          "cn": "夜",
+          "meaning": "夜之灵冠字（ночной）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学"
+        },
+        {
+          "w": "红",
+          "cn": "红",
+          "meaning": "红之灵/红帽冠字",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学"
+        }
+      ]
+    },
+    "monsterTail": {
+      "confidence": "通识·待核对",
+      "source": "中文斯拉夫神话通译；俄罗斯中世纪天启文学；17 世纪圣像画；斯拉夫民俗学；斯拉夫民俗学（волколак）；斯拉夫民俗学（домовой 呼\"дедушка\"祖父）；斯拉夫民俗学（леший 作\"林之主人\"呼）；斯拉夫民俗学（черт）；斯拉夫民俗学；基督教化后语义；斯拉夫神话（Змей Горыныч）；斯拉夫童话；阿法纳西耶夫集；阿法纳西耶夫童话集",
+      "entries": [
+        {
+          "w": "蛇",
+          "cn": "蛇",
+          "meaning": "蛇属尾缀 змей",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫神话（Змей Горыныч）"
+        },
+        {
+          "w": "妖",
+          "cn": "妖",
+          "meaning": "妖尾缀（斯拉夫精怪通译）",
+          "confidence": "通识·待核对",
+          "source": "中文斯拉夫神话通译"
+        },
+        {
+          "w": "灵",
+          "cn": "灵",
+          "meaning": "自然灵尾缀（леший/водяной/домовой）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学"
+        },
+        {
+          "w": "精",
+          "cn": "精",
+          "meaning": "精怪尾缀",
+          "confidence": "通识·待核对",
+          "source": "中文斯拉夫神话通译"
+        },
+        {
+          "w": "怪",
+          "cn": "怪",
+          "meaning": "精怪尾缀",
+          "confidence": "通识·待核对",
+          "source": "中文斯拉夫神话通译"
+        },
+        {
+          "w": "鬼",
+          "cn": "鬼",
+          "meaning": "鬼尾缀（черт 邪魔）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学（черт）"
+        },
+        {
+          "w": "鸟",
+          "cn": "鸟",
+          "meaning": "人首鸟身尾缀（Alkonost/Sirin/Gamayun）",
+          "confidence": "通识·待核对",
+          "source": "俄罗斯中世纪天启文学；17 世纪圣像画"
+        },
+        {
+          "w": "婆",
+          "cn": "婆",
+          "meaning": "老妖婆尾缀（Баба-Яга）",
+          "confidence": "通识·待核对",
+          "source": "阿法纳西耶夫童话集"
+        },
+        {
+          "w": "主",
+          "cn": "主",
+          "meaning": "林主/水主/家主尾缀（хозяин\"主人\"）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学（леший 作\"林之主人\"呼）"
+        },
+        {
+          "w": "父",
+          "cn": "父",
+          "meaning": "祖灵/祖夫尾缀（домовой 祖父）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学（домовой 呼\"дедушка\"祖父）"
+        },
+        {
+          "w": "不死",
+          "cn": "不死",
+          "meaning": "不死者尾缀（Бессмертный，科谢伊之号）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫童话；阿法纳西耶夫集"
+        },
+        {
+          "w": "人",
+          "cn": "人",
+          "meaning": "人形怪尾缀（狼 人 волколак）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学（волколак）"
+        },
+        {
+          "w": "魔",
+          "cn": "魔",
+          "meaning": "魔尾缀（черт 基督教化后归为魔）",
+          "confidence": "通识·待核对",
+          "source": "斯拉夫民俗学；基督教化后语义"
+        }
+      ]
+    }
+  },
+  "historical": [
+    {
+      "name": "奥列格",
+      "original": "Ольгъ",
+      "category": "person",
+      "era": "9世纪末—10世纪",
+      "meaning": "来自古诺斯语 Helgi（\"神圣的、蒙福的\"，heilagr），瓦良格统治者名经东斯拉夫语转写；非斯拉夫原生名【事实】",
+      "source": "etymonline.com/word/oleg ; Behind the Name Oleg",
+      "confidence": "史实"
+    },
+    {
+      "name": "伊戈尔",
+      "original": "Игорь",
+      "category": "person",
+      "era": "10世纪",
+      "meaning": "来自古诺斯语 Yngvarr（神名 Yngvi 加 herr\"军队\"），瓦良格层【事实】",
+      "source": "namehub.info/en/name/igor",
+      "confidence": "史实"
+    },
+    {
+      "name": "弗拉基米尔",
+      "original": "Володимѣръ",
+      "category": "person",
+      "era": "10世纪起",
+      "meaning": "古教会斯拉夫语复合名：vlad-/volod-（владѣти\"统治\"）加 měrŭ；主流释为\"伟大的统治\"，民间词源释为\"统治世界/和平者\"（mir=和平/世界）【学术推测】",
+      "source": "etymonline.com/word/vladimir",
+      "confidence": "史实"
+    },
+    {
+      "name": "雅罗斯拉夫",
+      "original": "Ярославъ",
+      "category": "person",
+      "era": "10—11世纪",
+      "meaning": "yar-（яръ\"猛烈、明亮、春阳\"）加 slav（光荣）；绰号\"智者\"Мудрый 是身后尊号，非名【事实】",
+      "source": "斯拉夫人名构词通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "伊万",
+      "original": "Иванъ",
+      "category": "person",
+      "era": "基督教化后渐普及",
+      "meaning": "来自希腊语 Iōannēs，最终源自希伯来语 Yochanan（\"耶和华是仁慈的\"）；988年后教名，非古罗斯原生名【事实】",
+      "source": "Behind the Name John/Ivan",
+      "confidence": "史实"
+    },
+    {
+      "name": "德米特里",
+      "original": "Дмитрий",
+      "category": "person",
+      "era": "基督教化后",
+      "meaning": "来自希腊语 Dēmētrios（\"属得墨忒耳的\"），东正教圣名【事实】",
+      "source": "Behind the Name Dmitry",
+      "confidence": "史实"
+    },
+    {
+      "name": "安德烈",
+      "original": "Андрей",
+      "category": "person",
+      "era": "基督教化后",
+      "meaning": "来自希腊语 Andreas（anēr/andros\"男子\"），东正教圣名【事实】",
+      "source": "Behind the Name Andrew/Andrey",
+      "confidence": "史实"
+    },
+    {
+      "name": "奥莉加",
+      "original": "Ольга",
+      "category": "person",
+      "era": "10世纪",
+      "meaning": "古诺斯语 Helga（Helgi 的阴性形\"神圣的\"）的东斯拉夫转写；瓦良格层，后被尊为东正教圣徒【事实】",
+      "source": "Behind the Name Olga",
+      "confidence": "史实"
+    },
+    {
+      "name": "父名",
+      "original": "-ович",
+      "category": "person",
+      "era": "11世纪起渐用",
+      "meaning": "父名构词：父名加 -ович（男）/-евна/-овна（女），如 Володимир Всеволодович；古罗斯时期为尊称而非固定姓氏，近代才成三段式【学术推测】",
+      "source": "俄国姓名制度通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "罗斯",
+      "original": "Русь",
+      "category": "country",
+      "era": "9世纪起",
+      "meaning": "主流说：借自芬兰语 Ruotsi（\"瑞典\"），再溯自古诺斯语 róðr（\"划桨、划桨队/船队征发\"），与瑞典 Roslagen 地区相关；另有斯拉夫河流名说、\"红色\"说（民间词源，主流不取）【学术推测，主流为诺斯桨手说】",
+      "source": "edgechat.ai/rus-people ; 复旦大学讲义PDF",
+      "confidence": "史实"
+    },
+    {
+      "name": "基辅罗斯",
+      "original": "КиевскаяРусь",
+      "category": "country",
+      "era": "9—13世纪（现代史学分期名）",
+      "meaning": "\"基辅的罗斯\"，19世纪史学界造词以指以基辅为都的早期罗斯国家；当时人自称\"罗斯之地\"【事实：为现代史学术语】",
+      "source": "en.wikipedia.org/wiki/Kievan_Rus",
+      "confidence": "史实"
+    },
+    {
+      "name": "莫斯科公国",
+      "original": "Московскоекняжество",
+      "category": "country",
+      "era": "13—16世纪",
+      "meaning": "以莫斯科城命名；\"大公\"（великое княжество）为其爵称层级【事实】",
+      "source": "en.wikipedia.org/wiki/Grand_Duchy_of_Moscow",
+      "confidence": "史实"
+    },
+    {
+      "name": "俄罗斯沙皇国",
+      "original": "ЦарствоРусское",
+      "category": "country",
+      "era": "1547—1721",
+      "meaning": "1547年伊凡四世加冕\"沙皇\"后正式国号；царь 源自 Caesar（见 RU·MG-09）【事实】",
+      "source": "merriam-webster.com/dictionary/Tzars",
+      "confidence": "史实"
+    },
+    {
+      "name": "留里克王朝",
+      "original": "Рюриковичи",
+      "category": "country",
+      "era": "9—16世纪",
+      "meaning": "王朝名，意为\"留里克的子孙\"；留里克（Rurik）被《往年纪事》记为862年应召入主的瓦良格首领【事实】",
+      "source": "en.wikipedia.org/wiki/Rurik",
+      "confidence": "史实"
+    },
+    {
+      "name": "基辅",
+      "original": "Киевъ",
+      "category": "place",
+      "era": "5世纪—",
+      "meaning": "传统民间词源出自传说建城人之一\"基伊\"（Kyi）之名；一说源自原始斯拉夫语 *kyjь（\"棍、桩\"，指栅栏式定居点）；词源不确定，主流无定论【学术推测/民间词源并列】",
+      "source": "dictionary.com/browse/kyiv",
+      "confidence": "史实"
+    },
+    {
+      "name": "诺夫哥罗德",
+      "original": "Новгородъ",
+      "category": "place",
+      "era": "9世纪—",
+      "meaning": "novŭ（\"新\"）加 gorodŭ（\"围寨/城\"），字面\"新城\"；相对旧都而言【事实】",
+      "source": "en.wikipedia.org/wiki/Veliky_Novgorod",
+      "confidence": "史实"
+    },
+    {
+      "name": "莫斯科",
+      "original": "Москва",
+      "category": "place",
+      "era": "1147年首见记载",
+      "meaning": "城因莫斯科河得名；河名词源不确定，有芬兰-乌戈尔语说（\"黑暗/泥水\"）、波罗的语说等，无定论【词源不确定】",
+      "source": "en.wikipedia.org/wiki/Moskva_River",
+      "confidence": "史实"
+    },
+    {
+      "name": "伏尔加河",
+      "original": "Волга",
+      "category": "place",
+      "era": "古代—",
+      "meaning": "词源有两说：斯拉夫语 volglă/vologa（\"湿、潮湿\"）；芬兰-乌戈尔语底层说；无主流定论【学术推测并列】",
+      "source": "en.wikipedia.org/wiki/Volga",
+      "confidence": "史实"
+    },
+    {
+      "name": "弗拉基米尔城",
+      "original": "Владимир",
+      "category": "place",
+      "era": "1168年定都",
+      "meaning": "城名同王公名复合词（见 RU·PN-03），相传为弗拉基米尔大公所建/得名【事实】",
+      "source": "en.wikipedia.org/wiki/Vladimir",
+      "confidence": "史实"
+    },
+    {
+      "name": "苏兹达尔",
+      "original": "Суздаль",
+      "category": "place",
+      "era": "1024年首见",
+      "meaning": "词源不确定，一说源自芬兰-乌戈尔语；斯拉夫语\"制造/掘地\"说为辅【词源不确定】",
+      "source": "en.wikipedia.org/wiki/Suzdal",
+      "confidence": "史实"
+    },
+    {
+      "name": "城",
+      "original": "-город",
+      "category": "place",
+      "era": "通名",
+      "meaning": "原始斯拉夫语 *gorodŭ（\"围起来的定居点\"，与 garditi\"围筑\"同源）；诺夫哥罗德\"新城\"、察里格勒（Царьград，\"皇帝之城\"=君士坦丁堡）皆用此缀【事实】",
+      "source": "斯拉夫语源学通说",
+      "confidence": "史实"
+    },
+    {
+      "name": "拉多加",
+      "original": "Ладога",
+      "category": "place",
+      "era": "8世纪—",
+      "meaning": "最早的瓦良格聚落之一；名出拉多加湖/河，词源多认为芬兰-乌戈尔语底层【学术推测】",
+      "source": "en.wikipedia.org/wiki/Ladoga",
+      "confidence": "史实"
+    },
+    {
+      "name": "普斯科夫",
+      "original": "Псков",
+      "category": "place",
+      "era": "903年首见",
+      "meaning": "词源不确定，与普斯科瓦河同名，或含芬兰-乌戈尔底层【词源不确定】",
+      "source": "en.wikipedia.org/wiki/Pskov",
+      "confidence": "史实"
+    },
+    {
+      "name": "佩伦",
+      "original": "Перунъ",
+      "category": "deity",
+      "era": "前基督教（980年立像）",
+      "meaning": "斯拉夫雷神、战神；名溯原始印欧语 *per-（\"击打\"），与波罗的神 Perkūnas、吠陀 Parjanya 同源；比较神话学重建【学术推测】",
+      "source": "mythologis.com/perun",
+      "confidence": "史实"
+    },
+    {
+      "name": "韦列斯",
+      "original": "Велесъ",
+      "category": "deity",
+      "era": "前基督教",
+      "meaning": "牧畜、财富、冥界与蛇形神；词源无定论，一说与原始印欧语 *wel-（\"羊毛\"）相关；书面记载稀少【学术推测，词源不确定】",
+      "source": "wikipedia Veles (god)",
+      "confidence": "史实"
+    },
+    {
+      "name": "斯瓦罗格",
+      "original": "Сварогъ",
+      "category": "deity",
+      "era": "前基督教（后世文献）",
+      "meaning": "天空/火/锻冶神；名或与斯拉夫语 svar（\"光、天空\"）相关，一说与梵语 svar（\"太阳、天空\"）比较同源；记载晚出，词源有争议【学术推测】",
+      "source": "darkslaviclore.com/myths/svarog",
+      "confidence": "史实"
+    },
+    {
+      "name": "莫科什",
+      "original": "Мокошь",
+      "category": "deity",
+      "era": "980年立像",
+      "meaning": "神像群中唯一女神，司丰饶、纺织、湿气；名与斯拉夫语 mok-（\"湿\"）相关【学术推测】",
+      "source": "mythologis.com Primary Chronicle Slavic paganism",
+      "confidence": "史实"
+    },
+    {
+      "name": "王公",
+      "original": "Князь",
+      "category": "deity",
+      "era": "9世纪—",
+      "meaning": "头衔名，非私名；原始斯拉夫语 *kъnędzь，早期借自原始日耳曼语 *kuningaz（与英语 king、德语 König 同源），本义\"部族首领\"【事实】",
+      "source": "wikipedia Knyaz",
+      "confidence": "史实"
+    },
+    {
+      "name": "波雅尔",
+      "original": "Бояринъ",
+      "category": "deity",
+      "era": "10—17世纪",
+      "meaning": "最高世袭贵族头衔；词源不确定（或与 бой\"战斗\"、或突厥语源相关）【词源不确定】",
+      "source": "wikipedia Boyar",
+      "confidence": "史实"
+    },
+    {
+      "name": "维彻",
+      "original": "Вече",
+      "category": "deity",
+      "era": "11—15世纪",
+      "meaning": "城市市民集会机构名；与斯拉夫语 večati\"议论\"同源【事实】",
+      "source": "wikipedia Veche",
+      "confidence": "史实"
+    },
+    {
+      "name": "侍卫队",
+      "original": "Дружина",
+      "category": "deity",
+      "era": "9—13世纪",
+      "meaning": "王公的亲兵扈从队；与 drugŭ\"同伴\"同源【事实】",
+      "source": "wikipedia Druzhina",
+      "confidence": "史实"
+    },
+    {
+      "name": "沙皇",
+      "original": "Царь",
+      "category": "deity",
+      "era": "1547年起（保加利亚先用）",
+      "meaning": "头衔名；古俄语 tsĭsarĭ，经哥特 kaisar 借自拉丁语 Caesar；伊凡四世1547年加冕正式用作俄罗斯君主号【事实】",
+      "source": "merriam-webster.com/dictionary/Tzars",
+      "confidence": "史实"
+    },
+    {
+      "name": "波萨德尼克",
+      "original": "Посадникъ",
+      "category": "deity",
+      "era": "11—15世纪",
+      "meaning": "诺夫哥罗德等城的行政官名：посадник 为维彻推举的行政首长；тысяцкий 源\"千\"，统千人军事区的长官【事实】",
+      "source": "wikipedia Posadnik",
+      "confidence": "史实"
+    },
+    {
+      "name": "侍卫队",
+      "original": "дружина",
+      "category": "org",
+      "era": "9—13 世纪",
+      "meaning": "王公亲兵，由 друг\"同伴\"得名，分长幼两班",
+      "source": "《往年纪事》945 年伊戈尔侍卫条",
+      "confidence": "史实"
+    },
+    {
+      "name": "谓彻",
+      "original": "вече",
+      "category": "org",
+      "era": "11—15 世纪",
+      "meaning": "诺夫哥罗德市民会议，鸣谓彻钟召集，选举王公/市长/千人长/大主教",
+      "source": "诺夫哥罗德第一编年史",
+      "confidence": "史实"
+    },
+    {
+      "name": "兹梅耶维克护符",
+      "original": "змеевик",
+      "category": "item",
+      "era": "11—14 世纪",
+      "meaning": "双面青铜护符，正面圣徒/大天使，背面盘蛇/蛇发女妖，基督教—异教混合层",
+      "source": "星亚鲁萨（Старая Русса）窖藏；2024 年新发掘 11 世纪件",
+      "confidence": "史实"
+    },
+    {
+      "name": "格涅兹多沃剑",
+      "original": "меч гнездовский",
+      "category": "item",
+      "era": "10 世纪",
+      "meaning": "瓦良格—卡罗琳式长剑，格涅兹多沃考古遗址出土",
+      "source": "格涅兹多沃考古（1867 年起）；俄罗斯国家历史博物馆",
+      "confidence": "史实"
+    },
+    {
+      "name": "莫诺马赫家训",
+      "original": "Поучение Владимира Мономаха",
+      "category": "skill",
+      "era": "11 世纪末",
+      "meaning": "弗拉基米尔·莫诺马赫写给诸子的家训，记围猎/治国/行军",
+      "source": "《往年纪事》1096 年条附《家训》",
+      "confidence": "史实"
+    },
+    {
+      "name": "伊戈尔远征记",
+      "original": "Слово о полку Игореве",
+      "category": "skill",
+      "era": "12 世纪末（成书）/1185 年（事件）",
+      "meaning": "伊戈尔远征波洛伏齐的史诗，壮士/精钢/隼猎母题",
+      "source": "《伊戈尔远征记》（1795 年穆辛-普希金抄本发现，1812 年莫斯科大火佚失，据抄本刊行）",
+      "confidence": "史实"
+    },
+    {
+      "name": "戈雷内奇蛇",
+      "original": "Змей Горыныч",
+      "category": "monster",
+      "era": "民间信仰层（记录层 18—19 世纪）",
+      "meaning": "三头（或六/九/十二头）山之蛇，壮士歌谣主要反派",
+      "source": "阿法纳西耶夫《俄罗斯民间童话集》；壮士歌谣",
+      "confidence": "史实"
+    },
+    {
+      "name": "卡拉特尔诺斯特鸟（架空参照）",
+      "original": "—",
+      "category": "monster",
+      "era": "架空",
+      "meaning": "奇幻小说/游戏常用斯拉夫风人首鸟身命名，仅作风格参照",
+      "source": "小说/游戏作品，仅作风格参照",
+      "confidence": "史实"
+    }
+  ],
+  "famous": [],
+  "roleNotes": [
+    "历史语言与现代俄语的重要区别**：古罗斯时期人名尚非现代三段式（名＋父名＋姓）；姓氏（фамилия）作为世袭固定用法晚至16—17世纪才在贵族中出现，近代才普及于平民；现代俄语中的 Иван、Дмитрий、Андрей 等大多是希腊/希伯来教名的斯拉夫化，并非古罗斯原生名【事实】。",
+    "结构**：古罗斯贵族早期为\"单名＋可选绰号（прозвище）\"。瓦良格王公带诺斯名；斯拉夫本土名多为双要素复合名（如 Vladimir、Sviatoslav）。988年受洗后逐渐形成\"双名制\"：一个教名加一个世俗/异教名，以便在教会与世俗场合分别使用；父名（-ович/-евна）最初是尊称，后制度化。",
+    "阶层差异**：王公有名加绰号（如\"智者\"雅罗斯拉夫 Ярослав Мудрый）；波雅尔贵族以父名表尊敬；平民名记录稀少。须注意：князь（王公）、великий князь（大公）、боярин（波雅尔）、царь（沙皇）是爵位/身份/官职，并非名字的一部分。",
+    "王室与王朝**：留里克王朝（Рюриковичи）以始祖留里克为名号；王公分\"大公\"（великий князь，居基辅/弗拉基米尔/莫斯科者）与\"封邑王公\"（удельный князь）层级；王朝名等于始祖名加 -ичи（子孙后缀）。",
+    "贵族与官僚称谓**：боярин（波雅尔，世袭大贵族）；дворянин（廷臣/贵族，晚出）；посадник（市政官）、тысяцкий（千人长）、воевода（督军）；这些是官职/爵位，不是私名。"
+  ],
+  "rolesCovered": false,
+  "rules": {
+    "person": [
+      {
+        "id": "slavic-person",
+        "template": [
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          }
+        ],
+        "filters": {},
+        "note": "用字重组（不等于资料里的史实名）"
+      }
+    ],
+    "country": [
+      {
+        "id": "slavic-country",
+        "template": [
+          {
+            "pool": "stateStem"
+          },
+          {
+            "pool": "stateForm"
+          }
+        ],
+        "filters": {},
+        "note": "国号语素 + 政体通名（组合生成，非史实名）"
+      }
+    ],
+    "place": [
+      {
+        "id": "slavic-place",
+        "template": [
+          {
+            "pool": "placeStem"
+          }
+        ],
+        "filters": {},
+        "note": "地名词素（组合生成）"
+      }
+    ],
+    "deity": [
+      {
+        "id": "slavic-deity",
+        "template": [
+          {
+            "pool": "deityStem"
+          },
+          {
+            "pool": "deityTail"
+          }
+        ],
+        "filters": {},
+        "note": "神名词素 + 神号通名（组合生成，非史实名）"
+      }
+    ],
+    "org": [
+      {
+        "id": "org-imported",
+        "template": [
+          {
+            "pool": "orgChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "古罗斯组织命名强\"地望/圣所冠名\"色彩——地名（基辅/诺夫哥罗德/斯摩棱斯克）、王朝名（留里克）、来源族（瓦良格）、圣所（洞窟/圣索菲亚）作冠字；通名分军制（侍卫队/卫队/远征军/军）、政治（市民会议/贵族会议/公社）、宗教（修道院/教堂/教区/牧首区）、商业（商队/兄弟会/行会/戈斯季）四类，分层使用不混用；988 年基督教化后新组织（修道院/教堂/教区）与旧部族—侍卫队组织（侍卫队/部族/寨）语感不同，按势力性质选用。"
+      }
+    ],
+    "item": [
+      {
+        "id": "item-imported",
+        "template": [
+          {
+            "pool": "itemChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "材料字（铁/钢/银/金/青铜/骨/角/皮/木/桦/丝/珐琅/玻璃）与器物通名（剑/斧/矛/弓/盾/甲/盔/十字架/圣像/护符/铃/香炉）分开；武器细类用 weaponChar＋weaponTail（如\"瓦良格＋剑\"\"丹＋长斧\"\"链＋锤\"），护具用 armorChar＋armorTail（如\"锁子＋甲\"\"圆锥＋盔\"\"筝＋盾\"），法器/护符用 charmChar＋charmTail（如\"蛇形＋护符\"\"佩伦＋坠\"\"瑙兹＋囊\"）；名剑名器多为\"产地/工艺/典故＋器名\"（如\"格涅兹多沃剑\"\"奥列格之盾\"），可整体入 weaponChar；988 年前后分层——前基督教层（狼牙/熊牙/鹿角/雷轮/佩伦斧）与基督教层（十字架/圣像/圣母/大天使）不混用，兹梅耶维克为双面混合层（正面圣徒背面盘蛇），是过渡时期典型器。"
+      }
+    ],
+    "skill": [
+      {
+        "id": "skill-imported",
+        "template": [
+          {
+            "pool": "skillChar",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "武技（骑/射/剑/斧）与生活技艺（猎/航/舟/商/冶/鞣/陶）分层；术法分异教层（巫/卜/咒/医/祭/舞——волхв/знахарь）与基督教层（祷/修/持斋——988 年后），按设定时代选用；经典技艺名（《往年纪事》编年纪事、《奥斯特罗米尔福音书》抄经、莫诺马赫《家训》围猎、翁菲м桦树皮习字）为固定词形，可整体引用；壮士歌（былина）与咒语（заговор）记录层晚（17—18 世纪），但口传母题上溯古罗斯，可信度标\"通识·待核对\"。"
+      }
+    ],
+    "monster": [
+      {
+        "id": "monster-imported",
+        "template": [
+          {
+            "pool": "monsterStem",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "斯拉夫精怪强\"自然境域\"色彩——林（леший）/水（водяной/русалка）/家（домовой）/澡堂（банник）/烘谷棚（овинник）/野田（полевой）各有主人，命名即境域；成词的妖兽名（Змей Горыныч/Баба-Яга/Кощей Бессмертный/Морозко）本身即完整词形，不再拆尾缀；人首鸟身三神（Alkonost/Sirin/Gamayun）为拜占庭—斯拉夫融合层（17 世纪圣像画/天启文学记录），可信度标\"通识·待核对\"；不把现代奇幻龙/精灵/矮人混入，不用\"东方龙/妖/鬼\"通名（与华夏池区分）。"
+      }
+    ]
+  }
+}

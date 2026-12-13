@@ -1,0 +1,70 @@
+# ═══════════════════════════════════════════════════════════
+# MIDEN 弥灯 · 忽略清单
+# 源码仓库跟踪项目源码、测试、文档及许可明确的素材。本机数据单独保留。
+# ═══════════════════════════════════════════════════════════
+
+# ── 私有区：个人作品、个人资料、个人脚本、第三方受限素材 ──
+/_private/
+
+# ── 本机保留的旧移动端工程 ──────────────────────────────
+/app/mobile/
+
+# ── 本机开发环境 ────────────────────────────────────────
+/.venv/
+__pycache__/
+*.py[cod]
+
+# ── 依赖与构建产物（可由清单重建）─────────────────────────
+/app/studio/node_modules/
+/app/desktop/lib/
+/dist/
+/build/
+/MIDEN.spec
+*.egg-info/
+
+# ── 运行期数据（数据根若落在仓库内）────────────────────────
+/作品/
+/资料库/
+/工具/
+/.miden/
+/.novel/
+/logs/
+/webview-profile/
+/studio-port.txt
+/settings.json
+/asset-packs/
+/secrets/
+
+# ── 凭据与个人配置 ──────────────────────────────────────
+*-api-key.txt
+api-key.txt
+*_api_key.txt
+api_key.txt
+ai.json
+credentials.json
+bridge.token
+*.token
+.env
+.env.*
+.envrc
+*.pem
+*.key
+*.pfx
+*.sqlite3
+*.sqlite3-*
+*.log
+
+# ── 测试与界面截图产物 ──────────────────────────────────
+*-results.json
+test-runs/
+screenshots/
+/.maintenance/
+
+# ── 操作系统杂物 ────────────────────────────────────────
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ── Visual Studio 本机状态（工程配置见 docs/IDE工程配置.md）──
+/.vs/
+*.user

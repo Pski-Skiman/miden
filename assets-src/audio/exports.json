@@ -1,0 +1,63 @@
+{
+  "save": {
+    "ms": 570,
+    "samples": [
+      "harp_d",
+      "harp_a"
+    ],
+    "sha256": "2103c3e2ed8e98edc9cebb7b5c3adfa4f6ce8c166cba174d8d98b5ace690e577"
+  },
+  "confirm": {
+    "ms": 475,
+    "samples": [
+      "harp_g",
+      "harp_d"
+    ],
+    "sha256": "0c26a4fa89b8634d26a744eaaccce46def7b7ed982ca482368f03ae1ccb5c2fb"
+  },
+  "bell": {
+    "ms": 510,
+    "samples": [
+      "marimba",
+      "harp_d"
+    ],
+    "sha256": "95d4f9d8961946f850a0dcd5a4d9d0d065dcff4e0cec695d1d889ce431c88ff3"
+  },
+  "error": {
+    "ms": 410,
+    "samples": [
+      "cello",
+      "harp_e"
+    ],
+    "sha256": "b871c6749082b429d39a72a80ce7b862626d3d70e9edbd711e10066379ba9bee"
+  },
+  "page": {
+    "ms": 205,
+    "samples": [
+      "harp_g",
+      "marimba"
+    ],
+    "sha256": "382dfd2c6b089e1775dce9431a85e4309da3dca7efe6fe6933cf63033223f5d0"
+  },
+  "toggle": {
+    "ms": 260,
+    "samples": [
+      "marimba"
+    ],
+    "sha256": "fa5f8be1bad26a897ab9886e122e26168b3531044d76f2a77f2d69f30084a523"
+  },
+  "click": {
+    "ms": 100,
+    "samples": [
+      "marimba"
+    ],
+    "sha256": "1713c8c2d0309b3acaf36ddc98f613e4eed897bc927766cdf71a5b1d48839ca6"
+  },
+  "open": {
+    "ms": 310,
+    "samples": [
+      "harp_e"
+    ],
+    "sha256": "ecb4fca067f44ff3413150785bf2eae73b0fb2aab4239ac91cab31b0df81f17b"
+  }
+}

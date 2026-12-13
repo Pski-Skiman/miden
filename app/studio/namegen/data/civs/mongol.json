@@ -1,0 +1,3273 @@
+{
+  "schema": "skiman.namegen.civ/1",
+  "id": "mongol",
+  "name": "蒙古",
+  "note": "由《第2章 蒙古：高原游牧帝国与四大汗国（MM）》自动转换：中文写法取自该章中文译名；阶层只在资料明确时提供说明，不编造阶层规则。；已合并豆包「补充_mongol」的 org/item/skill/monster 资料。；已合并豆包「补充_mongol」的 org/item/skill/monster 资料。",
+  "chapter": "第2章 蒙古：高原游牧帝国与四大汗国（MM）",
+  "sources": [
+    {
+      "title": "豆包《十三文明历史命名体系资料库》第2章 蒙古：高原游牧帝国与四大汗国（MM）"
+    },
+    {
+      "title": "《蒙古秘史》（《元朝秘史》）"
+    },
+    {
+      "title": "拉施特《史集·部族志》"
+    },
+    {
+      "title": "《元史·兵志》《元史·祭祀志》《元史·食货志》"
+    },
+    {
+      "title": "宋·彭大雅《黑鞑事略》"
+    },
+    {
+      "title": "《史记·匈奴列传》（鸣镝出处）"
+    },
+    {
+      "title": "柯劭忞《新元史·序纪》（孛儿只斤释义）"
+    },
+    {
+      "title": "《中国大百科全书·怯薛》条"
+    },
+    {
+      "title": "国家民族事务委员会《蒙古族》条目"
+    },
+    {
+      "title": "中国非物质文化遗产网：察干苏力德祭、祭敖包、草原民风集缀"
+    },
+    {
+      "title": "内蒙古自治区人民政府：搏克、祭火、敖包祭祀、察干苏力德祭祀条目"
+    },
+    {
+      "title": "内蒙古博物院：萨满手鼓及鼓槌藏品条目"
+    },
+    {
+      "title": "中国社会科学院古代史研究所：《蒙元帝王文书与古代蒙古人的\"腾格里\"信仰》"
+    },
+    {
+      "title": "博特乐图《内蒙古四个少数民族萨满仪式音乐及其比较研究》"
+    },
+    {
+      "title": "Hall of Ancient Warriors: The Evolution of Mongol Armor and Weaponry under Genghis Khan（英文考古通说）"
+    }
+  ],
+  "lexicon": {
+    "givenName": {
+      "confidence": "通识·待核对",
+      "source": "第2章 蒙古：高原游牧帝国与四大汗国（MM） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "铁木真",
+          "cn": "铁木真",
+          "meaning": "传统说源自 temür\"铁\"加后缀 -jin，意为\"铁匠/与铁相关者\"；此说为民间与通俗读物主流，但词源学界对 -jin 后缀功能及是否直接派生自 temür 仍有讨论",
+          "confidence": "通识·待核对",
+          "source": "https://www.ancestry.com/first-name-meaning/temujin"
+        },
+        {
+          "w": "孛儿只斤",
+          "cn": "孛儿只斤",
+          "meaning": "氏族名（斡孛黑obog），源自传说始祖孛端察儿（Bodonchar Munkhag）；词源细节不确定，传统释为\"灰蓝眼睛\"或\"金人后裔\"均属民间词源，学界未证实",
+          "confidence": "通识·待核对",
+          "source": "https://www.studyguides.com/study-methods/study-guide/cmouaxzu2ze4f01neq2j7wzk2"
+        },
+        {
+          "w": "也速该",
+          "cn": "也速该",
+          "meaning": "个人名；词源不确定，或与 Yesün\"九\"相关，属蒙古语数字/吉祥意象名，无确证",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》第59节以下；见 https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "忽必烈",
+          "cn": "忽必烈",
+          "meaning": "个人名；汗号为 Setsen Qa'an\"薛禅汗\"（明智的汗）。Khubilai 词源不确定，或与 khubil-\"变形/萨满巫术\"相关（萨满教意象），学界有讨论",
+          "confidence": "通识·待核对",
+          "source": "https://mixcache.com/books/sample_download/15167/mongol-shadow-the-yuan-dynasty-and-cross-cultural-rule-in-china"
+        },
+        {
+          "w": "孛儿帖",
+          "cn": "孛儿帖",
+          "meaning": "女性名；传统释为\"青色/苍色\"（蒙古语 böR\"苍色\"后缀 -te\"有…的\"），与苍狼白鹿始祖传说相关；词源属主流解释但仍有讨论",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》；参见 https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "者别",
+          "cn": "者别",
+          "meaning": "个人名，原名为\"只儿豁阿歹\"，归降后成吉思汗赐名\"者别\"，意为\"箭/铁镞\"（蒙古语 zeb\"箭镞\"）；此为赐名案例，非出生名",
+          "confidence": "通识·待核对",
+          "source": "https://hallofancientwarriors.com/article/genghis-khans-impact-on-the-development-of-the-asian-military-command-structure/"
+        },
+        {
+          "w": "速不台",
+          "cn": "速不台",
+          "meaning": "个人名；词源不确定，或与 süb-\"好/优\"相关，属蒙古语品质词命名；无定论",
+          "confidence": "通识·待核对",
+          "source": "https://asp.bhaktikalpa.com/montain_details.aspx?id=10"
+        }
+      ]
+    },
+    "placeName": {
+      "confidence": "通识·待核对",
+      "source": "第2章 蒙古：高原游牧帝国与四大汗国（MM） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "斡难河",
+          "cn": "斡难河",
+          "meaning": "古写形 Onan（《蒙古秘史》）；现名 Onon Gol。Gol=河。Onon 词源不确定，或与蒙古语 onon-\"野鸭/奔流\"相关，无定论",
+          "confidence": "通识·待核对",
+          "source": "https://zero.sci-hub.ru/4657/640cf5a7c9b0344c2bf0da69d2ecb3ca/poppe1956.pdf"
+        },
+        {
+          "w": "哈拉和林",
+          "cn": "哈拉和林",
+          "meaning": "qara\"黑\" + qorum；一说 qorum 意为\"石块/砾石\"，即\"黑砾石\"；另说 qorum 为蒙古语 khurem\"营帐/城堡\"之讹；主流取\"黑石/黑营\"二说并列。窝阔台汗1235年建都",
+          "confidence": "通识·待核对",
+          "source": "https://www.worldhistory.org/Karakorum/?in_app=1 ; https://www.heritagedaily.com/2020/12/karakorum-the-mongol-capital/136521"
+        },
+        {
+          "w": "克鲁伦河",
+          "cn": "克鲁伦河",
+          "meaning": "Kherlen 词源不确定；Gol=河。发源于不儿罕合勒敦山，注入呼伦湖",
+          "confidence": "通识·待核对",
+          "source": "https://dewiki.de/Lexikon/Burchan_Chaldun"
+        },
+        {
+          "w": "鄂尔浑河",
+          "cn": "鄂尔浑河",
+          "meaning": "Orkhon 为突厥-蒙古共通河名，词源不确定；8世纪突厥阙特勤碑即立于河畔",
+          "confidence": "通识·待核对",
+          "source": "https://dewiki.de/Lexikon/Burchan_Chaldun"
+        },
+        {
+          "w": "色楞格河",
+          "cn": "色楞格河",
+          "meaning": "Selenge 词源不确定；Moron=大河（蒙古语）。注入贝加尔湖",
+          "confidence": "通识·待核对",
+          "source": "https://dewiki.de/Lexikon/Burchan_Chaldun"
+        },
+        {
+          "w": "戈壁",
+          "cn": "戈壁",
+          "meaning": "蒙古语 gobi\"沙漠/砾石荒漠\"，为地形通名，非某一专名；\"戈壁\"一词经蒙古语进入汉语",
+          "confidence": "通识·待核对",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "达赖湖",
+          "cn": "达赖湖",
+          "meaning": "Dalai\"海\"（蒙古语借自突厥语 dalai\"海洋\"）+ Nuur\"湖\"；意为\"如海的大湖\"。此构词法后为藏传佛教借用（达赖喇嘛号即\"如海上师\"）",
+          "confidence": "通识·待核对",
+          "source": "https://www.discovermongolia.mn/blogs/the-ancient-religion-of-tengriism"
+        },
+        {
+          "w": "伊德尔河",
+          "cn": "伊德尔河",
+          "meaning": "Ider 词源不确定；Gol=河。为色楞格河北源之一",
+          "confidence": "通识·待核对",
+          "source": "https://dewiki.de/Lexikon/Burchan_Chaldun"
+        },
+        {
+          "w": "杭爱山",
+          "cn": "杭爱山",
+          "meaning": "Khangai 山名，词源不确定；一说与 qan\"王\"相关，\"王山\"；无定论。今蒙古国中西部山脉",
+          "confidence": "通识·待核对",
+          "source": "https://dewiki.de/Lexikon/Burchan_Chaldun"
+        }
+      ]
+    },
+    "stateName": {
+      "confidence": "通识·待核对",
+      "source": "第2章 蒙古：高原游牧帝国与四大汗国（MM） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "大蒙古国",
+          "cn": "大蒙古国",
+          "meaning": "Yeke\"大\" + Mongghol\"蒙古\" + Ulus\"人民/国家/疆域\"；成吉思汗1206年忽里台大会上所定，以\"蒙古\"一部族名泛称所有统一草原诸部",
+          "confidence": "通识·待核对",
+          "source": "https://hex-index.com/wikipedia/mongol-empire/index.html"
+        },
+        {
+          "w": "金帐汗国",
+          "cn": "金帐汗国",
+          "meaning": "Altan\"金\" + Ordu\"营帐/宫帐\"；\"金帐\"一说源于拔都汗营帐为金色，或\"金\"喻汗帐之尊；俄语称 Золотая Орда。建立者为成吉思汗长子术赤之子拔都",
+          "confidence": "通识·待核对",
+          "source": "https://hex-index.com/wikipedia/mongol-empire/index.html"
+        },
+        {
+          "w": "察合台汗国",
+          "cn": "察合台汗国",
+          "meaning": "以成吉思汗次子察合台（Chagatai）封地为名；Chagatai 个人名词源不确定，或与蒙古语\"边境/崖\"相关，无定论",
+          "confidence": "通识·待核对",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "窝阔台汗国",
+          "cn": "窝阔台汗国",
+          "meaning": "以成吉思汗第三子窝阔台（Ögödei）封地为名；Ögödei 词源不确定",
+          "confidence": "通识·待核对",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "伊利汗国",
+          "cn": "伊利汗国",
+          "meaning": "Il\"从属/附庸\" + Khan\"汗\"，成吉思汗之孙旭烈兀所建，\"伊利\"意为\"臣服于大汗的副汗\"，表明其与元朝大汗的宗藩关系",
+          "confidence": "通识·待核对",
+          "source": "https://hex-index.com/wikipedia/mongol-empire/index.html"
+        },
+        {
+          "w": "克烈部",
+          "cn": "克烈部",
+          "meaning": "部族名；一说与蒙古语 хар/突厥语 qara\"黑\"同源（\"黑部\"），拉施特《史集》载其始祖为\"肤色暗黑的八兄弟\"；此说为主流但仍属推测",
+          "confidence": "通识·待核对",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Keraites"
+        },
+        {
+          "w": "乃蛮部",
+          "cn": "乃蛮部",
+          "meaning": "部族名；蒙古语\"八\"之意，拉施特·哀丁《史集》载其为八部落联盟；此说词源明确",
+          "confidence": "通识·待核对",
+          "source": "https://itest.kz/ru/export/2630"
+        },
+        {
+          "w": "塔塔儿部",
+          "cn": "塔塔儿部",
+          "meaning": "部族名；最早见于突厥鄂尔浑碑铭（阙特勤碑、毗伽可汗碑），为突厥语碑铭中对草原东部联盟的称呼；后泛化为欧亚对蒙古人的统称",
+          "confidence": "通识·待核对",
+          "source": "https://www.owiki.org/wiki/Tatar_confederation"
+        },
+        {
+          "w": "蔑儿乞部",
+          "cn": "蔑儿乞部",
+          "meaning": "部族名；词源不确定，或与 mergen\"明智/神射手\"相关（部落出武士），属推测",
+          "confidence": "通识·待核对",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "汪古部",
+          "cn": "汪古部",
+          "meaning": "部族名；一说为突厥语 on\"十\" + -gud 复数后缀，\"十姓部\"；或与 Ong\"宗庙\"相关；词源有争议",
+          "confidence": "通识·待核对",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        }
+      ]
+    },
+    "deityName": {
+      "confidence": "通识·待核对",
+      "source": "第2章 蒙古：高原游牧帝国与四大汗国（MM） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "腾格里",
+          "cn": "腾格里",
+          "meaning": "突厥-蒙古共通神名，意为\"天/上天/天神\"。词源学界有争议：①突厥语词根 ten-\"黎明/明亮\"；②Stefan Georg 主张借自原始叶尼塞语 *tɨŋgɨr-\"高\"；无定论。蒙古语全称 Möngke Tngri\"长生天\"",
+          "confidence": "通识·待核对",
+          "source": "https://iwell-guard.com/en/tengri-sky-god-of-the-tengrists/ ; https://tengristsociety.org/names-of-tengri/"
+        },
+        {
+          "w": "长生天",
+          "cn": "长生天",
+          "meaning": "Möngke\"永久/永恒\" + Tngri\"天\"；为成吉思汗及历代蒙古汗宣誓所奉最高神，\"长生天气力里\"为元代圣旨开头套语",
+          "confidence": "通识·待核对",
+          "source": "https://www.discovermongolia.mn/blogs/the-ancient-religion-of-tengriism"
+        },
+        {
+          "w": "佛",
+          "cn": "佛",
+          "meaning": "借自突厥语 burxan，最终源自梵语 Buddha；蒙古语以 Burkhan 指佛，亦用于圣山名（Burkhan Khaldun\"圣山\"）",
+          "confidence": "通识·待核对",
+          "source": "https://ncch.gov.mn/Files/Publication/Burkhan-Khaldun-WHS-2019.pdf"
+        },
+        {
+          "w": "喇嘛",
+          "cn": "喇嘛",
+          "meaning": "藏语 bla-ma\"上师\"之音译，进入蒙古语后成为藏传佛教僧侣通称；13世纪元代虽有八思巴，但\"喇嘛\"作为社会通称在蒙古民间普及是16世纪后",
+          "confidence": "通识·待核对",
+          "source": "https://www.medievalists.net/2022/11/writing-mongol-empire/"
+        },
+        {
+          "w": "霍尔慕斯塔天",
+          "cn": "霍尔慕斯塔天",
+          "meaning": "99腾格里之首，西方55天神之主；词源为粟特/波斯信仰借词（Ahura Mazda 经粟特语 *khormuzt 借入），非蒙古语原生；见于《格萨尔》史诗与萨满祷词",
+          "confidence": "通识·待核对",
+          "source": "https://iwell-guard.com/en/tengri-sky-god-of-the-tengrists/"
+        },
+        {
+          "w": "厄真",
+          "cn": "厄真",
+          "meaning": "蒙古语 ezen\"主人/所有者\"，萨满教中山川土地各有 ezen（守护神），如\"斡难河厄真\"；非人格神名，而是\"自然灵\"称谓",
+          "confidence": "通识·待核对",
+          "source": "https://www.discovermongolia.mn/blogs/the-ancient-religion-of-tengriism"
+        },
+        {
+          "w": "翁衮",
+          "cn": "翁衮",
+          "meaning": "蒙古语 onngon/süg，指祖先灵或守护灵所依附的神像（毡偶/木偶）；为萨满教祭祀对象，非人格神名",
+          "confidence": "通识·待核对",
+          "source": "https://iwell-guard.com/en/tengri-sky-god-of-the-tengrists/"
+        }
+      ]
+    },
+    "title": {
+      "confidence": "通识·待核对",
+      "source": "第2章 蒙古：高原游牧帝国与四大汗国（MM） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "合罕",
+          "cn": "合罕",
+          "meaning": "Qa'an 为突厥-蒙古共通最高统治者称号，高于普通 Khan；成吉思汗称\"合罕\"，后世元朝皇帝沿用。Khan 为一般汗号，Qa'an 为共主",
+          "confidence": "通识·待核对",
+          "source": "https://wikipedia.blackbriarcomputing.com/content/wikipedia_en_all_maxi_2024-01/A/Mongolian_nobility"
+        },
+        {
+          "w": "那颜",
+          "cn": "那颜",
+          "meaning": "蒙古语 noyan\"贵人/领主\"，为千户长、万户长及地方贵族称号；非个人名，而是身份爵位",
+          "confidence": "通识·待核对",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Noyans"
+        },
+        {
+          "w": "达尔罕",
+          "cn": "达尔罕",
+          "meaning": "蒙古语 darqan\"自由人/被豁免者\"，指对汗室有大功而获免赋、世袭特权者；Cambridge 文献注\"freedman\"。后成为地名（如达尔罕市）",
+          "confidence": "通识·待核对",
+          "source": "https://www.cambridge.org/core/product/identifier/S0041977X0009008X/type/journal_article"
+        },
+        {
+          "w": "怯薛",
+          "cn": "怯薛",
+          "meaning": "蒙古表\"轮值/班直\"之意，成吉思汗建万人宿卫军，分日班（kebte'ül）、夜班（hörü'üd）等；怯薛子弟为贵族储备",
+          "confidence": "通识·待核对",
+          "source": "https://hallofancientwarriors.com/article/the-role-of-mongol-warrior-chieftains-in-assembling-and-leading-troops/"
+        },
+        {
+          "w": "万户",
+          "cn": "万户",
+          "meaning": "蒙古语 tümen\"万\"，军事单位万户（1000户出1000兵），其长官亦称 tümen；十进制单位最高一级",
+          "confidence": "通识·待核对",
+          "source": "https://hallofancientwarriors.com/article/genghis-khans-impact-on-the-development-of-the-asian-military-command-structure/"
+        },
+        {
+          "w": "千户",
+          "cn": "千户",
+          "meaning": "蒙古语 mingghan\"千\"，千户单位及长官；由大汗直接任命那颜担任",
+          "confidence": "通识·待核对",
+          "source": "https://hallofancientwarriors.com/article/genghis-khans-impact-on-the-development-of-the-asian-military-command-structure/"
+        },
+        {
+          "w": "斡孛黑",
+          "cn": "斡孛黑",
+          "meaning": "蒙古语 obog\"氏族/姓氏\"，为血缘组织单位；现代蒙古语\"姓\"（овог）即此词，但13世纪尚不作为日常姓名前缀",
+          "confidence": "通识·待核对",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        }
+      ]
+    },
+    "placeStem": {
+      "confidence": "推测",
+      "source": "第2章 蒙古：高原游牧帝国与四大汗国（MM） 地名译名切分",
+      "entries": [
+        {
+          "w": "斡难",
+          "cn": "斡难",
+          "meaning": "古写形 Onan（《蒙古秘史》）；现名 Onon Gol。Gol=河。Onon 词源不确定，或与蒙古语 onon-\"野鸭/奔流\"相关，无定论",
+          "confidence": "推测",
+          "source": "https://zero.sci-hub.ru/4657/640cf5a7c9b0344c2bf0da69d2ecb3ca/poppe1956.pdf"
+        },
+        {
+          "w": "哈拉",
+          "cn": "哈拉",
+          "meaning": "qara\"黑\" + qorum；一说 qorum 意为\"石块/砾石\"，即\"黑砾石\"；另说 qorum 为蒙古语 khurem\"营帐/城堡\"之讹；主流取\"黑石/黑营\"二说并列。窝阔台汗1235年建都",
+          "confidence": "推测",
+          "source": "https://www.worldhistory.org/Karakorum/?in_app=1 ; https://www.heritagedaily.com/2020/12/karakorum-the-mongol-capital/136521"
+        },
+        {
+          "w": "和林",
+          "cn": "和林",
+          "meaning": "qara\"黑\" + qorum；一说 qorum 意为\"石块/砾石\"，即\"黑砾石\"；另说 qorum 为蒙古语 khurem\"营帐/城堡\"之讹；主流取\"黑石/黑营\"二说并列。窝阔台汗1235年建都",
+          "confidence": "推测",
+          "source": "https://www.worldhistory.org/Karakorum/?in_app=1 ; https://www.heritagedaily.com/2020/12/karakorum-the-mongol-capital/136521"
+        },
+        {
+          "w": "克鲁",
+          "cn": "克鲁",
+          "meaning": "Kherlen 词源不确定；Gol=河。发源于不儿罕合勒敦山，注入呼伦湖",
+          "confidence": "推测",
+          "source": "https://dewiki.de/Lexikon/Burchan_Chaldun"
+        },
+        {
+          "w": "鄂尔",
+          "cn": "鄂尔",
+          "meaning": "Orkhon 为突厥-蒙古共通河名，词源不确定；8世纪突厥阙特勤碑即立于河畔",
+          "confidence": "推测",
+          "source": "https://dewiki.de/Lexikon/Burchan_Chaldun"
+        },
+        {
+          "w": "色楞",
+          "cn": "色楞",
+          "meaning": "Selenge 词源不确定；Moron=大河（蒙古语）。注入贝加尔湖",
+          "confidence": "推测",
+          "source": "https://dewiki.de/Lexikon/Burchan_Chaldun"
+        },
+        {
+          "w": "戈壁",
+          "cn": "戈壁",
+          "meaning": "蒙古语 gobi\"沙漠/砾石荒漠\"，为地形通名，非某一专名；\"戈壁\"一词经蒙古语进入汉语",
+          "confidence": "推测",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "达赖",
+          "cn": "达赖",
+          "meaning": "Dalai\"海\"（蒙古语借自突厥语 dalai\"海洋\"）+ Nuur\"湖\"；意为\"如海的大湖\"。此构词法后为藏传佛教借用（达赖喇嘛号即\"如海上师\"）",
+          "confidence": "推测",
+          "source": "https://www.discovermongolia.mn/blogs/the-ancient-religion-of-tengriism"
+        },
+        {
+          "w": "伊德",
+          "cn": "伊德",
+          "meaning": "Ider 词源不确定；Gol=河。为色楞格河北源之一",
+          "confidence": "推测",
+          "source": "https://dewiki.de/Lexikon/Burchan_Chaldun"
+        },
+        {
+          "w": "杭爱",
+          "cn": "杭爱",
+          "meaning": "Khangai 山名，词源不确定；一说与 qan\"王\"相关，\"王山\"；无定论。今蒙古国中西部山脉",
+          "confidence": "推测",
+          "source": "https://dewiki.de/Lexikon/Burchan_Chaldun"
+        },
+        {
+          "w": "不儿罕",
+          "cn": "不儿罕山",
+          "meaning": "圣山",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "斡难",
+          "cn": "斡难河",
+          "meaning": "成吉思汗发源地",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "怯绿连",
+          "cn": "怯绿连河",
+          "meaning": "三河之源之一",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "土兀剌",
+          "cn": "土兀剌河",
+          "meaning": "三河之一",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "敖包",
+          "cn": "敖包",
+          "meaning": "石堆山",
+          "confidence": "史实",
+          "source": "中国非遗网《祭敖包》"
+        },
+        {
+          "w": "腾古思",
+          "cn": "腾汲思海",
+          "meaning": "大湖",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "哈剌",
+          "cn": "哈剌",
+          "meaning": "黑，常用地名前缀",
+          "confidence": "通识·待核对",
+          "source": "蒙古语地名通说"
+        },
+        {
+          "w": "察干",
+          "cn": "察干",
+          "meaning": "白，常用地名前缀",
+          "confidence": "通识·待核对",
+          "source": "蒙古语地名通说"
+        },
+        {
+          "w": "淖尔",
+          "cn": "淖尔",
+          "meaning": "湖",
+          "confidence": "史实",
+          "source": "蒙古语地名通说"
+        },
+        {
+          "w": "高勒",
+          "cn": "高勒",
+          "meaning": "河",
+          "confidence": "通识·待核对",
+          "source": "蒙古语地名通说"
+        },
+        {
+          "w": "塔拉",
+          "cn": "塔拉",
+          "meaning": "草原",
+          "confidence": "通识·待核对",
+          "source": "蒙古语地名通说"
+        },
+        {
+          "w": "乌拉",
+          "cn": "乌拉",
+          "meaning": "山",
+          "confidence": "通识·待核对",
+          "source": "蒙古语地名通说"
+        }
+      ]
+    },
+    "stateStem": {
+      "confidence": "推测",
+      "source": "第2章 蒙古：高原游牧帝国与四大汗国（MM） 国号译名切分",
+      "entries": [
+        {
+          "w": "大蒙",
+          "cn": "大蒙",
+          "meaning": "Yeke\"大\" + Mongghol\"蒙古\" + Ulus\"人民/国家/疆域\"；成吉思汗1206年忽里台大会上所定，以\"蒙古\"一部族名泛称所有统一草原诸部",
+          "confidence": "推测",
+          "source": "https://hex-index.com/wikipedia/mongol-empire/index.html"
+        },
+        {
+          "w": "金帐",
+          "cn": "金帐",
+          "meaning": "Altan\"金\" + Ordu\"营帐/宫帐\"；\"金帐\"一说源于拔都汗营帐为金色，或\"金\"喻汗帐之尊；俄语称 Золотая Орда。建立者为成吉思汗长子术赤之子拔都",
+          "confidence": "推测",
+          "source": "https://hex-index.com/wikipedia/mongol-empire/index.html"
+        },
+        {
+          "w": "察合",
+          "cn": "察合",
+          "meaning": "以成吉思汗次子察合台（Chagatai）封地为名；Chagatai 个人名词源不确定，或与蒙古语\"边境/崖\"相关，无定论",
+          "confidence": "推测",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "窝阔",
+          "cn": "窝阔",
+          "meaning": "以成吉思汗第三子窝阔台（Ögödei）封地为名；Ögödei 词源不确定",
+          "confidence": "推测",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "伊利",
+          "cn": "伊利",
+          "meaning": "Il\"从属/附庸\" + Khan\"汗\"，成吉思汗之孙旭烈兀所建，\"伊利\"意为\"臣服于大汗的副汗\"，表明其与元朝大汗的宗藩关系",
+          "confidence": "推测",
+          "source": "https://hex-index.com/wikipedia/mongol-empire/index.html"
+        },
+        {
+          "w": "克烈",
+          "cn": "克烈",
+          "meaning": "部族名；一说与蒙古语 хар/突厥语 qara\"黑\"同源（\"黑部\"），拉施特《史集》载其始祖为\"肤色暗黑的八兄弟\"；此说为主流但仍属推测",
+          "confidence": "推测",
+          "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Keraites"
+        },
+        {
+          "w": "乃蛮",
+          "cn": "乃蛮",
+          "meaning": "部族名；蒙古语\"八\"之意，拉施特·哀丁《史集》载其为八部落联盟；此说词源明确",
+          "confidence": "推测",
+          "source": "https://itest.kz/ru/export/2630"
+        },
+        {
+          "w": "塔塔",
+          "cn": "塔塔",
+          "meaning": "部族名；最早见于突厥鄂尔浑碑铭（阙特勤碑、毗伽可汗碑），为突厥语碑铭中对草原东部联盟的称呼；后泛化为欧亚对蒙古人的统称",
+          "confidence": "推测",
+          "source": "https://www.owiki.org/wiki/Tatar_confederation"
+        },
+        {
+          "w": "蔑儿",
+          "cn": "蔑儿",
+          "meaning": "部族名；词源不确定，或与 mergen\"明智/神射手\"相关（部落出武士），属推测",
+          "confidence": "推测",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "汪古",
+          "cn": "汪古",
+          "meaning": "部族名；一说为突厥语 on\"十\" + -gud 复数后缀，\"十姓部\"；或与 Ong\"宗庙\"相关；词源有争议",
+          "confidence": "推测",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        }
+      ]
+    },
+    "deityStem": {
+      "confidence": "推测",
+      "source": "第2章 蒙古：高原游牧帝国与四大汗国（MM） 神名译名切分",
+      "entries": [
+        {
+          "w": "腾格",
+          "cn": "腾格",
+          "meaning": "突厥-蒙古共通神名，意为\"天/上天/天神\"。词源学界有争议：①突厥语词根 ten-\"黎明/明亮\"；②Stefan Georg 主张借自原始叶尼塞语 *tɨŋgɨr-\"高\"；无定论。蒙古语全称 Möngke Tngri\"长生天\"",
+          "confidence": "推测",
+          "source": "https://iwell-guard.com/en/tengri-sky-god-of-the-tengrists/ ; https://tengristsociety.org/names-of-tengri/"
+        },
+        {
+          "w": "长生",
+          "cn": "长生",
+          "meaning": "Möngke\"永久/永恒\" + Tngri\"天\"；为成吉思汗及历代蒙古汗宣誓所奉最高神，\"长生天气力里\"为元代圣旨开头套语",
+          "confidence": "推测",
+          "source": "https://www.discovermongolia.mn/blogs/the-ancient-religion-of-tengriism"
+        },
+        {
+          "w": "喇嘛",
+          "cn": "喇嘛",
+          "meaning": "藏语 bla-ma\"上师\"之音译，进入蒙古语后成为藏传佛教僧侣通称；13世纪元代虽有八思巴，但\"喇嘛\"作为社会通称在蒙古民间普及是16世纪后",
+          "confidence": "推测",
+          "source": "https://www.medievalists.net/2022/11/writing-mongol-empire/"
+        },
+        {
+          "w": "霍尔",
+          "cn": "霍尔",
+          "meaning": "99腾格里之首，西方55天神之主；词源为粟特/波斯信仰借词（Ahura Mazda 经粟特语 *khormuzt 借入），非蒙古语原生；见于《格萨尔》史诗与萨满祷词",
+          "confidence": "推测",
+          "source": "https://iwell-guard.com/en/tengri-sky-god-of-the-tengrists/"
+        },
+        {
+          "w": "慕斯",
+          "cn": "慕斯",
+          "meaning": "99腾格里之首，西方55天神之主；词源为粟特/波斯信仰借词（Ahura Mazda 经粟特语 *khormuzt 借入），非蒙古语原生；见于《格萨尔》史诗与萨满祷词",
+          "confidence": "推测",
+          "source": "https://iwell-guard.com/en/tengri-sky-god-of-the-tengrists/"
+        },
+        {
+          "w": "斯塔",
+          "cn": "斯塔",
+          "meaning": "99腾格里之首，西方55天神之主；词源为粟特/波斯信仰借词（Ahura Mazda 经粟特语 *khormuzt 借入），非蒙古语原生；见于《格萨尔》史诗与萨满祷词",
+          "confidence": "推测",
+          "source": "https://iwell-guard.com/en/tengri-sky-god-of-the-tengrists/"
+        },
+        {
+          "w": "塔天",
+          "cn": "塔天",
+          "meaning": "99腾格里之首，西方55天神之主；词源为粟特/波斯信仰借词（Ahura Mazda 经粟特语 *khormuzt 借入），非蒙古语原生；见于《格萨尔》史诗与萨满祷词",
+          "confidence": "推测",
+          "source": "https://iwell-guard.com/en/tengri-sky-god-of-the-tengrists/"
+        },
+        {
+          "w": "厄真",
+          "cn": "厄真",
+          "meaning": "蒙古语 ezen\"主人/所有者\"，萨满教中山川土地各有 ezen（守护神），如\"斡难河厄真\"；非人格神名，而是\"自然灵\"称谓",
+          "confidence": "推测",
+          "source": "https://www.discovermongolia.mn/blogs/the-ancient-religion-of-tengriism"
+        },
+        {
+          "w": "翁衮",
+          "cn": "翁衮",
+          "meaning": "蒙古语 onngon/süg，指祖先灵或守护灵所依附的神像（毡偶/木偶）；为萨满教祭祀对象，非人格神名",
+          "confidence": "推测",
+          "source": "https://iwell-guard.com/en/tengri-sky-god-of-the-tengrists/"
+        }
+      ]
+    },
+    "nameChar": {
+      "confidence": "推测",
+      "source": "第2章 蒙古：高原游牧帝国与四大汗国（MM） 译名用字重组",
+      "entries": [
+        {
+          "w": "铁",
+          "cn": "铁",
+          "meaning": "传统说源自 temür\"铁\"加后缀 -jin，意为\"铁匠/与铁相关者\"；此说为民间与通俗读物主流，但词源学界对 -jin 后缀功能及是否直接派生自 temür 仍有讨论",
+          "confidence": "推测",
+          "source": "https://www.ancestry.com/first-name-meaning/temujin"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "传统说源自 temür\"铁\"加后缀 -jin，意为\"铁匠/与铁相关者\"；此说为民间与通俗读物主流，但词源学界对 -jin 后缀功能及是否直接派生自 temür 仍有讨论",
+          "confidence": "推测",
+          "source": "https://www.ancestry.com/first-name-meaning/temujin"
+        },
+        {
+          "w": "真",
+          "cn": "真",
+          "meaning": "传统说源自 temür\"铁\"加后缀 -jin，意为\"铁匠/与铁相关者\"；此说为民间与通俗读物主流，但词源学界对 -jin 后缀功能及是否直接派生自 temür 仍有讨论",
+          "confidence": "推测",
+          "source": "https://www.ancestry.com/first-name-meaning/temujin"
+        },
+        {
+          "w": "孛",
+          "cn": "孛",
+          "meaning": "氏族名（斡孛黑obog），源自传说始祖孛端察儿（Bodonchar Munkhag）；词源细节不确定，传统释为\"灰蓝眼睛\"或\"金人后裔\"均属民间词源，学界未证实",
+          "confidence": "推测",
+          "source": "https://www.studyguides.com/study-methods/study-guide/cmouaxzu2ze4f01neq2j7wzk2"
+        },
+        {
+          "w": "儿",
+          "cn": "儿",
+          "meaning": "氏族名（斡孛黑obog），源自传说始祖孛端察儿（Bodonchar Munkhag）；词源细节不确定，传统释为\"灰蓝眼睛\"或\"金人后裔\"均属民间词源，学界未证实",
+          "confidence": "推测",
+          "source": "https://www.studyguides.com/study-methods/study-guide/cmouaxzu2ze4f01neq2j7wzk2"
+        },
+        {
+          "w": "只",
+          "cn": "只",
+          "meaning": "氏族名（斡孛黑obog），源自传说始祖孛端察儿（Bodonchar Munkhag）；词源细节不确定，传统释为\"灰蓝眼睛\"或\"金人后裔\"均属民间词源，学界未证实",
+          "confidence": "推测",
+          "source": "https://www.studyguides.com/study-methods/study-guide/cmouaxzu2ze4f01neq2j7wzk2"
+        },
+        {
+          "w": "斤",
+          "cn": "斤",
+          "meaning": "氏族名（斡孛黑obog），源自传说始祖孛端察儿（Bodonchar Munkhag）；词源细节不确定，传统释为\"灰蓝眼睛\"或\"金人后裔\"均属民间词源，学界未证实",
+          "confidence": "推测",
+          "source": "https://www.studyguides.com/study-methods/study-guide/cmouaxzu2ze4f01neq2j7wzk2"
+        },
+        {
+          "w": "也",
+          "cn": "也",
+          "meaning": "个人名；词源不确定，或与 Yesün\"九\"相关，属蒙古语数字/吉祥意象名，无确证",
+          "confidence": "推测",
+          "source": "《蒙古秘史》第59节以下；见 https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "速",
+          "cn": "速",
+          "meaning": "个人名；词源不确定，或与 Yesün\"九\"相关，属蒙古语数字/吉祥意象名，无确证",
+          "confidence": "推测",
+          "source": "《蒙古秘史》第59节以下；见 https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "该",
+          "cn": "该",
+          "meaning": "个人名；词源不确定，或与 Yesün\"九\"相关，属蒙古语数字/吉祥意象名，无确证",
+          "confidence": "推测",
+          "source": "《蒙古秘史》第59节以下；见 https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "忽",
+          "cn": "忽",
+          "meaning": "个人名；汗号为 Setsen Qa'an\"薛禅汗\"（明智的汗）。Khubilai 词源不确定，或与 khubil-\"变形/萨满巫术\"相关（萨满教意象），学界有讨论",
+          "confidence": "推测",
+          "source": "https://mixcache.com/books/sample_download/15167/mongol-shadow-the-yuan-dynasty-and-cross-cultural-rule-in-china"
+        },
+        {
+          "w": "必",
+          "cn": "必",
+          "meaning": "个人名；汗号为 Setsen Qa'an\"薛禅汗\"（明智的汗）。Khubilai 词源不确定，或与 khubil-\"变形/萨满巫术\"相关（萨满教意象），学界有讨论",
+          "confidence": "推测",
+          "source": "https://mixcache.com/books/sample_download/15167/mongol-shadow-the-yuan-dynasty-and-cross-cultural-rule-in-china"
+        },
+        {
+          "w": "烈",
+          "cn": "烈",
+          "meaning": "个人名；汗号为 Setsen Qa'an\"薛禅汗\"（明智的汗）。Khubilai 词源不确定，或与 khubil-\"变形/萨满巫术\"相关（萨满教意象），学界有讨论",
+          "confidence": "推测",
+          "source": "https://mixcache.com/books/sample_download/15167/mongol-shadow-the-yuan-dynasty-and-cross-cultural-rule-in-china"
+        },
+        {
+          "w": "帖",
+          "cn": "帖",
+          "meaning": "女性名；传统释为\"青色/苍色\"（蒙古语 böR\"苍色\"后缀 -te\"有…的\"），与苍狼白鹿始祖传说相关；词源属主流解释但仍有讨论",
+          "confidence": "推测",
+          "source": "《蒙古秘史》；参见 https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "者",
+          "cn": "者",
+          "meaning": "个人名，原名为\"只儿豁阿歹\"，归降后成吉思汗赐名\"者别\"，意为\"箭/铁镞\"（蒙古语 zeb\"箭镞\"）；此为赐名案例，非出生名",
+          "confidence": "推测",
+          "source": "https://hallofancientwarriors.com/article/genghis-khans-impact-on-the-development-of-the-asian-military-command-structure/"
+        },
+        {
+          "w": "别",
+          "cn": "别",
+          "meaning": "个人名，原名为\"只儿豁阿歹\"，归降后成吉思汗赐名\"者别\"，意为\"箭/铁镞\"（蒙古语 zeb\"箭镞\"）；此为赐名案例，非出生名",
+          "confidence": "推测",
+          "source": "https://hallofancientwarriors.com/article/genghis-khans-impact-on-the-development-of-the-asian-military-command-structure/"
+        },
+        {
+          "w": "不",
+          "cn": "不",
+          "meaning": "个人名；词源不确定，或与 süb-\"好/优\"相关，属蒙古语品质词命名；无定论",
+          "confidence": "推测",
+          "source": "https://asp.bhaktikalpa.com/montain_details.aspx?id=10"
+        },
+        {
+          "w": "台",
+          "cn": "台",
+          "meaning": "个人名；词源不确定，或与 süb-\"好/优\"相关，属蒙古语品质词命名；无定论",
+          "confidence": "推测",
+          "source": "https://asp.bhaktikalpa.com/montain_details.aspx?id=10"
+        }
+      ]
+    },
+    "orgChar": {
+      "confidence": "推测",
+      "source": "第2章 蒙古：高原游牧帝国与四大汗国（MM） 译名用字重组",
+      "entries": [
+        {
+          "w": "合",
+          "cn": "合",
+          "meaning": "Qa'an 为突厥-蒙古共通最高统治者称号，高于普通 Khan；成吉思汗称\"合罕\"，后世元朝皇帝沿用。Khan 为一般汗号，Qa'an 为共主",
+          "confidence": "推测",
+          "source": "https://wikipedia.blackbriarcomputing.com/content/wikipedia_en_all_maxi_2024-01/A/Mongolian_nobility"
+        },
+        {
+          "w": "罕",
+          "cn": "罕",
+          "meaning": "Qa'an 为突厥-蒙古共通最高统治者称号，高于普通 Khan；成吉思汗称\"合罕\"，后世元朝皇帝沿用。Khan 为一般汗号，Qa'an 为共主",
+          "confidence": "推测",
+          "source": "https://wikipedia.blackbriarcomputing.com/content/wikipedia_en_all_maxi_2024-01/A/Mongolian_nobility"
+        },
+        {
+          "w": "那",
+          "cn": "那",
+          "meaning": "蒙古语 noyan\"贵人/领主\"，为千户长、万户长及地方贵族称号；非个人名，而是身份爵位",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Noyans"
+        },
+        {
+          "w": "颜",
+          "cn": "颜",
+          "meaning": "蒙古语 noyan\"贵人/领主\"，为千户长、万户长及地方贵族称号；非个人名，而是身份爵位",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Noyans"
+        },
+        {
+          "w": "达",
+          "cn": "达",
+          "meaning": "蒙古语 darqan\"自由人/被豁免者\"，指对汗室有大功而获免赋、世袭特权者；Cambridge 文献注\"freedman\"。后成为地名（如达尔罕市）",
+          "confidence": "推测",
+          "source": "https://www.cambridge.org/core/product/identifier/S0041977X0009008X/type/journal_article"
+        },
+        {
+          "w": "尔",
+          "cn": "尔",
+          "meaning": "蒙古语 darqan\"自由人/被豁免者\"，指对汗室有大功而获免赋、世袭特权者；Cambridge 文献注\"freedman\"。后成为地名（如达尔罕市）",
+          "confidence": "推测",
+          "source": "https://www.cambridge.org/core/product/identifier/S0041977X0009008X/type/journal_article"
+        },
+        {
+          "w": "怯",
+          "cn": "怯",
+          "meaning": "蒙古表\"轮值/班直\"之意，成吉思汗建万人宿卫军，分日班（kebte'ül）、夜班（hörü'üd）等；怯薛子弟为贵族储备",
+          "confidence": "推测",
+          "source": "https://hallofancientwarriors.com/article/the-role-of-mongol-warrior-chieftains-in-assembling-and-leading-troops/"
+        },
+        {
+          "w": "薛",
+          "cn": "薛",
+          "meaning": "蒙古表\"轮值/班直\"之意，成吉思汗建万人宿卫军，分日班（kebte'ül）、夜班（hörü'üd）等；怯薛子弟为贵族储备",
+          "confidence": "推测",
+          "source": "https://hallofancientwarriors.com/article/the-role-of-mongol-warrior-chieftains-in-assembling-and-leading-troops/"
+        },
+        {
+          "w": "万",
+          "cn": "万",
+          "meaning": "蒙古语 tümen\"万\"，军事单位万户（1000户出1000兵），其长官亦称 tümen；十进制单位最高一级",
+          "confidence": "推测",
+          "source": "https://hallofancientwarriors.com/article/genghis-khans-impact-on-the-development-of-the-asian-military-command-structure/"
+        },
+        {
+          "w": "户",
+          "cn": "户",
+          "meaning": "蒙古语 tümen\"万\"，军事单位万户（1000户出1000兵），其长官亦称 tümen；十进制单位最高一级",
+          "confidence": "推测",
+          "source": "https://hallofancientwarriors.com/article/genghis-khans-impact-on-the-development-of-the-asian-military-command-structure/"
+        },
+        {
+          "w": "千",
+          "cn": "千",
+          "meaning": "蒙古语 mingghan\"千\"，千户单位及长官；由大汗直接任命那颜担任",
+          "confidence": "推测",
+          "source": "https://hallofancientwarriors.com/article/genghis-khans-impact-on-the-development-of-the-asian-military-command-structure/"
+        },
+        {
+          "w": "斡",
+          "cn": "斡",
+          "meaning": "蒙古语 obog\"氏族/姓氏\"，为血缘组织单位；现代蒙古语\"姓\"（овог）即此词，但13世纪尚不作为日常姓名前缀",
+          "confidence": "推测",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "孛",
+          "cn": "孛",
+          "meaning": "蒙古语 obog\"氏族/姓氏\"，为血缘组织单位；现代蒙古语\"姓\"（овог）即此词，但13世纪尚不作为日常姓名前缀",
+          "confidence": "推测",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "黑",
+          "cn": "黑",
+          "meaning": "蒙古语 obog\"氏族/姓氏\"，为血缘组织单位；现代蒙古语\"姓\"（овог）即此词，但13世纪尚不作为日常姓名前缀",
+          "confidence": "推测",
+          "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf"
+        },
+        {
+          "w": "孛儿只斤",
+          "cn": "孛儿只斤",
+          "meaning": "成吉思汗氏族名，突厥语\"灰色目睛\"，蒙古以灰睛为贵种",
+          "confidence": "史实",
+          "source": "《新元史·序纪》；国家民委《蒙古族》"
+        },
+        {
+          "w": "克烈",
+          "cn": "克烈",
+          "meaning": "12 世纪蒙古高原大部，部分信奉聂思脱里基督教",
+          "confidence": "史实",
+          "source": "拉施特《史集·部族志》"
+        },
+        {
+          "w": "乃蛮",
+          "cn": "乃蛮",
+          "meaning": "蒙古高原西部大部，突厥语\"八\"",
+          "confidence": "史实",
+          "source": "《史集·部族志》"
+        },
+        {
+          "w": "汪古",
+          "cn": "汪古",
+          "meaning": "守金界壕之部，元外戚",
+          "confidence": "史实",
+          "source": "《元史·阿剌兀思剔吉忽里传》"
+        },
+        {
+          "w": "塔塔儿",
+          "cn": "塔塔儿",
+          "meaning": "蒙古东部强部，后为西方对蒙古统称",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "蔑儿乞",
+          "cn": "蔑儿乞",
+          "meaning": "色楞格河三部联盟",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "斡亦剌",
+          "cn": "斡亦剌",
+          "meaning": "林木中百姓，卫拉特先人",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "翁吉剌",
+          "cn": "翁吉剌",
+          "meaning": "成吉思汗后族",
+          "confidence": "史实",
+          "source": "《元史·特薛禅传》"
+        },
+        {
+          "w": "札剌亦儿",
+          "cn": "札剌亦儿",
+          "meaning": "迭儿列斤蒙古大部",
+          "confidence": "史实",
+          "source": "《史集·部族志》"
+        },
+        {
+          "w": "兀良哈",
+          "cn": "兀良哈",
+          "meaning": "林木中百姓，者勒蔑出自此部",
+          "confidence": "史实",
+          "source": "《史集·部族志》"
+        },
+        {
+          "w": "主儿乞",
+          "cn": "主儿乞",
+          "meaning": "合不勒汗后裔分支",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "泰赤乌",
+          "cn": "泰赤乌",
+          "meaning": "俺巴孩汗后裔，铁木真宿敌",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "乞颜",
+          "cn": "乞颜",
+          "meaning": "孛儿只斤氏祖源分支",
+          "confidence": "史实",
+          "source": "《新元史·序纪》"
+        },
+        {
+          "w": "林木中",
+          "cn": "林木中百姓",
+          "meaning": "北方森林渔猎部落统称",
+          "confidence": "史实",
+          "source": "《史集·部族志》汉译"
+        },
+        {
+          "w": "有毡帐的",
+          "cn": "有毡帐的百姓",
+          "meaning": "草原游牧部落统称",
+          "confidence": "史实",
+          "source": "《史集·部族志》汉译"
+        },
+        {
+          "w": "探马",
+          "cn": "探马",
+          "meaning": "镇戍军冠名，源自突厥语",
+          "confidence": "通识·待核对",
+          "source": "《黑鞑事略》；《元史·兵志》"
+        },
+        {
+          "w": "怯薛",
+          "cn": "怯薛",
+          "meaning": "大汗亲卫冠名，突厥语 kezik\"轮值\"",
+          "confidence": "史实",
+          "source": "《中国大百科全书·怯薛》"
+        },
+        {
+          "w": "箭筒",
+          "cn": "箭筒",
+          "meaning": "持箭筒士冠名",
+          "confidence": "史实",
+          "source": "《蒙古秘史》第 124 节；《黑鞑事略》"
+        },
+        {
+          "w": "宿卫",
+          "cn": "宿卫",
+          "meaning": "夜间值宿亲卫冠名",
+          "confidence": "史实",
+          "source": "《蒙古秘史》；白寿彝《中国通史》第八卷"
+        },
+        {
+          "w": "散班",
+          "cn": "散班",
+          "meaning": "日间亲卫冠名",
+          "confidence": "史实",
+          "source": "《蒙古秘史》；白寿彝《中国通史》"
+        },
+        {
+          "w": "爱马",
+          "cn": "爱马",
+          "meaning": "投下封地与属民合称",
+          "confidence": "史实",
+          "source": "国家民委《蒙古族》；《元史》"
+        },
+        {
+          "w": "那可儿",
+          "cn": "那可儿",
+          "meaning": "部将/伴当私属集团冠名",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》\"那可儿\""
+        },
+        {
+          "w": "孛额",
+          "cn": "孛额",
+          "meaning": "萨满冠名，义为\"巫师\"",
+          "confidence": "史实",
+          "source": "内蒙古文化信息网《孛额舞》"
+        },
+        {
+          "w": "斡脱",
+          "cn": "斡脱",
+          "meaning": "蒙古经营商业高利贷的西域商团冠名",
+          "confidence": "史实",
+          "source": "《元史·食货志》"
+        },
+        {
+          "w": "札撒",
+          "cn": "札撒",
+          "meaning": "成吉思汗大法令冠名，可引申执法集团",
+          "confidence": "通识·待核对",
+          "source": "志费尼《世界征服者史》；《元史·太宗纪》"
+        },
+        {
+          "w": "忽里勒",
+          "cn": "忽里勒台",
+          "meaning": "宗亲大聚会冠名",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "别乞",
+          "cn": "别乞",
+          "meaning": "部族长老/萨满称号",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "赤那",
+          "cn": "赤那",
+          "meaning": "蒙古语\"狼\"，可作冠名",
+          "confidence": "史实",
+          "source": "《蒙古秘史》\"孛儿帖赤那\""
+        },
+        {
+          "w": "马阑",
+          "cn": "马阑",
+          "meaning": "蒙古语\"鹿\"，可作冠名",
+          "confidence": "史实",
+          "source": "《蒙古秘史》\"豁埃马阑勒\""
+        },
+        {
+          "w": "不儿罕",
+          "cn": "不儿罕",
+          "meaning": "圣山冠名，引申神圣前缀",
+          "confidence": "史实",
+          "source": "《蒙古秘史》开篇"
+        }
+      ]
+    },
+    "orgTail": {
+      "confidence": "推测",
+      "source": "中文组织通名（常见译法）",
+      "entries": [
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "堂",
+          "cn": "堂",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "汗",
+          "cn": "汗",
+          "meaning": "大汗通名",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "兀鲁思",
+          "cn": "兀鲁思",
+          "meaning": "人民—国家—汗国通名",
+          "confidence": "史实",
+          "source": "《史集》；蒙古学史界通说"
+        },
+        {
+          "w": "斡耳朵",
+          "cn": "斡耳朵",
+          "meaning": "宫帐/汗廷通名（突厥借词）",
+          "confidence": "史实",
+          "source": "《辽史》《元史》；《史集》"
+        },
+        {
+          "w": "千户",
+          "cn": "千户",
+          "meaning": "千夫长军事行政单位",
+          "confidence": "史实",
+          "source": "《蒙古秘史》；《元史·兵志》"
+        },
+        {
+          "w": "百户",
+          "cn": "百户",
+          "meaning": "百夫长单位",
+          "confidence": "通识·待核对",
+          "source": "《元史·兵志》"
+        },
+        {
+          "w": "万户",
+          "cn": "万户",
+          "meaning": "万夫长单位",
+          "confidence": "史实",
+          "source": "《元史·兵志》"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "部族通名",
+          "confidence": "史实",
+          "source": "《史集·部族志》"
+        },
+        {
+          "w": "惕",
+          "cn": "惕",
+          "meaning": "蒙古语部族复数后缀（泰赤乌惕等）",
+          "confidence": "通识·待核对",
+          "source": "《史集》部族名构词"
+        },
+        {
+          "w": "斤",
+          "cn": "斤",
+          "meaning": "蒙古语氏族后缀（孛儿只斤）",
+          "confidence": "通识·待核对",
+          "source": "《新元史·序纪》"
+        },
+        {
+          "w": "兀惕",
+          "cn": "兀惕",
+          "meaning": "蒙古语复数后缀",
+          "confidence": "通识·待核对",
+          "source": "《史集》"
+        },
+        {
+          "w": "百姓",
+          "cn": "百姓",
+          "meaning": "蒙元对属民集团汉译通名",
+          "confidence": "史实",
+          "source": "《史集·部族志》汉译"
+        },
+        {
+          "w": "投下",
+          "cn": "投下",
+          "meaning": "诸王封地/食邑通名",
+          "confidence": "史实",
+          "source": "《元史·食货志》"
+        },
+        {
+          "w": "爱马",
+          "cn": "爱马",
+          "meaning": "封地—属民合称",
+          "confidence": "史实",
+          "source": "国家民委《蒙古族》"
+        },
+        {
+          "w": "军",
+          "cn": "军",
+          "meaning": "蒙元军队通名",
+          "confidence": "史实",
+          "source": "《元史·兵志》"
+        },
+        {
+          "w": "营",
+          "cn": "营",
+          "meaning": "营地/军帐通名",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "帐",
+          "cn": "帐",
+          "meaning": "毡帐通名",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "台",
+          "cn": "台",
+          "meaning": "蒙古语名词/敬称后缀（忽里勒台）",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》\"忽里勒台\""
+        },
+        {
+          "w": "赤",
+          "cn": "赤",
+          "meaning": "蒙古语\"掌管者\"后缀（火儿赤、昔宝赤）",
+          "confidence": "史实",
+          "source": "《元史·兵志》；《黑鞑事略》"
+        },
+        {
+          "w": "歹",
+          "cn": "歹",
+          "meaning": "蒙古语\"…之人\"后缀（怯薛歹）",
+          "confidence": "史实",
+          "source": "《中国大百科全书·怯薛》"
+        },
+        {
+          "w": "豁阿",
+          "cn": "豁阿",
+          "meaning": "蒙古语\"美人\"，女性冠名后缀",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》\"豁埃马阑勒\"\"诃额仑豁阿\""
+        }
+      ]
+    },
+    "deityTail": {
+      "confidence": "推测",
+      "source": "中文神号通名（常见译法）",
+      "entries": [
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "尊",
+          "cn": "尊",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "大神",
+          "cn": "大神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        }
+      ]
+    },
+    "stateForm": {
+      "confidence": "通识·待核对",
+      "source": "本章政体表",
+      "entries": [
+        {
+          "w": "国",
+          "cn": "国",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        },
+        {
+          "w": "汗国",
+          "cn": "汗国",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        }
+      ]
+    },
+    "itemChar": {
+      "confidence": "通识·待核对",
+      "source": "《史记·匈奴列传》；《黑鞑事略》；《黑鞑事略》；《黑鞑事略》\"角面连靶\"；《黑鞑事略》；Mongol bow 考古通说；中国非遗网《察干苏力德祭》；元代藏传佛教通说；内蒙古博物院；内蒙古博物院《萨满手鼓及鼓槌》；内蒙古政府《察干苏力德祭祀》；内蒙古政府《祭火》；内蒙古政府民俗条目；内蒙古新闻网《桦皮缠弓箭穿云》；北方草原考古通说；宋·彭大雅《黑鞑事略》；抖音百科《九斿白纛》；抖音百科《蒙古骑兵》；蒙元武备通说；蒙元甲胄考古通说；蒙古甲胄考古通说；《黑鞑事略》；鄂尔多斯苏力德祭祀通说",
+      "entries": [
+        {
+          "w": "顽羊角",
+          "cn": "顽羊角",
+          "meaning": "复合弓材料，《黑鞑事略》\"顽羊角弓\"",
+          "confidence": "史实",
+          "source": "宋·彭大雅《黑鞑事略》"
+        },
+        {
+          "w": "桦皮",
+          "cn": "桦皮",
+          "meaning": "弓身防水缠裹材料",
+          "confidence": "史实",
+          "source": "内蒙古新闻网《桦皮缠弓箭穿云》"
+        },
+        {
+          "w": "响",
+          "cn": "响箭鸣镝",
+          "meaning": "骨哨响箭，匈奴—蒙古传统",
+          "confidence": "史实",
+          "source": "《史记·匈奴列传》；《黑鞑事略》"
+        },
+        {
+          "w": "蛇骨",
+          "cn": "蛇骨箭",
+          "meaning": "《黑鞑事略》所列箭名",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "披针",
+          "cn": "披针箭",
+          "meaning": "《黑鞑事略》所列箭名",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "骨",
+          "cn": "骨",
+          "meaning": "骨制弓弭、骨镞",
+          "confidence": "史实",
+          "source": "内蒙古新闻网《桦皮缠弓箭穿云》"
+        },
+        {
+          "w": "角",
+          "cn": "角",
+          "meaning": "牛角贴弓背复合材料",
+          "confidence": "史实",
+          "source": "《黑鞑事略》\"角面连靶\""
+        },
+        {
+          "w": "筋",
+          "cn": "筋",
+          "meaning": "牛筋贴弓背",
+          "confidence": "史实",
+          "source": "《黑鞑事略》；Mongol bow 考古通说"
+        },
+        {
+          "w": "札",
+          "cn": "札甲",
+          "meaning": "皮条/丝绳缀铁片甲",
+          "confidence": "史实",
+          "source": "蒙古甲胄考古通说；《黑鞑事略》"
+        },
+        {
+          "w": "罗",
+          "cn": "罗圈甲",
+          "meaning": "蒙古环锁甲",
+          "confidence": "通识·待核对",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "柳叶",
+          "cn": "柳叶甲",
+          "meaning": "长甲片札甲样式",
+          "confidence": "通识·待核对",
+          "source": "蒙元甲胄考古通说"
+        },
+        {
+          "w": "柳",
+          "cn": "柳条盾",
+          "meaning": "柳条编盾",
+          "confidence": "通识·待核对",
+          "source": "蒙元武备通说"
+        },
+        {
+          "w": "弯刀",
+          "cn": "弯刀",
+          "meaning": "突厥式弯曲马刀",
+          "confidence": "史实",
+          "source": "抖音百科《蒙古骑兵》"
+        },
+        {
+          "w": "苏鲁锭",
+          "cn": "苏鲁锭苏力德",
+          "meaning": "矛形军旗、守护神纛",
+          "confidence": "史实",
+          "source": "中国非遗网《察干苏力德祭》"
+        },
+        {
+          "w": "察干",
+          "cn": "察干",
+          "meaning": "蒙古语\"白\"，白纛冠名",
+          "confidence": "史实",
+          "source": "内蒙古政府《察干苏力德祭祀》"
+        },
+        {
+          "w": "哈剌",
+          "cn": "哈剌",
+          "meaning": "蒙古语\"黑\"，黑纛冠名",
+          "confidence": "通识·待核对",
+          "source": "鄂尔多斯苏力德祭祀通说"
+        },
+        {
+          "w": "九九",
+          "cn": "九斿",
+          "meaning": "九缘白纛规制",
+          "confidence": "史实",
+          "source": "抖音百科《九斿白纛》"
+        },
+        {
+          "w": "神鼓",
+          "cn": "神鼓",
+          "meaning": "萨满单面鼓",
+          "confidence": "史实",
+          "source": "内蒙古博物院《萨满手鼓及鼓槌》"
+        },
+        {
+          "w": "鼓槌",
+          "cn": "鼓槌",
+          "meaning": "萨满法器",
+          "confidence": "史实",
+          "source": "内蒙古博物院"
+        },
+        {
+          "w": "托里",
+          "cn": "托里",
+          "meaning": "萨满法镜",
+          "confidence": "通识·待核对",
+          "source": "内蒙古政府民俗条目"
+        },
+        {
+          "w": "腰铃",
+          "cn": "腰铃",
+          "meaning": "萨满服饰法器",
+          "confidence": "通识·待核对",
+          "source": "内蒙古政府民俗条目"
+        },
+        {
+          "w": "念珠",
+          "cn": "念珠",
+          "meaning": "藏传佛教法器，元后传入",
+          "confidence": "通识·待核对",
+          "source": "元代藏传佛教通说"
+        },
+        {
+          "w": "嘛呢",
+          "cn": "嘛呢轮",
+          "meaning": "藏传转经筒",
+          "confidence": "通识·待核对",
+          "source": "元代藏传佛教通说"
+        },
+        {
+          "w": "风马",
+          "cn": "风马旗",
+          "meaning": "藏传经幡",
+          "confidence": "通识·待核对",
+          "source": "元代藏传佛教通说"
+        },
+        {
+          "w": "奶",
+          "cn": "奶桶马奶",
+          "meaning": "祭火祭品",
+          "confidence": "史实",
+          "source": "内蒙古政府《祭火》"
+        },
+        {
+          "w": "马鞭",
+          "cn": "马鞭",
+          "meaning": "马上器具",
+          "confidence": "通识·待核对",
+          "source": "蒙元武备通说"
+        },
+        {
+          "w": "马镫",
+          "cn": "马镫",
+          "meaning": "游牧马具关键件",
+          "confidence": "史实",
+          "source": "北方草原考古通说"
+        },
+        {
+          "w": "马鞍",
+          "cn": "马鞍",
+          "meaning": "游牧马具",
+          "confidence": "史实",
+          "source": "北方草原考古通说"
+        }
+      ]
+    },
+    "itemTail": {
+      "confidence": "通识·待核对",
+      "source": "《元史》；《黑鞑事略》；《蒙古秘史》\"火儿赤\"；《黑鞑事略》；中国非遗网《草原民风集缀》；元代藏传佛教通说；内蒙古博物院；内蒙古政府民俗条目；北方草原考古通说；抖音百科《九斿白纛》；蒙元武备通说；蒙元甲胄通说",
+      "entries": [
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "复合弓通名",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭矢通名",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "马刀通名",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "苏鲁锭原型兵器",
+          "confidence": "史实",
+          "source": "抖音百科《九斿白纛》"
+        },
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "札甲通名",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "胄",
+          "cn": "胄",
+          "meaning": "头盔通名",
+          "confidence": "通识·待核对",
+          "source": "蒙元甲胄通说"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "柳条/皮盾",
+          "confidence": "通识·待核对",
+          "source": "蒙元武备通说"
+        },
+        {
+          "w": "纛",
+          "cn": "纛",
+          "meaning": "军旗/苏力德汉文通名",
+          "confidence": "史实",
+          "source": "《元史》；《黑鞑事略》"
+        },
+        {
+          "w": "鼓",
+          "cn": "鼓",
+          "meaning": "萨满法鼓通名",
+          "confidence": "史实",
+          "source": "内蒙古博物院"
+        },
+        {
+          "w": "镜",
+          "cn": "镜",
+          "meaning": "萨满法镜通名",
+          "confidence": "通识·待核对",
+          "source": "内蒙古政府民俗条目"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "神铃通名",
+          "confidence": "通识·待核对",
+          "source": "内蒙古政府民俗条目"
+        },
+        {
+          "w": "念珠",
+          "cn": "念珠",
+          "meaning": "佛教法器通名",
+          "confidence": "通识·待核对",
+          "source": "元代藏传佛教通说"
+        },
+        {
+          "w": "轮",
+          "cn": "嘛呢轮",
+          "meaning": "转经筒通名",
+          "confidence": "通识·待核对",
+          "source": "元代藏传佛教通说"
+        },
+        {
+          "w": "幡",
+          "cn": "幡",
+          "meaning": "风马旗通名",
+          "confidence": "通识·待核对",
+          "source": "元代藏传佛教通说"
+        },
+        {
+          "w": "鞭",
+          "cn": "鞭",
+          "meaning": "马鞭通名",
+          "confidence": "通识·待核对",
+          "source": "蒙元武备通说"
+        },
+        {
+          "w": "镫",
+          "cn": "镫",
+          "meaning": "马镫通名",
+          "confidence": "史实",
+          "source": "北方草原考古通说"
+        },
+        {
+          "w": "鞍",
+          "cn": "鞍",
+          "meaning": "马鞍通名",
+          "confidence": "史实",
+          "source": "北方草原考古通说"
+        },
+        {
+          "w": "箭筒",
+          "cn": "箭筒",
+          "meaning": "盛箭器",
+          "confidence": "史实",
+          "source": "《蒙古秘史》\"火儿赤\""
+        },
+        {
+          "w": "服",
+          "cn": "卓铎格服",
+          "meaning": "摔跤服通名",
+          "confidence": "史实",
+          "source": "中国非遗网《草原民风集缀》"
+        },
+        {
+          "w": "靴",
+          "cn": "布利阿耳靴",
+          "meaning": "摔跤靴通名",
+          "confidence": "史实",
+          "source": "中国非遗网《草原民风集缀》"
+        }
+      ]
+    },
+    "weaponChar": {
+      "confidence": "通识·待核对",
+      "source": "《元史·兵志》；蒙元武备通说；《史记·匈奴列传》；《黑鞑事略》；《黑鞑事略》；中国非遗网《察干苏力德祭》；内蒙古政府《察干苏力德祭祀》；内蒙古新闻网；内蒙古新闻网《桦皮缠弓箭穿云》；抖音百科《九斿白纛》；抖音百科《蒙古骑兵》；游牧骑术通说",
+      "entries": [
+        {
+          "w": "顽羊角",
+          "cn": "顽羊角弓",
+          "meaning": "蒙古复合弓专名",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "响",
+          "cn": "响箭鸣镝",
+          "meaning": "哨箭",
+          "confidence": "史实",
+          "source": "《史记·匈奴列传》；《黑鞑事略》"
+        },
+        {
+          "w": "蛇骨",
+          "cn": "蛇骨箭",
+          "meaning": "箭名",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "披针",
+          "cn": "披针箭",
+          "meaning": "箭名",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "骨",
+          "cn": "骨镞",
+          "meaning": "骨制箭头",
+          "confidence": "通识·待核对",
+          "source": "内蒙古新闻网《桦皮缠弓箭穿云》"
+        },
+        {
+          "w": "弯刀",
+          "cn": "弯刀",
+          "meaning": "突厥式马刀",
+          "confidence": "史实",
+          "source": "抖音百科《蒙古骑兵》"
+        },
+        {
+          "w": "苏鲁锭",
+          "cn": "苏鲁锭矛",
+          "meaning": "旗矛合一的神器",
+          "confidence": "史实",
+          "source": "中国非遗网《察干苏力德祭》"
+        },
+        {
+          "w": "察干",
+          "cn": "察干白矛",
+          "meaning": "白纛矛",
+          "confidence": "史实",
+          "source": "内蒙古政府《察干苏力德祭祀》"
+        },
+        {
+          "w": "九斿",
+          "cn": "九斿矛",
+          "meaning": "九缘白纛",
+          "confidence": "史实",
+          "source": "抖音百科《九斿白纛》"
+        },
+        {
+          "w": "骨朵",
+          "cn": "骨朵",
+          "meaning": "铁锤兵器",
+          "confidence": "通识·待核对",
+          "source": "《元史·兵志》；蒙元武备通说"
+        },
+        {
+          "w": "套马",
+          "cn": "套马杆套索",
+          "meaning": "骑乘套索",
+          "confidence": "通识·待核对",
+          "source": "游牧骑术通说"
+        },
+        {
+          "w": "角",
+          "cn": "角弓",
+          "meaning": "角制复合弓简称",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "桦",
+          "cn": "桦皮弓",
+          "meaning": "桦皮缠弓",
+          "confidence": "史实",
+          "source": "内蒙古新闻网"
+        }
+      ]
+    },
+    "weaponTail": {
+      "confidence": "通识·待核对",
+      "source": "《元史·兵志》；《元史》；《史记·匈奴列传》；《蒙古秘史》\"火儿赤\"；《黑鞑事略》；抖音百科《九斿白纛》；游牧骑术通说",
+      "entries": [
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "复合弓",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "箭",
+          "cn": "箭",
+          "meaning": "箭矢",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "镝",
+          "cn": "镝",
+          "meaning": "响箭/鸣镝通名",
+          "confidence": "史实",
+          "source": "《史记·匈奴列传》"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "马刀",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "矛",
+          "cn": "矛",
+          "meaning": "苏鲁锭原型",
+          "confidence": "史实",
+          "source": "抖音百科《九斿白纛》"
+        },
+        {
+          "w": "骨朵",
+          "cn": "骨朵",
+          "meaning": "锤兵器",
+          "confidence": "通识·待核对",
+          "source": "《元史·兵志》"
+        },
+        {
+          "w": "套索",
+          "cn": "套索",
+          "meaning": "骑乘套索",
+          "confidence": "通识·待核对",
+          "source": "游牧骑术通说"
+        },
+        {
+          "w": "纛",
+          "cn": "纛",
+          "meaning": "旗矛合一",
+          "confidence": "史实",
+          "source": "《元史》"
+        },
+        {
+          "w": "箭筒",
+          "cn": "箭筒",
+          "meaning": "盛箭器",
+          "confidence": "史实",
+          "source": "《蒙古秘史》\"火儿赤\""
+        }
+      ]
+    },
+    "armorChar": {
+      "confidence": "通识·待核对",
+      "source": "《黑鞑事略》；中国非遗网《草原民风集缀》；蒙元武备通说；蒙元甲胄考古通说；蒙古甲胄考古通说；蒙古甲胄考古通说；《黑鞑事略》",
+      "entries": [
+        {
+          "w": "札",
+          "cn": "札甲",
+          "meaning": "铁片皮条缀甲",
+          "confidence": "史实",
+          "source": "蒙古甲胄考古通说；《黑鞑事略》"
+        },
+        {
+          "w": "罗",
+          "cn": "罗圈甲",
+          "meaning": "环锁甲",
+          "confidence": "通识·待核对",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "柳叶",
+          "cn": "柳叶甲",
+          "meaning": "长甲片",
+          "confidence": "通识·待核对",
+          "source": "蒙元甲胄考古通说"
+        },
+        {
+          "w": "鳞",
+          "cn": "鳞甲",
+          "meaning": "鳞片甲",
+          "confidence": "通识·待核对",
+          "source": "蒙元甲胄考古通说"
+        },
+        {
+          "w": "皮",
+          "cn": "皮甲",
+          "meaning": "生皮甲",
+          "confidence": "通识·待核对",
+          "source": "蒙元甲胄考古通说"
+        },
+        {
+          "w": "铁",
+          "cn": "铁甲",
+          "meaning": "铁片甲",
+          "confidence": "史实",
+          "source": "蒙古甲胄考古通说"
+        },
+        {
+          "w": "柳",
+          "cn": "柳条盾",
+          "meaning": "柳条编盾",
+          "confidence": "通识·待核对",
+          "source": "蒙元武备通说"
+        },
+        {
+          "w": "卓铎",
+          "cn": "卓铎格",
+          "meaning": "摔跤铜钉坎肩",
+          "confidence": "史实",
+          "source": "中国非遗网《草原民风集缀》"
+        },
+        {
+          "w": "布利阿耳",
+          "cn": "布利阿耳靴",
+          "meaning": "摔跤靴",
+          "confidence": "史实",
+          "source": "中国非遗网《草原民风集缀》"
+        }
+      ]
+    },
+    "armorTail": {
+      "confidence": "通识·待核对",
+      "source": "《黑鞑事略》；中国非遗网《草原民风集缀》；蒙元武备通说；蒙元甲胄通说",
+      "entries": [
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "札甲通名",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "胄",
+          "cn": "胄",
+          "meaning": "头盔",
+          "confidence": "通识·待核对",
+          "source": "蒙元甲胄通说"
+        },
+        {
+          "w": "兜",
+          "cn": "兜鍪",
+          "meaning": "头盔汉名",
+          "confidence": "通识·待核对",
+          "source": "蒙元甲胄通说"
+        },
+        {
+          "w": "盾",
+          "cn": "盾",
+          "meaning": "柳条/皮盾",
+          "confidence": "通识·待核对",
+          "source": "蒙元武备通说"
+        },
+        {
+          "w": "服",
+          "cn": "卓铎格服",
+          "meaning": "摔跤服",
+          "confidence": "史实",
+          "source": "中国非遗网《草原民风集缀》"
+        },
+        {
+          "w": "靴",
+          "cn": "布利阿耳靴",
+          "meaning": "摔跤靴",
+          "confidence": "史实",
+          "source": "中国非遗网《草原民风集缀》"
+        },
+        {
+          "w": "护",
+          "cn": "护臂护心",
+          "meaning": "护具通名",
+          "confidence": "通识·待核对",
+          "source": "蒙元甲胄通说"
+        }
+      ]
+    },
+    "charmChar": {
+      "confidence": "通识·待核对",
+      "source": "中国非遗网《察干苏力德祭》；中国非遗网；内蒙古政府《敖包祭祀》；元代藏传佛教通说；内蒙古博物院《萨满手鼓及鼓槌》；内蒙古政府《察干苏力德祭祀》；内蒙古政府民俗条目；内蒙古文化信息网《孛额舞》",
+      "entries": [
+        {
+          "w": "神鼓",
+          "cn": "神鼓",
+          "meaning": "萨满单面鼓",
+          "confidence": "史实",
+          "source": "内蒙古博物院《萨满手鼓及鼓槌》"
+        },
+        {
+          "w": "托里",
+          "cn": "托里",
+          "meaning": "萨满铜镜",
+          "confidence": "通识·待核对",
+          "source": "内蒙古政府民俗条目"
+        },
+        {
+          "w": "腰铃",
+          "cn": "腰铃",
+          "meaning": "萨满腰铃",
+          "confidence": "通识·待核对",
+          "source": "内蒙古政府民俗条目"
+        },
+        {
+          "w": "念珠",
+          "cn": "念珠",
+          "meaning": "藏传法器",
+          "confidence": "通识·待核对",
+          "source": "元代藏传佛教通说"
+        },
+        {
+          "w": "嘛呢",
+          "cn": "嘛呢轮",
+          "meaning": "转经筒",
+          "confidence": "通识·待核对",
+          "source": "元代藏传佛教通说"
+        },
+        {
+          "w": "风马",
+          "cn": "风马旗",
+          "meaning": "经幡",
+          "confidence": "通识·待核对",
+          "source": "元代藏传佛教通说"
+        },
+        {
+          "w": "苏鲁锭",
+          "cn": "苏力德",
+          "meaning": "军旗兼守护神物",
+          "confidence": "史实",
+          "source": "中国非遗网《察干苏力德祭》"
+        },
+        {
+          "w": "察干",
+          "cn": "察干苏力德",
+          "meaning": "白纛神物",
+          "confidence": "史实",
+          "source": "内蒙古政府《察干苏力德祭祀》"
+        },
+        {
+          "w": "敖包",
+          "cn": "敖包",
+          "meaning": "石堆神坛",
+          "confidence": "史实",
+          "source": "中国非遗网；内蒙古政府《敖包祭祀》"
+        },
+        {
+          "w": "尚喜",
+          "cn": "尚喜",
+          "meaning": "萨满祭祀神灵名",
+          "confidence": "通识·待核对",
+          "source": "内蒙古文化信息网《孛额舞》"
+        }
+      ]
+    },
+    "charmTail": {
+      "confidence": "通识·待核对",
+      "source": "中国非遗网《祭敖包》；元代藏传佛教通说；内蒙古博物院；内蒙古政府民俗条目；抖音百科《九斿白纛》；蒙古族祭祀通说",
+      "entries": [
+        {
+          "w": "鼓",
+          "cn": "鼓",
+          "meaning": "萨满法鼓",
+          "confidence": "史实",
+          "source": "内蒙古博物院"
+        },
+        {
+          "w": "镜",
+          "cn": "镜",
+          "meaning": "萨满法镜",
+          "confidence": "通识·待核对",
+          "source": "内蒙古政府民俗条目"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "神铃",
+          "confidence": "通识·待核对",
+          "source": "内蒙古政府民俗条目"
+        },
+        {
+          "w": "珠",
+          "cn": "念珠",
+          "meaning": "佛教念珠",
+          "confidence": "通识·待核对",
+          "source": "元代藏传佛教通说"
+        },
+        {
+          "w": "轮",
+          "cn": "嘛呢轮",
+          "meaning": "转经筒",
+          "confidence": "通识·待核对",
+          "source": "元代藏传佛教通说"
+        },
+        {
+          "w": "幡",
+          "cn": "幡",
+          "meaning": "经幡",
+          "confidence": "通识·待核对",
+          "source": "元代藏传佛教通说"
+        },
+        {
+          "w": "纛",
+          "cn": "纛",
+          "meaning": "苏力德纛",
+          "confidence": "史实",
+          "source": "抖音百科《九斿白纛》"
+        },
+        {
+          "w": "包",
+          "cn": "敖包",
+          "meaning": "石堆祭坛",
+          "confidence": "史实",
+          "source": "中国非遗网《祭敖包》"
+        },
+        {
+          "w": "坛",
+          "cn": "祭坛",
+          "meaning": "神坛通名",
+          "confidence": "通识·待核对",
+          "source": "蒙古族祭祀通说"
+        }
+      ]
+    },
+    "skillChar": {
+      "confidence": "通识·待核对",
+      "source": "《黑鞑事略》；《黑鞑事略》；《蒙古秘史》；中国社科院古代史所《腾格里信仰》；中国非遗网《祭敖包》；中国非遗网《草原民风集缀》；内蒙古政府《搏克》；内蒙古政府《祭火》；内蒙古文化信息网《孛额舞》；抖音百科《蒙古男儿三艺》；游牧文化通说；蒙古族民间文学通说",
+      "entries": [
+        {
+          "w": "骑射",
+          "cn": "骑射",
+          "meaning": "马上射艺，男儿三艺之一",
+          "confidence": "史实",
+          "source": "抖音百科《蒙古男儿三艺》"
+        },
+        {
+          "w": "搏克",
+          "cn": "搏克",
+          "meaning": "蒙古式摔跤",
+          "confidence": "史实",
+          "source": "内蒙古政府《搏克》"
+        },
+        {
+          "w": "赛马",
+          "cn": "赛马",
+          "meaning": "男儿三艺之一",
+          "confidence": "史实",
+          "source": "抖音百科《蒙古男儿三艺》"
+        },
+        {
+          "w": "围猎",
+          "cn": "围猎",
+          "meaning": "大汗合围狩猎，兼军训",
+          "confidence": "史实",
+          "source": "《黑鞑事略》；《蒙古秘史》"
+        },
+        {
+          "w": "祭天",
+          "cn": "祭天",
+          "meaning": "祭长生天腾格里",
+          "confidence": "史实",
+          "source": "中国社科院古代史所《腾格里信仰》"
+        },
+        {
+          "w": "祭火",
+          "cn": "祭火",
+          "meaning": "祭灶/火神",
+          "confidence": "史实",
+          "source": "内蒙古政府《祭火》"
+        },
+        {
+          "w": "祭敖包",
+          "cn": "祭敖包",
+          "meaning": "石堆祭祀",
+          "confidence": "史实",
+          "source": "中国非遗网《祭敖包》"
+        },
+        {
+          "w": "祭雷",
+          "cn": "祭雷",
+          "meaning": "孛额祭雷",
+          "confidence": "通识·待核对",
+          "source": "内蒙古文化信息网《孛额舞》"
+        },
+        {
+          "w": "血祭",
+          "cn": "血祭",
+          "meaning": "敖包四祭之一",
+          "confidence": "史实",
+          "source": "中国非遗网《祭敖包》"
+        },
+        {
+          "w": "酒祭",
+          "cn": "酒祭",
+          "meaning": "洒奶酒祭",
+          "confidence": "史实",
+          "source": "中国非遗网《祭敖包》"
+        },
+        {
+          "w": "火祭",
+          "cn": "火祭",
+          "meaning": "投牲于火",
+          "confidence": "史实",
+          "source": "中国非遗网《祭敖包》"
+        },
+        {
+          "w": "玉祭",
+          "cn": "玉祭",
+          "meaning": "玉璧献祭",
+          "confidence": "史实",
+          "source": "中国非遗网《祭敖包》"
+        },
+        {
+          "w": "求雨",
+          "cn": "求雨",
+          "meaning": "萨满求雨仪式",
+          "confidence": "通识·待核对",
+          "source": "内蒙古文化信息网《孛额舞》"
+        },
+        {
+          "w": "驱魔",
+          "cn": "驱魔",
+          "meaning": "孛额夜驱",
+          "confidence": "通识·待核对",
+          "source": "内蒙古文化信息网《孛额舞》"
+        },
+        {
+          "w": "祝赞",
+          "cn": "祝赞词",
+          "meaning": "萨满口头祝赞传统",
+          "confidence": "通识·待核对",
+          "source": "蒙古族民间文学通说"
+        },
+        {
+          "w": "尚喜",
+          "cn": "尚喜祭",
+          "meaning": "祭尚喜神",
+          "confidence": "通识·待核对",
+          "source": "内蒙古文化信息网《孛额舞》"
+        },
+        {
+          "w": "那达慕",
+          "cn": "那达慕",
+          "meaning": "竞技大会冠名",
+          "confidence": "史实",
+          "source": "中国非遗网《草原民风集缀》"
+        },
+        {
+          "w": "骑",
+          "cn": "骑",
+          "meaning": "骑术冠名",
+          "confidence": "通识·待核对",
+          "source": "游牧文化通说"
+        },
+        {
+          "w": "射",
+          "cn": "射",
+          "meaning": "射术冠名",
+          "confidence": "史实",
+          "source": "《黑鞑事略》"
+        },
+        {
+          "w": "搏",
+          "cn": "搏",
+          "meaning": "搏克冠名",
+          "confidence": "史实",
+          "source": "内蒙古政府《搏克》"
+        },
+        {
+          "w": "哨",
+          "cn": "哨",
+          "meaning": "骑哨/箭哨冠名",
+          "confidence": "通识·待核对",
+          "source": "《黑鞑事略》"
+        }
+      ]
+    },
+    "skillTail": {
+      "confidence": "通识·待核对",
+      "source": "《蒙古秘史》；仅作小说取名器后缀；内蒙古文化信息网《孛额舞》；抖音百科《蒙古男儿三艺》；腾格里信仰通说；蒙元礼制通说；蒙古族民间文学通说",
+      "entries": [
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "祭祀通名",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "礼",
+          "cn": "礼",
+          "meaning": "祭礼",
+          "confidence": "通识·待核对",
+          "source": "蒙元礼制通说"
+        },
+        {
+          "w": "舞",
+          "cn": "舞",
+          "meaning": "孛额舞",
+          "confidence": "史实",
+          "source": "内蒙古文化信息网《孛额舞》"
+        },
+        {
+          "w": "祝",
+          "cn": "祝",
+          "meaning": "祝赞词",
+          "confidence": "通识·待核对",
+          "source": "蒙古族民间文学通说"
+        },
+        {
+          "w": "祷",
+          "cn": "祷",
+          "meaning": "祷词",
+          "confidence": "通识·待核对",
+          "source": "腾格里信仰通说"
+        },
+        {
+          "w": "艺",
+          "cn": "艺",
+          "meaning": "男儿三艺",
+          "confidence": "史实",
+          "source": "抖音百科《蒙古男儿三艺》"
+        },
+        {
+          "w": "术",
+          "cn": "术",
+          "meaning": "架空后缀，程序构词用",
+          "confidence": "架空词素",
+          "source": "仅作小说取名器后缀"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "架空后缀，程序构词用",
+          "confidence": "架空词素",
+          "source": "仅作小说取名器后缀"
+        },
+        {
+          "w": "式",
+          "cn": "式",
+          "meaning": "仪式后缀，程序构词用",
+          "confidence": "架空词素",
+          "source": "仅作小说取名器后缀"
+        },
+        {
+          "w": "训",
+          "cn": "训",
+          "meaning": "军训后缀，程序构词用",
+          "confidence": "架空词素",
+          "source": "仅作小说取名器后缀"
+        },
+        {
+          "w": "技",
+          "cn": "技",
+          "meaning": "技艺后缀，程序构词用",
+          "confidence": "架空词素",
+          "source": "仅作小说取名器后缀"
+        }
+      ]
+    },
+    "monsterStem": {
+      "confidence": "通识·待核对",
+      "source": "《蒙古秘史》；《蒙古秘史》\"孛儿帖\"义苍色；《蒙古秘史》开篇\"孛儿帖赤那\"；《蒙古秘史》开篇\"豁埃马阑勒\"；《蒙古秘史》；《元史》；内蒙古政府《察干苏力德祭祀》；小说取名器构词用；游牧文化通说；鄂尔多斯苏力德祭祀通说",
+      "entries": [
+        {
+          "w": "赤那",
+          "cn": "赤那",
+          "meaning": "蒙古语\"狼\"，始祖冠名",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》开篇\"孛儿帖赤那\""
+        },
+        {
+          "w": "马阑",
+          "cn": "马阑",
+          "meaning": "蒙古语\"鹿\"，始祖冠名",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》开篇\"豁埃马阑勒\""
+        },
+        {
+          "w": "苍",
+          "cn": "苍",
+          "meaning": "青色，苍狼冠名",
+          "confidence": "史实",
+          "source": "《蒙古秘史》\"孛儿帖\"义苍色"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "白色，白鹿/白纛冠名",
+          "confidence": "史实",
+          "source": "内蒙古政府《察干苏力德祭祀》"
+        },
+        {
+          "w": "黑",
+          "cn": "黑",
+          "meaning": "黑色，黑纛冠名",
+          "confidence": "通识·待核对",
+          "source": "鄂尔多斯苏力德祭祀通说"
+        },
+        {
+          "w": "海东青",
+          "cn": "海东青",
+          "meaning": "北地猎鹰，蒙古崇拜",
+          "confidence": "史实",
+          "source": "《蒙古秘史》；《元史》"
+        },
+        {
+          "w": "雕",
+          "cn": "雕",
+          "meaning": "草原猛禽",
+          "confidence": "通识·待核对",
+          "source": "游牧文化通说"
+        },
+        {
+          "w": "鹰",
+          "cn": "鹰",
+          "meaning": "草原猛禽",
+          "confidence": "通识·待核对",
+          "source": "游牧文化通说"
+        },
+        {
+          "w": "獒",
+          "cn": "獒",
+          "meaning": "草原巨犬",
+          "confidence": "通识·待核对",
+          "source": "游牧文化通说"
+        },
+        {
+          "w": "不儿罕",
+          "cn": "不儿罕",
+          "meaning": "圣山冠名，引申神兽前缀",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "腾古思",
+          "cn": "腾汲思",
+          "meaning": "大湖冠名",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "巨狼",
+          "cn": "巨狼",
+          "meaning": "架空延伸语素",
+          "confidence": "架空词素",
+          "source": "小说取名器构词用"
+        },
+        {
+          "w": "苍獒",
+          "cn": "苍獒",
+          "meaning": "架空延伸语素",
+          "confidence": "架空词素",
+          "source": "小说取名器构词用"
+        },
+        {
+          "w": "风翼",
+          "cn": "风翼",
+          "meaning": "架空猛禽语素",
+          "confidence": "架空词素",
+          "source": "小说取名器构词用"
+        },
+        {
+          "w": "雪角",
+          "cn": "雪角",
+          "meaning": "架空神鹿语素",
+          "confidence": "架空词素",
+          "source": "小说取名器构词用"
+        }
+      ]
+    },
+    "monsterTail": {
+      "confidence": "通识·待核对",
+      "source": "《蒙古秘史》；《蒙古秘史》始祖传说；小说取名器构词用；游牧文化通说",
+      "entries": [
+        {
+          "w": "狼",
+          "cn": "狼",
+          "meaning": "苍狼始祖",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "鹿",
+          "cn": "鹿",
+          "meaning": "白鹿始祖",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "鹰",
+          "cn": "鹰",
+          "meaning": "草原猛禽",
+          "confidence": "通识·待核对",
+          "source": "游牧文化通说"
+        },
+        {
+          "w": "雕",
+          "cn": "雕",
+          "meaning": "草原猛禽",
+          "confidence": "通识·待核对",
+          "source": "游牧文化通说"
+        },
+        {
+          "w": "獒",
+          "cn": "獒",
+          "meaning": "草原巨犬",
+          "confidence": "通识·待核对",
+          "source": "游牧文化通说"
+        },
+        {
+          "w": "祖",
+          "cn": "祖",
+          "meaning": "始祖后缀",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》始祖传说"
+        },
+        {
+          "w": "兽",
+          "cn": "兽",
+          "meaning": "架空后缀",
+          "confidence": "架空词素",
+          "source": "小说取名器构词用"
+        },
+        {
+          "w": "灵",
+          "cn": "灵",
+          "meaning": "架空后缀",
+          "confidence": "架空词素",
+          "source": "小说取名器构词用"
+        },
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "架空后缀",
+          "confidence": "架空词素",
+          "source": "小说取名器构词用"
+        },
+        {
+          "w": "怪",
+          "cn": "怪",
+          "meaning": "架空后缀",
+          "confidence": "架空词素",
+          "source": "小说取名器构词用"
+        },
+        {
+          "w": "妖",
+          "cn": "妖",
+          "meaning": "架空后缀",
+          "confidence": "架空词素",
+          "source": "小说取名器构词用"
+        },
+        {
+          "w": "魔",
+          "cn": "魔",
+          "meaning": "架空后缀",
+          "confidence": "架空词素",
+          "source": "小说取名器构词用"
+        }
+      ]
+    },
+    "placeTail": {
+      "confidence": "通识·待核对",
+      "source": "《蒙古秘史》；《蒙古秘史》\"腾汲思海\"；中国非遗网《祭敖包》；蒙古语地名通说",
+      "entries": [
+        {
+          "w": "河",
+          "cn": "河",
+          "meaning": "河流通名",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "山",
+          "cn": "山",
+          "meaning": "山岳通名",
+          "confidence": "史实",
+          "source": "《蒙古秘史》"
+        },
+        {
+          "w": "淖尔",
+          "cn": "淖尔",
+          "meaning": "湖",
+          "confidence": "史实",
+          "source": "蒙古语地名通说"
+        },
+        {
+          "w": "高勒",
+          "cn": "高勒",
+          "meaning": "河",
+          "confidence": "通识·待核对",
+          "source": "蒙古语地名通说"
+        },
+        {
+          "w": "塔拉",
+          "cn": "塔拉",
+          "meaning": "草原",
+          "confidence": "通识·待核对",
+          "source": "蒙古语地名通说"
+        },
+        {
+          "w": "乌拉",
+          "cn": "乌拉",
+          "meaning": "山",
+          "confidence": "通识·待核对",
+          "source": "蒙古语地名通说"
+        },
+        {
+          "w": "敖包",
+          "cn": "敖包",
+          "meaning": "石堆祭坛",
+          "confidence": "史实",
+          "source": "中国非遗网《祭敖包》"
+        },
+        {
+          "w": "海",
+          "cn": "海",
+          "meaning": "大湖通名",
+          "confidence": "通识·待核对",
+          "source": "《蒙古秘史》\"腾汲思海\""
+        }
+      ]
+    }
+  },
+  "historical": [
+    {
+      "name": "铁木真",
+      "original": "Тэмүжин",
+      "category": "person",
+      "era": "12-13世纪",
+      "meaning": "传统说源自 temür\"铁\"加后缀 -jin，意为\"铁匠/与铁相关者\"；此说为民间与通俗读物主流，但词源学界对 -jin 后缀功能及是否直接派生自 temür 仍有讨论",
+      "source": "https://www.ancestry.com/first-name-meaning/temujin",
+      "confidence": "史实"
+    },
+    {
+      "name": "成吉思汗",
+      "original": "Чингис",
+      "category": "person",
+      "era": "1206年上尊号",
+      "meaning": "词源多解：①突厥语 tengis\"海洋\"，喻\"普世/如海广大\"；②蒙古语 chigun\"坚硬/坚固\"；③萨满教 chinggis tengri\"长生天之命\"；④近年研究主张源自鲜卑/突厥 chigin/tigin\"白（骨）\"贵族称号。主流学界无定论，四说并列",
+      "source": "https://sergelen.org/static/post_pics/The_Title_Name_Ch_t_igin_or_Chinggis.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "孛儿只斤",
+      "original": "Боржигин",
+      "category": "person",
+      "era": "12世纪起",
+      "meaning": "氏族名（斡孛黑obog），源自传说始祖孛端察儿（Bodonchar Munkhag）；词源细节不确定，传统释为\"灰蓝眼睛\"或\"金人后裔\"均属民间词源，学界未证实",
+      "source": "https://www.studyguides.com/study-methods/study-guide/cmouaxzu2ze4f01neq2j7wzk2",
+      "confidence": "史实"
+    },
+    {
+      "name": "也速该",
+      "original": "Есүгэй",
+      "category": "person",
+      "era": "12世纪",
+      "meaning": "个人名；词源不确定，或与 Yesün\"九\"相关，属蒙古语数字/吉祥意象名，无确证",
+      "source": "《蒙古秘史》第59节以下；见 https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "忽必烈",
+      "original": "Хубилай",
+      "category": "person",
+      "era": "13世纪",
+      "meaning": "个人名；汗号为 Setsen Qa'an\"薛禅汗\"（明智的汗）。Khubilai 词源不确定，或与 khubil-\"变形/萨满巫术\"相关（萨满教意象），学界有讨论",
+      "source": "https://mixcache.com/books/sample_download/15167/mongol-shadow-the-yuan-dynasty-and-cross-cultural-rule-in-china",
+      "confidence": "史实"
+    },
+    {
+      "name": "孛儿帖",
+      "original": "Бүртэ",
+      "category": "person",
+      "era": "12-13世纪",
+      "meaning": "女性名；传统释为\"青色/苍色\"（蒙古语 böR\"苍色\"后缀 -te\"有…的\"），与苍狼白鹿始祖传说相关；词源属主流解释但仍有讨论",
+      "source": "《蒙古秘史》；参见 https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "者别",
+      "original": "Зэв",
+      "category": "person",
+      "era": "13世纪",
+      "meaning": "个人名，原名为\"只儿豁阿歹\"，归降后成吉思汗赐名\"者别\"，意为\"箭/铁镞\"（蒙古语 zeb\"箭镞\"）；此为赐名案例，非出生名",
+      "source": "https://hallofancientwarriors.com/article/genghis-khans-impact-on-the-development-of-the-asian-military-command-structure/",
+      "confidence": "史实"
+    },
+    {
+      "name": "速不台",
+      "original": "Сүбээдэй",
+      "category": "person",
+      "era": "13世纪",
+      "meaning": "个人名；词源不确定，或与 süb-\"好/优\"相关，属蒙古语品质词命名；无定论",
+      "source": "https://asp.bhaktikalpa.com/montain_details.aspx?id=10",
+      "confidence": "史实"
+    },
+    {
+      "name": "俺答汗",
+      "original": "Алтанхаан",
+      "category": "person",
+      "era": "16世纪",
+      "meaning": "Altan 蒙古语\"黄金\"，汗号；此为藏传佛教传入后时期，注意与13世纪区分。\"Altan\"为蒙古语固有词，非藏语借词",
+      "source": "https://www.medievalists.net/2022/11/writing-mongol-empire/",
+      "confidence": "史实"
+    },
+    {
+      "name": "蒙哥汗",
+      "original": "Мөнх",
+      "category": "person",
+      "era": "13世纪",
+      "meaning": "Möngke 蒙古语\"永久/永恒\"，个人名兼汗号，无额外尊号；与萨满教\"长生天（möngke tngri）\"意象相关",
+      "source": "https://hex-index.com/wikipedia/mongol-empire/index.html",
+      "confidence": "史实"
+    },
+    {
+      "name": "大蒙古国",
+      "original": "ЙэхэМонголУлус",
+      "category": "country",
+      "era": "1206-1260（统一时期）",
+      "meaning": "Yeke\"大\" + Mongghol\"蒙古\" + Ulus\"人民/国家/疆域\"；成吉思汗1206年忽里台大会上所定，以\"蒙古\"一部族名泛称所有统一草原诸部",
+      "source": "https://hex-index.com/wikipedia/mongol-empire/index.html",
+      "confidence": "史实"
+    },
+    {
+      "name": "金帐汗国",
+      "original": "АлтанОрду",
+      "category": "country",
+      "era": "13-15世纪",
+      "meaning": "Altan\"金\" + Ordu\"营帐/宫帐\"；\"金帐\"一说源于拔都汗营帐为金色，或\"金\"喻汗帐之尊；俄语称 Золотая Орда。建立者为成吉思汗长子术赤之子拔都",
+      "source": "https://hex-index.com/wikipedia/mongol-empire/index.html",
+      "confidence": "史实"
+    },
+    {
+      "name": "察合台汗国",
+      "original": "Чагатайнулус",
+      "category": "country",
+      "era": "13-14世纪",
+      "meaning": "以成吉思汗次子察合台（Chagatai）封地为名；Chagatai 个人名词源不确定，或与蒙古语\"边境/崖\"相关，无定论",
+      "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "窝阔台汗国",
+      "original": "Өгэдэйнулус",
+      "category": "country",
+      "era": "13-14世纪",
+      "meaning": "以成吉思汗第三子窝阔台（Ögödei）封地为名；Ögödei 词源不确定",
+      "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "伊利汗国",
+      "original": "Илханууд",
+      "category": "country",
+      "era": "13-14世纪",
+      "meaning": "Il\"从属/附庸\" + Khan\"汗\"，成吉思汗之孙旭烈兀所建，\"伊利\"意为\"臣服于大汗的副汗\"，表明其与元朝大汗的宗藩关系",
+      "source": "https://hex-index.com/wikipedia/mongol-empire/index.html",
+      "confidence": "史实"
+    },
+    {
+      "name": "克烈部",
+      "original": "Хэрэйд",
+      "category": "country",
+      "era": "11-12世纪草原",
+      "meaning": "部族名；一说与蒙古语 хар/突厥语 qara\"黑\"同源（\"黑部\"），拉施特《史集》载其始祖为\"肤色暗黑的八兄弟\"；此说为主流但仍属推测",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Keraites",
+      "confidence": "史实"
+    },
+    {
+      "name": "乃蛮部",
+      "original": "Найман",
+      "category": "country",
+      "era": "11-12世纪草原",
+      "meaning": "部族名；蒙古语\"八\"之意，拉施特·哀丁《史集》载其为八部落联盟；此说词源明确",
+      "source": "https://itest.kz/ru/export/2630",
+      "confidence": "史实"
+    },
+    {
+      "name": "塔塔儿部",
+      "original": "Татар",
+      "category": "country",
+      "era": "8世纪鄂尔浑碑铭已见",
+      "meaning": "部族名；最早见于突厥鄂尔浑碑铭（阙特勤碑、毗伽可汗碑），为突厥语碑铭中对草原东部联盟的称呼；后泛化为欧亚对蒙古人的统称",
+      "source": "https://www.owiki.org/wiki/Tatar_confederation",
+      "confidence": "史实"
+    },
+    {
+      "name": "蔑儿乞部",
+      "original": "Мэргэд",
+      "category": "country",
+      "era": "11-12世纪草原",
+      "meaning": "部族名；词源不确定，或与 mergen\"明智/神射手\"相关（部落出武士），属推测",
+      "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "汪古部",
+      "original": "Онгууд",
+      "category": "country",
+      "era": "12-13世纪",
+      "meaning": "部族名；一说为突厥语 on\"十\" + -gud 复数后缀，\"十姓部\"；或与 Ong\"宗庙\"相关；词源有争议",
+      "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "斡难河",
+      "original": "Ононгол",
+      "category": "place",
+      "era": "12世纪起见载",
+      "meaning": "古写形 Onan（《蒙古秘史》）；现名 Onon Gol。Gol=河。Onon 词源不确定，或与蒙古语 onon-\"野鸭/奔流\"相关，无定论",
+      "source": "https://zero.sci-hub.ru/4657/640cf5a7c9b0344c2bf0da69d2ecb3ca/poppe1956.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "哈拉和林",
+      "original": "Хархорум",
+      "category": "place",
+      "era": "1235年建",
+      "meaning": "qara\"黑\" + qorum；一说 qorum 意为\"石块/砾石\"，即\"黑砾石\"；另说 qorum 为蒙古语 khurem\"营帐/城堡\"之讹；主流取\"黑石/黑营\"二说并列。窝阔台汗1235年建都",
+      "source": "https://www.worldhistory.org/Karakorum/?in_app=1 ; https://www.heritagedaily.com/2020/12/karakorum-the-mongol-capital/136521",
+      "confidence": "史实"
+    },
+    {
+      "name": "克鲁伦河",
+      "original": "Хэрлэнгол",
+      "category": "place",
+      "era": "古代见载",
+      "meaning": "Kherlen 词源不确定；Gol=河。发源于不儿罕合勒敦山，注入呼伦湖",
+      "source": "https://dewiki.de/Lexikon/Burchan_Chaldun",
+      "confidence": "史实"
+    },
+    {
+      "name": "鄂尔浑河",
+      "original": "Орхонгол",
+      "category": "place",
+      "era": "古代突厥碑铭已见",
+      "meaning": "Orkhon 为突厥-蒙古共通河名，词源不确定；8世纪突厥阙特勤碑即立于河畔",
+      "source": "https://dewiki.de/Lexikon/Burchan_Chaldun",
+      "confidence": "史实"
+    },
+    {
+      "name": "色楞格河",
+      "original": "Сэлэнгэмөрөн",
+      "category": "place",
+      "era": "古代见载",
+      "meaning": "Selenge 词源不确定；Moron=大河（蒙古语）。注入贝加尔湖",
+      "source": "https://dewiki.de/Lexikon/Burchan_Chaldun",
+      "confidence": "史实"
+    },
+    {
+      "name": "戈壁",
+      "original": "Говь",
+      "category": "place",
+      "era": "历史通名",
+      "meaning": "蒙古语 gobi\"沙漠/砾石荒漠\"，为地形通名，非某一专名；\"戈壁\"一词经蒙古语进入汉语",
+      "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "达赖湖",
+      "original": "Далайнуур",
+      "category": "place",
+      "era": "历史地名",
+      "meaning": "Dalai\"海\"（蒙古语借自突厥语 dalai\"海洋\"）+ Nuur\"湖\"；意为\"如海的大湖\"。此构词法后为藏传佛教借用（达赖喇嘛号即\"如海上师\"）",
+      "source": "https://www.discovermongolia.mn/blogs/the-ancient-religion-of-tengriism",
+      "confidence": "史实"
+    },
+    {
+      "name": "伊德尔河",
+      "original": "Идэһгол",
+      "category": "place",
+      "era": "历史地名",
+      "meaning": "Ider 词源不确定；Gol=河。为色楞格河北源之一",
+      "source": "https://dewiki.de/Lexikon/Burchan_Chaldun",
+      "confidence": "史实"
+    },
+    {
+      "name": "杭爱山",
+      "original": "Өвөрхангай",
+      "category": "place",
+      "era": "古代见载",
+      "meaning": "Khangai 山名，词源不确定；一说与 qan\"王\"相关，\"王山\"；无定论。今蒙古国中西部山脉",
+      "source": "https://dewiki.de/Lexikon/Burchan_Chaldun",
+      "confidence": "史实"
+    },
+    {
+      "name": "腾格里",
+      "original": "Тэнгэр",
+      "category": "deity",
+      "era": "8世纪突厥碑铭已见；蒙古12世纪起",
+      "meaning": "突厥-蒙古共通神名，意为\"天/上天/天神\"。词源学界有争议：①突厥语词根 ten-\"黎明/明亮\"；②Stefan Georg 主张借自原始叶尼塞语 *tɨŋgɨr-\"高\"；无定论。蒙古语全称 Möngke Tngri\"长生天\"",
+      "source": "https://iwell-guard.com/en/tengri-sky-god-of-the-tengrists/ ; https://tengristsociety.org/names-of-tengri/",
+      "confidence": "史实"
+    },
+    {
+      "name": "长生天",
+      "original": "МөнхТэнгэр",
+      "category": "deity",
+      "era": "12-13世纪蒙古",
+      "meaning": "Möngke\"永久/永恒\" + Tngri\"天\"；为成吉思汗及历代蒙古汗宣誓所奉最高神，\"长生天气力里\"为元代圣旨开头套语",
+      "source": "https://www.discovermongolia.mn/blogs/the-ancient-religion-of-tengriism",
+      "confidence": "史实"
+    },
+    {
+      "name": "佛",
+      "original": "Бурхан",
+      "category": "deity",
+      "era": "13世纪元代起",
+      "meaning": "借自突厥语 burxan，最终源自梵语 Buddha；蒙古语以 Burkhan 指佛，亦用于圣山名（Burkhan Khaldun\"圣山\"）",
+      "source": "https://ncch.gov.mn/Files/Publication/Burkhan-Khaldun-WHS-2019.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "喇嘛",
+      "original": "Ламынгүрэн",
+      "category": "deity",
+      "era": "16世纪末俺答汗后",
+      "meaning": "藏语 bla-ma\"上师\"之音译，进入蒙古语后成为藏传佛教僧侣通称；13世纪元代虽有八思巴，但\"喇嘛\"作为社会通称在蒙古民间普及是16世纪后",
+      "source": "https://www.medievalists.net/2022/11/writing-mongol-empire/",
+      "confidence": "史实"
+    },
+    {
+      "name": "霍尔慕斯塔天",
+      "original": "Хормуст",
+      "category": "deity",
+      "era": "蒙古史诗/萨满教",
+      "meaning": "99腾格里之首，西方55天神之主；词源为粟特/波斯信仰借词（Ahura Mazda 经粟特语 *khormuzt 借入），非蒙古语原生；见于《格萨尔》史诗与萨满祷词",
+      "source": "https://iwell-guard.com/en/tengri-sky-god-of-the-tengrists/",
+      "confidence": "史实"
+    },
+    {
+      "name": "厄真",
+      "original": "Эзэн",
+      "category": "deity",
+      "era": "萨满教传统",
+      "meaning": "蒙古语 ezen\"主人/所有者\"，萨满教中山川土地各有 ezen（守护神），如\"斡难河厄真\"；非人格神名，而是\"自然灵\"称谓",
+      "source": "https://www.discovermongolia.mn/blogs/the-ancient-religion-of-tengriism",
+      "confidence": "史实"
+    },
+    {
+      "name": "翁衮",
+      "original": "Сүг",
+      "category": "deity",
+      "era": "萨满教传统",
+      "meaning": "蒙古语 onngon/süg，指祖先灵或守护灵所依附的神像（毡偶/木偶）；为萨满教祭祀对象，非人格神名",
+      "source": "https://iwell-guard.com/en/tengri-sky-god-of-the-tengrists/",
+      "confidence": "史实"
+    },
+    {
+      "name": "合罕",
+      "original": "Хаан",
+      "category": "org",
+      "era": "1206年起",
+      "meaning": "Qa'an 为突厥-蒙古共通最高统治者称号，高于普通 Khan；成吉思汗称\"合罕\"，后世元朝皇帝沿用。Khan 为一般汗号，Qa'an 为共主",
+      "source": "https://wikipedia.blackbriarcomputing.com/content/wikipedia_en_all_maxi_2024-01/A/Mongolian_nobility",
+      "confidence": "史实"
+    },
+    {
+      "name": "那颜",
+      "original": "Ноён",
+      "category": "org",
+      "era": "13世纪起",
+      "meaning": "蒙古语 noyan\"贵人/领主\"，为千户长、万户长及地方贵族称号；非个人名，而是身份爵位",
+      "source": "https://www.hyperlinked.wiki/wiki.php?slug=Noyans",
+      "confidence": "史实"
+    },
+    {
+      "name": "达尔罕",
+      "original": "Дархан",
+      "category": "org",
+      "era": "13世纪起",
+      "meaning": "蒙古语 darqan\"自由人/被豁免者\"，指对汗室有大功而获免赋、世袭特权者；Cambridge 文献注\"freedman\"。后成为地名（如达尔罕市）",
+      "source": "https://www.cambridge.org/core/product/identifier/S0041977X0009008X/type/journal_article",
+      "confidence": "史实"
+    },
+    {
+      "name": "怯薛",
+      "original": "Кэшиг",
+      "category": "org",
+      "era": "1206年起",
+      "meaning": "蒙古表\"轮值/班直\"之意，成吉思汗建万人宿卫军，分日班（kebte'ül）、夜班（hörü'üd）等；怯薛子弟为贵族储备",
+      "source": "https://hallofancientwarriors.com/article/the-role-of-mongol-warrior-chieftains-in-assembling-and-leading-troops/",
+      "confidence": "史实"
+    },
+    {
+      "name": "万户",
+      "original": "Түмэн",
+      "category": "org",
+      "era": "1206年起",
+      "meaning": "蒙古语 tümen\"万\"，军事单位万户（1000户出1000兵），其长官亦称 tümen；十进制单位最高一级",
+      "source": "https://hallofancientwarriors.com/article/genghis-khans-impact-on-the-development-of-the-asian-military-command-structure/",
+      "confidence": "史实"
+    },
+    {
+      "name": "千户",
+      "original": "Минхан",
+      "category": "org",
+      "era": "1206年起",
+      "meaning": "蒙古语 mingghan\"千\"，千户单位及长官；由大汗直接任命那颜担任",
+      "source": "https://hallofancientwarriors.com/article/genghis-khans-impact-on-the-development-of-the-asian-military-command-structure/",
+      "confidence": "史实"
+    },
+    {
+      "name": "斡孛黑",
+      "original": "Овог",
+      "category": "org",
+      "era": "12-13世纪",
+      "meaning": "蒙古语 obog\"氏族/姓氏\"，为血缘组织单位；现代蒙古语\"姓\"（овог）即此词，但13世纪尚不作为日常姓名前缀",
+      "source": "https://theswissbay.ch/pdf/Books/Linguistics/Mega%20linguistics%20pack/Mongolic/Middle%20Mongol%20%28Rybatzki%29.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "探马赤军",
+      "original": "Tamachi",
+      "category": "org",
+      "era": "窝阔台汗时—",
+      "meaning": "镇戍远征军",
+      "source": "《元史·兵志》",
+      "confidence": "史实"
+    },
+    {
+      "name": "孛儿帖赤那",
+      "original": "Börte-chino",
+      "category": "monster",
+      "era": "传说（《蒙古秘史》开篇）",
+      "meaning": "苍色狼，蒙古始祖",
+      "source": "《蒙古秘史》第 1 节",
+      "confidence": "史实"
+    },
+    {
+      "name": "豁埃马阑勒",
+      "original": "Qo'ai-maral",
+      "category": "monster",
+      "era": "传说",
+      "meaning": "惨白色鹿，始祖配偶",
+      "source": "《蒙古秘史》第 1 节",
+      "confidence": "史实"
+    },
+    {
+      "name": "苏鲁锭",
+      "original": "Sulde",
+      "category": "item",
+      "era": "13 世纪—今",
+      "meaning": "矛形军旗、守护神纛",
+      "source": "中国非遗网《察干苏力德祭》",
+      "confidence": "史实"
+    },
+    {
+      "name": "顽羊角弓",
+      "original": "—",
+      "category": "item",
+      "era": "13 世纪",
+      "meaning": "蒙古复合弓",
+      "source": "宋·彭大雅《黑鞑事略》",
+      "confidence": "史实"
+    },
+    {
+      "name": "搏克",
+      "original": "Böke",
+      "category": "skill",
+      "era": "西汉—今",
+      "meaning": "蒙古式摔跤",
+      "source": "内蒙古政府《搏克》",
+      "confidence": "史实"
+    },
+    {
+      "name": "九斿白纛",
+      "original": "Yisün sülde",
+      "category": "item",
+      "era": "成吉思汗—今",
+      "meaning": "九缘白旗，察干苏力德",
+      "source": "抖音百科《九斿白纛》；《元史》",
+      "confidence": "史实"
+    }
+  ],
+  "famous": [],
+  "roleNotes": [
+    "王室与平民差异**：王室成员称\"汗\"（Khan）或\"合罕\"（Qa'an，大汗），贵族称\"那颜\"（Noyan）；平民无称号。但个人名本身构词方式差异不大，差异主要在称号而非名。",
+    "等级称谓**：汗/合罕为最高统治者；那颜为贵族/领主；达尔罕为免赋功臣；怯薛为大汗宿卫。",
+    "21. https://wikipedia.blackbriarcomputing.com/content/wikipedia_en_all_maxi_2024-01/A/Mongolian_nobility — 蒙古贵族称号表",
+    "拉施特·哀丁《史集》（Jami' al-tawarikh），余大钧、周建奇译，商务印书馆，1983年（部族名与贵族世系）"
+  ],
+  "rolesCovered": false,
+  "rules": {
+    "person": [
+      {
+        "id": "mongol-person",
+        "template": [
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          }
+        ],
+        "filters": {},
+        "note": "用字重组（不等于资料里的史实名）"
+      }
+    ],
+    "country": [
+      {
+        "id": "mongol-country",
+        "template": [
+          {
+            "pool": "stateStem"
+          },
+          {
+            "pool": "stateForm"
+          }
+        ],
+        "filters": {},
+        "note": "国号语素 + 政体通名（组合生成，非史实名）"
+      }
+    ],
+    "place": [
+      {
+        "id": "mongol-place",
+        "template": [
+          {
+            "pool": "placeStem"
+          }
+        ],
+        "filters": {},
+        "note": "地名词素（组合生成）"
+      }
+    ],
+    "deity": [
+      {
+        "id": "mongol-deity",
+        "template": [
+          {
+            "pool": "deityStem"
+          },
+          {
+            "pool": "deityTail"
+          }
+        ],
+        "filters": {},
+        "note": "神名词素 + 神号通名（组合生成，非史实名）"
+      }
+    ],
+    "org": [
+      {
+        "id": "org-imported",
+        "template": [
+          {
+            "pool": "orgChar",
+            "count": 1
+          },
+          {
+            "pool": "orgTail",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "蒙古部族名多为整词（孛儿只斤、克烈、乃蛮、塔塔儿），直接作 orgChar；与通名组合时，\"部/惕/兀惕/斤\"等蒙古语后缀不叠加，如\"克烈部\"不再加\"惕\"。军制冠名（怯薛、探马、箭筒、宿卫、散班）直接加\"军/营/帐\"。私属（那可儿）、萨满（孛额）、商团（斡脱）等集团不加\"部\"，可直接作 orgChar 单用或加\"歹/赤\"等人员后缀。"
+      }
+    ],
+    "item": [
+      {
+        "id": "item-imported",
+        "template": [
+          {
+            "pool": "itemChar",
+            "count": 1
+          },
+          {
+            "pool": "itemTail",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "材料冠名（顽羊角、桦皮、骨、角、筋）+ 器物通名（弓、箭、刀、矛、甲）。颜色冠名（察干=白、哈剌=黑）优先加在苏力德/纛前。萨满法物以\"神鼓/托里镜/腰铃\"为原形；藏传法器（念珠、嘛呢轮、风马幡）元后才传入，架空使用时须置于元代以后背景。不直抄现实宗教法器名。"
+      }
+    ],
+    "skill": [
+      {
+        "id": "skill-imported",
+        "template": [
+          {
+            "pool": "skillChar",
+            "count": 1
+          },
+          {
+            "pool": "skillTail",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "史实习俗（搏克、赛马、骑射、围猎、祭天、祭火、祭敖包、血祭、酒祭、火祭、玉祭）直接用\"祭/礼/舞/祝/祷/艺\"等真实后缀；架空招式名只能用\"术/法/式/训/技\"等架空词素，不得给真实习俗硬加\"术/法\"。"
+      }
+    ],
+    "monster": [
+      {
+        "id": "monster-imported",
+        "template": [
+          {
+            "pool": "monsterStem",
+            "count": 1
+          },
+          {
+            "pool": "monsterTail",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "蒙古史料中兽类传说极薄，仅《蒙古秘史》苍狼白鹿始祖传说可作史实层；草原猛禽猛犬（海东青、雕、鹰、獒）为通识层；\"巨狼/苍獒/风翼/雪角\"为架空词素，明确标注仅供小说扩展。不得编造蒙古凶兽名录。"
+      }
+    ]
+  }
+}

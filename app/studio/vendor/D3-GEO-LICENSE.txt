@@ -1,0 +1,27 @@
+d3-geo 3.1.1（UMD: dist/d3-geo.min.js）
+来源：https://github.com/d3/d3-geo  发布：https://unpkg.com/d3-geo@3.1.1/dist/d3-geo.min.js
+许可证：ISC（与 d3 相同）
+
+Copyright 2010-2024 Mike Bostock
+Copyright 2008-2012 Charles Karney（geo area/centroid 相关算法）
+Copyright 2010-2024 Observable, Inc.
+
+Permission to use, copy, modify, and/or distribute this software for any purpose
+with or without fee is hereby granted, provided that the above copyright notice
+and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS
+OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER
+TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+
+d3-array 3.2.4（UMD: dist/d3-array.min.js）
+来源：https://github.com/d3/d3-array  发布：https://unpkg.com/d3-array@3.2.4/dist/d3-array.min.js
+许可证：ISC（同上条款）
+
+d3-geo-projection 4.0.0（UMD: dist/d3-geo-projection.min.js）
+来源：https://github.com/d3/d3-geo-projection  发布：https://unpkg.com/d3-geo-projection@4/dist/d3-geo-projection.min.js
+许可证：ISC（同上条款）

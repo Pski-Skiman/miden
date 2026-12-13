@@ -1,0 +1,4449 @@
+{
+  "schema": "skiman.namegen.civ/1",
+  "id": "japanese",
+  "name": "大和日本",
+  "note": "由《第3章 日本：大和朝廷、律令国家与武家幕府（JP）》自动转换：中文写法取自该章中文译名；阶层只在资料明确时提供说明，不编造阶层规则。；已合并豆包「补充_japanese」的 org/item/skill/monster 资料。；已合并豆包「补充_japanese」的 org/item/skill/monster 资料。",
+  "chapter": "第3章 日本：大和朝廷、律令国家与武家幕府（JP）",
+  "sources": [
+    {
+      "title": "豆包《十三文明历史命名体系资料库》第3章 日本：大和朝廷、律令国家与武家幕府（JP）"
+    },
+    {
+      "title": "《古事记》（奈良期，712 年）"
+    },
+    {
+      "title": "《日本书纪》（720 年）"
+    },
+    {
+      "title": "《续日本纪》（797 年）"
+    },
+    {
+      "title": "《延喜式》（康保 4 年，967 年）"
+    },
+    {
+      "title": "《令义解》（勘解由判官头，律令注释书）"
+    },
+    {
+      "title": "《今昔物语集》（平安末—镰仓初）"
+    },
+    {
+      "title": "《宇治拾遗物语》（镰仓初）"
+    },
+    {
+      "title": "《源氏物语》（平安，1010 前后）"
+    },
+    {
+      "title": "《平家物语》（镰仓期军记物语）"
+    },
+    {
+      "title": "《吾妻镜》（镰仓—南北朝编，官方记录）"
+    },
+    {
+      "title": "《御伽草子》（室町期短篇物语集）"
+    },
+    {
+      "title": "《大江山绘词》（南北朝，逸翁美术馆藏重要文化财）"
+    },
+    {
+      "title": "鸟山石燕《画图百鬼夜行》《今昔画图续百鬼》《今昔百鬼拾遗》《百器徒然袋》（江户，1776—1784）"
+    },
+    {
+      "title": "柳田国男《远野物语》（1910，民俗学田野记录，仅作风名参考，不当中世史料）"
+    },
+    {
+      "title": "东京国立博物馆 e 国宝（emuseum.nich.go.jp）「太刀 铭安纲（名物童子切安纲）」「三日月宗近」「数珠丸恒次」等条目"
+    },
+    {
+      "title": "文化遗产オンライン（online.bunka.go.jp）刀剑与甲胄数据"
+    },
+    {
+      "title": "日本古武道振兴会《流派绍介》（kobushin.jp）：新阴流、宝藏院流高田派、示现流等"
+    },
+    {
+      "title": "阴阳道宗家 天社土御门神道本庁 天社宫（onmyodo.jp）祭神与泰山府君祭条目"
+    },
+    {
+      "title": "ジャパンナレッジ（japanknowledge.com）国史大辞典「六波罗探题」「检非违使」「御家人」「守护」「地头」词条"
+    },
+    {
+      "title": "中国政法大学法律史学研究院《日本平安时代检非违使与律令制国家》论文（PDF）"
+    },
+    {
+      "title": "桑名市博物館「村正」特别陈列资料"
+    },
+    {
+      "title": "福知山市立日本の鬼の交流博物館「酒呑童子物語の成立」条目"
+    }
+  ],
+  "lexicon": {
+    "familyName": {
+      "confidence": "通识·待核对",
+      "source": "第3章 日本：大和朝廷、律令国家与武家幕府（JP） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "藤原",
+          "cn": "藤原",
+          "meaning": "",
+          "confidence": "通识·待核对",
+          "source": "https://japanesenames.org/japanese-last-names/"
+        },
+        {
+          "w": "源赖",
+          "cn": "源赖",
+          "meaning": "",
+          "confidence": "通识·待核对",
+          "source": "https://handwiki.org/wiki/Social:Sh%C5%8Dgun"
+        },
+        {
+          "w": "织田",
+          "cn": "织田",
+          "meaning": "",
+          "confidence": "通识·待核对",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "德川",
+          "cn": "德川",
+          "meaning": "",
+          "confidence": "通识·待核对",
+          "source": "https://encycloreader.org/r/wikipedia.php?q=Shogun"
+        },
+        {
+          "w": "伊邪",
+          "cn": "伊邪",
+          "meaning": "",
+          "confidence": "通识·待核对",
+          "source": "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2026/09/14-Division-of-Realms-among-the-Three-Noble-Children.pdf"
+        },
+        {
+          "w": "紫式",
+          "cn": "紫式",
+          "meaning": "",
+          "confidence": "通识·待核对",
+          "source": "https://unseenjapan.com/etymology-of-japan/"
+        },
+        {
+          "w": "清少",
+          "cn": "清少",
+          "meaning": "",
+          "confidence": "通识·待核对",
+          "source": "https://unseenjapan.com/etymology-of-japan/"
+        },
+        {
+          "w": "卑弥",
+          "cn": "卑弥",
+          "meaning": "",
+          "confidence": "通识·待核对",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Zipangu"
+        }
+      ]
+    },
+    "givenName": {
+      "confidence": "通识·待核对",
+      "source": "第3章 日本：大和朝廷、律令国家与武家幕府（JP） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "道长",
+          "cn": "道长",
+          "meaning": "藤原氏（氏）+ 朝臣姓 + 名道長（道\"michi\"+長\"naga\"，和语\"道长\"）；\"の\"为中古日语属格助词",
+          "confidence": "通识·待核对",
+          "source": "https://japanesenames.org/japanese-last-names/"
+        },
+        {
+          "w": "朝",
+          "cn": "朝",
+          "meaning": "源氏（賜姓源，嵯峨天皇庶后裔）+ 名頼朝（yori+to-mo，和语武家名）；官位征夷大将军，法名真实",
+          "confidence": "通识·待核对",
+          "source": "https://handwiki.org/wiki/Social:Sh%C5%8Dgun"
+        },
+        {
+          "w": "信长",
+          "cn": "信长",
+          "meaning": "苗字織田（地名）+ 信長（nobu+naga，武家通字\"信\"+\"長\"）；非古代氏姓制，为战国武家苗字",
+          "confidence": "通识·待核对",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "家康",
+          "cn": "家康",
+          "meaning": "苗字德川（自改，冒称源氏后裔）+ 家康（ie+yasu，武家名）；1603年拜征夷大将军",
+          "confidence": "通识·待核对",
+          "source": "https://encycloreader.org/r/wikipedia.php?q=Shogun"
+        },
+        {
+          "w": "那岐",
+          "cn": "那岐",
+          "meaning": "神话男神，上古日语词源不确定；《古事记》记为創世神，与伊邪那美（Izanami）成对",
+          "confidence": "通识·待核对",
+          "source": "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2026/09/14-Division-of-Realms-among-the-Three-Noble-Children.pdf"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "女房名：\"紫\"源自《源氏物语》紫之上，\"式部\"为其父官职式部丞；非本名，本名不详",
+          "confidence": "通识·待核对",
+          "source": "https://unseenjapan.com/etymology-of-japan/"
+        },
+        {
+          "w": "纳言",
+          "cn": "纳言",
+          "meaning": "女房名：\"清\"（清原氏略称）+ \"少纳言\"（其父官职）；非本名，本名不详",
+          "confidence": "通识·待核对",
+          "source": "https://unseenjapan.com/etymology-of-japan/"
+        },
+        {
+          "w": "呼",
+          "cn": "呼",
+          "meaning": "日本古代倭女王，见于《三国志·魏书·倭人传》；\"卑弥呼\"为汉字记音，上古日语拟音 Himiko/Himika，词源不确定（或与 himemiko\"巫女\"相关）",
+          "confidence": "通识·待核对",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Zipangu"
+        }
+      ]
+    },
+    "placeName": {
+      "confidence": "通识·待核对",
+      "source": "第3章 日本：大和朝廷、律令国家与武家幕府（JP） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "平安京",
+          "cn": "平安京",
+          "meaning": "Heian\"平安/安宁\"（汉音）+ kyo\"都城\"（漢音）；意为\"安宁之都\"，仿唐长安洛阳城制；11世纪后俗称\"京都\"（Kyoto）",
+          "confidence": "通识·待核对",
+          "source": "https://www.worldhistory.org/Heiankyo/?in_app=1"
+        },
+        {
+          "w": "平城京",
+          "cn": "平城京",
+          "meaning": "Heijo\"平城\"（漢音）+ kyo；仿唐长安；元明天皇建都",
+          "confidence": "通识·待核对",
+          "source": "https://www.colorado.edu/ptea-curriculum/imaging-japanese-history-1"
+        },
+        {
+          "w": "富士山",
+          "cn": "富士山",
+          "meaning": "山名 Fuji 词源多解：①阿伊努语 fuchi\"火/火神\"（阿伊努火女神）；②和语 fuji\"不死/不尽\"；③民间词源\"不二\"（不二山，无双）；汉字\"富士山\"为后起嘉名（\"富土之士\"），与古音无关。主流取阿伊努语源说",
+          "confidence": "通识·待核对",
+          "source": "https://assignmentpoint.com/mount-fuji-japan ; https://www.mentalfloss.com/posts/mount-fuji-facts"
+        },
+        {
+          "w": "琵琶湖",
+          "cn": "琵琶湖",
+          "meaning": "Biwa\"琵琶\"（乐器名）+ ko\"湖\"；因湖形似琵琶而名，为汉式雅名；古名\"近江之海\"（omi no umi）",
+          "confidence": "通识·待核对",
+          "source": "https://www.qiuwenbaike.cn/wiki/%E4%BB%A4%E5%88%B6%E5%9C%8B%E5%88%97%E8%A1%A8"
+        },
+        {
+          "w": "尾张国",
+          "cn": "尾张国",
+          "meaning": "Owari\"尾張\"（和语地名汉字表记）+ no kuni\"之国\"；Owari 词源不确定，或与\"張る/終わり\"相关；今爱知县西部",
+          "confidence": "通识·待核对",
+          "source": "https://pages.uoregon.edu/jsmacollections/home/articles/ancient-provinces-of-japan.html"
+        },
+        {
+          "w": "摄津国",
+          "cn": "摄津国",
+          "meaning": "Settsu\"攝津\"（漢音地名）+ no kuni；摄津为难波港湾所在地，\"津\"为港和语tsu",
+          "confidence": "通识·待核对",
+          "source": "https://www.qiuwenbaike.cn/wiki/%E4%BB%A4%E5%88%B6%E5%9C%8B%E5%88%97%E8%A1%A8"
+        },
+        {
+          "w": "伊势神宫",
+          "cn": "伊势神宫",
+          "meaning": "Ise\"伊势\"（地名）+ jingu\"神宫\"；为天照大神祭祀地，地名 Ise 词源不确定",
+          "confidence": "通识·待核对",
+          "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf"
+        },
+        {
+          "w": "高天原",
+          "cn": "高天原",
+          "meaning": "Takama-ga-hara\"高安原/天之原\"，和语 takama\"高大\" + ga\"之\" + hara\"原\"；为神道教神话中天神所居天界",
+          "confidence": "通识·待核对",
+          "source": "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2026/09/14-Division-of-Realms-among-the-Three-Noble-Children.pdf"
+        },
+        {
+          "w": "山",
+          "cn": "山",
+          "meaning": "山和语 yama；地名后缀读 -san（音读）或 -yama（训读），如富士山 Fuji-san（汉音）/富士山 Fuji-yama（和训）；同一汉字双层读音",
+          "confidence": "通识·待核对",
+          "source": "https://www.mentalfloss.com/posts/mount-fuji-facts"
+        },
+        {
+          "w": "川",
+          "cn": "川",
+          "meaning": "川和语 kawa；地名多作 -gawa（浊音变），如隅田川 Sumida-gawa",
+          "confidence": "通识·待核对",
+          "source": "https://eternalcollegest.com/entry/old-provinces"
+        }
+      ]
+    },
+    "stateName": {
+      "confidence": "通识·待核对",
+      "source": "第3章 日本：大和朝廷、律令国家与武家幕府（JP） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "倭国",
+          "cn": "倭国",
+          "meaning": "中国史书他称\"倭\"（Wa），和语自称 Yamato（山跡/山門），汉字表记\"倭\"后改\"大和\"；\"倭\"或为和语\"我/わ\"音译",
+          "confidence": "通识·待核对",
+          "source": "https://nippon-info.de/landeskunde/staatswesen/japans-name/"
+        },
+        {
+          "w": "日本",
+          "cn": "日本",
+          "meaning": "音读国名，\"日本\"意为\"太阳之本/日出之处\"；《旧唐书》载武则天/遣唐使改\"倭\"为\"日本\"；为汉式国号，非和语",
+          "confidence": "通识·待核对",
+          "source": "https://unseenjapan.com/etymology-of-japan/"
+        },
+        {
+          "w": "藤原氏",
+          "cn": "藤原氏",
+          "meaning": "氏名；天智天皇赐中臣镰足\"藤原\"姓（源自其地藤原之地），为最高公家氏，分北家/南家/式家/京家四家",
+          "confidence": "通识·待核对",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "源氏",
+          "cn": "源氏",
+          "meaning": "嵯峨天皇赐庶出皇子\"源\"姓（Minamoto，和语\"源\"），为\"臣籍降下\"（降为臣籍）；分出多支（清和源氏等），为武家栋梁",
+          "confidence": "通识·待核对",
+          "source": "https://japanesenames.org/japanese-last-names/"
+        },
+        {
+          "w": "平氏",
+          "cn": "平氏",
+          "meaning": "桓武天皇后裔赐\"平\"姓（Taira，音读）；与源氏并称\"源平\"（Gen-Pei），为武家两大栋梁",
+          "confidence": "通识·待核对",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "橘氏",
+          "cn": "橘氏",
+          "meaning": "橘諸兄（美努王之子）赐\"橘\"姓（Tachibana，和语橘树）；与藤原、源、平并称\"源平藤橘\"四大氏",
+          "confidence": "通识·待核对",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "镰仓幕府",
+          "cn": "镰仓幕府",
+          "meaning": "以所在地镰仓（神奈川县地名）命名 + 幕府（bakufu\"军幕/帐幕\"）；源赖朝1192年拜征夷大将军开府",
+          "confidence": "通识·待核对",
+          "source": "https://pylonnexus.com/harddrive/archives/documents/tov/History%20of%20Japan%20-%20Wikipedia.PDF"
+        },
+        {
+          "w": "室町幕府",
+          "cn": "室町幕府",
+          "meaning": "以所在地京都室町地名命名；足利尊氏开幕",
+          "confidence": "通识·待核对",
+          "source": "https://samuraimuseum.de/en/learn/shogun-the-military-rulers-of-japan-history-significance/"
+        },
+        {
+          "w": "江户幕府",
+          "cn": "江户幕府",
+          "meaning": "以所在地江户（今东京）地名命名；德川家康1603年开幕",
+          "confidence": "通识·待核对",
+          "source": "https://encycloreader.org/r/wikipedia.php?q=Shogun"
+        },
+        {
+          "w": "令制国",
+          "cn": "令制国",
+          "meaning": "律令制下地方行政区划，全国分五畿七道六十余国；国名多为和语地名汉字表记（如尾張、攝津）",
+          "confidence": "通识·待核对",
+          "source": "https://kids.kiddle.co/Provinces_of_Japan"
+        }
+      ]
+    },
+    "deityName": {
+      "confidence": "通识·待核对",
+      "source": "第3章 日本：大和朝廷、律令国家与武家幕府（JP） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "天照",
+          "cn": "天照",
+          "meaning": "Ama\"天/天上\" + terasu\"照らす/照耀\" + Okami\"大神\"；即\"照耀上天的太阳神\"；为皇室祖神，太阳女神",
+          "confidence": "通识·待核对",
+          "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf ; https://www.hyperlinked.wiki/wiki.php?slug=Amateratsu"
+        },
+        {
+          "w": "月读命",
+          "cn": "月读命",
+          "meaning": "Tsuku-yomi\"读月/数月\"（yomi=读/数）+ no Mikoto\"命\"（神号后缀）；月神，主夜；词源另有\"月を呼ぶ\"说，无定论",
+          "confidence": "通识·待核对",
+          "source": "https://mifopedia.ru/bozhestvennaya-trojka-amaterasu-susanoo-i-czukuyomi-v-yaponskoj-mifologii.html"
+        },
+        {
+          "w": "素戋呜",
+          "cn": "素戋呜",
+          "meaning": "Susa-no-o 词源不确定：①或与 和语 susa\"荒荒/猛々\"相关；②地名\"素佐\"；③或为\"荒猛之男\"；主流无定论。海/暴风/破坏神",
+          "confidence": "通识·待核对",
+          "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf"
+        },
+        {
+          "w": "伊邪那美",
+          "cn": "伊邪那美",
+          "meaning": "Izanami\"誘いなみ/邀请女神\"（iso\"磯\"+nami\"女士\"）；与伊邪那岐（Izanagi）为对偶创世神，女性为死亡/黄泉之神",
+          "confidence": "通识·待核对",
+          "source": "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2026/09/14-Division-of-Realms-among-the-Three-Noble-Children.pdf"
+        },
+        {
+          "w": "八幡大菩萨",
+          "cn": "八幡大菩萨",
+          "meaning": "Hachiman\"八幡\"（应神神、武神）+ Daibosatsu\"大菩萨\"（汉译佛号）；为本地垂迹典型：八幡神被视为阿弥陀/观音化身",
+          "confidence": "通识·待核对",
+          "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf"
+        },
+        {
+          "w": "鬼",
+          "cn": "鬼",
+          "meaning": "Oni 为和语妖怪名，非记纪神名；汉字\"鬼\"借自汉语，但所指不同（日本鬼为独角虎爪怪）；属民间传说层，不可与神道教神名混淆",
+          "confidence": "通识·待核对",
+          "source": "https://www.mentalfloss.com/posts/mount-fuji-facts"
+        },
+        {
+          "w": "姫",
+          "cn": "姫",
+          "meaning": "Hime\"姫\"，和语\"日女/公主\"；为女神或贵族女性后缀，如\"木花咲耶姫\"（Konohanasakuya-hime）；非神号而是尊称",
+          "confidence": "通识·待核对",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Hime"
+        }
+      ]
+    },
+    "title": {
+      "confidence": "通识·待核对",
+      "source": "第3章 日本：大和朝廷、律令国家与武家幕府（JP） 表格中文译名切分（未逐条考据）",
+      "entries": [
+        {
+          "w": "天皇",
+          "cn": "天皇",
+          "meaning": "Tenno\"天皇\"（汉音），为日本最高统治者号；此前称\"大王\"（O-kimi）；\"天皇\"号受道教影响，7世纪后期（天武朝）确立",
+          "confidence": "通识·待核对",
+          "source": "https://www.kunaicho.go.jp/ryobo/"
+        },
+        {
+          "w": "上皇",
+          "cn": "上皇",
+          "meaning": "Joko\"上皇\"（漢音）；退位天皇剃发后称\"法皇\"，其政厅称\"院\"（In）；院政时代（1086-1221）上皇执天下政",
+          "confidence": "通识·待核对",
+          "source": "https://artikeldigital.com/en/Cloistered_Emperor"
+        },
+        {
+          "w": "征夷大将军",
+          "cn": "征夷大将军",
+          "meaning": "Sei-i\"征伐夷狄\"（蝦夷）+ Taishogun\"大将军\"；原为朝廷派遣征讨东夷的临时军官，1192年源赖朝后成为武家最高世袭职",
+          "confidence": "通识·待核对",
+          "source": "https://handwiki.org/wiki/Social:Sh%C5%8Dgun"
+        },
+        {
+          "w": "幕府",
+          "cn": "幕府",
+          "meaning": "Bakufu\"幕府/军帐\"，源自中国\"将帅无常居，以帐幕为府\"；指将军的武家政权",
+          "confidence": "通识·待核对",
+          "source": "https://kids.kiddle.co/Shogun"
+        },
+        {
+          "w": "关白",
+          "cn": "关白",
+          "meaning": "Kampaku\"関白\"（漢音），为天皇成年后的摄政代行政务；\"関白\"语出《汉书》\"関白尚书事\"；为公家最高职",
+          "confidence": "通识·待核对",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "太政大臣",
+          "cn": "太政大臣",
+          "meaning": "Daijo-daijin\"太政大臣\"（漢音），为律令制太政官长官，公家最高官位；非个人名而是官职",
+          "confidence": "通识·待核对",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "朝臣",
+          "cn": "朝臣",
+          "meaning": "Ason\"朝臣\"（漢音），为八色姓第二等，次于真人；藤原氏即赐姓\"朝臣\"；原为身份号，非个人名",
+          "confidence": "通识·待核对",
+          "source": "https://namefyi.com/pt/glossary/uji-kabane/"
+        }
+      ]
+    },
+    "placeTail": {
+      "confidence": "通识·待核对",
+      "source": "第3章 日本：大和朝廷、律令国家与武家幕府（JP） 构词语素表（通名）",
+      "entries": [
+        {
+          "w": "命",
+          "cn": "命",
+          "meaning": "神号后缀",
+          "confidence": "通识·待核对",
+          "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf"
+        },
+        {
+          "w": "尊",
+          "cn": "尊",
+          "meaning": "神号后缀",
+          "confidence": "通识·待核对",
+          "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf"
+        },
+        {
+          "w": "国",
+          "cn": "国",
+          "meaning": "令制国通名",
+          "confidence": "史实",
+          "source": "《延喜式·诸国界》、《令义解》"
+        },
+        {
+          "w": "郡",
+          "cn": "郡",
+          "meaning": "郡通名",
+          "confidence": "史实",
+          "source": "《延喜式》"
+        },
+        {
+          "w": "乡",
+          "cn": "乡",
+          "meaning": "乡通名",
+          "confidence": "史实",
+          "source": "《延喜式》"
+        },
+        {
+          "w": "里",
+          "cn": "里",
+          "meaning": "里通名",
+          "confidence": "史实",
+          "source": "《延喜式》"
+        },
+        {
+          "w": "村",
+          "cn": "村",
+          "meaning": "村通名",
+          "confidence": "史实",
+          "source": "《延喜式》"
+        },
+        {
+          "w": "町",
+          "cn": "町",
+          "meaning": "町通名",
+          "confidence": "史实",
+          "source": "《吾妻镜》「镰仓町」条"
+        },
+        {
+          "w": "岛",
+          "cn": "岛",
+          "meaning": "岛通名",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "山",
+          "cn": "山",
+          "meaning": "山通名",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "川",
+          "cn": "川",
+          "meaning": "川通名",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "岳",
+          "cn": "岳",
+          "meaning": "岳通名",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "崎",
+          "cn": "崎",
+          "meaning": "崎通名",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "滨",
+          "cn": "滨",
+          "meaning": "滨通名",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "浦",
+          "cn": "浦",
+          "meaning": "浦通名",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "冈",
+          "cn": "冈",
+          "meaning": "冈通名",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "原",
+          "cn": "原",
+          "meaning": "原通名",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "野",
+          "cn": "野",
+          "meaning": "野通名",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "馆",
+          "cn": "馆",
+          "meaning": "武家馆通名",
+          "confidence": "史实",
+          "source": "《吾妻镜》「大蔵馆」条"
+        },
+        {
+          "w": "城",
+          "cn": "城",
+          "meaning": "城通名",
+          "confidence": "史实",
+          "source": "《吾妻镜》、《天文日鉴》"
+        },
+        {
+          "w": "砦",
+          "cn": "砦",
+          "meaning": "砦/寨通名",
+          "confidence": "史实",
+          "source": "《信长公记》"
+        },
+        {
+          "w": "关",
+          "cn": "关",
+          "meaning": "关卡通名",
+          "confidence": "史实",
+          "source": "《延喜式·关卡》、《吾妻镜》"
+        },
+        {
+          "w": "津",
+          "cn": "津",
+          "meaning": "港口通名",
+          "confidence": "史实",
+          "source": "《延喜式·津院》"
+        },
+        {
+          "w": "凑",
+          "cn": "凑",
+          "meaning": "凑港通名",
+          "confidence": "史实",
+          "source": "《吾妻镜》「兵库凑」条"
+        }
+      ]
+    },
+    "placeStem": {
+      "confidence": "推测",
+      "source": "第3章 日本：大和朝廷、律令国家与武家幕府（JP） 地名译名切分",
+      "entries": [
+        {
+          "w": "平安",
+          "cn": "平安",
+          "meaning": "Heian\"平安/安宁\"（汉音）+ kyo\"都城\"（漢音）；意为\"安宁之都\"，仿唐长安洛阳城制；11世纪后俗称\"京都\"（Kyoto）",
+          "confidence": "推测",
+          "source": "https://www.worldhistory.org/Heiankyo/?in_app=1"
+        },
+        {
+          "w": "平城",
+          "cn": "平城",
+          "meaning": "Heijo\"平城\"（漢音）+ kyo；仿唐长安；元明天皇建都",
+          "confidence": "推测",
+          "source": "https://www.colorado.edu/ptea-curriculum/imaging-japanese-history-1"
+        },
+        {
+          "w": "富士",
+          "cn": "富士",
+          "meaning": "山名 Fuji 词源多解：①阿伊努语 fuchi\"火/火神\"（阿伊努火女神）；②和语 fuji\"不死/不尽\"；③民间词源\"不二\"（不二山，无双）；汉字\"富士山\"为后起嘉名（\"富土之士\"），与古音无关。主流取阿伊努语源说",
+          "confidence": "推测",
+          "source": "https://assignmentpoint.com/mount-fuji-japan ; https://www.mentalfloss.com/posts/mount-fuji-facts"
+        },
+        {
+          "w": "琵琶",
+          "cn": "琵琶",
+          "meaning": "Biwa\"琵琶\"（乐器名）+ ko\"湖\"；因湖形似琵琶而名，为汉式雅名；古名\"近江之海\"（omi no umi）",
+          "confidence": "推测",
+          "source": "https://www.qiuwenbaike.cn/wiki/%E4%BB%A4%E5%88%B6%E5%9C%8B%E5%88%97%E8%A1%A8"
+        },
+        {
+          "w": "尾张",
+          "cn": "尾张",
+          "meaning": "Owari\"尾張\"（和语地名汉字表记）+ no kuni\"之国\"；Owari 词源不确定，或与\"張る/終わり\"相关；今爱知县西部",
+          "confidence": "推测",
+          "source": "https://pages.uoregon.edu/jsmacollections/home/articles/ancient-provinces-of-japan.html"
+        },
+        {
+          "w": "摄津",
+          "cn": "摄津",
+          "meaning": "Settsu\"攝津\"（漢音地名）+ no kuni；摄津为难波港湾所在地，\"津\"为港和语tsu",
+          "confidence": "推测",
+          "source": "https://www.qiuwenbaike.cn/wiki/%E4%BB%A4%E5%88%B6%E5%9C%8B%E5%88%97%E8%A1%A8"
+        },
+        {
+          "w": "伊势",
+          "cn": "伊势",
+          "meaning": "Ise\"伊势\"（地名）+ jingu\"神宫\"；为天照大神祭祀地，地名 Ise 词源不确定",
+          "confidence": "推测",
+          "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf"
+        },
+        {
+          "w": "神宫",
+          "cn": "神宫",
+          "meaning": "Ise\"伊势\"（地名）+ jingu\"神宫\"；为天照大神祭祀地，地名 Ise 词源不确定",
+          "confidence": "推测",
+          "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf"
+        },
+        {
+          "w": "高天",
+          "cn": "高天",
+          "meaning": "Takama-ga-hara\"高安原/天之原\"，和语 takama\"高大\" + ga\"之\" + hara\"原\"；为神道教神话中天神所居天界",
+          "confidence": "推测",
+          "source": "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2026/09/14-Division-of-Realms-among-the-Three-Noble-Children.pdf"
+        },
+        {
+          "w": "山",
+          "cn": "山",
+          "meaning": "山地冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "川",
+          "cn": "川",
+          "meaning": "河川冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "森",
+          "cn": "森",
+          "meaning": "森林冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "原",
+          "cn": "原",
+          "meaning": "原野冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "野",
+          "cn": "野",
+          "meaning": "野冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "崎",
+          "cn": "崎",
+          "meaning": "岬角冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "滨",
+          "cn": "滨",
+          "meaning": "海岸冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "矶",
+          "cn": "矶",
+          "meaning": "岩岸冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "浦",
+          "cn": "浦",
+          "meaning": "海湾冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "濑",
+          "cn": "濑",
+          "meaning": "急流冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "渊",
+          "cn": "渊",
+          "meaning": "深潭冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "池",
+          "cn": "池",
+          "meaning": "池沼冠字",
+          "confidence": "史实",
+          "source": "《吾妻镜》「镰仓」诸池"
+        },
+        {
+          "w": "岛",
+          "cn": "岛",
+          "meaning": "岛屿冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "岳",
+          "cn": "岳",
+          "meaning": "山峰冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "峰",
+          "cn": "峰",
+          "meaning": "峰冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "谷",
+          "cn": "谷",
+          "meaning": "峡谷冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "坂",
+          "cn": "坂",
+          "meaning": "坡路冠字",
+          "confidence": "史实",
+          "source": "《吾妻镜》「打越坂」条"
+        },
+        {
+          "w": "乡",
+          "cn": "乡",
+          "meaning": "乡里冠字",
+          "confidence": "史实",
+          "source": "《延喜式》"
+        },
+        {
+          "w": "村",
+          "cn": "村",
+          "meaning": "村落冠字",
+          "confidence": "史实",
+          "source": "《延喜式》"
+        },
+        {
+          "w": "里",
+          "cn": "里",
+          "meaning": "里冠字",
+          "confidence": "史实",
+          "source": "《延喜式》"
+        }
+      ]
+    },
+    "stateStem": {
+      "confidence": "推测",
+      "source": "第3章 日本：大和朝廷、律令国家与武家幕府（JP） 国号译名切分",
+      "entries": [
+        {
+          "w": "日本",
+          "cn": "日本",
+          "meaning": "音读国名，\"日本\"意为\"太阳之本/日出之处\"；《旧唐书》载武则天/遣唐使改\"倭\"为\"日本\"；为汉式国号，非和语",
+          "confidence": "推测",
+          "source": "https://unseenjapan.com/etymology-of-japan/"
+        },
+        {
+          "w": "藤原",
+          "cn": "藤原",
+          "meaning": "氏名；天智天皇赐中臣镰足\"藤原\"姓（源自其地藤原之地），为最高公家氏，分北家/南家/式家/京家四家",
+          "confidence": "推测",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "源氏",
+          "cn": "源氏",
+          "meaning": "嵯峨天皇赐庶出皇子\"源\"姓（Minamoto，和语\"源\"），为\"臣籍降下\"（降为臣籍）；分出多支（清和源氏等），为武家栋梁",
+          "confidence": "推测",
+          "source": "https://japanesenames.org/japanese-last-names/"
+        },
+        {
+          "w": "平氏",
+          "cn": "平氏",
+          "meaning": "桓武天皇后裔赐\"平\"姓（Taira，音读）；与源氏并称\"源平\"（Gen-Pei），为武家两大栋梁",
+          "confidence": "推测",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "橘氏",
+          "cn": "橘氏",
+          "meaning": "橘諸兄（美努王之子）赐\"橘\"姓（Tachibana，和语橘树）；与藤原、源、平并称\"源平藤橘\"四大氏",
+          "confidence": "推测",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "镰仓",
+          "cn": "镰仓",
+          "meaning": "以所在地镰仓（神奈川县地名）命名 + 幕府（bakufu\"军幕/帐幕\"）；源赖朝1192年拜征夷大将军开府",
+          "confidence": "推测",
+          "source": "https://pylonnexus.com/harddrive/archives/documents/tov/History%20of%20Japan%20-%20Wikipedia.PDF"
+        },
+        {
+          "w": "幕府",
+          "cn": "幕府",
+          "meaning": "以所在地镰仓（神奈川县地名）命名 + 幕府（bakufu\"军幕/帐幕\"）；源赖朝1192年拜征夷大将军开府",
+          "confidence": "推测",
+          "source": "https://pylonnexus.com/harddrive/archives/documents/tov/History%20of%20Japan%20-%20Wikipedia.PDF"
+        },
+        {
+          "w": "室町",
+          "cn": "室町",
+          "meaning": "以所在地京都室町地名命名；足利尊氏开幕",
+          "confidence": "推测",
+          "source": "https://samuraimuseum.de/en/learn/shogun-the-military-rulers-of-japan-history-significance/"
+        },
+        {
+          "w": "江户",
+          "cn": "江户",
+          "meaning": "以所在地江户（今东京）地名命名；德川家康1603年开幕",
+          "confidence": "推测",
+          "source": "https://encycloreader.org/r/wikipedia.php?q=Shogun"
+        },
+        {
+          "w": "令制",
+          "cn": "令制",
+          "meaning": "律令制下地方行政区划，全国分五畿七道六十余国；国名多为和语地名汉字表记（如尾張、攝津）",
+          "confidence": "推测",
+          "source": "https://kids.kiddle.co/Provinces_of_Japan"
+        }
+      ]
+    },
+    "deityStem": {
+      "confidence": "推测",
+      "source": "第3章 日本：大和朝廷、律令国家与武家幕府（JP） 神名译名切分",
+      "entries": [
+        {
+          "w": "天照",
+          "cn": "天照",
+          "meaning": "Ama\"天/天上\" + terasu\"照らす/照耀\" + Okami\"大神\"；即\"照耀上天的太阳神\"；为皇室祖神，太阳女神",
+          "confidence": "推测",
+          "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf ; https://www.hyperlinked.wiki/wiki.php?slug=Amateratsu"
+        },
+        {
+          "w": "月读",
+          "cn": "月读",
+          "meaning": "Tsuku-yomi\"读月/数月\"（yomi=读/数）+ no Mikoto\"命\"（神号后缀）；月神，主夜；词源另有\"月を呼ぶ\"说，无定论",
+          "confidence": "推测",
+          "source": "https://mifopedia.ru/bozhestvennaya-trojka-amaterasu-susanoo-i-czukuyomi-v-yaponskoj-mifologii.html"
+        },
+        {
+          "w": "素戋",
+          "cn": "素戋",
+          "meaning": "Susa-no-o 词源不确定：①或与 和语 susa\"荒荒/猛々\"相关；②地名\"素佐\"；③或为\"荒猛之男\"；主流无定论。海/暴风/破坏神",
+          "confidence": "推测",
+          "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf"
+        },
+        {
+          "w": "伊邪",
+          "cn": "伊邪",
+          "meaning": "Izanami\"誘いなみ/邀请女神\"（iso\"磯\"+nami\"女士\"）；与伊邪那岐（Izanagi）为对偶创世神，女性为死亡/黄泉之神",
+          "confidence": "推测",
+          "source": "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2026/09/14-Division-of-Realms-among-the-Three-Noble-Children.pdf"
+        },
+        {
+          "w": "那美",
+          "cn": "那美",
+          "meaning": "Izanami\"誘いなみ/邀请女神\"（iso\"磯\"+nami\"女士\"）；与伊邪那岐（Izanagi）为对偶创世神，女性为死亡/黄泉之神",
+          "confidence": "推测",
+          "source": "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2026/09/14-Division-of-Realms-among-the-Three-Noble-Children.pdf"
+        },
+        {
+          "w": "八幡",
+          "cn": "八幡",
+          "meaning": "Hachiman\"八幡\"（应神神、武神）+ Daibosatsu\"大菩萨\"（汉译佛号）；为本地垂迹典型：八幡神被视为阿弥陀/观音化身",
+          "confidence": "推测",
+          "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf"
+        },
+        {
+          "w": "大菩",
+          "cn": "大菩",
+          "meaning": "Hachiman\"八幡\"（应神神、武神）+ Daibosatsu\"大菩萨\"（汉译佛号）；为本地垂迹典型：八幡神被视为阿弥陀/观音化身",
+          "confidence": "推测",
+          "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf"
+        },
+        {
+          "w": "菩萨",
+          "cn": "菩萨",
+          "meaning": "Hachiman\"八幡\"（应神神、武神）+ Daibosatsu\"大菩萨\"（汉译佛号）；为本地垂迹典型：八幡神被视为阿弥陀/观音化身",
+          "confidence": "推测",
+          "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf"
+        }
+      ]
+    },
+    "nameChar": {
+      "confidence": "推测",
+      "source": "第3章 日本：大和朝廷、律令国家与武家幕府（JP） 译名用字重组",
+      "entries": [
+        {
+          "w": "道",
+          "cn": "道",
+          "meaning": "藤原氏（氏）+ 朝臣姓 + 名道長（道\"michi\"+長\"naga\"，和语\"道长\"）；\"の\"为中古日语属格助词",
+          "confidence": "推测",
+          "source": "https://japanesenames.org/japanese-last-names/"
+        },
+        {
+          "w": "长",
+          "cn": "长",
+          "meaning": "藤原氏（氏）+ 朝臣姓 + 名道長（道\"michi\"+長\"naga\"，和语\"道长\"）；\"の\"为中古日语属格助词",
+          "confidence": "推测",
+          "source": "https://japanesenames.org/japanese-last-names/"
+        },
+        {
+          "w": "朝",
+          "cn": "朝",
+          "meaning": "源氏（賜姓源，嵯峨天皇庶后裔）+ 名頼朝（yori+to-mo，和语武家名）；官位征夷大将军，法名真实",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/Social:Sh%C5%8Dgun"
+        },
+        {
+          "w": "信",
+          "cn": "信",
+          "meaning": "苗字織田（地名）+ 信長（nobu+naga，武家通字\"信\"+\"長\"）；非古代氏姓制，为战国武家苗字",
+          "confidence": "推测",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "家",
+          "cn": "家",
+          "meaning": "苗字德川（自改，冒称源氏后裔）+ 家康（ie+yasu，武家名）；1603年拜征夷大将军",
+          "confidence": "推测",
+          "source": "https://encycloreader.org/r/wikipedia.php?q=Shogun"
+        },
+        {
+          "w": "康",
+          "cn": "康",
+          "meaning": "苗字德川（自改，冒称源氏后裔）+ 家康（ie+yasu，武家名）；1603年拜征夷大将军",
+          "confidence": "推测",
+          "source": "https://encycloreader.org/r/wikipedia.php?q=Shogun"
+        },
+        {
+          "w": "那",
+          "cn": "那",
+          "meaning": "神话男神，上古日语词源不确定；《古事记》记为創世神，与伊邪那美（Izanami）成对",
+          "confidence": "推测",
+          "source": "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2026/09/14-Division-of-Realms-among-the-Three-Noble-Children.pdf"
+        },
+        {
+          "w": "岐",
+          "cn": "岐",
+          "meaning": "神话男神，上古日语词源不确定；《古事记》记为創世神，与伊邪那美（Izanami）成对",
+          "confidence": "推测",
+          "source": "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2026/09/14-Division-of-Realms-among-the-Three-Noble-Children.pdf"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "女房名：\"紫\"源自《源氏物语》紫之上，\"式部\"为其父官职式部丞；非本名，本名不详",
+          "confidence": "推测",
+          "source": "https://unseenjapan.com/etymology-of-japan/"
+        },
+        {
+          "w": "纳",
+          "cn": "纳",
+          "meaning": "女房名：\"清\"（清原氏略称）+ \"少纳言\"（其父官职）；非本名，本名不详",
+          "confidence": "推测",
+          "source": "https://unseenjapan.com/etymology-of-japan/"
+        },
+        {
+          "w": "言",
+          "cn": "言",
+          "meaning": "女房名：\"清\"（清原氏略称）+ \"少纳言\"（其父官职）；非本名，本名不详",
+          "confidence": "推测",
+          "source": "https://unseenjapan.com/etymology-of-japan/"
+        },
+        {
+          "w": "呼",
+          "cn": "呼",
+          "meaning": "日本古代倭女王，见于《三国志·魏书·倭人传》；\"卑弥呼\"为汉字记音，上古日语拟音 Himiko/Himika，词源不确定（或与 himemiko\"巫女\"相关）",
+          "confidence": "推测",
+          "source": "https://www.hyperlinked.wiki/wiki.php?slug=Zipangu"
+        }
+      ]
+    },
+    "orgChar": {
+      "confidence": "推测",
+      "source": "第3章 日本：大和朝廷、律令国家与武家幕府（JP） 译名用字重组",
+      "entries": [
+        {
+          "w": "天",
+          "cn": "天",
+          "meaning": "Tenno\"天皇\"（汉音），为日本最高统治者号；此前称\"大王\"（O-kimi）；\"天皇\"号受道教影响，7世纪后期（天武朝）确立",
+          "confidence": "推测",
+          "source": "https://www.kunaicho.go.jp/ryobo/"
+        },
+        {
+          "w": "皇",
+          "cn": "皇",
+          "meaning": "Tenno\"天皇\"（汉音），为日本最高统治者号；此前称\"大王\"（O-kimi）；\"天皇\"号受道教影响，7世纪后期（天武朝）确立",
+          "confidence": "推测",
+          "source": "https://www.kunaicho.go.jp/ryobo/"
+        },
+        {
+          "w": "上",
+          "cn": "上",
+          "meaning": "Joko\"上皇\"（漢音）；退位天皇剃发后称\"法皇\"，其政厅称\"院\"（In）；院政时代（1086-1221）上皇执天下政",
+          "confidence": "推测",
+          "source": "https://artikeldigital.com/en/Cloistered_Emperor"
+        },
+        {
+          "w": "征",
+          "cn": "征",
+          "meaning": "Sei-i\"征伐夷狄\"（蝦夷）+ Taishogun\"大将军\"；原为朝廷派遣征讨东夷的临时军官，1192年源赖朝后成为武家最高世袭职",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/Social:Sh%C5%8Dgun"
+        },
+        {
+          "w": "夷",
+          "cn": "夷",
+          "meaning": "Sei-i\"征伐夷狄\"（蝦夷）+ Taishogun\"大将军\"；原为朝廷派遣征讨东夷的临时军官，1192年源赖朝后成为武家最高世袭职",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/Social:Sh%C5%8Dgun"
+        },
+        {
+          "w": "大",
+          "cn": "大",
+          "meaning": "Sei-i\"征伐夷狄\"（蝦夷）+ Taishogun\"大将军\"；原为朝廷派遣征讨东夷的临时军官，1192年源赖朝后成为武家最高世袭职",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/Social:Sh%C5%8Dgun"
+        },
+        {
+          "w": "将",
+          "cn": "将",
+          "meaning": "Sei-i\"征伐夷狄\"（蝦夷）+ Taishogun\"大将军\"；原为朝廷派遣征讨东夷的临时军官，1192年源赖朝后成为武家最高世袭职",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/Social:Sh%C5%8Dgun"
+        },
+        {
+          "w": "军",
+          "cn": "军",
+          "meaning": "Sei-i\"征伐夷狄\"（蝦夷）+ Taishogun\"大将军\"；原为朝廷派遣征讨东夷的临时军官，1192年源赖朝后成为武家最高世袭职",
+          "confidence": "推测",
+          "source": "https://handwiki.org/wiki/Social:Sh%C5%8Dgun"
+        },
+        {
+          "w": "幕",
+          "cn": "幕",
+          "meaning": "Bakufu\"幕府/军帐\"，源自中国\"将帅无常居，以帐幕为府\"；指将军的武家政权",
+          "confidence": "推测",
+          "source": "https://kids.kiddle.co/Shogun"
+        },
+        {
+          "w": "府",
+          "cn": "府",
+          "meaning": "Bakufu\"幕府/军帐\"，源自中国\"将帅无常居，以帐幕为府\"；指将军的武家政权",
+          "confidence": "推测",
+          "source": "https://kids.kiddle.co/Shogun"
+        },
+        {
+          "w": "关",
+          "cn": "关",
+          "meaning": "Kampaku\"関白\"（漢音），为天皇成年后的摄政代行政务；\"関白\"语出《汉书》\"関白尚书事\"；为公家最高职",
+          "confidence": "推测",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "Kampaku\"関白\"（漢音），为天皇成年后的摄政代行政务；\"関白\"语出《汉书》\"関白尚书事\"；为公家最高职",
+          "confidence": "推测",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "太",
+          "cn": "太",
+          "meaning": "Daijo-daijin\"太政大臣\"（漢音），为律令制太政官长官，公家最高官位；非个人名而是官职",
+          "confidence": "推测",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "政",
+          "cn": "政",
+          "meaning": "Daijo-daijin\"太政大臣\"（漢音），为律令制太政官长官，公家最高官位；非个人名而是官职",
+          "confidence": "推测",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "臣",
+          "cn": "臣",
+          "meaning": "Daijo-daijin\"太政大臣\"（漢音），为律令制太政官长官，公家最高官位；非个人名而是官职",
+          "confidence": "推测",
+          "source": "https://allabout-japan.com/en/article/5783/"
+        },
+        {
+          "w": "朝",
+          "cn": "朝",
+          "meaning": "Ason\"朝臣\"（漢音），为八色姓第二等，次于真人；藤原氏即赐姓\"朝臣\"；原为身份号，非个人名",
+          "confidence": "推测",
+          "source": "https://namefyi.com/pt/glossary/uji-kabane/"
+        },
+        {
+          "w": "阴阳",
+          "cn": "阴阳",
+          "meaning": "阴阳寮、阴阳道冠名用字",
+          "confidence": "史实",
+          "source": "《延喜式》《养老令·职员令》"
+        },
+        {
+          "w": "检非",
+          "cn": "检非",
+          "meaning": "检非违使（令外官）冠名用字",
+          "confidence": "史实",
+          "source": "《吾妻镜》、中国政法大学法律史所藏《日本平安时代检非违使与律令制国家》论文"
+        },
+        {
+          "w": "近卫",
+          "cn": "近卫",
+          "meaning": "近卫府（左右近卫府）冠名用字",
+          "confidence": "史实",
+          "source": "《养老令·职员令》《延喜式》"
+        },
+        {
+          "w": "卫门",
+          "cn": "卫门",
+          "meaning": "左右卫门府冠名用字",
+          "confidence": "史实",
+          "source": "《养老令·职员令》"
+        },
+        {
+          "w": "六波罗",
+          "cn": "六波罗",
+          "meaning": "镰仓幕府六波罗探题冠名用字",
+          "confidence": "史实",
+          "source": "ジャパンナレッジ「六波罗探题」词条（国史大辞典）"
+        },
+        {
+          "w": "奉行",
+          "cn": "奉行",
+          "meaning": "奉行所冠名用字",
+          "confidence": "史实",
+          "source": "《吾妻镜》、战国期的町奉行/若年寄奉行记录"
+        },
+        {
+          "w": "幕",
+          "cn": "幕",
+          "meaning": "幕府（幕府将军政所）冠名用字",
+          "confidence": "史实",
+          "source": "《吾妻镜》《梅松论》"
+        },
+        {
+          "w": "御",
+          "cn": "御",
+          "meaning": "御家人、所领、御料所等敬称冠字",
+          "confidence": "史实",
+          "source": "《吾妻镜》《御成败式目》"
+        },
+        {
+          "w": "守",
+          "cn": "守",
+          "meaning": "守护（各国军政长官）冠字",
+          "confidence": "史实",
+          "source": "《观应扰乱》记录、《镰仓遗文》"
+        },
+        {
+          "w": "地",
+          "cn": "地",
+          "meaning": "地头（庄园地头）冠字",
+          "confidence": "史实",
+          "source": "源赖朝文治下地头设置令，《吾妻镜》"
+        },
+        {
+          "w": "番",
+          "cn": "番",
+          "meaning": "番众、方番、大番（轮值勤务武士团）冠字",
+          "confidence": "史实",
+          "source": "《吾妻镜》「大番」条"
+        },
+        {
+          "w": "源",
+          "cn": "源",
+          "meaning": "清和源氏氏姓冠字",
+          "confidence": "史实",
+          "source": "《尊卑分脉》《新撰姓氏录》"
+        },
+        {
+          "w": "平",
+          "cn": "平",
+          "meaning": "桓武平氏氏姓冠字",
+          "confidence": "史实",
+          "source": "《尊卑分脉》《平家物语》"
+        },
+        {
+          "w": "藤原",
+          "cn": "藤原",
+          "meaning": "藤原氏（藤原北家等）氏姓冠字",
+          "confidence": "史实",
+          "source": "《尊卑分脉》《大镜》"
+        },
+        {
+          "w": "北条",
+          "cn": "北条",
+          "meaning": "北条氏（镰仓执权家）氏姓冠字",
+          "confidence": "史实",
+          "source": "《吾妻镜》《北条九代记》"
+        },
+        {
+          "w": "武田",
+          "cn": "武田",
+          "meaning": "武田氏（甲斐守护大名）氏姓冠字",
+          "confidence": "史实",
+          "source": "《甲阳军鉴》"
+        },
+        {
+          "w": "今川",
+          "cn": "今川",
+          "meaning": "今川氏（骏河守护大名）氏姓冠字",
+          "confidence": "史实",
+          "source": "《今川假名目录》"
+        },
+        {
+          "w": "伊贺",
+          "cn": "伊贺",
+          "meaning": "伊贺流忍者众冠字",
+          "confidence": "通识·待核对",
+          "source": "伊贺市观光协会「伊贺流忍者」条目；忍者集团正史记载较晚，中世多为流传层"
+        },
+        {
+          "w": "甲贺",
+          "cn": "甲贺",
+          "meaning": "甲贺流忍者众冠字",
+          "confidence": "通识·待核对",
+          "source": "甲贺流相关资料；《甲贺郡志》等地方志层"
+        },
+        {
+          "w": "山伏",
+          "cn": "山伏",
+          "meaning": "修验道山伏行者集团冠字",
+          "confidence": "史实",
+          "source": "《本朝佛法相承血脉谱》、役小角传说系谱"
+        },
+        {
+          "w": "巫",
+          "cn": "巫",
+          "meaning": "巫女、神乐巫女集团冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神祗式》"
+        },
+        {
+          "w": "僧",
+          "cn": "僧",
+          "meaning": "僧兵、山法师（比叡山/兴福寺武僧）冠字",
+          "confidence": "史实",
+          "source": "《平家物语》「山法师」条、《代始记》"
+        },
+        {
+          "w": "座",
+          "cn": "座",
+          "meaning": "中世商工座（社寺归属座商）冠字",
+          "confidence": "史实",
+          "source": "《东大寺尊胜院文书》《延喜式》相关座记录"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "党、一揆（土一揆/一向一揆）冠字",
+          "confidence": "史实",
+          "source": "《确心集》《宗门类》《一色文库文书》"
+        },
+        {
+          "w": "组",
+          "cn": "组",
+          "meaning": "组、与力组、同心组冠字",
+          "confidence": "史实",
+          "source": "战国军记物（《甲阳军鉴》《信长公记》）"
+        },
+        {
+          "w": "众",
+          "cn": "众",
+          "meaning": "众、奉行人众、会合众冠字",
+          "confidence": "史实",
+          "source": "《阿弥陀寺文书》《界会合众记》"
+        },
+        {
+          "w": "一揆",
+          "cn": "一揆",
+          "meaning": "一向一揆/土一揆武装组织名",
+          "confidence": "史实",
+          "source": "《兵马抄》《莲如文书》"
+        }
+      ]
+    },
+    "orgTail": {
+      "confidence": "推测",
+      "source": "中文组织通名（常见译法）",
+      "entries": [
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "团",
+          "cn": "团",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "门",
+          "cn": "门",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "部",
+          "cn": "部",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "盟",
+          "cn": "盟",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "堂",
+          "cn": "堂",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "队",
+          "cn": "队",
+          "meaning": "组织通名",
+          "confidence": "推测",
+          "source": "中文组织通名"
+        },
+        {
+          "w": "寮",
+          "cn": "寮",
+          "meaning": "令制官司通名（阴阳寮/内匠寮）",
+          "confidence": "史实",
+          "source": "《养老令·职员令》《延喜式》"
+        },
+        {
+          "w": "使",
+          "cn": "使",
+          "meaning": "令外官司通名（检非违使/遣唐使）",
+          "confidence": "史实",
+          "source": "《令义解》《吾妻镜》"
+        },
+        {
+          "w": "府",
+          "cn": "府",
+          "meaning": "官司通名（近卫府/兵卫府/卫门府）",
+          "confidence": "史实",
+          "source": "《养老令·职员令》"
+        },
+        {
+          "w": "探题",
+          "cn": "探题",
+          "meaning": "幕府驻在机关通名（六波罗探题）",
+          "confidence": "史实",
+          "source": "ジャパンナレッジ「六波罗探题」"
+        },
+        {
+          "w": "奉行",
+          "cn": "奉行",
+          "meaning": "政务机关通名（町奉行/徒士奉行）",
+          "confidence": "史实",
+          "source": "《吾妻镜》《诠集》"
+        },
+        {
+          "w": "所",
+          "cn": "所",
+          "meaning": "机关通名（奉行所/政所/侍所）",
+          "confidence": "史实",
+          "source": "《吾妻镜》「政所」「侍所」条"
+        },
+        {
+          "w": "幕府",
+          "cn": "幕府",
+          "meaning": "武家政权通名",
+          "confidence": "史实",
+          "source": "《吾妻镜》《梅松论》"
+        },
+        {
+          "w": "家",
+          "cn": "家",
+          "meaning": "武家/公家家族通名",
+          "confidence": "史实",
+          "source": "《尊卑分脉》《系图纂要》"
+        },
+        {
+          "w": "氏",
+          "cn": "氏",
+          "meaning": "氏族通名（源氏/平氏/藤原氏）",
+          "confidence": "史实",
+          "source": "《新撰姓氏录》《尊卑分脉》"
+        },
+        {
+          "w": "寺",
+          "cn": "寺",
+          "meaning": "佛教寺院通名（东大寺/兴福寺）",
+          "confidence": "史实",
+          "source": "《东大寺要录》《续日本纪》"
+        },
+        {
+          "w": "院",
+          "cn": "院",
+          "meaning": "寺院子院/上皇院号通名（宝藏院/院宫）",
+          "confidence": "史实",
+          "source": "《兴福寺流记》《吾妻镜》"
+        },
+        {
+          "w": "宫",
+          "cn": "宫",
+          "meaning": "神社/皇居通名（伊势神宫/八幡宫）",
+          "confidence": "史实",
+          "source": "《延喜式·神祗式》《续日本纪》"
+        },
+        {
+          "w": "社",
+          "cn": "社",
+          "meaning": "神社通名（稻荷神社/神明社）",
+          "confidence": "史实",
+          "source": "《延喜式·神名帐》"
+        },
+        {
+          "w": "山",
+          "cn": "山",
+          "meaning": "寺院山号通名（比叡山/高野山）",
+          "confidence": "史实",
+          "source": "《山家学生式》《高野山真诸录》"
+        },
+        {
+          "w": "座",
+          "cn": "座",
+          "meaning": "中世商工组合通名",
+          "confidence": "史实",
+          "source": "《东大寺文书》《延喜式》杂座记录"
+        },
+        {
+          "w": "流",
+          "cn": "流",
+          "meaning": "武术/学问流派通名（新阴流/伊贺流）",
+          "confidence": "史实",
+          "source": "日本古武道振兴会《流派绍介》"
+        },
+        {
+          "w": "党",
+          "cn": "党",
+          "meaning": "武装集团/宗派通名（一向宗党/恶党）",
+          "confidence": "史实",
+          "source": "《兵范纪》《宗门类》"
+        },
+        {
+          "w": "众",
+          "cn": "众",
+          "meaning": "集团通名（奉行人众/会合众/先铁众）",
+          "confidence": "史实",
+          "source": "《阿弥陀寺文书》《界众记》"
+        },
+        {
+          "w": "组",
+          "cn": "组",
+          "meaning": "编组单位通名（与力组/足轻组）",
+          "confidence": "史实",
+          "source": "《信长公记》《甲阳军鉴》"
+        },
+        {
+          "w": "番",
+          "cn": "番",
+          "meaning": "轮值勤务集团通名（大番/方番）",
+          "confidence": "史实",
+          "source": "《吾妻镜》「大番」条"
+        },
+        {
+          "w": "方",
+          "cn": "方",
+          "meaning": "方位/阵营通名（北条方/一醍醐方）",
+          "confidence": "史实",
+          "source": "《应仁记》《镇西物语》"
+        },
+        {
+          "w": "会",
+          "cn": "会",
+          "meaning": "都市耆老会议通名（会合众）",
+          "confidence": "史实",
+          "source": "《界会合众记》《时宗文书》"
+        }
+      ]
+    },
+    "deityTail": {
+      "confidence": "推测",
+      "source": "中文神号通名（常见译法）",
+      "entries": [
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "帝",
+          "cn": "帝",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "尊",
+          "cn": "尊",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "圣母",
+          "cn": "圣母",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        },
+        {
+          "w": "大神",
+          "cn": "大神",
+          "meaning": "神号通名",
+          "confidence": "推测",
+          "source": "中文神号通名"
+        }
+      ]
+    },
+    "stateForm": {
+      "confidence": "通识·待核对",
+      "source": "本章政体表",
+      "entries": [
+        {
+          "w": "国",
+          "cn": "国",
+          "meaning": "政体通名",
+          "confidence": "通识·待核对",
+          "source": "本章政体表"
+        }
+      ]
+    },
+    "itemChar": {
+      "confidence": "通识·待核对",
+      "source": "e 国宝「太刀 铭安纲」；e 国宝「太刀 铭安纲（名物童子切安纲）」、《享保名物帐》；《作城钗图》、甲胄图录；《古事记》《日本书纪·神代》；《古事记》《日本书纪·神代》一書；《古事记》《日本书纪》；《古今具足図》、爱知县名古屋城址展示；《尘添壸钞》、兜饰图录；《平家物语》「赤韦威之大铠」条；《延喜式》装束纹条；《本朝刀工列传》；《本朝刀工列传》、京都国立博物馆备前展图录；《粟田口刀铭聚》；东京国立博物馆、五剑名物记录；东京国立博物馆、文化遗产数据库「大典太光世」；山形县乡土馆、《古刀铭尽大全》；日本古武道振兴会《宝藏院流》条目；桑名市博物館「村正」条目、《享保名物帐》；正仓院「赤铜铃」条目；正仓院「青龙拿刀」条目；正仓院宝物目录；正仓院宝物目录、《东大寺献物帐》；清澄寺传承、e 国宝条目；皇宫三之丸尚藏馆、《享保名物帐》",
+      "entries": [
+        {
+          "w": "草薙",
+          "cn": "草薙",
+          "meaning": "草薙剑（天丛云剑）名冠字",
+          "confidence": "通识·待核对",
+          "source": "《古事记》《日本书纪·神代》"
+        },
+        {
+          "w": "八咫",
+          "cn": "八咫",
+          "meaning": "八咫镜名冠字",
+          "confidence": "通识·待核对",
+          "source": "《古事记》《日本书纪·神代》"
+        },
+        {
+          "w": "八坂",
+          "cn": "八坂",
+          "meaning": "八坂琼曲玉（八尺琼勾玉）名冠字",
+          "confidence": "通识·待核对",
+          "source": "《古事记》《日本书纪·神代》一書"
+        },
+        {
+          "w": "十拳",
+          "cn": "十拳",
+          "meaning": "十拳剑（神代剑名）冠字",
+          "confidence": "通识·待核对",
+          "source": "《古事记》《日本书纪》"
+        },
+        {
+          "w": "大典太",
+          "cn": "大典太",
+          "meaning": "名刀大典太光世名冠字",
+          "confidence": "史实",
+          "source": "东京国立博物馆、文化遗产数据库「大典太光世」"
+        },
+        {
+          "w": "三日月",
+          "cn": "三日月",
+          "meaning": "名刀三日月宗近名冠字",
+          "confidence": "史实",
+          "source": "东京国立博物馆、五剑名物记录"
+        },
+        {
+          "w": "数珠丸",
+          "cn": "数珠丸",
+          "meaning": "名刀数珠丸恒次名冠字",
+          "confidence": "史实",
+          "source": "清澄寺传承、e 国宝条目"
+        },
+        {
+          "w": "鬼丸",
+          "cn": "鬼丸",
+          "meaning": "名刀鬼丸国纲名冠字",
+          "confidence": "史实",
+          "source": "皇宫三之丸尚藏馆、《享保名物帐》"
+        },
+        {
+          "w": "童子切",
+          "cn": "童子切",
+          "meaning": "名刀童子切安纲名冠字",
+          "confidence": "通识·待核对",
+          "source": "e 国宝「太刀 铭安纲（名物童子切安纲）」、《享保名物帐》"
+        },
+        {
+          "w": "安纲",
+          "cn": "安纲",
+          "meaning": "伯耆刀工安纲铭",
+          "confidence": "史实",
+          "source": "e 国宝「太刀 铭安纲」"
+        },
+        {
+          "w": "村正",
+          "cn": "村正",
+          "meaning": "伊势刀工村正（千子村正）铭；江户期「妖刀」传说层",
+          "confidence": "通识·待核对",
+          "source": "桑名市博物館「村正」条目、《享保名物帐》"
+        },
+        {
+          "w": "虎彻",
+          "cn": "虎彻",
+          "meaning": "长曾祢虎彻铭",
+          "confidence": "史实",
+          "source": "山形县乡土馆、《古刀铭尽大全》"
+        },
+        {
+          "w": "十文字",
+          "cn": "十文字",
+          "meaning": "十文字枪（镰枪）名冠字",
+          "confidence": "史实",
+          "source": "日本古武道振兴会《宝藏院流》条目"
+        },
+        {
+          "w": "备前",
+          "cn": "备前",
+          "meaning": "备前长船派刀工地冠字",
+          "confidence": "史实",
+          "source": "《本朝刀工列传》、京都国立博物馆备前展图录"
+        },
+        {
+          "w": "相州",
+          "cn": "相州",
+          "meaning": "相州传（镰仓传）刀派冠字",
+          "confidence": "史实",
+          "source": "《本朝刀工列传》"
+        },
+        {
+          "w": "粟田口",
+          "cn": "粟田口",
+          "meaning": "京都粟田口派刀工冠字",
+          "confidence": "史实",
+          "source": "《粟田口刀铭聚》"
+        },
+        {
+          "w": "一文字",
+          "cn": "一文字",
+          "meaning": "一文字派（备前）刀铭冠字",
+          "confidence": "史实",
+          "source": "《本朝刀工列传》"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金工/金箔装饰冠字",
+          "confidence": "通识·待核对",
+          "source": "正仓院宝物目录、《东大寺献物帐》"
+        },
+        {
+          "w": "银",
+          "cn": "银",
+          "meaning": "银饰冠字",
+          "confidence": "通识·待核对",
+          "source": "正仓院宝物目录"
+        },
+        {
+          "w": "赤铜",
+          "cn": "赤铜",
+          "meaning": "赤铜涂冠字",
+          "confidence": "通识·待核对",
+          "source": "正仓院「赤铜铃」条目"
+        },
+        {
+          "w": "黑漆",
+          "cn": "黑漆",
+          "meaning": "黑漆涂冠字",
+          "confidence": "通识·待核对",
+          "source": "《作城钗图》、甲胄图录"
+        },
+        {
+          "w": "青",
+          "cn": "青",
+          "meaning": "青贝/青漆冠字",
+          "confidence": "通识·待核对",
+          "source": "正仓院「青龙拿刀」条目"
+        },
+        {
+          "w": "紫",
+          "cn": "紫",
+          "meaning": "紫组纽冠字",
+          "confidence": "通识·待核对",
+          "source": "《延喜式》装束纹条"
+        },
+        {
+          "w": "萌黄",
+          "cn": "萌黄",
+          "meaning": "战国当世具足萌黄威冠字",
+          "confidence": "通识·待核对",
+          "source": "《古今具足図》、爱知县名古屋城址展示"
+        },
+        {
+          "w": "红",
+          "cn": "红",
+          "meaning": "红威/红纱冠字",
+          "confidence": "通识·待核对",
+          "source": "《平家物语》「赤韦威之大铠」条"
+        },
+        {
+          "w": "鹿",
+          "cn": "鹿",
+          "meaning": "鹿角饰冠字",
+          "confidence": "通识·待核对",
+          "source": "《尘添壸钞》、兜饰图录"
+        }
+      ]
+    },
+    "itemTail": {
+      "confidence": "史实",
+      "source": "《东大寺流记》、天台宗檀那记录；《义经记》《茶番实记》；《副文件秘诀》《类聚符宣抄》；《古事记》、中山莲司古坟遗物；《古事记》、稻荷山古坟出土水银镜/玉类；《古事记》《日本书纪》、出土大刀/铁剑；《吾妻镜》；《吾妻镜》、东京国立博物馆刀剑陈列；《吾妻镜》「军配」条、正仓院「桧扇」；《吾妻镜》「鑓」条、宝藏院流资料；《大同仪式》《延喜式》；《平家物语》「雌伏の薙刀」、《源平盛衰记》；《庆长见闻集》《清正记》；《延喜式·神祗式》；《延喜式·神祗式》、正仓院「铜镜」条；《延喜式·雅乐寮》、《教训抄》；《延喜式》、正仓院「漆弓」条目；《延喜式》、正仓院「赤漆文柾」条；《苏婆呼童子经》、东寺护摩堂；东寺密教法具、《真言宗要记》；东寺教王护国寺锡杖、《东大寺献物帐》；正仓院「唐鞍」条、《源氏物语》「吉野」卷；正仓院「铜铃」、东寺密教法具",
+      "entries": [
+        {
+          "w": "太刀",
+          "cn": "太刀",
+          "meaning": "平安—镰仓期马上弯刀装",
+          "confidence": "史实",
+          "source": "《吾妻镜》、东京国立博物馆刀剑陈列"
+        },
+        {
+          "w": "打刀",
+          "cn": "打刀",
+          "meaning": "室町末—战国期腰佩刀",
+          "confidence": "史实",
+          "source": "《义经记》《茶番实记》"
+        },
+        {
+          "w": "胁差",
+          "cn": "胁差",
+          "meaning": "胁下短刀",
+          "confidence": "史实",
+          "source": "《庆长见闻集》《清正记》"
+        },
+        {
+          "w": "薙刀",
+          "cn": "薙刀",
+          "meaning": "镰仓—南北朝长柄刀",
+          "confidence": "史实",
+          "source": "《平家物语》「雌伏の薙刀」、《源平盛衰记》"
+        },
+        {
+          "w": "枪",
+          "cn": "枪",
+          "meaning": "镰仓末—战国长柄武器",
+          "confidence": "史实",
+          "source": "《吾妻镜》「鑓」条、宝藏院流资料"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "漆弓（和弓）",
+          "confidence": "史实",
+          "source": "《延喜式》、正仓院「漆弓」条目"
+        },
+        {
+          "w": "矢",
+          "cn": "矢",
+          "meaning": "征矢/镝矢",
+          "confidence": "史实",
+          "source": "《延喜式》、正仓院「赤漆文柾」条"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "直剑/神剑（剣）",
+          "confidence": "史实",
+          "source": "《古事记》《日本书纪》、出土大刀/铁剑"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "日本刀泛称",
+          "confidence": "史实",
+          "source": "《吾妻镜》"
+        },
+        {
+          "w": "镜",
+          "cn": "镜",
+          "meaning": "神镜/照鉴",
+          "confidence": "史实",
+          "source": "《延喜式·神祗式》、正仓院「铜镜」条"
+        },
+        {
+          "w": "玉",
+          "cn": "玉",
+          "meaning": "宝玉/勾玉泛称",
+          "confidence": "史实",
+          "source": "《古事记》、稻荷山古坟出土水银镜/玉类"
+        },
+        {
+          "w": "曲玉",
+          "cn": "曲玉",
+          "meaning": "勾玉（まがたま）",
+          "confidence": "史实",
+          "source": "《古事记》、中山莲司古坟遗物"
+        },
+        {
+          "w": "念珠",
+          "cn": "念珠",
+          "meaning": "佛珠",
+          "confidence": "史实",
+          "source": "《东大寺流记》、天台宗檀那记录"
+        },
+        {
+          "w": "锡杖",
+          "cn": "锡杖",
+          "meaning": "比丘锡杖",
+          "confidence": "史实",
+          "source": "东寺教王护国寺锡杖、《东大寺献物帐》"
+        },
+        {
+          "w": "杵",
+          "cn": "杵",
+          "meaning": "金刚杵",
+          "confidence": "史实",
+          "source": "东寺密教法具、《真言宗要记》"
+        },
+        {
+          "w": "符",
+          "cn": "符",
+          "meaning": "阴阳道/护符",
+          "confidence": "史实",
+          "source": "《副文件秘诀》《类聚符宣抄》"
+        },
+        {
+          "w": "币",
+          "cn": "币",
+          "meaning": "币帛（麻环/玉串）",
+          "confidence": "史实",
+          "source": "《延喜式·神祗式》"
+        },
+        {
+          "w": "御币",
+          "cn": "御币",
+          "meaning": "神前垂麻/纸垂",
+          "confidence": "史实",
+          "source": "《大同仪式》《延喜式》"
+        },
+        {
+          "w": "护摩",
+          "cn": "护摩",
+          "meaning": "密教护摩炉/护摩具",
+          "confidence": "史实",
+          "source": "《苏婆呼童子经》、东寺护摩堂"
+        },
+        {
+          "w": "鞍",
+          "cn": "鞍",
+          "meaning": "和式马鞍",
+          "confidence": "史实",
+          "source": "正仓院「唐鞍」条、《源氏物语》「吉野」卷"
+        },
+        {
+          "w": "扇",
+          "cn": "扇",
+          "meaning": "军配/桧扇/蝙蝠扇",
+          "confidence": "史实",
+          "source": "《吾妻镜》「军配」条、正仓院「桧扇」"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "神铃/金刚铃",
+          "confidence": "史实",
+          "source": "正仓院「铜铃」、东寺密教法具"
+        },
+        {
+          "w": "笛",
+          "cn": "笛",
+          "meaning": "神乐笛/龙笛",
+          "confidence": "史实",
+          "source": "《延喜式·雅乐寮》、《教训抄》"
+        }
+      ]
+    },
+    "weaponChar": {
+      "confidence": "通识·待核对",
+      "source": "e 国宝「太刀 铭安纲」；《古刀铭尽大全》；《吾妻镜》；《备前长船铭集》；《山城刀工录》；《平家物语》「大太刀」条；《本朝刀工列传》；《武术源流系图》；《粟田口刀铭聚》；三之丸尚藏馆、《享保名物帐》；东京国立博物馆刀剑条目；忍者流仪传书（《万川集海》为江户期）；日本古武道振兴会宝藏院流资料；桑名市博物馆「村正」条；清澄寺传承、e 国宝；现代武道博物馆条目；忍者具体形态正史记载晚；现代武道资料；甲贺流传书",
+      "entries": [
+        {
+          "w": "大典太",
+          "cn": "大典太",
+          "meaning": "大典太光世铭冠字",
+          "confidence": "史实",
+          "source": "东京国立博物馆刀剑条目"
+        },
+        {
+          "w": "三日月",
+          "cn": "三日月",
+          "meaning": "三日月宗近铭冠字",
+          "confidence": "史实",
+          "source": "东京国立博物馆刀剑条目"
+        },
+        {
+          "w": "数珠丸",
+          "cn": "数珠丸",
+          "meaning": "数珠丸恒次铭冠字",
+          "confidence": "史实",
+          "source": "清澄寺传承、e 国宝"
+        },
+        {
+          "w": "鬼丸",
+          "cn": "鬼丸",
+          "meaning": "鬼丸国纲铭冠字",
+          "confidence": "史实",
+          "source": "三之丸尚藏馆、《享保名物帐》"
+        },
+        {
+          "w": "童子切",
+          "cn": "童子切",
+          "meaning": "童子切安纲铭冠字",
+          "confidence": "通识·待核对",
+          "source": "e 国宝「太刀 铭安纲」"
+        },
+        {
+          "w": "村正",
+          "cn": "村正",
+          "meaning": "千子村正铭冠字",
+          "confidence": "通识·待核对",
+          "source": "桑名市博物馆「村正」条"
+        },
+        {
+          "w": "虎彻",
+          "cn": "虎彻",
+          "meaning": "长曾祢虎彻铭冠字",
+          "confidence": "史实",
+          "source": "《古刀铭尽大全》"
+        },
+        {
+          "w": "十文字",
+          "cn": "十文字",
+          "meaning": "十文字枪（镰枪）冠字",
+          "confidence": "史实",
+          "source": "日本古武道振兴会宝藏院流资料"
+        },
+        {
+          "w": "素",
+          "cn": "素",
+          "meaning": "素枪（无镰枪）冠字",
+          "confidence": "史实",
+          "source": "《武术源流系图》"
+        },
+        {
+          "w": "大",
+          "cn": "大",
+          "meaning": "大太刀冠字",
+          "confidence": "史实",
+          "source": "《平家物语》「大太刀」条"
+        },
+        {
+          "w": "小",
+          "cn": "小",
+          "meaning": "小太刀/胁差冠字",
+          "confidence": "史实",
+          "source": "《吾妻镜》"
+        },
+        {
+          "w": "青江",
+          "cn": "青江",
+          "meaning": "备中青江派冠字",
+          "confidence": "史实",
+          "source": "《本朝刀工列传》"
+        },
+        {
+          "w": "备前",
+          "cn": "备前",
+          "meaning": "备前长船派冠字",
+          "confidence": "史实",
+          "source": "《本朝刀工列传》"
+        },
+        {
+          "w": "相州",
+          "cn": "相州",
+          "meaning": "相州传冠字",
+          "confidence": "史实",
+          "source": "《本朝刀工列传》"
+        },
+        {
+          "w": "粟田口",
+          "cn": "粟田口",
+          "meaning": "粟田口派冠字",
+          "confidence": "史实",
+          "source": "《粟田口刀铭聚》"
+        },
+        {
+          "w": "一文字",
+          "cn": "一文字",
+          "meaning": "一文字派冠字",
+          "confidence": "史实",
+          "source": "《本朝刀工列传》"
+        },
+        {
+          "w": "友成",
+          "cn": "友成",
+          "meaning": "三条友成（宗近之师）铭",
+          "confidence": "史实",
+          "source": "《本朝刀工列传》"
+        },
+        {
+          "w": "长船",
+          "cn": "长船",
+          "meaning": "备前长船铭冠字",
+          "confidence": "史实",
+          "source": "《备前长船铭集》"
+        },
+        {
+          "w": "来",
+          "cn": "来",
+          "meaning": "来派（山城）冠字",
+          "confidence": "史实",
+          "source": "《山城刀工录》"
+        },
+        {
+          "w": "手",
+          "cn": "手",
+          "meaning": "手里剑冠字",
+          "confidence": "通识·待核对",
+          "source": "现代武道博物馆条目；忍者具体形态正史记载晚"
+        },
+        {
+          "w": "苦",
+          "cn": "苦",
+          "meaning": "苦无冠字",
+          "confidence": "通识·待核对",
+          "source": "忍者流仪传书（《万川集海》为江户期）"
+        },
+        {
+          "w": "锁",
+          "cn": "锁",
+          "meaning": "锁镰冠字",
+          "confidence": "通识·待核对",
+          "source": "现代武道资料"
+        },
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "甲贺流忍器冠字",
+          "confidence": "通识·待核对",
+          "source": "甲贺流传书"
+        }
+      ]
+    },
+    "weaponTail": {
+      "confidence": "通识·待核对",
+      "source": "《万川集海》（江户期传书）；《吾妻镜》；《吾妻镜》、古坟出土；《吾妻镜》《平家物语》；《吾妻镜》「鑓」条；《平家物语》《源平盛衰记》；《平家物语》「大太刀」条；《庆长见闻集》；《延喜式》；《延喜式》、正仓院；《慶長见闻集》；《武功夜话》、战国期古文书；《铁炮记》（1543 种子岛）、《信长公记》；东京国立博物馆刀剑陈列；现代武道资料；须久曾利剑等出土直剑",
+      "entries": [
+        {
+          "w": "太刀",
+          "cn": "太刀",
+          "meaning": "马上弯刀",
+          "confidence": "史实",
+          "source": "东京国立博物馆刀剑陈列"
+        },
+        {
+          "w": "打刀",
+          "cn": "打刀",
+          "meaning": "战国腰刀",
+          "confidence": "史实",
+          "source": "《庆长见闻集》"
+        },
+        {
+          "w": "胁差",
+          "cn": "胁差",
+          "meaning": "短刀",
+          "confidence": "史实",
+          "source": "《慶長见闻集》"
+        },
+        {
+          "w": "薙刀",
+          "cn": "薙刀",
+          "meaning": "长柄刀",
+          "confidence": "史实",
+          "source": "《平家物语》《源平盛衰记》"
+        },
+        {
+          "w": "枪",
+          "cn": "枪",
+          "meaning": "长柄鑓",
+          "confidence": "史实",
+          "source": "《吾妻镜》「鑓」条"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "和弓",
+          "confidence": "史实",
+          "source": "《延喜式》、正仓院"
+        },
+        {
+          "w": "矢",
+          "cn": "矢",
+          "meaning": "征矢",
+          "confidence": "史实",
+          "source": "《延喜式》、正仓院"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "直剑/剣",
+          "confidence": "史实",
+          "source": "须久曾利剑等出土直剑"
+        },
+        {
+          "w": "刀",
+          "cn": "刀",
+          "meaning": "泛称",
+          "confidence": "史实",
+          "source": "《吾妻镜》"
+        },
+        {
+          "w": "小太刀",
+          "cn": "小太刀",
+          "meaning": "腰佩短太刀",
+          "confidence": "史实",
+          "source": "《吾妻镜》《平家物语》"
+        },
+        {
+          "w": "大太刀",
+          "cn": "大太刀",
+          "meaning": "马上长太刀",
+          "confidence": "史实",
+          "source": "《平家物语》「大太刀」条"
+        },
+        {
+          "w": "铁炮",
+          "cn": "铁炮",
+          "meaning": "种子岛传来火绳枪",
+          "confidence": "史实",
+          "source": "《铁炮记》（1543 种子岛）、《信长公记》"
+        },
+        {
+          "w": "长卷",
+          "cn": "长卷",
+          "meaning": "薙刀式长卷",
+          "confidence": "史实",
+          "source": "《武功夜话》、战国期古文书"
+        },
+        {
+          "w": "鉾",
+          "cn": "鉾",
+          "meaning": "矛/鉾",
+          "confidence": "史实",
+          "source": "《吾妻镜》、古坟出土"
+        },
+        {
+          "w": "手里",
+          "cn": "手里",
+          "meaning": "手里剑",
+          "confidence": "通识·待核对",
+          "source": "现代武道资料"
+        },
+        {
+          "w": "苦无",
+          "cn": "苦无",
+          "meaning": "忍具",
+          "confidence": "通识·待核对",
+          "source": "《万川集海》（江户期传书）"
+        },
+        {
+          "w": "锁镰",
+          "cn": "锁镰",
+          "meaning": "锁付镰",
+          "confidence": "通识·待核对",
+          "source": "现代武道资料"
+        },
+        {
+          "w": "杖刀",
+          "cn": "杖刀",
+          "meaning": "杖内藏刀",
+          "confidence": "通识·待核对",
+          "source": "现代武道资料"
+        },
+        {
+          "w": "弓矢",
+          "cn": "弓矢",
+          "meaning": "弓矢合称",
+          "confidence": "史实",
+          "source": "《延喜式》"
+        }
+      ]
+    },
+    "armorChar": {
+      "confidence": "通识·待核对",
+      "source": "《兜图聚》；《古今具足図》；《尘添壸钞》；《尘添壸钞》、东京国立博物馆大铠复原；《尘添壸钞》《古今具足図》；《平家物语》「赤韦威之大铠」；《武者物语》；《胴丸図聚》；名古屋城靴形具展示；名古屋城靴形具展示、甲胄图录；据《古今具足図》配色归纳；正仓院「赤铜」条；甲胄图录",
+      "entries": [
+        {
+          "w": "大",
+          "cn": "大",
+          "meaning": "大铠冠字",
+          "confidence": "史实",
+          "source": "《尘添壸钞》、东京国立博物馆大铠复原"
+        },
+        {
+          "w": "胴",
+          "cn": "胴",
+          "meaning": "胴丸冠字",
+          "confidence": "史实",
+          "source": "《胴丸図聚》"
+        },
+        {
+          "w": "当",
+          "cn": "当",
+          "meaning": "当世具足冠字",
+          "confidence": "史实",
+          "source": "《古今具足図》"
+        },
+        {
+          "w": "腹",
+          "cn": "腹",
+          "meaning": "腹卷冠字",
+          "confidence": "史实",
+          "source": "《武者物语》"
+        },
+        {
+          "w": "黑漆",
+          "cn": "黑漆",
+          "meaning": "黑漆涂",
+          "confidence": "通识·待核对",
+          "source": "甲胄图录"
+        },
+        {
+          "w": "赤韦",
+          "cn": "赤韦",
+          "meaning": "红韦威",
+          "confidence": "史实",
+          "source": "《平家物语》「赤韦威之大铠」"
+        },
+        {
+          "w": "萌黄",
+          "cn": "萌黄",
+          "meaning": "萌黄威",
+          "confidence": "通识·待核对",
+          "source": "《古今具足図》"
+        },
+        {
+          "w": "紫",
+          "cn": "紫",
+          "meaning": "紫威",
+          "confidence": "通识·待核对",
+          "source": "《尘添壸钞》"
+        },
+        {
+          "w": "绀",
+          "cn": "绀",
+          "meaning": "绀威",
+          "confidence": "通识·待核对",
+          "source": "《尘添壸钞》《古今具足図》"
+        },
+        {
+          "w": "茶",
+          "cn": "茶",
+          "meaning": "茶威",
+          "confidence": "通识·待核对",
+          "source": "《古今具足図》"
+        },
+        {
+          "w": "黄",
+          "cn": "黄",
+          "meaning": "黄威",
+          "confidence": "通识·待核对",
+          "source": "《尘添壸钞》"
+        },
+        {
+          "w": "褐",
+          "cn": "褐",
+          "meaning": "褐威",
+          "confidence": "通识·待核对",
+          "source": "《尘添壸钞》"
+        },
+        {
+          "w": "金箔",
+          "cn": "金箔",
+          "meaning": "金箔押",
+          "confidence": "通识·待核对",
+          "source": "名古屋城靴形具展示、甲胄图录"
+        },
+        {
+          "w": "金",
+          "cn": "金",
+          "meaning": "金箔押",
+          "confidence": "通识·待核对",
+          "source": "名古屋城靴形具展示"
+        },
+        {
+          "w": "赤铜",
+          "cn": "赤铜",
+          "meaning": "赤铜地",
+          "confidence": "通识·待核对",
+          "source": "正仓院「赤铜」条"
+        },
+        {
+          "w": "鹿",
+          "cn": "鹿",
+          "meaning": "鹿角立兜",
+          "confidence": "通识·待核对",
+          "source": "《兜图聚》"
+        },
+        {
+          "w": "牛",
+          "cn": "牛",
+          "meaning": "牛角兜",
+          "confidence": "通识·待核对",
+          "source": "《兜图聚》"
+        },
+        {
+          "w": "水",
+          "cn": "水",
+          "meaning": "水牛兜",
+          "confidence": "通识·待核对",
+          "source": "《兜图聚》"
+        },
+        {
+          "w": "红斑",
+          "cn": "红斑",
+          "meaning": "红斑杂",
+          "confidence": "推测",
+          "source": "据《古今具足図》配色归纳"
+        },
+        {
+          "w": "白",
+          "cn": "白",
+          "meaning": "白威",
+          "confidence": "通识·待核对",
+          "source": "《尘添壸钞》"
+        }
+      ]
+    },
+    "armorTail": {
+      "confidence": "通识·待核对",
+      "source": "《兜图聚》；《古今具足図》；《吾妻镜》、古坟出土甲；《尘添壸钞》；《尘添壸钞》、东京国立博物馆；《庆长见闻集》；《庆长见闻集》《甲胄图聚》；《武者物语》；《甲胄图聚》；《胴丸図聚》；《装束要抄》；《装束要抄》《吾妻镜》",
+      "entries": [
+        {
+          "w": "铠",
+          "cn": "铠",
+          "meaning": "大铠/铠",
+          "confidence": "史实",
+          "source": "《尘添壸钞》、东京国立博物馆"
+        },
+        {
+          "w": "胴",
+          "cn": "胴",
+          "meaning": "胴丸",
+          "confidence": "史实",
+          "source": "《胴丸図聚》"
+        },
+        {
+          "w": "具足",
+          "cn": "具足",
+          "meaning": "当世具足",
+          "confidence": "史实",
+          "source": "《古今具足図》"
+        },
+        {
+          "w": "兜",
+          "cn": "兜",
+          "meaning": "头盔",
+          "confidence": "史实",
+          "source": "《兜图聚》"
+        },
+        {
+          "w": "面颊",
+          "cn": "面颊",
+          "meaning": "面頬/面甲",
+          "confidence": "史实",
+          "source": "《甲胄图聚》"
+        },
+        {
+          "w": "阵羽织",
+          "cn": "阵羽织",
+          "meaning": "阵外衣",
+          "confidence": "史实",
+          "source": "《庆长见闻集》"
+        },
+        {
+          "w": "腹卷",
+          "cn": "腹卷",
+          "meaning": "腹当/腹卷",
+          "confidence": "史实",
+          "source": "《武者物语》"
+        },
+        {
+          "w": "袖",
+          "cn": "袖",
+          "meaning": "笼手/袖",
+          "confidence": "史实",
+          "source": "《甲胄图聚》"
+        },
+        {
+          "w": "草折",
+          "cn": "草折",
+          "meaning": "草摺（腰卷）",
+          "confidence": "史实",
+          "source": "《尘添壸钞》"
+        },
+        {
+          "w": "直垂",
+          "cn": "直垂",
+          "meaning": "武家常服",
+          "confidence": "史实",
+          "source": "《装束要抄》《吾妻镜》"
+        },
+        {
+          "w": "狩袴",
+          "cn": "狩袴",
+          "meaning": "袴",
+          "confidence": "史实",
+          "source": "《装束要抄》"
+        },
+        {
+          "w": "甲",
+          "cn": "甲",
+          "meaning": "甲（小甲/铁甲）",
+          "confidence": "史实",
+          "source": "《吾妻镜》、古坟出土甲"
+        },
+        {
+          "w": "吹贯",
+          "cn": "吹贯",
+          "meaning": "筒衣",
+          "confidence": "史实",
+          "source": "《装束要抄》"
+        },
+        {
+          "w": "佩",
+          "cn": "佩",
+          "meaning": "带/绪",
+          "confidence": "通识·待核对",
+          "source": "《装束要抄》"
+        },
+        {
+          "w": "笼手",
+          "cn": "笼手",
+          "meaning": "臂甲",
+          "confidence": "史实",
+          "source": "《甲胄图聚》"
+        },
+        {
+          "w": "阵笠",
+          "cn": "阵笠",
+          "meaning": "阵中笠",
+          "confidence": "史实",
+          "source": "《庆长见闻集》《甲胄图聚》"
+        },
+        {
+          "w": "钵金",
+          "cn": "钵金",
+          "meaning": "额当",
+          "confidence": "史实",
+          "source": "《甲胄图聚》"
+        },
+        {
+          "w": "頬当",
+          "cn": "頬当",
+          "meaning": "颊甲",
+          "confidence": "史实",
+          "source": "《甲胄图聚》"
+        },
+        {
+          "w": "佩楯",
+          "cn": "佩楯",
+          "meaning": "腿前甲",
+          "confidence": "史实",
+          "source": "《甲胄图聚》"
+        },
+        {
+          "w": "臑当",
+          "cn": "臑当",
+          "meaning": "胫甲",
+          "confidence": "史实",
+          "source": "《甲胄图聚》"
+        }
+      ]
+    },
+    "charmChar": {
+      "confidence": "通识·待核对",
+      "source": "《古事记》；《古事记》《日本书纪》；《古事记》《日本书纪》一書；《大日经》；《大日经》、东寺法具；《延喜式·神祗式》；《延喜式》；《延喜式》、寺社绘马札；《延喜式》诸司守；《悉昙字记》；《日本书纪》一書；东寺密教法具；《类聚符宣抄》；《苏婆呼童子经》、东寺护摩堂；《金刚顶经》、东寺法具；《阿字观》、台密文献；东寺两界曼荼罗；东寺密教法具；兴福寺宝物、《东大寺献物帐》；古坟出土勾玉、《古事记》；正仓院「铜铃」、东寺法具",
+      "entries": [
+        {
+          "w": "草薙",
+          "cn": "草薙",
+          "meaning": "草薙剑名冠字",
+          "confidence": "通识·待核对",
+          "source": "《古事记》《日本书纪》"
+        },
+        {
+          "w": "八咫",
+          "cn": "八咫",
+          "meaning": "八咫镜名冠字",
+          "confidence": "通识·待核对",
+          "source": "《古事记》《日本书纪》"
+        },
+        {
+          "w": "八坂",
+          "cn": "八坂",
+          "meaning": "八坂琼曲玉名冠字",
+          "confidence": "通识·待核对",
+          "source": "《古事记》《日本书纪》一書"
+        },
+        {
+          "w": "十拳",
+          "cn": "十拳",
+          "meaning": "十拳剑名冠字",
+          "confidence": "通识·待核对",
+          "source": "《古事记》"
+        },
+        {
+          "w": "三",
+          "cn": "三",
+          "meaning": "三种神器/三钴杵等以\"三\"冠字的法物用字",
+          "confidence": "通识·待核对",
+          "source": "《日本书纪》一書；东寺密教法具"
+        },
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "神宝/神灵冠字",
+          "confidence": "通识·待核对",
+          "source": "《延喜式·神祗式》"
+        },
+        {
+          "w": "灵",
+          "cn": "灵",
+          "meaning": "灵符冠字",
+          "confidence": "通识·待核对",
+          "source": "《类聚符宣抄》"
+        },
+        {
+          "w": "护摩",
+          "cn": "护摩",
+          "meaning": "护摩法/护摩具冠字",
+          "confidence": "史实",
+          "source": "《苏婆呼童子经》、东寺护摩堂"
+        },
+        {
+          "w": "宝",
+          "cn": "宝",
+          "meaning": "宝珠/法宝冠字",
+          "confidence": "史实",
+          "source": "《大日经》、东寺法具"
+        },
+        {
+          "w": "如",
+          "cn": "如",
+          "meaning": "如意冠字",
+          "confidence": "史实",
+          "source": "兴福寺宝物、《东大寺献物帐》"
+        },
+        {
+          "w": "金刚",
+          "cn": "金刚",
+          "meaning": "金刚界/金刚杵冠字",
+          "confidence": "史实",
+          "source": "《金刚顶经》、东寺法具"
+        },
+        {
+          "w": "胎",
+          "cn": "胎",
+          "meaning": "胎藏界冠字",
+          "confidence": "史实",
+          "source": "《大日经》"
+        },
+        {
+          "w": "曼荼罗",
+          "cn": "曼荼罗",
+          "meaning": "曼荼罗冠字",
+          "confidence": "史实",
+          "source": "东寺两界曼荼罗"
+        },
+        {
+          "w": "梵",
+          "cn": "梵",
+          "meaning": "梵字冠字",
+          "confidence": "史实",
+          "source": "《悉昙字记》"
+        },
+        {
+          "w": "阿",
+          "cn": "阿",
+          "meaning": "阿字（种子字）冠字",
+          "confidence": "史实",
+          "source": "《阿字观》、台密文献"
+        },
+        {
+          "w": "御",
+          "cn": "御",
+          "meaning": "御灵/御币冠字",
+          "confidence": "史实",
+          "source": "《延喜式》"
+        },
+        {
+          "w": "镇",
+          "cn": "镇",
+          "meaning": "镇宅/镇护冠字",
+          "confidence": "通识·待核对",
+          "source": "《类聚符宣抄》"
+        },
+        {
+          "w": "守",
+          "cn": "守",
+          "meaning": "守护/守札冠字",
+          "confidence": "史实",
+          "source": "《延喜式》诸司守"
+        },
+        {
+          "w": "札",
+          "cn": "札",
+          "meaning": "御札/护符札冠字",
+          "confidence": "史实",
+          "source": "《延喜式》、寺社绘马札"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "神铃/金刚铃冠字",
+          "confidence": "史实",
+          "source": "正仓院「铜铃」、东寺法具"
+        },
+        {
+          "w": "钩",
+          "cn": "钩",
+          "meaning": "勾玉冠字",
+          "confidence": "史实",
+          "source": "古坟出土勾玉、《古事记》"
+        },
+        {
+          "w": "曲",
+          "cn": "曲",
+          "meaning": "曲玉冠字",
+          "confidence": "史实",
+          "source": "《古事记》"
+        },
+        {
+          "w": "五",
+          "cn": "五",
+          "meaning": "五钴铃/五杵冠字",
+          "confidence": "史实",
+          "source": "东寺密教法具"
+        }
+      ]
+    },
+    "charmTail": {
+      "confidence": "通识·待核对",
+      "source": "《东大寺流记》；《东大寺献物帐》；《古事记》；《古事记》《日本书纪》；《大同仪式》；《大日经》、东寺印；《延喜式·六月晦大祓》；《延喜式·神祗式》；《延喜式·雅乐寮》；《延喜式》、正仓院；《延喜式》追傩式；《延喜式》追傩式、寺社正月神事；《类聚符宣抄》；东寺两界曼荼罗；东寺法具；东寺锡杖；兴福寺宝物；古坟遗物、《古事记》；寺社绘马札、《延喜式》；正仓院、东寺；正仓院「桧扇」、《延喜式·神祗式》；正仓院「银环」条",
+      "entries": [
+        {
+          "w": "镜",
+          "cn": "镜",
+          "meaning": "神镜",
+          "confidence": "史实",
+          "source": "《延喜式》、正仓院"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "神剑",
+          "confidence": "史实",
+          "source": "《古事记》《日本书纪》"
+        },
+        {
+          "w": "玉",
+          "cn": "玉",
+          "meaning": "宝玉",
+          "confidence": "史实",
+          "source": "《古事记》"
+        },
+        {
+          "w": "曲玉",
+          "cn": "曲玉",
+          "meaning": "勾玉",
+          "confidence": "史实",
+          "source": "古坟遗物、《古事记》"
+        },
+        {
+          "w": "币",
+          "cn": "币",
+          "meaning": "币帛",
+          "confidence": "史实",
+          "source": "《延喜式·神祗式》"
+        },
+        {
+          "w": "御币",
+          "cn": "御币",
+          "meaning": "麻/纸垂",
+          "confidence": "史实",
+          "source": "《大同仪式》"
+        },
+        {
+          "w": "符",
+          "cn": "符",
+          "meaning": "护符",
+          "confidence": "史实",
+          "source": "《类聚符宣抄》"
+        },
+        {
+          "w": "札",
+          "cn": "札",
+          "meaning": "御札",
+          "confidence": "史实",
+          "source": "寺社绘马札、《延喜式》"
+        },
+        {
+          "w": "念珠",
+          "cn": "念珠",
+          "meaning": "佛珠",
+          "confidence": "史实",
+          "source": "《东大寺流记》"
+        },
+        {
+          "w": "锡杖",
+          "cn": "锡杖",
+          "meaning": "比丘杖",
+          "confidence": "史实",
+          "source": "东寺锡杖"
+        },
+        {
+          "w": "杵",
+          "cn": "杵",
+          "meaning": "金刚杵",
+          "confidence": "史实",
+          "source": "东寺法具"
+        },
+        {
+          "w": "宝珠",
+          "cn": "宝珠",
+          "meaning": "如意宝珠",
+          "confidence": "史实",
+          "source": "兴福寺宝物"
+        },
+        {
+          "w": "如意",
+          "cn": "如意",
+          "meaning": "如意具",
+          "confidence": "史实",
+          "source": "《东大寺献物帐》"
+        },
+        {
+          "w": "铃",
+          "cn": "铃",
+          "meaning": "神铃",
+          "confidence": "史实",
+          "source": "正仓院、东寺"
+        },
+        {
+          "w": "笛",
+          "cn": "笛",
+          "meaning": "神乐笛/龙笛",
+          "confidence": "史实",
+          "source": "《延喜式·雅乐寮》"
+        },
+        {
+          "w": "印",
+          "cn": "印",
+          "meaning": "法印/手印",
+          "confidence": "史实",
+          "source": "《大日经》、东寺印"
+        },
+        {
+          "w": "曼荼罗",
+          "cn": "曼荼罗",
+          "meaning": "两界曼荼罗",
+          "confidence": "史实",
+          "source": "东寺两界曼荼罗"
+        },
+        {
+          "w": "环",
+          "cn": "环",
+          "meaning": "玉环/轮",
+          "confidence": "通识·待核对",
+          "source": "正仓院「银环」条"
+        },
+        {
+          "w": "扇",
+          "cn": "扇",
+          "meaning": "神乐扇/桧扇",
+          "confidence": "史实",
+          "source": "正仓院「桧扇」、《延喜式·神祗式》"
+        },
+        {
+          "w": "破魔矢",
+          "cn": "破魔矢",
+          "meaning": "射凶矢",
+          "confidence": "史实",
+          "source": "《延喜式》追傩式、寺社正月神事"
+        },
+        {
+          "w": "祓词",
+          "cn": "祓词",
+          "meaning": "大祓词",
+          "confidence": "史实",
+          "source": "《延喜式·六月晦大祓》"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "破魔弓",
+          "confidence": "史实",
+          "source": "《延喜式》追傩式"
+        }
+      ]
+    },
+    "skillChar": {
+      "confidence": "通识·待核对",
+      "source": "《不动明王私记》、高野山宝性院；《卜传剑法》、鹿岛神宫；《孔雀经》、西院四时御修法记录；《平山三郎氏所藏小次郎相关文书》；《延喜式·祝词》；《延喜式·神祗式》；《延喜式》；《本朝佛法相承血脉谱》、役小角传；《本朝武艺小传》、伊东一刀斋相关系图；《柳生流出家》、《关八州古战录》；《武术源流系图》；《爱染明王供养法》、紫野修学院；《真言宗诸部》、空海《即身成佛义》；《簠簋内传》、安倍晴明系图；《苏婆呼童子经》、东寺护摩堂；《药师经》、东大寺修二月堂修二会；《陀罗尼集经》；《须真太子经》、东寺御修法记录；伊藤一刀斋相关史料、《剑道要录》；日本古武道振兴会；日本古武道振兴会《宝藏院流高田派》条；日本古武道振兴会《流派绍介》、上泉信纲相关史料；萨摩藩正史资料、日本古武道振兴会；萨摩藩资料；阴阳道宗家天社宫条目、《安倍晴明传》系谱；鹿岛神宫社传、《冢原卜传觉书》",
+      "entries": [
+        {
+          "w": "新阴",
+          "cn": "新阴",
+          "meaning": "新阴流冠字",
+          "confidence": "史实",
+          "source": "日本古武道振兴会《流派绍介》、上泉信纲相关史料"
+        },
+        {
+          "w": "一刀",
+          "cn": "一刀",
+          "meaning": "一刀流冠字",
+          "confidence": "史实",
+          "source": "伊藤一刀斋相关史料、《剑道要录》"
+        },
+        {
+          "w": "示现",
+          "cn": "示现",
+          "meaning": "示现流冠字",
+          "confidence": "史实",
+          "source": "萨摩藩正史资料、日本古武道振兴会"
+        },
+        {
+          "w": "宝藏院",
+          "cn": "宝藏院",
+          "meaning": "宝藏院流枪术冠字",
+          "confidence": "史实",
+          "source": "日本古武道振兴会《宝藏院流高田派》条"
+        },
+        {
+          "w": "柳生",
+          "cn": "柳生",
+          "meaning": "柳生新阴流冠字",
+          "confidence": "史实",
+          "source": "《柳生流出家》、《关八州古战录》"
+        },
+        {
+          "w": "钟卷",
+          "cn": "钟卷",
+          "meaning": "钟卷流冠字",
+          "confidence": "史实",
+          "source": "《本朝武艺小传》、伊东一刀斋相关系图"
+        },
+        {
+          "w": "富田",
+          "cn": "富田",
+          "meaning": "富田流冠字",
+          "confidence": "史实",
+          "source": "《武术源流系图》"
+        },
+        {
+          "w": "岩流",
+          "cn": "岩流",
+          "meaning": "岩流（佐佐木小次郎）冠字",
+          "confidence": "史实",
+          "source": "《平山三郎氏所藏小次郎相关文书》"
+        },
+        {
+          "w": "鹿岛",
+          "cn": "鹿岛",
+          "meaning": "鹿岛新当流冠字",
+          "confidence": "史实",
+          "source": "鹿岛神宫社传、《冢原卜传觉书》"
+        },
+        {
+          "w": "阴",
+          "cn": "阴",
+          "meaning": "阴流（爱洲移香斋）冠字",
+          "confidence": "史实",
+          "source": "日本古武道振兴会"
+        },
+        {
+          "w": "显",
+          "cn": "显",
+          "meaning": "显流冠字",
+          "confidence": "史实",
+          "source": "萨摩藩资料"
+        },
+        {
+          "w": "直心",
+          "cn": "直心",
+          "meaning": "直心影流冠字",
+          "confidence": "史实",
+          "source": "日本古武道振兴会"
+        },
+        {
+          "w": "心形",
+          "cn": "心形",
+          "meaning": "心形刀流冠字",
+          "confidence": "史实",
+          "source": "日本古武道振兴会"
+        },
+        {
+          "w": "筱",
+          "cn": "筱",
+          "meaning": "筱流冠字",
+          "confidence": "史实",
+          "source": "日本古武道振兴会"
+        },
+        {
+          "w": "卜传",
+          "cn": "卜传",
+          "meaning": "冢原卜传剑术冠字",
+          "confidence": "史实",
+          "source": "《卜传剑法》、鹿岛神宫"
+        },
+        {
+          "w": "流",
+          "cn": "流",
+          "meaning": "流仪冠字（详见 orgTail/skillTail）",
+          "confidence": "史实",
+          "source": "日本古武道振兴会"
+        },
+        {
+          "w": "泰山",
+          "cn": "泰山",
+          "meaning": "泰山府君祭冠字",
+          "confidence": "史实",
+          "source": "阴阳道宗家天社宫条目、《安倍晴明传》系谱"
+        },
+        {
+          "w": "十二",
+          "cn": "十二",
+          "meaning": "十二神将（干支本命星）冠字",
+          "confidence": "史实",
+          "source": "《簠簋内传》、安倍晴明系图"
+        },
+        {
+          "w": "四",
+          "cn": "四",
+          "meaning": "四天王修法冠字",
+          "confidence": "史实",
+          "source": "《须真太子经》、东寺御修法记录"
+        },
+        {
+          "w": "不动",
+          "cn": "不动",
+          "meaning": "不动明王修法冠字",
+          "confidence": "史实",
+          "source": "《不动明王私记》、高野山宝性院"
+        },
+        {
+          "w": "药师",
+          "cn": "药师",
+          "meaning": "药师如来修法冠字",
+          "confidence": "史实",
+          "source": "《药师经》、东大寺修二月堂修二会"
+        },
+        {
+          "w": "爱染",
+          "cn": "爱染",
+          "meaning": "爱染明王修法冠字",
+          "confidence": "史实",
+          "source": "《爱染明王供养法》、紫野修学院"
+        },
+        {
+          "w": "孔雀",
+          "cn": "孔雀",
+          "meaning": "孔雀经修法冠字",
+          "confidence": "史实",
+          "source": "《孔雀经》、西院四时御修法记录"
+        },
+        {
+          "w": "真言",
+          "cn": "真言",
+          "meaning": "真言宗/真言咒冠字",
+          "confidence": "史实",
+          "source": "《真言宗诸部》、空海《即身成佛义》"
+        },
+        {
+          "w": "陀罗尼",
+          "cn": "陀罗尼",
+          "meaning": "陀罗尼咒冠字",
+          "confidence": "史实",
+          "source": "《陀罗尼集经》"
+        },
+        {
+          "w": "祝",
+          "cn": "祝",
+          "meaning": "祝词冠字",
+          "confidence": "史实",
+          "source": "《延喜式·祝词》"
+        },
+        {
+          "w": "寿",
+          "cn": "寿",
+          "meaning": "寿词冠字",
+          "confidence": "通识·待核对",
+          "source": "《延喜式》"
+        },
+        {
+          "w": "巫",
+          "cn": "巫",
+          "meaning": "巫舞/巫儿冠字",
+          "confidence": "史实",
+          "source": "《延喜式·神祗式》"
+        },
+        {
+          "w": "护摩",
+          "cn": "护摩",
+          "meaning": "护摩法冠字",
+          "confidence": "史实",
+          "source": "《苏婆呼童子经》、东寺护摩堂"
+        },
+        {
+          "w": "山伏",
+          "cn": "山伏",
+          "meaning": "山伏行/修验道冠字",
+          "confidence": "史实",
+          "source": "《本朝佛法相承血脉谱》、役小角传"
+        }
+      ]
+    },
+    "skillTail": {
+      "confidence": "通识·待核对",
+      "source": "《兵法秘传书》、小笠原流；《兵法邪正清谈》；《吾妻镜》、小笠原家传；《吾妻镜》「相扑」条、《古事记》野见宿祢传；《咒颂集》；《大日经》《苏婆呼童子经》；《延喜式·祝词》；《延喜式》；《教训抄》；《教训抄》《延喜式·雅乐寮》；《武道芸谈》；《狂言本》、和泉流/大藏流系谱；《真言宗诸部》；《立花图》、池坊专庆；《簠簋内传》《安倍晴明略传》；《茶人系图》；《茶经》日本传、村田珠光—武野绍鸥—千利休系谱；《陀罗尼集经》；宝藏院流资料；日本古武道振兴会；日本古武道振兴会《流派绍介》；观阿弥/世阿弥《风姿花传》；阴阳道宗家天社宫、《类聚国史》",
+      "entries": [
+        {
+          "w": "流",
+          "cn": "流",
+          "meaning": "剑术/枪术流派通名",
+          "confidence": "史实",
+          "source": "日本古武道振兴会《流派绍介》"
+        },
+        {
+          "w": "派",
+          "cn": "派",
+          "meaning": "流派分派通名",
+          "confidence": "史实",
+          "source": "日本古武道振兴会"
+        },
+        {
+          "w": "术",
+          "cn": "术",
+          "meaning": "武术通名（剑术/枪术/马术）",
+          "confidence": "史实",
+          "source": "《武道芸谈》"
+        },
+        {
+          "w": "法",
+          "cn": "法",
+          "meaning": "修法/咒法通名",
+          "confidence": "史实",
+          "source": "《大日经》《苏婆呼童子经》"
+        },
+        {
+          "w": "式",
+          "cn": "式",
+          "meaning": "式神/式法通名",
+          "confidence": "史实",
+          "source": "《簠簋内传》《安倍晴明略传》"
+        },
+        {
+          "w": "祭",
+          "cn": "祭",
+          "meaning": "祭祀通名（泰山府君祭）",
+          "confidence": "史实",
+          "source": "阴阳道宗家天社宫、《类聚国史》"
+        },
+        {
+          "w": "祷",
+          "cn": "祷",
+          "meaning": "祈祷通名",
+          "confidence": "通识·待核对",
+          "source": "《延喜式》"
+        },
+        {
+          "w": "咒",
+          "cn": "咒",
+          "meaning": "咒术通名",
+          "confidence": "通识·待核对",
+          "source": "《咒颂集》"
+        },
+        {
+          "w": "真言",
+          "cn": "真言",
+          "meaning": "咒诵通名",
+          "confidence": "史实",
+          "source": "《真言宗诸部》"
+        },
+        {
+          "w": "陀罗尼",
+          "cn": "陀罗尼",
+          "meaning": "陀罗尼通名",
+          "confidence": "史实",
+          "source": "《陀罗尼集经》"
+        },
+        {
+          "w": "祝词",
+          "cn": "祝词",
+          "meaning": "神道祭词通名",
+          "confidence": "史实",
+          "source": "《延喜式·祝词》"
+        },
+        {
+          "w": "剑",
+          "cn": "剑",
+          "meaning": "剑术通名",
+          "confidence": "史实",
+          "source": "《兵法邪正清谈》"
+        },
+        {
+          "w": "枪",
+          "cn": "枪",
+          "meaning": "枪术通名",
+          "confidence": "史实",
+          "source": "宝藏院流资料"
+        },
+        {
+          "w": "弓",
+          "cn": "弓",
+          "meaning": "弓术通名",
+          "confidence": "史实",
+          "source": "《兵法秘传书》、小笠原流"
+        },
+        {
+          "w": "马术",
+          "cn": "马术",
+          "meaning": "骑马术通名",
+          "confidence": "史实",
+          "source": "《吾妻镜》、小笠原家传"
+        },
+        {
+          "w": "相扑",
+          "cn": "相扑",
+          "meaning": "武艺/相扑",
+          "confidence": "史实",
+          "source": "《吾妻镜》「相扑」条、《古事记》野见宿祢传"
+        },
+        {
+          "w": "茶道",
+          "cn": "茶道",
+          "meaning": "茶之汤通名",
+          "confidence": "通识·待核对",
+          "source": "《茶经》日本传、村田珠光—武野绍鸥—千利休系谱"
+        },
+        {
+          "w": "花道",
+          "cn": "花道",
+          "meaning": "花之汤/立花通名",
+          "confidence": "史实",
+          "source": "《立花图》、池坊专庆"
+        },
+        {
+          "w": "能",
+          "cn": "能",
+          "meaning": "能乐通名",
+          "confidence": "史实",
+          "source": "观阿弥/世阿弥《风姿花传》"
+        },
+        {
+          "w": "狂言",
+          "cn": "狂言",
+          "meaning": "狂言通名",
+          "confidence": "史实",
+          "source": "《狂言本》、和泉流/大藏流系谱"
+        },
+        {
+          "w": "舞",
+          "cn": "舞",
+          "meaning": "舞乐通名",
+          "confidence": "史实",
+          "source": "《教训抄》《延喜式·雅乐寮》"
+        },
+        {
+          "w": "乐",
+          "cn": "乐",
+          "meaning": "雅乐通名",
+          "confidence": "史实",
+          "source": "《教训抄》"
+        },
+        {
+          "w": "宗",
+          "cn": "宗",
+          "meaning": "茶道宗家通名",
+          "confidence": "史实",
+          "source": "《茶人系图》"
+        }
+      ]
+    },
+    "monsterStem": {
+      "confidence": "通识·待核对",
+      "source": "《今昔物语集》、《宇治拾遗物语》；《今昔物语集》《画图百鬼夜行》；《今昔物语集》「罗生门」、《源平盛衰记》；《今昔物语集》怪异条；《保元物语》系玉藻前传说；《古事记》《日本书纪》「八岐大蛇」；《古事记》《日本书纪》「土蜘蛛」；《和汉三才图会》；《和汉三才图会》、鸟山石燕；《宇治拾遗物语》、《宿直草》；《平家物语》「鵺」条、《源平盛衰记》；《御伽草子》「酒吞童子」、《大江山绘词》；《御伽草子》「酒吞童子」（茨木童子初出）；《日本书纪》、《正式名》玉藻前传；《狸系图》、鸟山石燕《图画百鬼夜行》；《神明记住》《御伽草子》「玉藻前」；《远野物语》；《远野物语》、《今昔物语集》；《鞍马功德僧正相承记》；《饿鬼草纸》、《今昔物语集》；据「百器徒然袋」类归纳；据「青行灯」类归纳；据寺社经卷怪类归纳；鸟山石燕《今昔画图续百鬼》；鸟山石燕《今昔画图续百鬼》「雪女」；鸟山石燕《今昔百鬼拾遗》；鸟山石燕《今昔百鬼拾遗》「滑瓢」；鸟山石燕《今昔百鬼拾遗》「青行灯」；鸟山石燕《画图百鬼夜行·阳》「河童」；鸟山石燕《画图百鬼夜行·阳》「火车」；鸟山石燕《画图百鬼夜行·阳》「猫又」；鸟山石燕《画图百鬼夜行·阴》「木魅」",
+      "entries": [
+        {
+          "w": "大",
+          "cn": "大",
+          "meaning": "大天狗/大入道冠字",
+          "confidence": "通识·待核对",
+          "source": "《今昔物语集》《画图百鬼夜行》"
+        },
+        {
+          "w": "小",
+          "cn": "小",
+          "meaning": "小天狗冠字",
+          "confidence": "通识·待核对",
+          "source": "《鞍马功德僧正相承记》"
+        },
+        {
+          "w": "木",
+          "cn": "木",
+          "meaning": "木魅冠字",
+          "confidence": "史实",
+          "source": "鸟山石燕《画图百鬼夜行·阴》「木魅」"
+        },
+        {
+          "w": "山",
+          "cn": "山",
+          "meaning": "山姥/山彦冠字",
+          "confidence": "史实",
+          "source": "《远野物语》、《今昔物语集》"
+        },
+        {
+          "w": "川",
+          "cn": "川",
+          "meaning": "川姬/河童冠字",
+          "confidence": "史实",
+          "source": "鸟山石燕《画图百鬼夜行·阳》「河童」"
+        },
+        {
+          "w": "水",
+          "cn": "水",
+          "meaning": "水妖冠字",
+          "confidence": "通识·待核对",
+          "source": "《今昔物语集》怪异条"
+        },
+        {
+          "w": "雪",
+          "cn": "雪",
+          "meaning": "雪女冠字",
+          "confidence": "史实",
+          "source": "鸟山石燕《今昔画图续百鬼》「雪女」"
+        },
+        {
+          "w": "狐",
+          "cn": "狐",
+          "meaning": "狐/金毛白面冠字",
+          "confidence": "史实",
+          "source": "《日本书纪》、《正式名》玉藻前传"
+        },
+        {
+          "w": "尾",
+          "cn": "尾",
+          "meaning": "九尾冠字",
+          "confidence": "史实",
+          "source": "《保元物语》系玉藻前传说"
+        },
+        {
+          "w": "玉藻",
+          "cn": "玉藻",
+          "meaning": "玉藻前冠字",
+          "confidence": "通识·待核对",
+          "source": "《神明记住》《御伽草子》「玉藻前」"
+        },
+        {
+          "w": "酒",
+          "cn": "酒",
+          "meaning": "酒吞童子冠字",
+          "confidence": "通识·待核对",
+          "source": "《御伽草子》「酒吞童子」、《大江山绘词》"
+        },
+        {
+          "w": "茨木",
+          "cn": "茨木",
+          "meaning": "茨木童子冠字",
+          "confidence": "通识·待核对",
+          "source": "《御伽草子》「酒吞童子」（茨木童子初出）"
+        },
+        {
+          "w": "罗",
+          "cn": "罗",
+          "meaning": "罗生门之鬼冠字",
+          "confidence": "史实",
+          "source": "《今昔物语集》「罗生门」、《源平盛衰记》"
+        },
+        {
+          "w": "土",
+          "cn": "土",
+          "meaning": "土蜘蛛冠字",
+          "confidence": "通识·待核对",
+          "source": "《古事记》《日本书纪》「土蜘蛛」"
+        },
+        {
+          "w": "八岐",
+          "cn": "八岐",
+          "meaning": "八岐大蛇冠字",
+          "confidence": "通识·待核对",
+          "source": "《古事记》《日本书纪》「八岐大蛇」"
+        },
+        {
+          "w": "滑",
+          "cn": "滑",
+          "meaning": "滑瓢冠字",
+          "confidence": "史实",
+          "source": "鸟山石燕《今昔百鬼拾遗》「滑瓢」"
+        },
+        {
+          "w": "辘轳",
+          "cn": "辘轳",
+          "meaning": "辘轳首冠字",
+          "confidence": "史实",
+          "source": "鸟山石燕《今昔画图续百鬼》"
+        },
+        {
+          "w": "飞",
+          "cn": "飞",
+          "meaning": "飞头冠字",
+          "confidence": "通识·待核对",
+          "source": "《和汉三才图会》"
+        },
+        {
+          "w": "饿",
+          "cn": "饿",
+          "meaning": "饿鬼冠字",
+          "confidence": "通识·待核对",
+          "source": "《饿鬼草纸》、《今昔物语集》"
+        },
+        {
+          "w": "婆",
+          "cn": "婆",
+          "meaning": "山姥冠字",
+          "confidence": "史实",
+          "source": "《宇治拾遗物语》、《宿直草》"
+        },
+        {
+          "w": "火车",
+          "cn": "火车",
+          "meaning": "火车（夺尸火轮怪）冠字",
+          "confidence": "史实",
+          "source": "鸟山石燕《画图百鬼夜行·阳》「火车」"
+        },
+        {
+          "w": "青行",
+          "cn": "青行",
+          "meaning": "青行灯冠字",
+          "confidence": "史实",
+          "source": "鸟山石燕《今昔百鬼拾遗》「青行灯」"
+        },
+        {
+          "w": "姑获",
+          "cn": "姑获",
+          "meaning": "姑获鸟冠字",
+          "confidence": "通识·待核对",
+          "source": "《和汉三才图会》、鸟山石燕"
+        },
+        {
+          "w": "鼬",
+          "cn": "鼬",
+          "meaning": "鼬冠字",
+          "confidence": "史实",
+          "source": "鸟山石燕《今昔画图续百鬼》"
+        },
+        {
+          "w": "狸",
+          "cn": "狸",
+          "meaning": "狸冠字",
+          "confidence": "史实",
+          "source": "《狸系图》、鸟山石燕《图画百鬼夜行》"
+        },
+        {
+          "w": "貉",
+          "cn": "貉",
+          "meaning": "貉冠字",
+          "confidence": "史实",
+          "source": "《远野物语》"
+        },
+        {
+          "w": "猫又",
+          "cn": "猫又",
+          "meaning": "猫又冠字",
+          "confidence": "史实",
+          "source": "鸟山石燕《画图百鬼夜行·阳》「猫又」"
+        },
+        {
+          "w": "鵺",
+          "cn": "鵺",
+          "meaning": "鵺冠字",
+          "confidence": "史实",
+          "source": "《平家物语》「鵺」条、《源平盛衰记》"
+        },
+        {
+          "w": "濡",
+          "cn": "濡",
+          "meaning": "濡女冠字",
+          "confidence": "史实",
+          "source": "鸟山石燕《今昔画图续百鬼》"
+        },
+        {
+          "w": "矶",
+          "cn": "矶",
+          "meaning": "矶女/矶姬冠字",
+          "confidence": "史实",
+          "source": "鸟山石燕《今昔百鬼拾遗》"
+        },
+        {
+          "w": "加牟",
+          "cn": "加牟",
+          "meaning": "加牟迦罗（乳食鬼）冠字",
+          "confidence": "史实",
+          "source": "《今昔物语集》、《宇治拾遗物语》"
+        },
+        {
+          "w": "瘧",
+          "cn": "瘧",
+          "meaning": "瘧鬼冠字",
+          "confidence": "通识·待核对",
+          "source": "《和汉三才图会》"
+        },
+        {
+          "w": "烛",
+          "cn": "烛",
+          "meaning": "灯火怪冠字",
+          "confidence": "推测",
+          "source": "据「青行灯」类归纳"
+        },
+        {
+          "w": "匣",
+          "cn": "匣",
+          "meaning": "匣物冠字",
+          "confidence": "推测",
+          "source": "据「百器徒然袋」类归纳"
+        },
+        {
+          "w": "锈",
+          "cn": "锈",
+          "meaning": "锈物冠字",
+          "confidence": "推测",
+          "source": "据「百器徒然袋」类归纳"
+        },
+        {
+          "w": "经",
+          "cn": "经",
+          "meaning": "经枕/经冠字",
+          "confidence": "推测",
+          "source": "据寺社经卷怪类归纳"
+        }
+      ]
+    },
+    "monsterTail": {
+      "confidence": "通识·待核对",
+      "source": "《今昔物语集》；《今昔物语集》、《御伽草子》；《今昔物语集》、鸟山石燕；《今昔物语集》、鸟山石燕《画图百鬼夜行·阴》；《今昔物语集》「主」；《古事记》《日本书纪》；《古事记》《日本书纪》、《今昔物语集》；《古事记》「八岐大蛇」「ミヅチ」；《古事记》「土蜘蛛」、鸟山石燕「女郎蜘蛛」；《宿直草》《耳嚢》；《延喜式》贬异神；《御伽草子》酒吞童子「鬼王」；《日本书纪》、《御伽草子》「玉藻前」；《日本书纪》、雨龙相关；《源氏物语》「御灵」、《今昔物语集》；《源氏物语》「物の怪」条；妖怪绘卷类；柳田国男《远野物语》；江户绘卷（略晚，仅作风名通名参考）；鸟山石燕；鸟山石燕《今昔画图续百鬼》；鸟山石燕《今昔画图续百鬼》「胧车」；鸟山石燕《今昔百鬼拾遗》；鸟山石燕《画图百鬼夜行·阳》；鸟山石燕《画图百鬼夜行》「おとろし」类；鸟山石燕《画图百鬼夜行》「鬼法师」类",
+      "entries": [
+        {
+          "w": "天狗",
+          "cn": "天狗",
+          "meaning": "山天狗",
+          "confidence": "史实",
+          "source": "《今昔物语集》、鸟山石燕《画图百鬼夜行·阴》"
+        },
+        {
+          "w": "河童",
+          "cn": "河童",
+          "meaning": "水妖",
+          "confidence": "史实",
+          "source": "鸟山石燕《画图百鬼夜行·阳》"
+        },
+        {
+          "w": "鬼",
+          "cn": "鬼",
+          "meaning": "鬼（oni）",
+          "confidence": "史实",
+          "source": "《古事记》《日本书纪》、《今昔物语集》"
+        },
+        {
+          "w": "狐",
+          "cn": "狐",
+          "meaning": "狐妖",
+          "confidence": "史实",
+          "source": "《日本书纪》、《御伽草子》「玉藻前」"
+        },
+        {
+          "w": "女",
+          "cn": "女",
+          "meaning": "雪女/濡女/矶女",
+          "confidence": "史实",
+          "source": "鸟山石燕《今昔画图续百鬼》"
+        },
+        {
+          "w": "童",
+          "cn": "童",
+          "meaning": "童子/小童",
+          "confidence": "史实",
+          "source": "《今昔物语集》、《御伽草子》"
+        },
+        {
+          "w": "子",
+          "cn": "子",
+          "meaning": "座敷童子/小僧",
+          "confidence": "通识·待核对",
+          "source": "柳田国男《远野物语》"
+        },
+        {
+          "w": "坊",
+          "cn": "坊",
+          "meaning": "僧形妖怪",
+          "confidence": "史实",
+          "source": "鸟山石燕《画图百鬼夜行》「おとろし」类"
+        },
+        {
+          "w": "入道",
+          "cn": "入道",
+          "meaning": "大入道/僧形巨怪",
+          "confidence": "史实",
+          "source": "《宿直草》《耳嚢》"
+        },
+        {
+          "w": "姬",
+          "cn": "姬",
+          "meaning": "姬形妖怪",
+          "confidence": "通识·待核对",
+          "source": "妖怪绘卷类"
+        },
+        {
+          "w": "者",
+          "cn": "者",
+          "meaning": "物の怪/者",
+          "confidence": "通识·待核对",
+          "source": "《源氏物语》「物の怪」条"
+        },
+        {
+          "w": "妖",
+          "cn": "妖",
+          "meaning": "妖泛称",
+          "confidence": "通识·待核对",
+          "source": "《今昔物语集》"
+        },
+        {
+          "w": "怪",
+          "cn": "怪",
+          "meaning": "怪泛称",
+          "confidence": "通识·待核对",
+          "source": "《今昔物语集》"
+        },
+        {
+          "w": "灵",
+          "cn": "灵",
+          "meaning": "灵/死灵",
+          "confidence": "通识·待核对",
+          "source": "《源氏物语》「御灵」、《今昔物语集》"
+        },
+        {
+          "w": "神",
+          "cn": "神",
+          "meaning": "僭神/附体神",
+          "confidence": "通识·待核对",
+          "source": "《延喜式》贬异神"
+        },
+        {
+          "w": "王",
+          "cn": "王",
+          "meaning": "鬼王冠字",
+          "confidence": "通识·待核对",
+          "source": "《御伽草子》酒吞童子「鬼王」"
+        },
+        {
+          "w": "主",
+          "cn": "主",
+          "meaning": "物主/野守主",
+          "confidence": "史实",
+          "source": "《今昔物语集》「主」"
+        },
+        {
+          "w": "法师",
+          "cn": "法师",
+          "meaning": "僧形妖怪",
+          "confidence": "史实",
+          "source": "鸟山石燕《画图百鬼夜行》「鬼法师」类"
+        },
+        {
+          "w": "车",
+          "cn": "车",
+          "meaning": "火车/胧车",
+          "confidence": "史实",
+          "source": "鸟山石燕《今昔画图续百鬼》「胧车」"
+        },
+        {
+          "w": "行灯",
+          "cn": "行灯",
+          "meaning": "青行灯",
+          "confidence": "史实",
+          "source": "鸟山石燕《今昔百鬼拾遗》"
+        },
+        {
+          "w": "鲶",
+          "cn": "鲶",
+          "meaning": "大鲶（地震鲶）",
+          "confidence": "通识·待核对",
+          "source": "江户绘卷（略晚，仅作风名通名参考）"
+        },
+        {
+          "w": "蛟",
+          "cn": "蛟",
+          "meaning": "蛇/水蛟（ミヅチ）",
+          "confidence": "通识·待核对",
+          "source": "《古事记》「八岐大蛇」「ミヅチ」"
+        },
+        {
+          "w": "龙",
+          "cn": "龙",
+          "meaning": "龙泛称",
+          "confidence": "通识·待核对",
+          "source": "《日本书纪》、雨龙相关"
+        },
+        {
+          "w": "大蛇",
+          "cn": "大蛇",
+          "meaning": "八岐大蛇类",
+          "confidence": "通识·待核对",
+          "source": "《古事记》《日本书纪》"
+        },
+        {
+          "w": "蜘蛛",
+          "cn": "蜘蛛",
+          "meaning": "土蜘蛛/女郎蜘蛛",
+          "confidence": "史实",
+          "source": "《古事记》「土蜘蛛」、鸟山石燕「女郎蜘蛛」"
+        },
+        {
+          "w": "鸟",
+          "cn": "鸟",
+          "meaning": "妖鸟泛称",
+          "confidence": "通识·待核对",
+          "source": "《今昔物语集》"
+        },
+        {
+          "w": "鸦",
+          "cn": "鸦",
+          "meaning": "妖鸦冠字",
+          "confidence": "史实",
+          "source": "《今昔物语集》、鸟山石燕"
+        },
+        {
+          "w": "鼬",
+          "cn": "鼬",
+          "meaning": "鼬妖",
+          "confidence": "史实",
+          "source": "鸟山石燕"
+        }
+      ]
+    }
+  },
+  "historical": [
+    {
+      "name": "藤原道长",
+      "original": "藤原の道長",
+      "category": "person",
+      "era": "平安时代",
+      "meaning": "藤原氏（氏）+ 朝臣姓 + 名道長（道\"michi\"+長\"naga\"，和语\"道长\"）；\"の\"为中古日语属格助词",
+      "source": "https://japanesenames.org/japanese-last-names/",
+      "confidence": "史实"
+    },
+    {
+      "name": "源赖朝",
+      "original": "源頼朝",
+      "category": "person",
+      "era": "镰仓幕府",
+      "meaning": "源氏（賜姓源，嵯峨天皇庶后裔）+ 名頼朝（yori+to-mo，和语武家名）；官位征夷大将军，法名真实",
+      "source": "https://handwiki.org/wiki/Social:Sh%C5%8Dgun",
+      "confidence": "史实"
+    },
+    {
+      "name": "织田信长",
+      "original": "織田信長",
+      "category": "person",
+      "era": "战国安土桃山",
+      "meaning": "苗字織田（地名）+ 信長（nobu+naga，武家通字\"信\"+\"長\"）；非古代氏姓制，为战国武家苗字",
+      "source": "https://allabout-japan.com/en/article/5783/",
+      "confidence": "史实"
+    },
+    {
+      "name": "德川家康",
+      "original": "徳川家康",
+      "category": "person",
+      "era": "江户幕府",
+      "meaning": "苗字德川（自改，冒称源氏后裔）+ 家康（ie+yasu，武家名）；1603年拜征夷大将军",
+      "source": "https://encycloreader.org/r/wikipedia.php?q=Shogun",
+      "confidence": "史实"
+    },
+    {
+      "name": "伊邪那岐",
+      "original": "isanagi",
+      "category": "person",
+      "era": "神话/记纪",
+      "meaning": "神话男神，上古日语词源不确定；《古事记》记为創世神，与伊邪那美（Izanami）成对",
+      "source": "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2026/09/14-Division-of-Realms-among-the-Three-Noble-Children.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "神武天皇",
+      "original": "神武天皇",
+      "category": "person",
+      "era": "后世追尊（传说第1代）",
+      "meaning": "汉风谥号\"神武\"，非和名；传说中初代天皇，名\"カムヤマトイヒレビコ\"（和语长名）；汉风谥号为7-8世纪东亚化后追尊",
+      "source": "https://www.kunaicho.go.jp/ryobo/",
+      "confidence": "史实"
+    },
+    {
+      "name": "后醍醐天皇",
+      "original": "後醍醐天皇",
+      "category": "person",
+      "era": "南北朝时代",
+      "meaning": "追号：go-\"后/第二代\" + 醍醐（村名/宫殿名）；醍醐天皇为9世纪平安天皇，后醍醐自比之，亲自选定追号",
+      "source": "https://a.osmarks.net/content/wikipedia_en_all_maxi_2020-08/A/Emperor_Go-Daigo",
+      "confidence": "史实"
+    },
+    {
+      "name": "紫式部",
+      "original": "紫式部",
+      "category": "person",
+      "era": "平安时代",
+      "meaning": "女房名：\"紫\"源自《源氏物语》紫之上，\"式部\"为其父官职式部丞；非本名，本名不详",
+      "source": "https://unseenjapan.com/etymology-of-japan/",
+      "confidence": "史实"
+    },
+    {
+      "name": "清少纳言",
+      "original": "清少納言",
+      "category": "person",
+      "era": "平安时代",
+      "meaning": "女房名：\"清\"（清原氏略称）+ \"少纳言\"（其父官职）；非本名，本名不详",
+      "source": "https://unseenjapan.com/etymology-of-japan/",
+      "confidence": "史实"
+    },
+    {
+      "name": "卑弥呼",
+      "original": "卑弥呼",
+      "category": "person",
+      "era": "3世纪魏志倭人传",
+      "meaning": "日本古代倭女王，见于《三国志·魏书·倭人传》；\"卑弥呼\"为汉字记音，上古日语拟音 Himiko/Himika，词源不确定（或与 himemiko\"巫女\"相关）",
+      "source": "https://www.hyperlinked.wiki/wiki.php?slug=Zipangu",
+      "confidence": "史实"
+    },
+    {
+      "name": "倭国",
+      "original": "倭",
+      "category": "country",
+      "era": "3-6世纪",
+      "meaning": "中国史书他称\"倭\"（Wa），和语自称 Yamato（山跡/山門），汉字表记\"倭\"后改\"大和\"；\"倭\"或为和语\"我/わ\"音译",
+      "source": "https://nippon-info.de/landeskunde/staatswesen/japans-name/",
+      "confidence": "史实"
+    },
+    {
+      "name": "日本",
+      "original": "日本",
+      "category": "country",
+      "era": "702年《大宝律令》后官方",
+      "meaning": "音读国名，\"日本\"意为\"太阳之本/日出之处\"；《旧唐书》载武则天/遣唐使改\"倭\"为\"日本\"；为汉式国号，非和语",
+      "source": "https://unseenjapan.com/etymology-of-japan/",
+      "confidence": "史实"
+    },
+    {
+      "name": "藤原氏",
+      "original": "藤原氏",
+      "category": "country",
+      "era": "669年中臣镰足赐姓",
+      "meaning": "氏名；天智天皇赐中臣镰足\"藤原\"姓（源自其地藤原之地），为最高公家氏，分北家/南家/式家/京家四家",
+      "source": "https://allabout-japan.com/en/article/5783/",
+      "confidence": "史实"
+    },
+    {
+      "name": "源氏",
+      "original": "源氏",
+      "category": "country",
+      "era": "814年赐姓",
+      "meaning": "嵯峨天皇赐庶出皇子\"源\"姓（Minamoto，和语\"源\"），为\"臣籍降下\"（降为臣籍）；分出多支（清和源氏等），为武家栋梁",
+      "source": "https://japanesenames.org/japanese-last-names/",
+      "confidence": "史实"
+    },
+    {
+      "name": "平氏",
+      "original": "平氏",
+      "category": "country",
+      "era": "825年赐姓",
+      "meaning": "桓武天皇后裔赐\"平\"姓（Taira，音读）；与源氏并称\"源平\"（Gen-Pei），为武家两大栋梁",
+      "source": "https://allabout-japan.com/en/article/5783/",
+      "confidence": "史实"
+    },
+    {
+      "name": "橘氏",
+      "original": "橘氏",
+      "category": "country",
+      "era": "708年赐姓",
+      "meaning": "橘諸兄（美努王之子）赐\"橘\"姓（Tachibana，和语橘树）；与藤原、源、平并称\"源平藤橘\"四大氏",
+      "source": "https://allabout-japan.com/en/article/5783/",
+      "confidence": "史实"
+    },
+    {
+      "name": "镰仓幕府",
+      "original": "鎌倉幕府",
+      "category": "country",
+      "era": "1192-1333",
+      "meaning": "以所在地镰仓（神奈川县地名）命名 + 幕府（bakufu\"军幕/帐幕\"）；源赖朝1192年拜征夷大将军开府",
+      "source": "https://pylonnexus.com/harddrive/archives/documents/tov/History%20of%20Japan%20-%20Wikipedia.PDF",
+      "confidence": "史实"
+    },
+    {
+      "name": "室町幕府",
+      "original": "室町幕府",
+      "category": "country",
+      "era": "1336-1573",
+      "meaning": "以所在地京都室町地名命名；足利尊氏开幕",
+      "source": "https://samuraimuseum.de/en/learn/shogun-the-military-rulers-of-japan-history-significance/",
+      "confidence": "史实"
+    },
+    {
+      "name": "江户幕府",
+      "original": "江戸幕府",
+      "category": "country",
+      "era": "1603-1868",
+      "meaning": "以所在地江户（今东京）地名命名；德川家康1603年开幕",
+      "source": "https://encycloreader.org/r/wikipedia.php?q=Shogun",
+      "confidence": "史实"
+    },
+    {
+      "name": "令制国",
+      "original": "令制国",
+      "category": "country",
+      "era": "7世纪大化改新后",
+      "meaning": "律令制下地方行政区划，全国分五畿七道六十余国；国名多为和语地名汉字表记（如尾張、攝津）",
+      "source": "https://kids.kiddle.co/Provinces_of_Japan",
+      "confidence": "史实"
+    },
+    {
+      "name": "平安京",
+      "original": "平安京",
+      "category": "place",
+      "era": "799年桓武天皇建都",
+      "meaning": "Heian\"平安/安宁\"（汉音）+ kyo\"都城\"（漢音）；意为\"安宁之都\"，仿唐长安洛阳城制；11世纪后俗称\"京都\"（Kyoto）",
+      "source": "https://www.worldhistory.org/Heiankyo/?in_app=1",
+      "confidence": "史实"
+    },
+    {
+      "name": "平城京",
+      "original": "平城京",
+      "category": "place",
+      "era": "710-784年",
+      "meaning": "Heijo\"平城\"（漢音）+ kyo；仿唐长安；元明天皇建都",
+      "source": "https://www.colorado.edu/ptea-curriculum/imaging-japanese-history-1",
+      "confidence": "史实"
+    },
+    {
+      "name": "富士山",
+      "original": "富士山",
+      "category": "place",
+      "era": "8世纪《常陸国風土記》已见",
+      "meaning": "山名 Fuji 词源多解：①阿伊努语 fuchi\"火/火神\"（阿伊努火女神）；②和语 fuji\"不死/不尽\"；③民间词源\"不二\"（不二山，无双）；汉字\"富士山\"为后起嘉名（\"富土之士\"），与古音无关。主流取阿伊努语源说",
+      "source": "https://assignmentpoint.com/mount-fuji-japan ; https://www.mentalfloss.com/posts/mount-fuji-facts",
+      "confidence": "史实"
+    },
+    {
+      "name": "琵琶湖",
+      "original": "琵琶湖",
+      "category": "place",
+      "era": "古代近江国",
+      "meaning": "Biwa\"琵琶\"（乐器名）+ ko\"湖\"；因湖形似琵琶而名，为汉式雅名；古名\"近江之海\"（omi no umi）",
+      "source": "https://www.qiuwenbaike.cn/wiki/%E4%BB%A4%E5%88%B6%E5%9C%8B%E5%88%97%E8%A1%A8",
+      "confidence": "史实"
+    },
+    {
+      "name": "尾张国",
+      "original": "尾張国",
+      "category": "place",
+      "era": "7世纪律令制",
+      "meaning": "Owari\"尾張\"（和语地名汉字表记）+ no kuni\"之国\"；Owari 词源不确定，或与\"張る/終わり\"相关；今爱知县西部",
+      "source": "https://pages.uoregon.edu/jsmacollections/home/articles/ancient-provinces-of-japan.html",
+      "confidence": "史实"
+    },
+    {
+      "name": "摄津国",
+      "original": "攝津国",
+      "category": "place",
+      "era": "7世纪律令制",
+      "meaning": "Settsu\"攝津\"（漢音地名）+ no kuni；摄津为难波港湾所在地，\"津\"为港和语tsu",
+      "source": "https://www.qiuwenbaike.cn/wiki/%E4%BB%A4%E5%88%B6%E5%9C%8B%E5%88%97%E8%A1%A8",
+      "confidence": "史实"
+    },
+    {
+      "name": "伊势神宫",
+      "original": "伊勢神宮",
+      "category": "place",
+      "era": "古代神祇",
+      "meaning": "Ise\"伊势\"（地名）+ jingu\"神宫\"；为天照大神祭祀地，地名 Ise 词源不确定",
+      "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "高天原",
+      "original": "高天原",
+      "category": "place",
+      "era": "《古事记》《日本书纪》",
+      "meaning": "Takama-ga-hara\"高安原/天之原\"，和语 takama\"高大\" + ga\"之\" + hara\"原\"；为神道教神话中天神所居天界",
+      "source": "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2026/09/14-Division-of-Realms-among-the-Three-Noble-Children.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "山",
+      "original": "山",
+      "category": "place",
+      "era": "古代和语",
+      "meaning": "山和语 yama；地名后缀读 -san（音读）或 -yama（训读），如富士山 Fuji-san（汉音）/富士山 Fuji-yama（和训）；同一汉字双层读音",
+      "source": "https://www.mentalfloss.com/posts/mount-fuji-facts",
+      "confidence": "史实"
+    },
+    {
+      "name": "川",
+      "original": "川",
+      "category": "place",
+      "era": "古代和语",
+      "meaning": "川和语 kawa；地名多作 -gawa（浊音变），如隅田川 Sumida-gawa",
+      "source": "https://eternalcollegest.com/entry/old-provinces",
+      "confidence": "史实"
+    },
+    {
+      "name": "天照大神",
+      "original": "天照大神",
+      "category": "deity",
+      "era": "记纪神话（8世纪）",
+      "meaning": "Ama\"天/天上\" + terasu\"照らす/照耀\" + Okami\"大神\"；即\"照耀上天的太阳神\"；为皇室祖神，太阳女神",
+      "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf ; https://www.hyperlinked.wiki/wiki.php?slug=Amateratsu",
+      "confidence": "史实"
+    },
+    {
+      "name": "月读命",
+      "original": "月読命",
+      "category": "deity",
+      "era": "记纪神话",
+      "meaning": "Tsuku-yomi\"读月/数月\"（yomi=读/数）+ no Mikoto\"命\"（神号后缀）；月神，主夜；词源另有\"月を呼ぶ\"说，无定论",
+      "source": "https://mifopedia.ru/bozhestvennaya-trojka-amaterasu-susanoo-i-czukuyomi-v-yaponskoj-mifologii.html",
+      "confidence": "史实"
+    },
+    {
+      "name": "素戋呜尊",
+      "original": "素戋嗚尊",
+      "category": "deity",
+      "era": "记纪神话",
+      "meaning": "Susa-no-o 词源不确定：①或与 和语 susa\"荒荒/猛々\"相关；②地名\"素佐\"；③或为\"荒猛之男\"；主流无定论。海/暴风/破坏神",
+      "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "伊邪那美",
+      "original": "伊邪那美",
+      "category": "deity",
+      "era": "记纪神话",
+      "meaning": "Izanami\"誘いなみ/邀请女神\"（iso\"磯\"+nami\"女士\"）；与伊邪那岐（Izanagi）为对偶创世神，女性为死亡/黄泉之神",
+      "source": "https://kojiki.kokugakuin.ac.jp/wp-content/uploads/2026/09/14-Division-of-Realms-among-the-Three-Noble-Children.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "八幡大菩萨",
+      "original": "八幡大菩薩",
+      "category": "deity",
+      "era": "平安神佛习合",
+      "meaning": "Hachiman\"八幡\"（应神神、武神）+ Daibosatsu\"大菩萨\"（汉译佛号）；为本地垂迹典型：八幡神被视为阿弥陀/观音化身",
+      "source": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/soul-of-japan.pdf",
+      "confidence": "史实"
+    },
+    {
+      "name": "鬼",
+      "original": "鬼",
+      "category": "deity",
+      "era": "民间传说（中世以后）",
+      "meaning": "Oni 为和语妖怪名，非记纪神名；汉字\"鬼\"借自汉语，但所指不同（日本鬼为独角虎爪怪）；属民间传说层，不可与神道教神名混淆",
+      "source": "https://www.mentalfloss.com/posts/mount-fuji-facts",
+      "confidence": "史实"
+    },
+    {
+      "name": "姫",
+      "original": "姫",
+      "category": "deity",
+      "era": "古代和语",
+      "meaning": "Hime\"姫\"，和语\"日女/公主\"；为女神或贵族女性后缀，如\"木花咲耶姫\"（Konohanasakuya-hime）；非神号而是尊称",
+      "source": "https://www.hyperlinked.wiki/wiki.php?slug=Hime",
+      "confidence": "史实"
+    },
+    {
+      "name": "天皇",
+      "original": "天皇",
+      "category": "org",
+      "era": "7世纪后正式",
+      "meaning": "Tenno\"天皇\"（汉音），为日本最高统治者号；此前称\"大王\"（O-kimi）；\"天皇\"号受道教影响，7世纪后期（天武朝）确立",
+      "source": "https://www.kunaicho.go.jp/ryobo/",
+      "confidence": "史实"
+    },
+    {
+      "name": "上皇",
+      "original": "上皇",
+      "category": "org",
+      "era": "奈良后期起",
+      "meaning": "Joko\"上皇\"（漢音）；退位天皇剃发后称\"法皇\"，其政厅称\"院\"（In）；院政时代（1086-1221）上皇执天下政",
+      "source": "https://artikeldigital.com/en/Cloistered_Emperor",
+      "confidence": "史实"
+    },
+    {
+      "name": "征夷大将军",
+      "original": "征夷大将軍",
+      "category": "org",
+      "era": "794年初设，1192后为武家职",
+      "meaning": "Sei-i\"征伐夷狄\"（蝦夷）+ Taishogun\"大将军\"；原为朝廷派遣征讨东夷的临时军官，1192年源赖朝后成为武家最高世袭职",
+      "source": "https://handwiki.org/wiki/Social:Sh%C5%8Dgun",
+      "confidence": "史实"
+    },
+    {
+      "name": "幕府",
+      "original": "幕府",
+      "category": "org",
+      "era": "1192年起",
+      "meaning": "Bakufu\"幕府/军帐\"，源自中国\"将帅无常居，以帐幕为府\"；指将军的武家政权",
+      "source": "https://kids.kiddle.co/Shogun",
+      "confidence": "史实"
+    },
+    {
+      "name": "关白",
+      "original": "関白",
+      "category": "org",
+      "era": "887年藤原基经始",
+      "meaning": "Kampaku\"関白\"（漢音），为天皇成年后的摄政代行政务；\"関白\"语出《汉书》\"関白尚书事\"；为公家最高职",
+      "source": "https://allabout-japan.com/en/article/5783/",
+      "confidence": "史实"
+    },
+    {
+      "name": "太政大臣",
+      "original": "太政大臣",
+      "category": "org",
+      "era": "律令制（701年《大宝律令》）",
+      "meaning": "Daijo-daijin\"太政大臣\"（漢音），为律令制太政官长官，公家最高官位；非个人名而是官职",
+      "source": "https://allabout-japan.com/en/article/5783/",
+      "confidence": "史实"
+    },
+    {
+      "name": "朝臣",
+      "original": "朝臣",
+      "category": "org",
+      "era": "684年八色姓制",
+      "meaning": "Ason\"朝臣\"（漢音），为八色姓第二等，次于真人；藤原氏即赐姓\"朝臣\"；原为身份号，非个人名",
+      "source": "https://namefyi.com/pt/glossary/uji-kabane/",
+      "confidence": "史实"
+    },
+    {
+      "name": "东大寺",
+      "original": "东大寺（とうだいじ）",
+      "category": "org",
+      "era": "奈良",
+      "meaning": "圣武天皇愿国分寺总国分寺",
+      "source": "《续日本纪》《东大寺要录》",
+      "confidence": "史实"
+    },
+    {
+      "name": "阴阳寮",
+      "original": "陰陽寮（おんみょうりょう）",
+      "category": "org",
+      "era": "奈良—平安",
+      "meaning": "中务省所辖阴阳道官司",
+      "source": "《养老令·职员令》《延喜式》",
+      "confidence": "史实"
+    },
+    {
+      "name": "检非违使",
+      "original": "検非違使（けびいし）",
+      "category": "org",
+      "era": "平安",
+      "meaning": "令外官，京城治安与司法",
+      "source": "《令义解》《吾妻镜》",
+      "confidence": "史实"
+    },
+    {
+      "name": "六波罗探题",
+      "original": "六波羅探題（ろくはらたんだい）",
+      "category": "org",
+      "era": "镰仓",
+      "meaning": "幕府驻京都守护机关",
+      "source": "ジャパンナレッジ「六波罗探题」词条",
+      "confidence": "史实"
+    },
+    {
+      "name": "童子切安纲",
+      "original": "童子切安綱（どうじぎりやすつな）",
+      "category": "item",
+      "era": "平安（刀）+室町（童子切逸话）",
+      "meaning": "天下五剑之一，传源赖光大江山斩酒吞童子",
+      "source": "e 国宝「太刀 铭安纲」、《享保名物帐》",
+      "confidence": "史实"
+    },
+    {
+      "name": "草薙剑",
+      "original": "草薙剣（くさなぎのつるぎ）",
+      "category": "item",
+      "era": "神话（神代）",
+      "meaning": "素戋呜尊斩八岐大蛇所得，三神器之一",
+      "source": "《古事记》《日本书纪·神代》",
+      "confidence": "史实"
+    },
+    {
+      "name": "八咫镜",
+      "original": "八咫鏡（やたのかがみ）",
+      "category": "item",
+      "era": "神话（神代）",
+      "meaning": "天照大神所赐，三神器之一",
+      "source": "《古事记》《日本书纪·神代》",
+      "confidence": "史实"
+    },
+    {
+      "name": "新阴流",
+      "original": "新陰流（しんかげりゅう）",
+      "category": "skill",
+      "era": "战国",
+      "meaning": "上泉信纲开派剑术",
+      "source": "日本古武道振兴会《流派绍介》",
+      "confidence": "史实"
+    },
+    {
+      "name": "宝藏院流",
+      "original": "宝蔵院流（ほうぞういんりゅう）",
+      "category": "skill",
+      "era": "战国",
+      "meaning": "兴福寺宝藏院胤荣创十文字枪术",
+      "source": "日本古武道振兴会《宝藏院流高田派》条",
+      "confidence": "史实"
+    },
+    {
+      "name": "泰山府君祭",
+      "original": "泰山府君祭（たいざんふくんさい）",
+      "category": "skill",
+      "era": "平安",
+      "meaning": "安倍晴明以阴阳道延寿法",
+      "source": "阴阳道宗家天社宫条目、《安倍晴明传》系谱",
+      "confidence": "史实"
+    },
+    {
+      "name": "酒吞童子",
+      "original": "酒呑童子（しゅてんどうじ）",
+      "category": "monster",
+      "era": "传说成立于南北朝—室町",
+      "meaning": "大江山鬼王，源赖光四天王退治",
+      "source": "《御伽草子》「酒吞童子」、逸翁美术馆藏《大江山绘词》（南北朝，重文）",
+      "confidence": "史实"
+    },
+    {
+      "name": "八岐大蛇",
+      "original": "八岐大蛇（やまたのおろち）",
+      "category": "monster",
+      "era": "神话（神代）",
+      "meaning": "出云所见八首八尾巨蛇",
+      "source": "《古事记》《日本书纪·神代》",
+      "confidence": "史实"
+    },
+    {
+      "name": "天狗",
+      "original": "天狗（てんぐ）",
+      "category": "monster",
+      "era": "平安文献—中世定型",
+      "meaning": "山伏信仰化山怪，《今昔物语集》始见飞天狗",
+      "source": "《今昔物语集》、鸟山石燕《画图百鬼夜行》",
+      "confidence": "史实"
+    }
+  ],
+  "famous": [],
+  "roleNotes": [
+    "核心提示**：日本命名系统最显著特征是\"和名（训读kun'yomi）与汉式名（音读on'yomi）双层并存\"：同一汉字可读日语固有音（和语），亦可读汉语借音（汉音/吴音）。古代氏姓制度中\"氏\"（uji）为血缘集团名，\"姓\"（kabane）为身份等级号，与现代汉语\"姓\"概念完全不同，不可混淆。神道教神名多为和语动词/形容词派生，佛教名与法名为汉式音读，须区分层次。",
+    "汉文训读：日本贵族直接阅读汉文典籍，以训读符号将汉语语序改为日语语序。",
+    "古代氏姓制度**：大和朝廷时代（3-7世纪），人名由\"氏（uji）+ 姓（kabane）+ 名\"构成。氏为血缘集团名（如\"藤原\"），姓为朝廷授予的身份等级号（如\"臣\"\"连\"\"宿禰\"），非后世\"姓氏\"概念。",
+    "平安以后贵族名**：公卿称\"苗字+通称+官位名\"，如\"藤原朝臣道長\"（Fujiwara no Michinaga）。\"の\"为中古日语属格助词。",
+    "武家名**：武士名由\"苗字（姓氏）+ 通称（幼名/字）+ 官位名 + 戒名（法名）\"构成。如源赖朝（Minamoto no Yoritomo），苗字源，官位征夷大将军，法名真实。",
+    "女性名**：平安贵族女性多以\"～子\"（-ko）或\"～姫\"（-hime）为称，但\"-子\"普及为女性通名是明治以后；古代女性多无正式名，以\"女房名\"（局/之御所等）或母家氏称呼。"
+  ],
+  "rolesCovered": false,
+  "rules": {
+    "person": [
+      {
+        "id": "japanese-person",
+        "template": [
+          {
+            "pool": "familyName"
+          },
+          {
+            "pool": "nameChar"
+          },
+          {
+            "pool": "nameChar"
+          }
+        ],
+        "filters": {},
+        "note": "姓 + 两字名（用字取自本章中文译名，组合生成）"
+      }
+    ],
+    "country": [
+      {
+        "id": "japanese-country",
+        "template": [
+          {
+            "pool": "stateStem"
+          },
+          {
+            "pool": "stateForm"
+          }
+        ],
+        "filters": {},
+        "note": "国号语素 + 政体通名（组合生成，非史实名）"
+      }
+    ],
+    "place": [
+      {
+        "id": "japanese-place",
+        "template": [
+          {
+            "pool": "placeStem"
+          },
+          {
+            "pool": "placeTail"
+          }
+        ],
+        "filters": {},
+        "note": "地名词素 + 通名（组合生成，非史实名）"
+      }
+    ],
+    "deity": [
+      {
+        "id": "japanese-deity",
+        "template": [
+          {
+            "pool": "deityStem"
+          },
+          {
+            "pool": "deityTail"
+          }
+        ],
+        "filters": {},
+        "note": "神名词素 + 神号通名（组合生成，非史实名）"
+      }
+    ],
+    "org": [
+      {
+        "id": "org-imported",
+        "template": [
+          {
+            "pool": "orgChar",
+            "count": 1
+          },
+          {
+            "pool": "orgTail",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "org（导入规则）"
+      }
+    ],
+    "item": [
+      {
+        "id": "item-imported",
+        "template": [
+          {
+            "pool": "itemChar",
+            "count": 1
+          },
+          {
+            "pool": "itemTail",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "item（导入规则）"
+      }
+    ],
+    "skill": [
+      {
+        "id": "skill-imported",
+        "template": [
+          {
+            "pool": "skillChar",
+            "count": 1
+          },
+          {
+            "pool": "skillTail",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "skill（导入规则）"
+      }
+    ],
+    "monster": [
+      {
+        "id": "monster-imported",
+        "template": [
+          {
+            "pool": "monsterStem",
+            "count": 1
+          },
+          {
+            "pool": "monsterTail",
+            "count": 1
+          }
+        ],
+        "filters": {},
+        "note": "monster（导入规则）"
+      }
+    ]
+  }
+}

@@ -1,0 +1,613 @@
+-- 弥灯工作台。用字模逐格画小图，透明像素由句点表示。启动位置为仓库根。
+local base = staging or app.fs.currentPath
+local root = base .. "/assets-src"
+local out = base .. "/assets"
+local samples = {}
+local pc = app.pixelColor
+local function rgb(n) return pc.rgba(n>>16, (n>>8)&255, n&255, 255) end
+-- 胡桃墨线、蜂蜜铜、孔雀青、珊瑚与米纸。深底轮廓靠边缘亮面区分。
+local C={}
+for k,v in pairs({
+  k=0x362835,d=0x523843,m=0x84534a,o=0xae6942,a=0xe79b46,g=0xffcf69,
+  w=0xfff5cf,p=0xf3d79e,b=0xc39b72,r=0xc74c3a,f=0xff8050,
+  j=0x214347,t=0x286767,h=0x45978a,s=0x86cdac,l=0xcbe5b2,
+  n=0x344666,v=0x577993,u=0x8ebfce,i=0xcde4dc,z=0x77729c
+}) do C[k]=rgb(v) end
+local function layer(sprite,name,img)
+  local l=sprite:newLayer()
+  l.name=name
+  sprite:newCel(l,1,img)
+end
+local function export(kind,key,body,ink)
+  app.fs.makeAllDirectories(root.."/"..kind)
+  app.fs.makeAllDirectories(out.."/"..kind)
+  local spr=Sprite(body.width,body.height)
+  spr.layers[1].name="colour"
+  spr.cels[1].image=body
+  layer(spr,"ink and highlights",ink)
+  local image=Image(spr.width,spr.height)
+  image:drawSprite(spr,1)
+  spr:saveAs(root.."/"..kind.."/"..key..".aseprite")
+  image:saveAs(out.."/"..kind.."/"..key..".png")
+  samples[#samples+1]={key=key,img=image}
+  spr:close()
+end
+local function icon(key,pattern)
+  local img,ink=Image(16,16),Image(16,16)
+  local y=0
+  for row in pattern:gmatch("[^%s]+") do
+    assert(#row<=16 and y<16,key.." "..row)
+    for x=1,#row do
+      local ch=row:sub(x,x)
+      if ch~="." then
+        local target=(ch=="k" or ch=="w") and ink or img
+        target:drawPixel(x-1,y,assert(C[ch],ch))
+      end
+    end
+    y=y+1
+  end
+  export("ui",key,img,ink)
+end
+-- 树冠分三级。主枝向上分叉，根部的横向墨线在 16 像素下仍可见。
+icon("directory_tree",[[
+......jjj
+.....jlssjj
+...jjlshhhtj
+..jlsshhtshjj
+..jshhthhshhtj
+.jlshthhtthhtj
+jsshthhmtthtttj
+jhhhttjahtmttj
+.jttjmkommjjtj
+..jjjkoamkjjj
+.....jkaok
+......kaok
+......kamk
+.....kmaomk
+...jjbbbbmbjj
+]])
+icon("folder_closed",[[
+.
+.
+.jjjjj
+jlllsjjjjjjjjj
+jshhssssssssshj
+jshhhhhhhhhhhhj
+jshtttttttttthj
+jshhshhhhhhhhtj
+jshhhhhhhhhggtj
+jshhhhhhhhhaatj
+jshhhhhhhhhhhtj
+jhttttttttttttj
+.jjjjjjjjjjjjj
+]])
+icon("folder_open",[[
+.
+.jjjjj
+jlllsjjjjjjjj
+jshhsssssssshj
+jsjjjjjjjjjjhj
+jhwpppppppppkj
+jhhjjjjjjjjjjjj
+jtjllssssssssshj
+jtjsshshhhhhhhj
+jjshhhhhhhhhhtj
+jjshhhhhhhgghtj
+jshhhhhhhhaatj
+jhtttttttttttj
+.jjjjjjjjjjjj
+]])
+icon("lamp",[[
+......kkk
+.....kgwok
+.....kakak
+....kppppmk
+...kgggaaaok
+..kkkmmmmkkkk
+.kgwwgggggaamk
+.kakwwwwgggkok
+.komwwwwgggkok
+.komggwggffkok
+.kamgagaffaamk
+..kkkmmmmkkkk
+....kgggaok
+.....kkakk
+.......r
+......fr
+]])
+
+
+-- 建筑、工具、模板各自有不同外形，避免导航栏重复使用一本书。
+icon("library_shelf",[[
+.
+.kkkkkkkkkkkkk
+kwpppppppppppak
+kakdddddddddkok
+kakgkshkfwbgkok
+kakakhskrppgkok
+kakakhtkrbbakok
+kpggggppppppaok
+kakdddddddddkok
+kakpufkgkhapkak
+kakpirkgkshpkok
+kakburkokthbkok
+kggggggpppppaok
+.kkkkkkkkkkkkk
+..kmk......kmk
+]])
+icon("draft_paper",[[
+....kkkkkkkkk
+...kwpppppppak
+...kwwwwppppbk
+.kkkkkkkkkkpbk
+kwggggggggpkbk
+kwwppppppppkbk
+kwpppppppppkbk
+kwpmoooopppkbk
+kwpppppppppkbk
+kwpmoooppjpkbk
+kwppppppjsjkkk
+kwpppppjshtj
+kwggpppkjhtjj
+.kkkkkkkkjj
+]])
+icon("toolbox",[[
+.
+.....kkkkk
+....kpbbbok
+....kmkkkok
+..kkkkkkkkkkk
+.kgggaaaaaggak
+kggaaooooaooaok
+kgffffffffrrrok
+kkkggkkkkggkkkk
+kokppkmmkppkmok
+kokgakmmkgakmok
+kokkkmmmmkkkmok
+kbooooooooooomk
+.kkkkkkkkkkkkk
+]])
+icon("gear",[[
+......kkk
+..kk.kwpbk.kk
+.kwpkkpbakkpbk
+.kwpgggbgggpbk
+..kpgpbmmbbbk
+.kkgbmkkkmbakk
+kwppmk...kmbpok
+kwpbmk...kmbbok
+kpbbmk...kmbaok
+.kkgbmkkkmbmkk
+..kagbbmmbamk
+.kpabbbabggbok
+.kpbkkbbakkbok
+..kk.kabok.kk
+......kkk
+]])
+icon("chapter_page",[[
+..kkkkkkkkk
+.kwwwwwwwwpk
+.kwggrrpppgpk
+.kwparrpppggpk
+.kwprprpppkkpk
+.kwpppppppppbk
+.kwpmmooooppbk
+.kwpppppppppbk
+.kwpmmooooppbk
+.kwpppppppppbk
+.kwpmmopppppbk
+.kwpppppppppbk
+.kppppppppppbk
+.kbbbbbbbbbbok
+..kkkkkkkkkkk
+]])
+icon("feather",[[
+............jjj
+..........jissj
+........jiiusj
+.......jiusshj
+......jisishj
+.....jisissjj
+....jssisjhj
+....jsijshj
+....jijhhh
+...jijjjtj
+..kgj.jjj
+.kak...kkkkkk
+.ak..kduuuubk
+.k..kjhhhtttjk
+....kkkkkkkkkk
+]])
+icon("portrait",[[
+......kkkk
+....kdmmmmkk
+...kmooommmmk
+..kdommmdkmmk
+..kdddkpgpddk
+..kddpgwpgpbk
+..kdbpkkppkkk
+...kkppppppk
+....kbpffpbk
+.....kbbbmk
+...jjipgpijj
+..jshhipithhj
+.jshhhshhhtthj
+.jhttthtthtthj
+.jjjjjjjjjjjjj
+]])
+icon("atlas",[[
+.
+....kkk....kkk
+..kkwppkkkkiuk
+.kwwpuhppwgshk
+.kwgshitppismk
+.kwhhhupwisiuk
+.kwssssppuisuk
+.kwuuuipppwsuk
+.kwpwpipkrkiuk
+.kpggpipkfkppk
+.kpooouppkwpgk
+.kbppoupppgpok
+.kkkpppkbbkkk
+....kkk.kk
+]])
+icon("location",[[
+.....kkkkk
+....kgfffrok
+...kgfrrrfrk
+..kgfrkkkrfrk
+..kfrkwppkrmk
+..kfrkpppkrmk
+..kfrkkkkrrok
+...kfrorrrmk
+....kfrrrmk
+.....kfrmkk
+......krok
+..jjjjjkkjjjj
+.jisshhjjhhtjj
+..jjjtttttjjj
+.....jjjjj
+]])
+icon("connections",[[
+......kkkk
+.....kwggak
+.....kgggok
+.....kaooak
+......kkkk
+......p..p
+.....b....b
+....p......p
+...b........b
+.kkkk......jjjj
+kwffrk....jisthj
+kffrrkbbbbjsshjj
+krrrmk....jhhttj
+.kkkk......jjjj
+]])
+icon("journal",[[
+.
+..kkkkkkkkkkk
+.kwwggggggggak
+.kbppppppppppk
+.kjjjjjjjjjjjk
+.kshjtshhhhtjk
+.ksjjhggggghjk
+.ksjjhggpbahjk
+.ksjjhttttthjk
+.ksjjhhhhhhhtk
+.ksjjhttthhhtk
+.khtjttttttttk
+.kttjjjjjjjkkk
+..kkkkkkkkkrr
+...........r.r
+]])
+icon("manuscript",[[
+.
+...kkkkkkkkkk
+..kwppppppppbk
+..kwbgggggppbk
+..kwppppppppbk
+.kkwboooooopbk
+kwkwppppppppbk
+kwkwboooopppbk
+kpkpppppppppbk
+kpkkbbbbbbbbkk
+kpkkkkkkkkkkk
+kpppppppppbk
+.kbbbbbbbbok
+..kkkkkkkkk
+]])
+icon("abacus",[[
+.
+.kkkkkkkkkkkkk
+kwgggggggggggbk
+kbkddkkdddkkkmk
+kokprkopppbaamk
+kokffkmmmmrrkmk
+kogggggggggggmk
+kokppkrrkpgpkmk
+kokrrkffkbgakmk
+kokffkppkmmmkok
+kokmmmrrkgggkmk
+kaggggggggggaok
+.kkkkkkkkkkkkk
+]])
+icon("index_cards",[[
+.
+......kkkkkkkk
+.....kssssssshk
+...kkkkkkkkkhtk
+..kwgggggggakkk
+.kkkkkkkkkkkkkk
+kwppppppppppppk
+kwpjjjphhhhtppk
+kwpjsjppppppppk
+kwpjjjphhhtpppk
+kwppppppppppppk
+kppppppppppppbk
+.kbbbbbbbbbbbk
+..kkkkkkkkkkk
+]])
+icon("chart_bars",[[
+.
+...........jjj
+..........jsssj
+..........jshhj
+......kkk.jshhj
+.....kgggkjshhj
+.....kgaakjshhj
+.kkk.kgaakjshhj
+kwffkkgaakjshhj
+kfrrkkgaakjshhj
+kfrrkkaaokjhttj
+krrrkkookkjtttj
+.kkk.kkkk.jjjj
+mpppppppppppppm
+.kkkkkkkkkkkkk
+]])
+icon("note_pin",[[
+.
+.kkkkkkkkkk
+kwpppppppppk
+kwpgggggpppk
+kwpppppppppk
+kwpmoooopppk
+kwpppppppjkjjj
+kwpoooopjsjissj
+kwpppppjsjijhj
+kwpoppjsjijhj
+kwpppjsjijhj
+kwpppgajjhj
+kpppookjjj
+.kkkmkkkkkk
+]])
+icon("scene_board",[[
+...........kkk
+.......kkkkwwk
+...kkkkwkkwkkk
+.kkwwkkwkkk
+.kwwkkkkiikkkk
+.kkkkkkkkkkkkkk
+.kiinkiinikiiik
+.kkkkkkkkkkkkkk
+.knnnnnnnnnnvnk
+.kviiuuuuvvvvnk
+.knnnnnnnnnnvnk
+.kvuuuuvvvvnnnk
+.knnnnnnnnnnknk
+..kkkkkkkkkkkk
+]])
+icon("fountain_pen",[[
+............kk
+...........kgok
+..........kgamk
+.........kgamk
+........kjamk
+.......kjhtk
+......kjhtk
+...kkkjhtk
+..kggaakk
+..kgwgak
+.kgkwgok
+.kgkgok
+.kgook
+.kkk...jjjjjjj
+....jjj
+]])
+icon("scroll_case",[[
+.
+...kkkkkkkkkk
+..kgwwwpppppgk
+..kwgpppppppok
+..kwpggooopbk
+..kwpppppppbk
+..kwpooooppbk
+..kwpppppppbk
+..kwpoooppfbk
+..kwpppppfrfk
+..kwppppprprk
+.kkkkkkkkfkrk
+kgwwpppppppok
+kabbgggggaak
+.kkkkkkkkkk
+]])
+icon("clan_flag",[[
+..kk
+.kggk
+..kk.kkkk
+..kooffffkk
+..kofggffffkkk
+..kofgwggffrrk
+..koffggffrrrk
+..koffffrrrmk
+..korrkkrrmk
+..kok...kkk
+..kok
+..kmk
+..kmk
+.kmmmkk
+.kkkkkk
+]])
+icon("timeline",[[
+.
+......kkkk
+.....kwppbk
+...kkkpgabkkk
+..kwwwggpgpppk
+.kwpakkkkkoook
+.kwpkwwpggkgok
+.kwpkppkogkbok
+.kwpkgpkgpkbok
+.kwbkpppkgkbok
+.kabkmgggkkbok
+..kbokkkkkoak
+...koobbbomk
+....kkkkkkk
+]])
+icon("branch_tree",[[
+.....jjjjj
+.....jlssj
+.....jshtj
+.....jtttj
+.....jjjjj
+.......b
+...pgggggggb
+...b.......b
+...m.......m
+.kkkkk...kkkkk
+.kgggk...kwffk
+.kggak...kfrrk
+.kgaok...krrok
+.kkkkk...kkkkk
+]])
+icon("inbox",[[
+.
+......kkk
+.....kwgak
+.....kwgak
+...kkkwgakkk
+....kwgggak
+..k..kgaak..k
+.kok..kok..kok
+kopk...k...kpok
+kmkkkk...kkkkmk
+kwppppkkkppppbk
+kpppppgggppppbk
+kbbbbbbbbbbbbok
+.kkkkkkkkkkkkk
+]])
+icon("restore_bin",[[
+......kkk
+.....kpbok
+..kkkkkkkkkkk
+.kwiuuuuuuvvnk
+..kkkkkkkkkkk
+..kiiuuuuuuvk
+..kiunuvuvuvk
+..kiunuvuvuvk
+..kiunuvuvuvk
+..kiunuvuvuvk
+..kiunuvuvuvk
+..kiuuvvvvnnk
+...knnnnnnnk
+....kkkkkkk
+]])
+-- 精装书的书口、书脊和扉页高光固定，封面烫印用独立像素图案。
+local function volume(key,bright,mid,base,trim,emblem)
+  local img,ink=Image(32,32),Image(32,32)
+  local function rect(x,y,w,h,k,surface)
+    for i=x,x+w-1 do for j=y,y+h-1 do (surface or img):drawPixel(i,j,C[k]) end end
+  end
+  rect(5,4,22,26,"k");rect(4,5,2,23,"k");rect(6,3,20,1,"k")
+  rect(7,2,19,1,"k");rect(26,3,2,24,"k")
+  rect(6,4,20,2,"w");rect(7,3,19,1,"p")
+  rect(6,5,19,1,"b");rect(26,4,1,22,"b");rect(5,6,21,23,base)
+  rect(6,7,19,20,mid);rect(5,6,20,1,bright);rect(5,7,2,20,bright)
+  rect(8,7,1,21,base);rect(9,7,1,21,"k")
+  rect(5,10,4,1,"g");rect(5,23,4,1,"g")
+  rect(11,8,13,1,trim);rect(11,25,13,1,trim)
+  for _,y in ipairs({9,24}) do
+    rect(11,y,1,1,trim);rect(23,y,1,1,trim)
+  end
+  rect(19,28,4,3,"r",ink);rect(20,28,1,2,"f",ink);rect(21,30,1,1,"k",ink)
+  local y=11
+  for row in emblem:gmatch("[^%s]+") do
+    for x=1,#row do local k=row:sub(x,x);if k~="." then rect(x+11,y,1,1,k,ink) end end
+    y=y+1
+  end
+  export("cover",key,img,ink)
+end
+volume("moon_volume","u","n","j","b",[[
+.....g
+...gg..w
+..gw.......
+..gg....g..
+..gpg....g.
+...ggggg...
+.....g...w.
+.....w.....
+...www.....
+..uu.uu....
+.uv...vu...
+]])
+volume("leaf_volume","s","t","j","s",[[
+.....g.....
+....ggg....
+....wgw....
+.gg..g..gg.
+.gwg.g.gwg.
+..gg.g.gg..
+....ggg....
+..g..g..g..
+..gwwgwwg..
+....ggg....
+.....g.....
+]])
+volume("sun_volume","f","r","d","g",[[
+.....g.....
+..g.....g..
+....ggg....
+...gwwwg...
+..gwwwwwg..
+..gwwwwwg..
+ggggggggggg
+...gggg....
+..g....gg..
+....ggg....
+.....g.....
+]])
+volume("star_volume","z","d","k","b",[[
+.....g.....
+.....w.....
+..g..w..g..
+....gwg....
+....gwg....
+gggwwwwwggg
+....gwg....
+....gwg....
+..g..w..g..
+.....w.....
+.....g.....
+]])
+-- 交付前按原生和 3 倍尺寸并排检查，双底色不写入素材。
+local width=8*76
+local height=math.ceil(#samples/8)*78
+local page=Image(width,height*2)
+for i,s in ipairs(samples) do
+ for j=0,1 do
+  local dx,dy=((i-1)%8)*76,(math.floor((i-1)/8)*78)+height*j
+  local bg=j==0 and rgb(0x201f20) or rgb(0xF8EFDC)
+  for x=0,75 do for y=0,77 do page:drawPixel(dx+x,dy+y,bg) end end
+  local w=s.img.width
+  local function paint(scale,yTop)
+   for y=0,w*scale-1 do for x=0,w*scale-1 do
+    local c=s.img:getPixel(x//scale,y//scale)
+    if pc.rgbaA(c)>0 then page:drawPixel(dx+(76-w*scale)//2+x,dy+yTop+y,c) end
+   end end
+  end
+  if w==16 then paint(3,5);paint(1,57) else paint(2,6) end
+ end
+end
+app.fs.makeAllDirectories(base.."/build/asset-preview")
+page:saveAs(base.."/build/asset-preview/studio.png")
+print(#samples.." studio icons")

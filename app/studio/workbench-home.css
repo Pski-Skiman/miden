@@ -1,0 +1,168 @@
+/* 项目管理器沿用资产包和主题。首次使用、最近作品、全部作品共用一组入口。 */
+.project-manager {
+  max-width: 1080px;
+  margin-inline: auto;
+  display: grid;
+  gap: 28px;
+  padding: clamp(20px,4vw,52px) clamp(18px,3vw,36px);
+}
+.project-manager > * { min-width: 0; }
+.project-manager h1, .recent-workspace h2 { margin: 0; font-size: 22px; line-height: 1.4; }
+.project-actions, .project-manager-heading, .project-manager-tools, .recent-workspace {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.project-manager-heading { margin-bottom: 16px; }
+.project-manager-heading h1 { margin-right: auto; }
+#projectFilter { width: 14em; max-width: 100%; }
+#projectFilter::placeholder { color: var(--muted); opacity: 1; }
+.project-manager :is(button,input) { min-height: 36px; }
+.project-manager button.primary, #newBookForm button.primary, #resourceForm button.primary,
+.novel-workspace #newChapter {
+  background: var(--accent);
+  color: #181511;
+  border-color: transparent;
+  font-weight: 600;
+}
+[data-theme=light] :is(.project-manager,#newBookForm,#resourceForm) button.primary,
+[data-theme=light] .novel-workspace #newChapter {
+  color: white;
+  background: color-mix(in srgb, var(--accent) 78%, black);
+}
+:is(.project-manager,#newBookForm,#resourceForm) button.primary:hover:not(:disabled),
+.novel-workspace #newChapter:hover { filter: brightness(1.1); }
+.project-start {
+  padding: 42px 40px;
+  border-radius: 10px;
+  background: linear-gradient(90deg,#171821 max(30%, 100% - 470px),transparent 87%),
+    url('assets/background/panorama.png') right 48% / auto 130% no-repeat, #171821;
+  image-rendering: pixelated;
+  color: #fff9e9;
+}
+.project-start h1 { font-size: 26px; }
+.project-start p { margin: 10px 0 24px; color: #dddcef; }
+.project-start #openHomeProject { background:#242634; color:#fff9e9; border-color:#656674; }
+.project-start #openHomeProject:hover { background:#393c51; }
+.recent-workspace {
+  gap: 20px;
+  border-radius: 10px;
+  padding: 24px;
+  background: color-mix(in srgb, var(--accent) 7%, var(--panel));
+}
+.recent-workspace img { width: 56px; height: 56px; image-rendering: pixelated; }
+.recent-workspace div { flex: 1 1 180px; min-width: 0; overflow-wrap: anywhere; }
+.recent-workspace p { margin: 4px 0 0; color: var(--muted); }
+.project-manager .shelf { display:block; margin:0; }
+.project-manager .book-card {
+  background: transparent;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 8px 4px 0;
+  margin: 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  overflow: visible;
+  box-shadow: none;
+  transform: none;
+}
+.project-manager .book-card[hidden] { display: none; }
+.project-manager .book-card:hover, .project-manager .book-card:focus-within { background:var(--panel); }
+.project-manager .open-book {
+  flex: 1; min-width: 0;
+  display: grid;
+  grid-template-columns: 32px minmax(0,1fr) auto;
+  align-items: center;
+  gap: 16px;
+  text-align: left;
+  border: none;
+  background: transparent;
+  padding: 14px 12px;
+}
+.project-manager .open-book img { width: 32px; height: 32px; image-rendering: pixelated; }
+.open-book strong { overflow-wrap: anywhere; font-size: 15px; }
+.open-book span { font-size: 13px; font-variant-numeric: tabular-nums; color:var(--muted); }
+.project-manager .workspace-menu > summary { border-color:transparent; background:none; color:var(--muted); }
+.project-manager .workspace-menu > summary:hover { background:var(--raised); color:var(--text); }
+.project-manager-tools { padding-top: 14px; border-top: 1px solid var(--line); }
+.project-manager-tools button { background: transparent; border-color: transparent; color: var(--muted); }
+.project-manager-tools button:hover { background:var(--raised); color: var(--text); }
+#noProjects { padding:24px 0; color:var(--muted); }
+:is(.project-manager,.linked-note-missing,.novel-workspace,#dialog) :is(button,summary,input,select):focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+.linked-note-missing { padding-inline-start: 8px; border-inline-start: 2px solid var(--warn, var(--accent)); }
+.linked-note-missing small { overflow-wrap: anywhere; }
+@media(max-width: 880px) {
+  .project-manager .open-book { grid-template-columns: 32px minmax(0,1fr); gap: 4px 12px; }
+  .open-book img { grid-row: span 2; }
+  .open-book span { grid-column: 2; }
+  .project-start { padding: 28px 20px; }
+  .recent-workspace { gap:12px; padding:16px; }
+  .recent-workspace img { width:40px; height:40px; }
+}
+
+/* 像素湖景按原图宽高比贴右下。首屏和续写共用构图，长标题不会挤到灯楼上。 */
+.illustrated .project-manager {container-type:inline-size}
+.illustrated .project-manager :is(.project-start,.recent-workspace) {
+  --sky:#19243c;
+  --view:var(--lake-night);
+  color:#fff3d7;
+  min-height:224px;
+  border-radius:10px;
+  padding:28px 36px;
+  background:linear-gradient(90deg,var(--sky) max(18%,100% - 700px),transparent max(58%,100% - 390px)),
+     var(--view) right center / 896px 224px no-repeat,var(--sky);
+  image-rendering:pixelated;
+}
+.illustrated .project-start {display:flex;flex-direction:column;align-items:flex-start;justify-content:center}
+.illustrated .recent-workspace {
+  display:grid;
+  grid-template-columns:64px minmax(0,1fr);
+  grid-template-rows:auto auto;
+  align-content:center;
+  gap:14px 16px;
+}
+.illustrated .recent-workspace img {width:64px;height:64px;grid-row:1/3;align-self:start}
+.illustrated .recent-workspace div {max-width:min(400px,38cqw)}
+.illustrated .recent-workspace h2 {font-size:25px;letter-spacing:.025em}
+.illustrated .recent-workspace p {color:#e0e3ef}
+.illustrated .recent-workspace button {grid-column:2;justify-self:start;padding:8px 20px}
+.illustrated[data-theme=light] .project-manager :is(.project-start,.recent-workspace) {
+  --sky:#f4e8cf;
+  --view:var(--lake-day);
+  color:#342c23;
+}
+.illustrated[data-theme=light] .project-manager :is(.project-start,.recent-workspace) p{color:#584833}
+.illustrated[data-theme=light] .project-start #openHomeProject {color:#342c23;background:#fff8e6;border-color:#ac9474}
+.illustrated[data-theme=light] .project-start #openHomeProject:hover {background:#ffe6bd}
+.cover-picker {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.cover-picker label {position:relative;text-align:center;justify-items:center;border:1px solid var(--line);padding:10px 4px;border-radius:6px;background:var(--paper)}
+.cover-picker label:hover,.cover-picker label:has(:checked) {border-color:var(--accent);background:var(--accent-bg)}
+.cover-picker label:has(:checked){box-shadow:inset 0 -3px var(--accent)}
+.cover-picker label:focus-within {outline:2px solid var(--accent);outline-offset:2px}
+.cover-picker img {width:64px;height:64px;image-rendering:pixelated}
+.cover-picker input[type=radio] {position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0}
+.cover-picker label:has(:checked)::after {content:'✓';position:absolute;right:6px;top:3px;color:var(--text);pointer-events:none}
+@container (max-width:790px) {
+  .illustrated .project-manager :is(.project-start,.recent-workspace) {
+    background-size:100% 100%, 704px 176px;
+    min-height:176px;padding:20px;
+  }
+  .illustrated .recent-workspace {grid-template-columns:44px minmax(0,1fr);gap:10px}
+  .illustrated .recent-workspace img {width:32px;height:32px}
+  .illustrated .recent-workspace h2{font-size:21px}
+}
+@container (max-width:560px) {
+  .illustrated .project-manager :is(.project-start,.recent-workspace) {
+    background:linear-gradient(0deg,var(--sky) calc(100% - 116px),transparent calc(100% - 75px)),
+       var(--view) right top / 448px 112px no-repeat,var(--sky);
+    padding-top:120px;
+  }
+  .illustrated .recent-workspace div {max-width:100%}
+}
+@media(max-width:420px){.cover-picker{grid-template-columns:1fr 1fr}}
