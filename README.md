@@ -1,6 +1,6 @@
 # MIDEN 弥灯
 
-用 MIDEN 离线写长篇时，右栏会自动列出本章提到的人物和地点，点一下就能在正文旁查阅设定。
+MIDEN 是面向小说作者和游戏编剧的桌面创作工作台，把正文写作、剧情编排和世界观设计整合在同一个本地工程中。
 
 **[下载 Windows x64 预览版](https://github.com/Pski-Skiman/miden/releases/download/v0.1.0-preview.2/MIDEN-0.1.0-preview.2-Windows-x64.zip)** · [版本说明](https://github.com/Pski-Skiman/miden/releases/tag/v0.1.0-preview.2)
 
