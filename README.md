@@ -1,47 +1,30 @@
 # MIDEN 弥灯
 
-MIDEN 是一款 Windows 桌面创作软件，用来写小说、整理游戏剧情和构建世界观。正文、大纲、人物、地图和关系图都保存在本地，日常写作和查资料可以离线完成。
+Windows 离线写作软件，用于写小说、编排游戏剧情和构建世界观。
 
-[下载 Windows 版](https://github.com/Pski-Skiman/miden/releases/download/v0.1.0-preview.2/MIDEN-0.1.0-preview.2-Windows-x64.zip) · [版本说明与校验文件](https://github.com/Pski-Skiman/miden/releases/tag/v0.1.0-preview.2)
+**[下载 Windows x64 预览版](https://github.com/Pski-Skiman/miden/releases/download/v0.1.0-preview.2/MIDEN-0.1.0-preview.2-Windows-x64.zip)** · [版本说明](https://github.com/Pski-Skiman/miden/releases/tag/v0.1.0-preview.2)
 
-完整解压后，双击文件夹中的 `MIDEN.exe`。适用于 Windows 10 / 11 x64，需要 Microsoft Edge WebView2 运行时。
+解压后双击 `MIDEN.exe`。
 
-## 写作与修订
+- **写正文**　Markdown 编辑、批注、自动保存、字数统计。
+- **对照前文**　在右栏查看大纲或上一章，查找人物和地点的出场段落。
+- **整理设定**　建立人物卡和资料库，绘制地图、关系图和剧情分支。
+- **管理作品**　作品改名、全文搜索、工程备份与恢复。
+- **导出书稿**　选择章节，调整顺序，导出 Word、Markdown 或纯文本。
 
-写到一半想核对前文，可以把上一章或大纲放在右栏对照。右栏「本章」还会列出正文提到的人物、地点和小标题，方便查设定、跳转段落或记下伏笔。
+![写作工作区与大纲对照](docs/images/main.png)
 
-![《潮声》的写作界面，左侧是作品目录，中间编辑《雾中的来信》，右侧对照大纲《归航》并列出本章提及的人物和地点](docs/images/main.png)
-
-- **编辑正文**　支持 Markdown 编辑、阅读预览、专注写作、查找替换、批注和自动保存。
-- **跟踪进度**　查看各章字数和写作目标，按需要将章节标为草稿或定稿。
-- **核对前文**　输入名称时可补全已有条目。按 `F12` 查看定义，按 `Shift+F12` 查找提及它的段落。
-- **导出书稿**　勾选章节和场景，调整组稿顺序，导出为 Word、Markdown 或纯文本。导出顺序不影响原目录。
-
-## 作品管理
-
-在项目管理器中可以新建作品、打开已有文件夹，或从上次编辑的章节继续写。支持搜索作品、更换书封、给本机作品改名，也可以从回收站找回文件或从完整备份恢复工程。
+<details>
+<summary>查看项目管理器</summary>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/library-dark.png">
-  <img src="docs/images/library.png" alt="项目管理器展示最近编辑的《潮声》、作品列表、搜索框和备份恢复入口">
+  <img src="docs/images/library.png" alt="项目管理器与作品列表">
 </picture>
-
-## 设定与资料
-
-| 想做什么 | 可以使用的功能 |
-| --- | --- |
-| 整理人物与世界观 | 用模板建立人物卡、地点、设定和大纲，用关系图梳理人物之间的联系。 |
-| 绘制地图 | 在平面或球面地图上铺设地形、绘制河流和边界，按图层管理标记与图例。 |
-| 设计剧情和规则 | 用流程图整理剧情分支，用树状图设计技能或科技路线，用表格和计算器整理数值。 |
-| 查阅参考资料 | 在资料库新建、导入和搜索资料，按类型、别名和所属作品整理。 |
-| 构思名称 | 多文明取名器支持离线生成、收藏和记录已用名称。 |
-
-## 写作偏好
-
-可切换深浅色和四套配色，调整字体、字号与行距。竖琴、马林巴和大提琴录制的提示音默认关闭，可在「设置 → 声音与语言」中试听。打字和自动保存成功时保持安静。
+</details>
 
 ## 数据与隐私
 
-正文和资料主要以 Markdown 或纯文本保存。创作助手和 AI 取名需要自行配置 API Key。使用在线生成时，界面会提示将发送给服务商的内容，由你确认后再发送。
+作品保存在本机。可选的 AI 助手和 AI 取名需要自备 API Key，发送内容前会请你确认。
 
 [运行与构建](docs/运行与构建.md) · [许可证](LICENSE) · [第三方依赖](app/third_party/SOURCES.json) · [音源许可](assets-src/audio/README.md)
