@@ -1,6 +1,6 @@
 # MIDEN 弥灯
 
-MIDEN 是面向小说作者和游戏编剧的桌面创作工作台，把正文写作、剧情编排和世界观设计整合在同一个本地工程中。
+MIDEN 是面向小说写作、游戏叙事、世界观构建和酒馆创作的本地工作台，将正文、角色卡、世界书和地图整合在同一个工程中。
 
 **[下载 Windows x64 预览版](https://github.com/Pski-Skiman/miden/releases/download/v0.1.0-preview.2/MIDEN-0.1.0-preview.2-Windows-x64.zip)** · [版本说明](https://github.com/Pski-Skiman/miden/releases/tag/v0.1.0-preview.2)
 
