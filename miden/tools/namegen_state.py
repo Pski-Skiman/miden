@@ -12,7 +12,8 @@ from datetime import datetime
 from pathlib import Path
 
 from miden import paths as miden_paths
-from miden.tools.ai import DEEPSEEK_BASE_URL, DEEPSEEK_MODEL
+from miden.tools import ai_credentials
+from miden.tools.ai import DEEPSEEK_BASE_URL, DEEPSEEK_MODEL, thinking_options, cfg
 from miden.util import atomic_write
 from miden.workspace.project import META_DIR, meta_dir_for
 
@@ -125,7 +126,9 @@ def namegen_ai_config(root=None):
                 pass
         elif not key:
             key = text
-    return {'key': key, 'proxy': proxy, 'timeout': timeout}
+    # 旧文件可继续提供代理和超时，受保护的密钥优先。
+    stored = ai_credentials.load(root)
+    return {'key': key if stored is None else stored, 'proxy': proxy, 'timeout': timeout}
 
 
 def namegen_ai_opener(config):
@@ -138,7 +141,7 @@ def namegen_ai_opener(config):
 
 def _require_namegen_key(key):
     if not key:
-        raise ValueError('未找到 ai-api-key.txt，无法调用 AI')
+        raise ValueError('请在设置 → AI API 保存密钥，或配置 ai-api-key.txt')
     if not _valid_namegen_key(key):
         raise ValueError('ai-api-key.txt 内容不完整（应为单行密钥）')
     return key
@@ -201,7 +204,7 @@ def namegen_ai_generate(prompt, meta=None, *, root=None):
     user = f'文明原型：{civ_name}\n名称类型：{type_label}\n数量：{count}\n\n作者提示词：\n{prompt}'
     body = {'model': DEEPSEEK_MODEL,
             'messages': [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}],
-            'thinking': {'type': 'disabled'},
+            **thinking_options(DEEPSEEK_BASE_URL, cfg(root).get('thinking', 'disabled')),
             'temperature': 1.0, 'max_tokens': 1500}
     config = namegen_ai_config(root)
     key = _require_namegen_key(config['key'])

@@ -785,49 +785,9 @@ function settingsPage(){
    <button data-preview-sound="page">切换文档</button><button data-preview-sound="error">保存失败</button>
   </div></section>`;
  const data=`<section class="panel"><h2>数据与备份</h2><p class="subtle">正文与资料保存在工程文件夹。在作品中打开「快速查找」，搜索「备份」即可备份或恢复。字体和外观设置保存在本机。</p></section><section class="panel"><h2>快捷键</h2><p>F2 改名 · Ctrl+S 立即保存 · Ctrl+Z 撤销 · Ctrl+Y / Ctrl+Shift+Z 重做 · Ctrl+F 查找 · Ctrl+Space 补全 · F12 查看资料 · Shift+F12 查提及 · Ctrl+P 快速查找 · Ctrl+Shift+P 全部操作 · Ctrl+Shift+F 全文搜索。</p></section><section class="panel"><h2>组件来源</h2><a href="vendor/THIRD-PARTY-LICENSES.txt" target="_blank">查看编辑器组件来源与许可证</a></section>`;
- const ai=`
- <section class="panel">
-  <h2>AI API Key</h2>
-  <p>创作助手与取名器默认使用 DeepSeek。将 DeepSeek API Key 写入数据根内 <code>ai-api-key.txt</code> 的第一行。</p>
-  <p class="subtle">当前数据根：<code>${esc(S.dataRoot)}</code></p>
-  <div class="toolbar">
-   <a href="https://platform.deepseek.com/api_keys" target="_blank" rel="noopener noreferrer">在 DeepSeek 创建 API Key</a>
-   <a href="https://api-docs.deepseek.com/zh-cn/" target="_blank" rel="noopener noreferrer">DeepSeek API 文档</a>
-  </div>
- </section>
- <section class="panel">
-  <h2>服务与连接</h2>
-  <p id="aiDefaultService"></p>
-  <p id="aiLocalStatus" role="status">正在读取本机配置…</p>
-  <button type="button" id="testAiConnection">测试 DeepSeek 连接</button>
-  <p class="subtle">连接测试仅请求 DeepSeek 的模型列表。</p>
-  <p id="aiConnectionResult" role="status"></p>
- </section>`;
+ const ai=MidenAI.panel();
  const body={appearance,writing,ai,sound,data}[tab]||appearance;
  return `<div class="page"><h1>设置</h1><div class="page-tabs" role="tablist" aria-label="设置分类">${tabs}</div><div class="settings-sections">${body}</div></div>`;
-}
-function bindAiSettings(){
- // 渲染设置只读取本机状态。点测试按钮后才向本机服务发起连接测试请求。
- const config=$('#aiLocalStatus'),service=$('#aiDefaultService'),button=$('#testAiConnection'),result=$('#aiConnectionResult');
- async function refresh(){
-  try{
-   const status=await api('/api/ai/status');
-   const namegen=status.namegen;
-   service.textContent=`默认服务：${namegen.provider} · ${namegen.model} · ${namegen.baseUrl}`;
-   const assistant=status.enabled?[status.provider,status.model,status.host,status.hasKey?'已检测到密钥':'待配置密钥'].filter(Boolean).join(' · '):'已关闭';
-   config.textContent=`创作助手：${assistant}。取名器：${namegen.available?'已检测到密钥':'待配置密钥'}。`;
-  }catch(error){config.textContent='读取 AI 配置失败：'+error.message;}
- }
- button.onclick=async()=>{
-  button.disabled=true;
-  result.textContent='正在测试…';
-  try{
-   const status=await api('/api/namegen/ai/ping',{});
-   result.textContent=status.ok?`连接正常 · ${status.elapsedMs}ms`:'连接失败：'+status.error;
-  }catch(error){result.textContent='连接测试失败：'+error.message;}
-  finally{button.disabled=false;await refresh();}
- };
- void refresh();
 }
 async function searchBook(initial=''){if(S.page==='write')return NovelWorkspace.references(initial);await flush();if(!S.book)return toast('先选择工程');const d=modal('正文章节查找',`<form id="searchForm" class="toolbar"><input id="searchTerm" aria-label="查找内容" value="${esc(initial)}" placeholder="输入名字、术语或片段" required><button class="primary">查找</button></form><div id="searchResults"></div>`);async function run(){const result=await api(query('/api/find',{book:S.book,q:$('#searchTerm',d).value}));$('#searchResults',d).innerHTML=`<p class="muted">${result.results.length} 处${result.limited?'（已达显示上限）':''}文本命中；文本命中不等于语义上确认的出场。</p>`+result.results.map((r,i)=>`<button class="result-row" data-result="${i}">第${r.no}章 ${esc(r.title)} · 第${r.line}行<small>${esc(r.excerpt)}</small></button>`).join('');$$('[data-result]',d).forEach(b=>b.onclick=act(async()=>{const row=result.results[+b.dataset.result];d.close();await openDoc(row.no);if(S.doc.revision!==row.revision)return toast('章节已变化，请重新查找');S.editor.dispatch({selection:{anchor:row.from,head:row.to},scrollIntoView:true});S.editor.focus();}));}$('#searchForm',d).onsubmit=act(async e=>{e.preventDefault();await run();});if(initial)await run();}
 function commandPalette(){if(S.page==='write')return NovelWorkspace.palette();if(!S.book)return newBook();const d=modal('快速跳转 · 章节与资料',`<input id="jumpTerm" class="full-width" aria-label="快速跳转查找" placeholder="输入章节标题、章号或资料名"><div id="jumpResults"></div>`);function update(){const q=$('#jumpTerm').value.toLowerCase();$('#jumpResults').innerHTML=S.chapters.slice().sort((a,b)=>a.no-b.no).filter(c=>(c.no+c.title).toLowerCase().includes(q)).map(c=>`<button class="result-row" data-jump-ch="${c.no}">第${c.no}章 ${esc(c.title)}</button>`).join('')+S.usable.slice().sort((a,b)=>window.SkimanSort.compare(a.title,b.title)).filter(n=>(n.title+n.aliases.join('')).toLowerCase().includes(q)).map(n=>`<button class="result-row" data-jump-note="${n.id}">${esc(n.kind)} · ${esc(n.title)}</button>`).join('');$$('[data-jump-ch]',d).forEach(b=>b.onclick=act(async()=>{d.close();await openDoc(+b.dataset.jumpCh);}));$$('[data-jump-note]',d).forEach(b=>b.onclick=act(async()=>{d.close();await showDefinition(b.dataset.jumpNote);}));}$('#jumpTerm').oninput=update;update();$('#jumpTerm').focus();}
@@ -863,8 +823,8 @@ async function contextPack(){
    if(!status.hasKey)return toast('请先配置 AI API Key');
    if(!status.host)return toast('请检查创作助手的 API 服务地址');
    if(!confirm(`将预览中的正文和资料发送至 ${status.host}（${status.model}）？可能产生调用费用。`))return;
-   const r=await api('/api/ai',{book:current.book,text:chapterText,notes:ids,prompt});
-   if(r.error)throw new Error(r.error);
+   const r=await MidenAI.suggest({book:current.book,text:chapterText,notes:ids,prompt},d,output);
+   if(!r||!d.open)return;
    output.innerHTML=`<h3>AI 建议</h3><pre>${esc(r.text)}</pre><button id="saveAI">另存为资料</button>`;
    $('#saveAI',output).onclick=act(async()=>{
     const n=await api('/api/note/save',{title:`第${current.no}章审阅建议`,kind:'笔记',book:current.book,aliases:[],status:'草稿',source:'AI 建议 / '+(r.model||'已配置模型'),text:r.text});
@@ -968,7 +928,7 @@ function bind(){
  on('exportNote',()=>download(S.noteDraft.title+'.md',S.noteDraft.text));
  if(S.page==='settings'){
  $$('[data-settings-tab]').forEach(b=>b.onclick=()=>{S.settingsTab=b.dataset.settingsTab;render();});
- if($('#testAiConnection'))bindAiSettings();
+ if($('#testAiConnection'))MidenAI.bind();
  $$('[data-palette-option]').forEach(b=>b.onclick=()=>{settings.palette=b.dataset.paletteOption;applySettings();toast('已切换配色：'+b.textContent.trim());render();});
  const lang=$('#interfaceLanguage');if(lang)lang.onchange=event=>{settings.language=MidenLanguage.set(event.target.value);applyNavigationLabels();if(windowRole==='home')document.title='弥灯MIDEN · '+MidenLanguage.text('home.title');render();};
  const auto=$('#autosaveSetting');if(auto)auto.onchange=()=>{settings.autosave=auto.checked;NovelWorkspace.setAutosave(auto.checked);try{localStorage.setItem('skiman-settings',JSON.stringify(settings));}catch(_){ }toast(settings.autosave?'已开启自动保存':'已关闭自动保存（Ctrl+S 手动保存）');};
@@ -991,7 +951,7 @@ window.skimanHasUnsaved=()=>NovelWorkspace.hasUnsaved()||[...S.docs.values()].so
 window.skimanSaveAndClose=async()=>{try{NovelWorkspace.saveSession();await NovelWorkspace.flush(true);await flush();if(!window.skimanHasUnsaved()&&window.pywebview)await window.pywebview.api.close_saved();}catch(error){reportActionError(error);}};
 (async()=>{const data=await api('/api/bootstrap');S.token=data.token;S.books=data.books;S.dataRoot=data.dataRoot||'';S.examples=data.examples||[];configureWindow();SkimanMedia.init();S.book=boundScope?.book||data.books[0]?.name||'';try{const saved=JSON.parse(localStorage.getItem('skiman-ws-session')||'null');if(!boundScope&&saved&&saved.book&&data.books.some(b=>b.name===saved.book)){S.book=saved.book;S.restoreWrite=saved.page==='write';}}catch(_){}if(windowRole==='project'){if(boundScope.root)await NovelWorkspace.openRoot(boundScope.root,true);else await selectBook(boundScope.book);
  MidenWorkspaceSession.holdOpen(NovelWorkspace.info()?.root);
- if(NovelWorkspace.current()?.resourceType==='chapter'&&!$('#editor')?.hidden)S.editor?.focus();}else{await refreshBook();await navigate(windowRole==='home'?'home':(location.hash==='#write'||windowParams.get('mobile')==='1'&&S.restoreWrite)?'write':'home');}})().catch(error=>{$('#view').innerHTML=`<div class="page danger-box">无法连接本地工作区：${esc(error.message)}。请使用弥灯MIDEN启动器打开。</div>`;}).finally(()=>{$$('nav [data-page]').forEach(b=>b.disabled=false);});
+ if(NovelWorkspace.current()?.resourceType==='chapter'&&!$('#editor')?.hidden)S.editor?.focus();}else{await refreshBook();await navigate(windowRole==='home'?'home':(location.hash==='#write')?'write':'home');}})().catch(error=>{$('#view').innerHTML=`<div class="page danger-box">无法连接本地工作区：${esc(error.message)}。请使用弥灯MIDEN启动器打开。</div>`;}).finally(()=>{$$('nav [data-page]').forEach(b=>b.disabled=false);});
 
 window.addEventListener('storage',event=>{
  if(event.key===MidenWorkspaceSession.recentKey&&S.page==='home'&&!$('#dialog').open){

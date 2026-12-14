@@ -27,7 +27,8 @@ class MetaDirLayoutTest(unittest.TestCase):
     def test_new_project_uses_miden(self):
         p = PJ.Project(self.root)
         p.open()
-        self.assertEqual(p.meta_dir, self.root/'.miden')
+        # Windows 临时目录可能使用 8.3 短名，工程打开后使用解析过的长路径。
+        self.assertTrue(p.meta_dir.samefile(self.root/'.miden'))
         self.assertTrue((self.root/'.miden'/'project.json').is_file())
 
     def test_missing_dirs_default_to_miden_without_creating(self):

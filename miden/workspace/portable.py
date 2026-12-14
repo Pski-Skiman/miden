@@ -20,7 +20,7 @@ def secret(path):
     name = path.name.lower()
     return (name in {'ai.json', 'credentials.json', 'bridge.token'}
             or name.endswith('-api-key.txt') or name.startswith('.env')
-            or path.suffix.lower() in {'.pem', '.key', '.pfx'})
+            or path.suffix.lower() in {'.dpapi', '.pem', '.key', '.pfx'})
 
 
 def linked(path):

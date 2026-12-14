@@ -36,6 +36,7 @@ __pycache__/
 /secrets/
 
 # ── 凭据与个人配置 ──────────────────────────────────────
+*.dpapi
 *-api-key.txt
 api-key.txt
 *_api_key.txt
@@ -65,6 +66,6 @@ Thumbs.db
 desktop.ini
 .DS_Store
 
-# ── Visual Studio 本机状态（工程配置见 docs/IDE工程配置.md）──
+# ── Visual Studio 本机状态──
 /.vs/
 *.user

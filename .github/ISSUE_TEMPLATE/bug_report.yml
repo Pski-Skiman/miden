@@ -1,0 +1,37 @@
+name: 报告 Bug
+description: 软件出现异常、操作失败或显示错误
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这里的内容会公开。请用虚构文字重现，遮挡用户名、目录和正文。不要上传原工程、密钥或备份。
+        安全漏洞请[私下报告](https://github.com/Pski-Skiman/miden/security/advisories/new)。
+  - type: input
+    id: version
+    attributes:
+      label: MIDEN 版本和 Windows 版本
+      placeholder: 例如 0.1.0-preview.3，Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 做了哪些操作？
+      placeholder: 从打开软件开始，列出能重现问题的最少步骤。
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际发生了什么？
+      description: 如果有报错，请附上删除隐私信息后的提示文字。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期结果
+    validations:
+      required: true

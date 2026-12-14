@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用交流与功能建议
+    url: https://github.com/Pski-Skiman/miden/discussions
+    about: 提问、分享创作方法或讨论希望改进的功能。
+  - name: 私下报告安全问题
+    url: https://github.com/Pski-Skiman/miden/security/advisories/new
+    about: 请勿在公开讨论中披露漏洞细节或隐私数据。

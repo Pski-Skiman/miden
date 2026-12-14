@@ -29,10 +29,7 @@ LEGACY_NAMES = {
 STATIC_NAMES = frozenset({
     'project.html',
     'index.html',
-    'mobile.css',
-    'mobile.js',
-    'sync.css',
-    'sync.js',
+    'ai-panel.js',
     'main.js',
     'project-manager.js',
     'workspace.js',

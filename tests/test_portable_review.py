@@ -31,9 +31,11 @@ class PortableReviewTests(unittest.TestCase):
         note = self.store.write_note(dict(title='关联资料', kind='人物', book='源工程', aliases=[], text='资料原文', status='待核对'))
         self.store.annotate(dict(id=note['id'], revision=note['revision'], start=0, end=2, quote='资料', comment='测试批注'))
         (self.project.root/'ai-api-key.txt').write_text('fixture-no-real-key', encoding='utf-8')
+        (self.project.root/'deepseek.dpapi').write_bytes(b'fixture')
         archive = portable.snapshot(self.store, {'book': '源工程'})
         with zipfile.ZipFile(io.BytesIO(archive)) as bundle:
             self.assertNotIn('project/ai-api-key.txt', bundle.namelist())
+            self.assertNotIn('project/deepseek.dpapi', bundle.namelist())
         result = portable.restore(self.store, '恢复工程', archive)
         restored = self.store.workspace({'book': result['name']})
         self.assertEqual(restored.document(doc['path'])['text'], doc['text'])

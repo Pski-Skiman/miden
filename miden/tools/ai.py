@@ -4,7 +4,7 @@
 边界：
 - 只产出"建议"，不落盘、不改正文；由界面展示，用户点"采纳"才写入。
 - 无 key / 无网 / 超时时返回结构化错误，创作功能不受影响。
-- key 只在本机文件里，不回传浏览器。
+- 设置页保存的密钥由 Windows 当前账户保护，状态接口不回传密钥。
 - 每次调用记一行到 工具/ai日志.jsonl（用途、tokens、耗时）。
 """
 import json
@@ -17,6 +17,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from miden import paths as miden_paths
+from miden.tools import ai_credentials
 
 DEEPSEEK_BASE_URL = "https://api.deepseek.com"
 DEEPSEEK_MODEL = "deepseek-flash"
@@ -61,9 +62,16 @@ def save_cfg(c: dict, root=None):
 
 
 def _configured_key(c, root) -> str:
+    # 自定义端点必须显式指定凭据，不能自动取得官方 DeepSeek 的密钥。
+    base = str(c.get("base_url") or "").rstrip("/")
+    official = base in (DEEPSEEK_BASE_URL, DEEPSEEK_BASE_URL + "/v1")
+    if official:
+        stored = ai_credentials.load(root)
+        if stored is not None:
+            return stored
     if c.get("key"):
         return str(c["key"]).strip()
-    paths = [miden_paths.ai_key_file(root)]
+    paths = [miden_paths.ai_key_file(root)] if official else []
     if c.get("key_file"):
         paths.insert(0, Path(c["key_file"]))
     for path in paths:
@@ -89,7 +97,10 @@ def status(root=None):
         host = urlsplit(str(c.get("base_url") or "")).hostname or ""
     except ValueError:
         host = ""
-    return {"enabled": bool(c.get("enabled")), "provider": c.get("provider"),
+    stored = ai_credentials.load(root)
+    return {"credential": "legacy" if stored is None else ("protected" if stored else "inactive"),
+            "legacyFile": miden_paths.ai_key_file(root).is_file() or bool(c.get("key") or c.get("key_file")),
+            "enabled": bool(c.get("enabled")), "provider": c.get("provider"),
             "model": c.get("model") or DEEPSEEK_MODEL,
             "host": host,
             "hasKey": bool(_configured_key(c, root)),
@@ -108,22 +119,50 @@ def _log(purpose, tokens, ms, ok, note="", *, root=None):
         pass
 
 
-def chat(messages, purpose="chat", max_tokens=None, temperature=None, *, root=None):
+def thinking_options(base, mode="disabled"):
+    # 按服务配置扩展参数。选择由服务端决定时省略该字段。
+    if base in (DEEPSEEK_BASE_URL, DEEPSEEK_BASE_URL + "/v1") and mode in ("enabled", "disabled"):
+        return {"thinking": {"type": mode}}
+    return {}
+
+
+def _read_stream(response, emit):
+    # 只展示正文，不能把中断的半截回复当成完成的建议。
+    parts, usage = [], {}
+    for line in response:
+        if not line.startswith(b"data:"):
+            continue
+        row = line[5:].strip()
+        if row == b"[DONE]":
+            return "".join(parts), usage
+        if not row:
+            continue
+        event = json.loads(row)
+        if event.get("error"):
+            raise ValueError("AI 服务中断了回复")
+        usage = event.get("usage") or usage
+        delta = (event.get("choices") or [{}])[0].get("delta") or {}
+        if delta.get("content"):
+            parts.append(delta["content"])
+            emit(delta["content"])
+    raise ValueError("AI 回复中断，请重试")
+
+
+def chat(messages, purpose="chat", max_tokens=None, temperature=None, *, root=None, emit=None):
     # 输入由上层按具体任务组装。这里处理请求、响应和调用记录，采纳建议是另一条写入流程。
     c = cfg(root)
     if not c.get("enabled"):
         return {"error": "AI 已关闭"}
     key = _configured_key(c, root)
     if not key:
-        return {"error": f"没有 API Key。请在设置 → AI API 查看 {miden_paths.AI_KEY_FILENAME} 的配置方式。"}
+        return {"error": "没有 API Key。请在设置 → AI API 配置密钥。"}
     base = (c.get("base_url") or "").rstrip("/")
     if not base:
         return {"error": "未配置 base_url"}
     payload = {"model": c.get("model") or DEEPSEEK_MODEL, "messages": messages,
                "temperature": c.get("temperature", 0.7) if temperature is None else temperature,
-               "max_tokens": max_tokens or c.get("max_tokens", 900), "stream": False}
-    if base in (DEEPSEEK_BASE_URL, DEEPSEEK_BASE_URL + "/v1") and payload["model"] in (DEEPSEEK_MODEL, "deepseek-v4-pro"):
-        payload["thinking"] = {"type": "disabled"}
+               "max_tokens": max_tokens or c.get("max_tokens", 900), "stream": emit is not None and c.get("stream", True)}
+    payload.update(thinking_options(base, c.get("thinking", "disabled")))
     req = urllib.request.Request(base + "/chat/completions",
                                  data=json.dumps(payload, ensure_ascii=False).encode("utf-8"), method="POST")
     req.add_header("Content-Type", "application/json")
@@ -131,9 +170,12 @@ def chat(messages, purpose="chat", max_tokens=None, temperature=None, *, root=No
     t0 = time.time()
     try:
         with urllib.request.urlopen(req, timeout=int(c.get("timeout", 60))) as r:
-            data = json.loads(r.read().decode("utf-8"))
-        text = (data.get("choices") or [{}])[0].get("message", {}).get("content", "")
-        usage = data.get("usage") or {}
+            if payload["stream"] and r.headers.get_content_type() == "text/event-stream":
+                text, usage = _read_stream(r, emit)
+            else:
+                data = json.loads(r.read().decode("utf-8"))
+                text = (data.get("choices") or [{}])[0].get("message", {}).get("content", "")
+                usage = data.get("usage") or {}
         ms = int((time.time() - t0) * 1000)
         _log(purpose, usage.get("total_tokens") or 0, ms, True, root=root)
         return {"text": text, "usage": usage, "ms": ms, "model": payload["model"]}

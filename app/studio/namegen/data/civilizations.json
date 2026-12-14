@@ -1,8 +1,7 @@
 {
  "schema": "skiman.namegen.civilizations/1",
  "updated": "2026-11-01",
- "note": "13 个文明的资料已从豆包《十三文明历史命名体系资料库》拆分入库（资料库/命名研究/），并由 工具/import_naming_library.py 转成 data/civs/*.json。词条为中文写法，confidence 标「通识·待核对」；史实条目均带出处。阶层只在资料明确时提供说明，不编造阶层规则。",
- "importContract": "docs/命名器_需求确认与框架规划.md#数据契约（给豆包）",
+ "note": "按文明整理的历史与神话命名参考。史实请结合词条来源核对。仅在资料明确时提供阶层说明。",
  "civilizations": [
   {
    "id": "han",

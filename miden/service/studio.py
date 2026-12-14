@@ -1,6 +1,4 @@
 """Local writing workspace. Manuscripts/notes are files; relationships and events use SQLite.
-
-The earlier server stays intact. Pure file-format helpers are reused, never its destructive routes.
 """
 import argparse
 import errno
@@ -23,9 +21,8 @@ from miden.service.store import Store
 from miden.util import (CN, CHAPTER, Conflict, MissingNote, StaleDocument, atomic_write,
                   bounded, name, revision, text_counts, utf16)
 from miden.service.web import STATIC_NAMES, STATIC_SUFFIXES, HandlerBase, legacy_asset
-from miden.tools import ai
+from miden.service import ai_routes
 from miden.tools.namegen_state import (load_global_namegen, load_namegen_state,
-                           namegen_ai_generate, namegen_ai_ping, namegen_ai_status,
                            namegen_catalog, save_global_namegen, save_namegen_state)
 try:
     from miden.workspace import project as PJ
@@ -54,20 +51,7 @@ def make_handler(store, token):
                 q = {k: v[0] for k, v in parse_qs(u.query).items()}
                 route = u.path
                 if route.startswith('/api/'):
-                    if route == '/api/sync/status':
-                        from miden.compat import lan_sync
-                        with store.lock:
-                            data = lan_sync.manager(store).status()
-                    elif route == '/api/sync/code':
-                        from miden.compat import lan_sync
-                        with store.lock:
-                            data = {'code': lan_sync.manager(store).pairing(q['address'])}
-                    elif route == '/api/sync/qr':
-                        from miden.compat import lan_sync
-                        with store.lock:
-                            svg = lan_sync.manager(store).qr(q['address'])
-                        return self.send(200, svg, 'image/svg+xml')
-                    elif route == '/api/w/state':
+                    if route == '/api/w/state':
                         with store.lock:
                             data = store.workspace(q).workspace()
                     elif route == '/api/w/review':
@@ -198,15 +182,13 @@ def make_handler(store, token):
                         data = store.project().open()
                     elif route == '/api/stats':
                         data = store.stats()
-                    elif route == '/api/ai/status':
-                        data = {**ai.status(store.base), 'namegen': namegen_ai_status(store.base)}
+                    elif route in ai_routes.READ:
+                        data = ai_routes.status(store, route)
                     elif route == '/api/namegen/catalog':
                         data = namegen_catalog()
                     elif route == '/api/namegen/state':
                         with store.lock:
                             data = load_global_namegen(store.base) if q.get('global') == '1' else load_namegen_state(store.workspace(q).root)
-                    elif route == '/api/namegen/ai':
-                        data = namegen_ai_status(store.base)
                     elif route == '/api/history':
                         data = store.history(q['book'], q['no'], q.get('item'))
                     else:
@@ -254,44 +236,15 @@ def make_handler(store, token):
                 if self.headers.get_content_type() != 'application/json':
                     raise ValueError('需要 JSON 请求')
                 size = int(self.headers.get('Content-Length', '0'))
-                maximum = 112_000_000 if urlparse(self.path).path == '/api/restore-backup' else (17_000_000 if urlparse(self.path).path in ('/api/w/mobile-preview','/api/w/mobile-apply','/api/mobile/import') else 3_000_000)
+                maximum = 112_000_000 if urlparse(self.path).path == '/api/restore-backup' else 3_000_000
                 if not 0 < size <= maximum:
                     raise ValueError('请求内容过大或为空')
                 b = json.loads(self.rfile.read(size))
                 route = urlparse(self.path).path
-                if route.startswith('/api/sync/'):
-                    from miden.compat import lan_sync
-                    with store.lock:
-                        sync = lan_sync.manager(store)
-                        action = route.rsplit('/',1)[-1]
-                        if action == 'start': data = sync.start(b['scope'],allow_new=bool(b.get('allowNew')))
-                        elif action == 'code': data = {'code':sync.pairing(b['address'])}
-                        elif action == 'stop': data = sync.stop()
-                        elif action == 'pair': data = sync.connect(b['code'],b.get('name','我的安卓设备'))
-                        elif action == 'projects':
-                            data = lan_sync.request(sync.peer(b['peer']),'/projects',{})
-                            data['localProjects'] = []
-                            for row in store.books():
-                                project = store.workspace({'book':row['name']})
-                                data['localProjects'].append({'projectId':project.open()['projectId'],'name':row['name']})
-                        elif action == 'preview': data = sync.client_preview(b['peer'],b['projectId'],b.get('choices'))
-                        elif action == 'commit': data = sync.client_commit(b['plan'])
-                        elif action == 'restore': data = sync.restore(b['book'])
-                        elif action in ('revoke','forget'):
-                            from miden.compat.sync_files import write_bytes, encode
-                            path = sync.root/('clients.json' if action=='revoke' else 'peers.json')
-                            peers = lan_sync.read_json(path)
-                            peers.pop(b['peer'],None);write_bytes(path,encode(peers));data={'ok':True}
-                        else: raise ValueError('同步操作不存在')
-                elif route == '/api/mobile/import':
-                    from miden.compat import mobile_workspace
-                    with store.lock:
-                        data = mobile_workspace.import_project(store, b['packet'])
-                elif route == '/api/mobile/changes':
-                    from miden.compat import mobile_workspace
-                    with store.lock:
-                        data = mobile_workspace.export_changes(store.workspace(b))
-                elif route.startswith('/api/recycle/'):
+                # 旧交换请求不应进入工作区分派，更不应打开或初始化对应工程。
+                if route.startswith('/api/w/mobile-'):
+                    return self.send(404, {'error': '接口不存在'})
+                if route.startswith('/api/recycle/'):
                     from miden.workspace import recycle
                     with store.lock:
                         action=route.rsplit('/',1)[-1]
@@ -323,12 +276,8 @@ def make_handler(store, token):
                             data = store.save_shared_template(b['name'], b['text'], b.get('expected', ''))
                     else:
                         return self.send(404, {'error': '模板接口不存在'})
-                elif route == '/api/namegen/ai/ping':
-                    data = namegen_ai_ping(store.base)
-                elif route == '/api/namegen/ai/generate':
-                    if not isinstance(b.get('prompt'), str):
-                        raise ValueError('缺少提示词')
-                    data = namegen_ai_generate(b['prompt'], b.get('meta'), root=store.base)
+                elif route in ai_routes.WRITE:
+                    return ai_routes.post(self, store, route, b)
                 elif route == '/api/namegen/state':
                     with store.lock:
                         is_global = bool(b.get('global'))
@@ -357,13 +306,6 @@ def make_handler(store, token):
                         else:
                             raise ValueError('未知的取名器操作')
                         data = save_global_namegen(state, store.base) if is_global else save_namegen_state(project.root, state)
-                elif route in ('/api/w/mobile-export','/api/w/mobile-preview','/api/w/mobile-apply'):
-                    from miden.compat import mobile_exchange
-                    with store.lock:
-                        project=store.workspace(b)
-                        if route.endswith('mobile-export'): data=mobile_exchange.export_project(project, full_text=bool(b.get('fullText')))
-                        elif route.endswith('mobile-preview'): data=mobile_exchange.prepare(project,b.get('packet'))
-                        else: data=mobile_exchange.apply(project,b.get('packet'),b.get('token'))
                 elif route == '/api/w/backup':
                     from miden.workspace import portable
                     with store.lock:
@@ -526,22 +468,6 @@ def make_handler(store, token):
                     data = store.link(b['book'], b['id'], b.get('no'), b.get('remove', False))
                 elif route == '/api/annotate':
                     data = store.annotate(b)
-                elif route == '/api/ai':
-                    # Only a deliberate UI click reaches this route. No background AI requests.
-                    book = b['book']
-                    store.require_book(book)
-                    allowed = {n['id'] for n in store.notes(book, usable=True)}
-                    ids = list(dict.fromkeys(b.get('notes', [])))
-                    if len(ids) > 15 or not set(ids).issubset(allowed):
-                        raise ValueError('只能使用当前作品可用的资料，最多15篇')
-                    context = '\n\n'.join(f'【资料：{n["title"]}；状态：{n["status"]}】\n{n["text"]}' for n in (store.note(i) for i in ids))
-                    text = b.get('text', '')
-                    prompt = b.get('prompt', '')
-                    if not prompt or len(context)+len(text)+len(prompt) > 60_000:
-                        raise ValueError('请填写任务；正文和资料总长限制为60000字符')
-                    data = ai.chat([{'role': 'system', 'content': ai.SYS},
-                                    {'role': 'user', 'content': prompt+'\n\n'+context+'\n\n【当前文本】\n'+text}],
-                                   purpose='studio-context', root=store.base)
                 else:
                     return self.send(404, {'error': '接口不存在'})
                 return self.send(200, data)
