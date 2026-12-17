@@ -2,7 +2,7 @@ MIDEN 默认资产包（default）
 
 图形由 assets-src/ 下的 Aseprite 母本按像素美术规范绘制后导出到本目录。
 母本与绘制脚本见 assets-src/，制作流程见 assets-src/README.md。
-许可：PolyForm Noncommercial 1.0.0（随本项目分发，禁止商业用途）。
+许可：MIT（随本项目分发）。
 
 色调（纸墨灯）：暖纸与墨线承担主体，琥珀作为主强调（约 10% 面积），青黛作次强调；
 红/绿/蓝只用于语义（印章、书签、统计、水），不做装饰。

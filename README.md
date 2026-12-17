@@ -2,7 +2,7 @@
 
 MIDEN 是面向小说写作、游戏叙事、世界观构建和酒馆创作的本地工作台，借鉴 IDE 的设计理念，将故事、设定、地图和创作工具整合在同一个工程中。
 
-**[下载 Windows x64 预览版](https://github.com/Pski-Skiman/miden/releases/download/v0.1.0-preview.3/MIDEN-0.1.0-preview.3-Windows-x64.zip)** · [版本说明](https://github.com/Pski-Skiman/miden/releases/tag/v0.1.0-preview.3)
+**[下载 Windows x64 预览版](https://github.com/Pski-Skiman/miden/releases/download/v0.1.0-preview.4/MIDEN-0.1.0-preview.4-Windows-x64.zip)** · [版本说明](https://github.com/Pski-Skiman/miden/releases/tag/v0.1.0-preview.4)
 
 完整解压后双击 `MIDEN.exe`。预览版未签名，如遇 SmartScreen 提示，请先[核对下载来源和校验值](docs/运行与构建.md)。
 
@@ -27,7 +27,7 @@ MIDEN 是面向小说写作、游戏叙事、世界观构建和酒馆创作的�
 
 [报告 Bug](https://github.com/Pski-Skiman/miden/issues/new?template=bug_report.yml) · [讨论与建议](https://github.com/Pski-Skiman/miden/discussions) · [版本记录](CHANGELOG.md) · [安全问题](SECURITY.md)
 
-由作者个人维护，接受反馈和讨论，不接收 PR。项目采用 [PolyForm Noncommercial 1.0.0](LICENSE)。
+由作者个人维护，接受反馈和讨论，不接收 PR。项目采用 [MIT 许可证](LICENSE)。
 
 ## 数据与隐私
 

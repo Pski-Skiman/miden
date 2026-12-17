@@ -6,7 +6,7 @@ name = "miden"
 version = "0.1.0"
 description = "MIDEN 弥灯 · 以 Markdown 和本地工程为核心的个人 Windows 桌面创作工作台"
 requires-python = ">=3.12"
-license = { text = "PolyForm-Noncommercial-1.0.0" }
+license = { text = "MIT" }
 readme = "README.md"
 keywords = ["markdown", "writing", "ide", "worldbuilding", "novel"]
 classifiers = [

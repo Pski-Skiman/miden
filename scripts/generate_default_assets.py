@@ -1,7 +1,7 @@
 """生成 MIDEN 默认数字资产包。
 
 全部图形由本文件代码在运行时绘制，不含任何第三方美术素材，
-因此可以随本项目一起按 PolyForm Noncommercial 1.0.0 分发。
+因此可以随本项目一起按 MIT 许可证分发。
 
 输出目录布局与「资产包」约定一致，见 docs/数字资产与资产包.md：
 
@@ -629,7 +629,7 @@ def terrain(name: str) -> Image.Image:
 CREDITS = """MIDEN 默认资产包（default）
 
 本目录内的图形由 scripts/generate_default_assets.py 在生成时用代码绘制，
-不含任何第三方美术、音频或字体素材，随本项目按 PolyForm Noncommercial 1.0.0 分发。
+不含任何第三方美术、音频或字体素材，随本项目按 MIT 许可证分发。
 这些是占位资产：正式美术按 assets-src/ 的母本管线制作后再替换，见 docs/数字资产与资产包.md。
 
 素材类别：
@@ -704,7 +704,7 @@ def build(out: Path) -> list[dict]:
     (out / 'provenance.json').write_text(json.dumps(
         [{'file': r['file'].replace(out.as_posix().replace('\\', '/') + '/', ''), 'bytes': r['bytes'],
           'sha256': r['sha256'], 'source': 'scripts/generate_default_assets.py',
-          'license': 'PolyForm-Noncommercial-1.0.0', 'conversion': 'generated'} for r in records],
+          'license': 'MIT', 'conversion': 'generated'} for r in records],
         ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     return records
 

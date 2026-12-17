@@ -27,7 +27,7 @@ def update():
             png = (PACK / rel).read_bytes()
             rows[rel] = dict(file=rel, bytes=len(png), sha256=sha256(png).hexdigest(),
                              source=source, sourceSha256=sha256((ROOT / source).read_bytes()).hexdigest(),
-                             license='PolyForm-Noncommercial-1.0.0', conversion='Aseprite Lua, RGBA PNG')
+                             license='MIT', conversion='Aseprite Lua, RGBA PNG')
             library['icons'][name] = 'assets/' + rel
     index.write_text(prefix + json.dumps(library, ensure_ascii=False) + ';\n', encoding='utf-8', newline='\n')
     manifest.write_text(json.dumps(list(rows.values()), ensure_ascii=False, indent=1) + '\n',
